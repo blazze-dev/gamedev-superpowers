@@ -1,0 +1,183 @@
+{
+ "crowded-stores": {
+  "question": "Steam releases rose about 70% in 2026, and a partner says every game now gets that much less attention. What is wrong with that?",
+  "answers": [
+   "Most of the new games are seen by almost nobody, so the total misleads",
+   "Nothing is wrong, since each release takes an equal share of the players",
+   "Attention went up, since weak games make every good one easier to notice"
+  ],
+  "why": "About 63% of the 2026 games have under ten reviews, so attention is not shared equally. The flood can still cost visibility and review time, so claiming that it helps goes too far.",
+  "practice": [
+   {
+    "question": "In 2026, 52% of games with under ten reviews disclose AI, and 16% of those with 1,000 or more. What does that show?",
+    "answers": [
+     "That they go together; effort, price and genre could explain the gap",
+     "That using AI is what keeps a game from ever reaching 1,000 reviews",
+     "That successful studios hide their use, so the two shares are equal"
+    ],
+    "why": "It is a pattern in self-reported data. Quick, cheap projects may use more AI and also find fewer players. Some use is hidden, but these numbers cannot show that hiding closes the gap."
+   },
+   {
+    "question": "In December 2026 you compare 2025 and 2026 by the share of games with 100 reviews. 2026 looks much worse. What should you check first?",
+    "answers": [
+     "Whether games from both years had the same time to collect reviews",
+     "Whether players became stricter and now leave fewer reviews than before",
+     "Whether AI games were removed, since they should not count in a total"
+    ],
+    "why": "A game from November has had weeks, and one from January 2025 almost two years. Count both at the same age first. The other ideas may matter, but unequal time already distorts the result."
+   }
+  ]
+ },
+ "slop-in-feeds": {
+  "question": "A channel posts a daily clip: same jump, same coin, new background. It is all real gameplay. What does YouTube's rule on ad money say?",
+  "answers": [
+   "It can fail, because the clips feel interchangeable from one to the next",
+   "It is safe, because the rule is about AI and this footage is all recorded",
+   "It is safe if each clip has its own title, caption and thumbnail picture"
+  ],
+  "why": "The rule looks at whether the substance changes across the channel, whatever tool was used. New titles and backgrounds are wrapping, and AI clips are only one of its examples.",
+  "practice": [
+   {
+    "question": "You ask an assistant for a better title and use it on a YouTube clip of your own game. Do you switch on the AI label?",
+    "answers": [
+     "No: title help and gameplay footage are both on the exempt list",
+     "Yes: any use of an AI tool in making a video has to be labeled",
+     "Yes, but only if viewers ask you in the comments how it was made"
+    ],
+    "why": "As read in December 2026, YouTube asks for the label when content looks realistic and was generated or changed in a meaningful way. Whether viewers ask plays no part."
+   },
+   {
+    "question": "Comments say your real gameplay clip is AI. Which reply works best?",
+    "answers": [
+     "A short recording of the same moment, with the editor open beside it",
+     "A firm post explaining that you would never use AI and feel insulted",
+     "A screenshot of an AI detector that scores your clip as made by humans"
+    ],
+    "why": "People misjudge real footage often, so give them something to see. A promise or a detector score asks for the trust they are missing."
+   },
+   {
+    "question": "Someone tells you \"a fifth of all YouTube is AI slop now\". What is wrong with the claim?",
+    "answers": [
+     "It comes from the first 500 Shorts shown to one new account",
+     "It is far too low, as TikTok alone has labeled over a billion",
+     "It is made up, since no one has ever tried to count such clips"
+    ],
+    "why": "Kapwing did count: 104 of 500, on one fresh account in October 2025. That says something about a new viewer's feed, and not about all of YouTube. TikTok's number has no total to compare it with."
+   }
+  ]
+ },
+ "ai-in-marketing-work": {
+  "question": "You have one hour and an assistant. Which job is the best one to hand over?",
+  "answers": [
+   "Sort 200 playtest comments by theme, with links to the originals",
+   "Reply to 200 angry reviews in your name, with a warm personal tone",
+   "Paint a new capsule image and upload it before the sale starts today"
+  ],
+  "why": "Sorting is quick to check against the originals, and only you see it. The replies pretend to be you, in front of people who are already upset. The capsule is what players see first, and nobody would have looked at it.",
+  "practice": [
+   {
+    "question": "An assistant drafts ten captions. The grammar is perfect, and all of them would also suit a rival's game. What do you change first?",
+    "answers": [
+     "What you give it: a moment from the clip, your facts, your old posts",
+     "The tool: a newer model will find what is special about your game",
+     "The number: ask for a hundred captions and let the best one win"
+    ],
+    "why": "The drafts are bland because nothing about your game went in. A better model or a longer list still has only the genre to work with."
+   },
+   {
+    "question": "A freelancer sends a finished ad banner the day before a sale. You promised your players no generated art. What do you do?",
+    "answers": [
+     "Ask how each part was made, and look closely before it goes up",
+     "Post it, since the promise covers the game and not a small banner",
+     "Run it through an AI detector and post it if the result is clean"
+    ],
+    "why": "Players hold you to the promise wherever your name appears, as Unknown Worlds found with one word in an ad. A detector guesses; the person who made it knows."
+   },
+   {
+    "question": "A summary says \"players want a map\". What comes next?",
+    "answers": [
+     "Read the comments behind it, and count who asked and at which point",
+     "Build the map, because the summary has read more comments than you",
+     "Ignore it, because a summary by an AI says nothing about real players"
+    ],
+    "why": "Summaries tend to make claims broader than the source. The originals may show five people lost in one cave, which is a different problem."
+   }
+  ]
+ },
+ "clones-and-fakes": {
+  "question": "A copy of your viral prototype has a Steam page. It has its own art and code, and the same idea. What helps most?",
+  "answers": [
+   "Finish a good demo quickly and give it to the creators who liked the clip",
+   "File a copyright notice, since your clip proves that the idea was yours",
+   "Take the clips down and work in private until the full game is finished"
+  ],
+  "why": "An idea is not covered, so the notice has nothing to stand on, and a knowingly false claim can cost you. Hiding gives the copy the whole stage. In the haystack case, the first good demo took the lead.",
+  "practice": [
+   {
+    "question": "A warm, well-written email from a channel with 200,000 subscribers asks for a key. What do you check first?",
+    "answers": [
+     "Whether that address is the one shown on the channel's own page",
+     "Whether the email names your game and what is special about it",
+     "Whether the subscriber count is real and the videos have comments"
+    ],
+    "why": "Anybody can write a warm email and borrow a real channel's name. The address on the channel itself is harder to fake. Then look at its history, since subscribers and comments can be bought."
+   },
+   {
+    "question": "Your free demo, with your art and music, is on a phone store under another name. What do you do?",
+    "answers": [
+     "Send the store a notice with links, dates and pictures of the copied art",
+     "Leave it alone, since a game shown for free can be shared by anybody",
+     "Make your own phone version first, since the store will prefer the owner"
+    ],
+    "why": "Free to play does not mean free to republish. The art and music are yours, so a notice fits. A port takes months and removes nothing."
+   },
+   {
+    "question": "A friend on Discord sends a link: \"my first game, can you test it?\" You have never heard them mention it. What now?",
+    "answers": [
+     "Ask them by phone or another app, and open nothing until they confirm",
+     "Scan the download, then run it on your work computer if nothing shows up",
+     "Ask in the same chat whether it is safe, as a friend would tell the truth"
+    ],
+    "why": "The account may be stolen, so the thief may be the one answering in that chat. A clean scan proves little, as these loaders are made to hide. Another route settles it."
+   }
+  ]
+ },
+ "found-by-ai-search": {
+  "question": "An assistant keeps telling people that your game is single player. You added co-op in spring and showed it in the trailer. What helps most?",
+  "answers": [
+   "Write \"2 players, online co-op\" as dated text on a page bots can read",
+   "Add an llms.txt file, so that assistants know where the trailer is stored",
+   "Publish thirty short pages, one for each way to ask about co-op play"
+  ],
+  "why": "The answer is written from pages that were found and read, and yours never states the fact in text. Few bots fetch llms.txt, and Google ignores it. Mass pages for each phrasing fall under Google's spam policy.",
+  "practice": [
+   {
+    "question": "You do not want your texts used for training, but you want to appear in ChatGPT's search answers. What goes in robots.txt?",
+    "answers": [
+     "Block GPTBot and allow OAI-SearchBot, as they are set separately",
+     "Block both, because the company uses a single index for everything",
+     "Allow both, because a block on training also removes you from search"
+    ],
+    "why": "OpenAI documents the two bots as independent settings. Blocking the search bot takes your site out of its search answers."
+   },
+   {
+    "question": "A service reports that you moved from fifth to second in an assistant's list of cozy games. How do you read that?",
+    "answers": [
+     "With doubt: lists change every run, so ask how often you appear",
+     "As a win: second place in the list will bring twice as many buyers",
+     "As proof that last week's change to your page has started working"
+    ],
+    "why": "In SparkToro's test the same prompt almost never gave the same list, let alone the same order. The share of many runs in which you appear is steadier."
+   },
+   {
+    "question": "Visits to your site from Google fell by a third this year, and your wishlists did not change. What do you check first?",
+    "answers": [
+     "Whether the summaries tell people the truth about your game",
+     "Whether the site needs more articles to win the old visits back",
+     "Whether you should close the site to every bot until visits return"
+    ],
+    "why": "Fewer clicks are expected when a summary answers the question. What you can still affect is whether the answer is right. Closing the site hands the answer to somebody else."
+   }
+  ]
+ }
+}

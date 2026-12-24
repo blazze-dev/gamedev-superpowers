@@ -1,0 +1,155 @@
+{
+ "game": "Vapor World: Over The Mind",
+ "studio": "ALIVE Inc.",
+ "genre": "Hard 2D action in a dream",
+ "steam": 1996090,
+ "released": "2026-08-18",
+ "title": "How Vapor World launched with 100,000 wishlists, and two AI cutscenes took over the talk",
+ "strategy": "Show a hand-drawn world in free demos for years, and then ask players into Early Access.",
+ "takeaway": "Two scenes swapped in just before release decided how the first players saw a game drawn by hand. The team took them out on launch day, and the reviews were still split four months later.",
+ "tldr": {
+  "play": "A team of about five from Korea showed ==a hand-drawn game in free demos for three years==, then replaced two cutscenes with AI video just before release.",
+  "payoff": "==More than 100,000 wishlists== in launch week, and first reviews that were mostly negative.",
+  "catch": "The AI video was ==not in the demo== people knew, so it came as a surprise, even with a notice on the store page.",
+  "steal": "Do not change ==the first minutes of your game== in the last week."
+ },
+ "wishlists": {
+  "total": "100,000+",
+  "when": "in launch week",
+  "points": [
+   ["2026-08-19", 100000, "launch", "Early Access launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "About 5 people", "It used to be much larger. [[more]]", "launch"],
+  ["Publisher", "ALIVE Inc. and Boltray Games", "Both are named as publishers on the store page.", "store"],
+  ["Experience", null],
+  ["Funding", "Kickstarter, and the rest not public", "The campaign started in November 2023. We did not find out what it brought.", "kick"],
+  ["Time to make", "Close to 10 years", "", "about"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$14.99", "in Early Access. It will go up with version 1.0. [[launch]]", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "Everything is hand-drawn",
+   "at": "2023-01-13",
+   "when": "2023 to 2025",
+   "clip": [257048051, 0.5],
+   "text": [
+    "A public demo came out in January 2023. The post about it said that ==everything was drawn by hand==: characters, backgrounds and enemies. [[demo]]",
+    "A Kickstarter and more demos followed. The team shrank from a much bigger one ==to five people==. [[kick]] [[more]]"
+   ]
+  },
+  {
+   "title": "The scenes that did not work",
+   "at": "2026-02-23",
+   "when": "Spring 2026",
+   "clip": [257048051, 9],
+   "text": [
+    "The demo was in Next Fest in February 2026. After that the team made ==the big cutscenes skippable== and began to rebuild how the hero moves. [[patch]]",
+    "The director, Young Kim, was unhappy with the cutscenes for another reason. ==The faces were stiff==, and Kim felt the story did not come through. The team had tried it by hand, and had tried to grow. [[about]] [[more]]"
+   ]
+  },
+  {
+   "title": "Just before release",
+   "at": "2026-08",
+   "when": "August 2026",
+   "gain": ["5 minutes", "between the final version and release"],
+   "clip": [257048051, 12],
+   "text": [
+    "Kim replaced ==two cutscenes== with AI video: the opening, and the scene where you get your weapon. A notice about AI went on the store page. [[about]]",
+    "It was a hard week. Nobody slept properly, and the final version was ready ==five minutes before release==. [[launch]]",
+    "Kim later wrote that the AI intro was made ==in a hurry and never finished==, and that it did not match the style of the game. [[about]]"
+   ]
+  },
+  {
+   "title": "What people talked about",
+   "at": "2026-08-19",
+   "gain": ["100,000+", "wishlists in launch week"],
+   "clip": [257048051, 18],
+   "text": [
+    "More than ==100,000 people== had wishlisted the game. PC Gamer wrote that few talked about the world or the combat. They talked about the AI video. [[launch]] [[pcgamer]]",
+    "The review voted most helpful came from somebody who had liked the look of the trailers. They wrote that the AI ==could not keep the main character the same==. [[pcgamer]]",
+    "A few days later the page showed 64 reviews and the words ==“mostly negative”==. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "Out in a day",
+   "at": "2026-08-19",
+   "gain": ["1 day", "to take the AI scenes out"],
+   "clip": [257048051, 24],
+   "watch": [
+    { "where": "Steam", "what": "Read the apology", "url": "https://store.steampowered.com/news/app/1996090/view/1841579228661867" }
+   ],
+   "text": [
+    "Kim apologized and took the blame alone. The old cutscenes still existed, so the team ==put them back on launch day==. The AI video on the store page went too. [[about]] [[hotfix]]",
+    "There were two promises: no AI cutscenes from now on, and ==every one of them replaced== with the team’s own work. [[about]]"
+   ]
+  },
+  {
+   "title": "Lost in translation",
+   "at": "2026-08-25",
+   "clip": [257048051, 15],
+   "watch": [
+    { "where": "Steam", "what": "Read the second explanation", "url": "https://store.steampowered.com/news/app/1996090/view/1841579228666453" }
+   ],
+   "text": [
+    "The first apology made things harder. PC Gamer quoted a sentence that some people read as if AI would be fine ==once nobody could tell the difference==. Kim says that was not the meaning. [[pcgamer]] [[about]]",
+    "Kim had written it in English, in a hurry, and calls that English poor. The next post was ==in Korean, with a translation==. [[about]] [[more]]",
+    "On August 25 Kim corrected the first post and explained: ==two scenes were AI==, and the rest was as the team had made it. Many people had believed that every cutscene was AI, and Kim said the team’s own wording was mostly to blame. [[about]]"
+   ]
+  },
+  {
+   "title": "Back to the game",
+   "at": "2026-11-19",
+   "gain": ["50%", "positive reviews in December"],
+   "clip": [257048051, 3],
+   "text": [
+    "A plan for updates came the same week as the corrections. In November there was a big one, with ==a new area and three bosses==. [[roadmap]] [[beta]]",
+    "In December the page showed ==50 percent positive out of 90 reviews==. That is better than the first week, and still a hard place to sell from. [[store]]",
+    "There is still a notice about AI, for something else. It says the characters’ voices are made with ==AI text-to-speech==, and that the team made everything else. The promise in August was about cutscenes. [[store]] [[about]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Demos", "did": "Free versions since January 2023, with a new one for Next Fest in February 2026.", "brought": "Most of the 100,000 wishlists, says PC Gamer", "source": "pcgamer" },
+  { "name": "Kickstarter", "did": "A campaign in the winter of 2023, together with a longer demo.", "brought": "Not measured in wishlists", "source": "kick" },
+  { "name": "Posts after launch", "did": "An apology, a second explanation in the director’s own language, and a correction.", "brought": "Not measured. Reviews went from mostly negative to split", "source": "about" }
+ ],
+ "misses": [
+  { "text": "Two important scenes were changed just before release, and one of them was not even finished.", "source": "about" },
+  { "text": "The first apology was written fast, in a second language, and one sentence became a new argument.", "source": "about" },
+  { "text": "The game was ready five minutes before release.", "source": "launch" }
+ ],
+ "luck": [
+  "The old cutscenes had been kept, so they could come back within a day.",
+  "In a survey PC Gamer mentions, South Korea was the least worried of 25 countries about AI. The team may not have seen the reaction coming."
+ ],
+ "copy": [
+  "Freeze your intro weeks before launch. It is the first thing every buyer sees.",
+  "Keep the old version of anything you replace.",
+  "If you used AI, say exactly where: which scenes, how many, and who made the rest.",
+  "Write an apology in your best language and have somebody check the translation.",
+  "Say what a promise covers and what it does not."
+ ],
+ "quotes": [
+  { "text": "I gave no thought at all to what that choice would set off.", "by": "Young Kim", "source": "about" }
+ ],
+ "lessons": ["early-access", "ai-default-look", "store-page-and-wishlists", "running-a-playtest"],
+ "sources": [
+  { "id": "about", "kind": "article", "title": "About AI in Vapor World", "by": "Young Kim, ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1841579228661867", "first": true, "why": "The apology, and the correction the director added on August 25." },
+  { "id": "more", "kind": "article", "title": "Patch 0.5.4f10: Movement Improved / More About AI", "by": "Young Kim, ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1841579228666453", "why": "Why a small team tried AI, in Korean and English." },
+  { "id": "hotfix", "kind": "article", "title": "Patch 0.5.4: AI Removal Hotfix", "by": "Young Kim, ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1841579228662637", "why": "What was taken out on launch day." },
+  { "id": "pcgamer", "kind": "article", "title": "Steam Week in Review: A touch of AI is all it takes to trigger backlash", "by": "Shaun Prescott, PC Gamer", "year": 2026, "url": "https://www.pcgamer.com/gaming-industry/steam-week-in-review-a-touch-of-ai-is-all-it-takes-to-trigger-backlash-as-a-promising-new-indie-falls-afoul-of-slop-skeptics/", "why": "The launch from outside, with the reviews and the first version of the apology." },
+  { "id": "launch", "kind": "article", "title": "Vapor World: Over The Mind - Early Access Launch", "by": "Young Kim, ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1841579228661595", "why": "The wishlists, the price and the five minutes." },
+  { "id": "demo", "kind": "article", "title": "Demo out now!", "by": "ALIVE Inc.", "year": 2023, "url": "https://store.steampowered.com/news/app/1996090/view/5035620840535509077", "why": "An early demo, and the line about drawing by hand." },
+  { "id": "kick", "kind": "article", "title": "KICKSTARTER IS NOW LIVE!", "by": "ALIVE Inc.", "year": 2023, "url": "https://store.steampowered.com/news/app/1996090/view/5382426458996024104", "why": "The campaign on its first day." },
+  { "id": "patch", "kind": "article", "title": "Patch Notes & Content Preview - Beta 4.3", "by": "ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1825727806714268", "why": "What changed after Next Fest." },
+  { "id": "roadmap", "kind": "article", "title": "Vapor World: Over The Mind - Early Access Roadmap", "by": "Young Kim, ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1841579228676289", "why": "The plan, days after launch." },
+  { "id": "beta", "kind": "article", "title": "BETA 7.0 Line of the Fall - New Area, Relics, New Bosses, New UI", "by": "ALIVE Inc.", "year": 2026, "url": "https://store.steampowered.com/news/app/1996090/view/1849827110428050", "why": "The big November update." },
+  { "id": "store", "kind": "article", "title": "Vapor World: Over The Mind on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1996090/", "why": "The regular price, the reviews and the AI notice, read in December 2026." }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "game": "Drunken Goddess Reflux",
+ "studio": "Alliance Arts and WHO YOU",
+ "genre": "Drinking roulette against a demon",
+ "steam": 4150720,
+ "released": "2026-12-08",
+ "title": "How Drunken Goddess Reflux canceled its demo over AI clones and still got a million wishlists",
+ "strategy": "Give fans a character to draw and talk about from the first day, and tell them openly why the demo they were promised is gone.",
+ "takeaway": "The canceled demo made the news, but the game was already among the most wishlisted on Steam. Nobody can show that canceling it helped, and copies turned up anyway.",
+ "tldr": {
+  "play": "Alliance Arts revealed ==one demon with a personality== in April, let fans draw them, and swapped the public demo for ==closed play sessions== three days before it was due.",
+  "payoff": "200,000 wishlists in under two weeks, ==one million== five days before launch, and 3 million copies in two weeks.",
+  "catch": "The publisher was already known for Needy Streamer Overload. And the clones still came, ==on phones before launch and on Roblox after it==.",
+  "steal": "If you break a promise to players, post ==the reasons and the replacement== in the same message."
+ },
+ "wishlists": {
+  "total": "1 million",
+  "when": "five days before launch",
+  "points": [
+   ["2026-05-07", 200000, "automaton", "Twelve days after the reveal"],
+   ["2026-12-03", 1000000, "dexlaunch", "Five days before launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "Led by WHO YOU", "the name Fuyuki Hayashi works under. odyk designed the characters and Aiobahn +81 made the music. The size of the team is not public.", "out"],
+  ["Publisher", "Alliance Arts", "It is also a co-developer.", "radar"],
+  ["Experience", "Released before", "Hayashi also made Yunyun Syndrome!? Rhythm Psychosis.", "collab"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", "Fans of an earlier hit", "Alliance Arts was known for Needy Streamer Overload. How many followed it here is not public.", "radar"],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$4.99", "on Steam.", "store"],
+  ["Sold", "3 million+", "copies by December 21, 2026.", "three"]
+ ],
+ "story": [
+  {
+   "title": "A demon with their own account",
+   "at": "2026-04-25",
+   "gain": ["200,000", "wishlists in twelve days"],
+   "clip": [257326375, 30],
+   "text": [
+    "The reveal came at INDIE Live Expo on April 25. You sit in a bar in Hell and drink against Femme Soule. ==Whoever throws up first loses their soul==. [[automaton]]",
+    "The account on X ==talks like the demon==. It posted teasing lines and design sheets, which are handy when you want to draw a character. [[automaton]]",
+    "Twelve days later the game had ==over 200,000 wishlists==. [[automaton]]"
+   ]
+  },
+  {
+   "title": "Fans draw before they can play",
+   "at": "2026-10",
+   "when": "Summer and fall 2026",
+   "clip": [257326375, 33],
+   "text": [
+    "Alliance Arts asked artists on X to use ==one tag for fan art==, and the site Pixivision collected the drawings. All of that happened before the full game was out. [[dexlaunch]]",
+    "By the middle of October it was ==the 65th most wishlisted game== on Steam. [[radar]]"
+   ]
+  },
+  {
+   "title": "Three days before the demo",
+   "at": "2026-10-16",
+   "gain": ["3 days", "from the cancellation to the planned demo"],
+   "clip": [257475337, 24.5],
+   "watch": [
+    { "where": "Steam", "what": "Read the cancellation", "url": "https://store.steampowered.com/news/app/4150720/view/1846651706680891" }
+   ],
+   "text": [
+    "A public demo was planned for October 19. On October 16 the team ==called it off and apologized==. [[cancel]]",
+    "They gave two reasons. They could not enforce the limits they wanted on videos of the demo. And they worried that somebody could use ==AI or other tools== to copy the look and the play, and release that copy first. [[cancel]]",
+    "In the same post was the replacement: ==closed online sessions==. Players applied on Discord, agreed to rules about video, and were drawn by lot. [[cancel]]"
+   ]
+  },
+  {
+   "title": "Was that a good idea?",
+   "at": "2026-10-28",
+   "clip": [257475337, 18],
+   "text": [
+    "Chris Zukowski of How To Market A Game thinks most developers should ==not copy this==. Zukowski looked at another cloned game, Needle In A Haystack Simulator. It only had sign-ups for a playtest, and a copy with a public demo overtook it. [[htmag]]",
+    "Valve was asked about AI clones at a talk in Korea that month. Its answer, as reported, was to ==build trust and an active community==, so that people want the original. [[valve]]",
+    "One week after the cancellation, Drunken Goddess Reflux added 12 languages, for ==15 in total==. [[languages]]"
+   ]
+  },
+  {
+   "title": "The fakes show up anyway",
+   "at": "2026-12-01",
+   "clip": [257326375, 42.5],
+   "text": [
+    "A week before launch Alliance Arts warned about ==apps on Google Play== that used the game’s pictures without permission. It said it had contacted Google. [[dexlaunch]]",
+    "On December 1 it updated its rules for fan work. Fan games are allowed. A game ==with the same play or a name people could mix up== is not. [[roblox]]"
+   ]
+  },
+  {
+   "title": "A night in Hell for $4.99",
+   "at": "2026-12-08",
+   "gain": ["500,000", "copies in about a day"],
+   "clip": [257475337, 48],
+   "text": [
+    "On December 3 the game passed ==one million wishlists==. On launch day 109,934 people played at the same time. [[dexlaunch]]",
+    "Half a million copies were sold by the next day, and ==two million by December 12==. Hayashi wrote that they wanted people to enjoy it as casually as a single shot glass. [[half]] [[two]]",
+    "PC Gamer counted 5,484 reviews after two days, and ==96 percent were positive==. [[pcgamer]]"
+   ]
+  },
+  {
+   "title": "Copies of the copyable part",
+   "at": "2026-12-14",
+   "gain": ["3 million", "copies in two weeks"],
+   "clip": [257475337, 60],
+   "text": [
+    "Within a week there were ==several imitations on Roblox==. Some had part of the name in the title and a pink-haired demon in the picture. Dexerto could not tell if Alliance Arts had acted against them. [[roblox]]",
+    "The original kept selling. On December 21 it passed ==three million copies==. [[three]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "The reveal", "did": "A trailer at INDIE Live Expo on April 25.", "brought": "Over 200,000 wishlists by May 7", "source": "automaton" },
+  { "name": "The demon’s own account", "did": "Posts in character, with design sheets that artists can use.", "brought": "Not measured in wishlists", "source": "automaton" },
+  { "name": "Fan art", "did": "One tag for everybody, and a collection on Pixivision.", "brought": "Drawings that were still going around in launch week", "source": "dexlaunch" },
+  { "name": "The cancellation", "did": "A short Steam post with two reasons and an apology.", "brought": "Articles in the press. No source counts the wishlists from it", "source": "radar" }
+ ],
+ "misses": [
+  { "text": "The demo was announced and then canceled three days before its date.", "source": "cancel" },
+  { "text": "The team had planned rules for videos of the demo that it was not able to enforce.", "source": "cancel" },
+  { "text": "No public demo did not mean no copies. Fake apps appeared before launch.", "source": "dexlaunch" }
+ ],
+ "luck": [
+  "The publisher already had an audience for strange anime games.",
+  "The worry about AI clones was in the news that very week, so the press had a reason to write.",
+  "The price is so low that people can try it on a whim."
+ ],
+ "copy": [
+  "Give your character a voice and post as them.",
+  "Publish design sheets if you want people to draw your game.",
+  "Choose one tag for fan art and tell people about it.",
+  "When you cancel something, say why and offer the next best thing in the same post.",
+  "Write rules for fan games before you need them.",
+  "Search the phone stores for your name in the month before launch."
+ ],
+ "quotes": [
+  { "text": "We wanted you to enjoy it as casually as a single shot glass.", "by": "WHO YOU (Fuyuki Hayashi)", "source": "two" }
+ ],
+ "lessons": ["store-page-and-wishlists", "running-a-playtest", "localization-ready-text"],
+ "sources": [
+  { "id": "cancel", "kind": "article", "title": "Change to the Demo Release Plan for Drunken Goddess Reflux", "by": "Alliance Arts", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1846651706680891", "first": true, "why": "The cancellation in the publisher’s words, with both reasons." },
+  { "id": "automaton", "kind": "article", "title": "Russian Roulette drinking game Drunken Goddess Reflux gets over 200,000 Wishlists on Steam", "by": "Carlos Zotomayor, Automaton West", "year": 2026, "url": "https://automaton-media.com/en/indie-games/puke-or-be-puked-on-for-your-soul-russian-roulette-drinking-game-drunken-goddess-reflux-gets-over-200000-wishlists-on-steam/", "why": "The reveal, the account and the first number." },
+  { "id": "radar", "kind": "article", "title": "Devs are canceling their demos to stop AI users from stealing their games", "by": "Austin Wood, GamesRadar+", "year": 2026, "url": "https://www.gamesradar.com/games/devs-are-canceling-their-demos-to-stop-ai-users-from-stealing-their-games-creator-of-one-of-steams-most-wishlisted-is-concerned-it-may-be-ripped-off-and-beaten-to-its-own-launch/", "why": "The cancellation next to other games with the same worry." },
+  { "id": "htmag", "kind": "article", "title": "AI Cloners Are Here. Are Indie Devs Cooked?", "by": "Chris Zukowski, How To Market A Game", "year": 2026, "url": "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/", "why": "The case against skipping your demo, day by day." },
+  { "id": "valve", "kind": "article", "title": "Valve weighs in on Next Fest AI cloning phenomenon", "by": "Imran Khan, Game Developer", "year": 2026, "url": "https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem", "why": "What Valve said when a developer asked." },
+  { "id": "languages", "kind": "article", "title": "Language Support Update: Now Available in 15 Languages", "by": "WHO YOU", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1847286114036304", "why": "Twelve languages added almost seven weeks before launch." },
+  { "id": "collab", "kind": "article", "title": "Coming Soon! Collab with \"Yunyun Syndrome!? Rhythm Psychosis\" Begins!", "by": "WHO YOU", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1851095567571689", "why": "The director’s other game." },
+  { "id": "dexlaunch", "kind": "article", "title": "Steam game that axed its demo over AI cloning fears hits 109,934 players on launch day", "by": "Dexerto", "year": 2026, "url": "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/", "why": "The million wishlists, the fan art and the fake apps." },
+  { "id": "out", "kind": "article", "title": "Drunken Goddess Reflux is Out Now!", "by": "WHO YOU", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1851095567591105", "why": "Launch day, and who made what." },
+  { "id": "half", "kind": "article", "title": "Drunken Goddess Reflux devs respond as viral Steam hit sells over 500,000 copies", "by": "Dexerto", "year": 2026, "url": "https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/", "why": "The first day of sales." },
+  { "id": "pcgamer", "kind": "article", "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list", "by": "PC Gamer", "year": 2026, "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/", "why": "Reviews after two days, by somebody who played it." },
+  { "id": "two", "kind": "article", "title": "2 Million Copies Sold!", "by": "WHO YOU", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1851729137123581", "why": "Why the game is meant to be a quick shot." },
+  { "id": "roblox", "kind": "article", "title": "Drunken Goddess Reflux is already being cloned on Roblox after devs’ copying fears", "by": "Joe Pring, Dexerto", "year": 2026, "url": "https://www.dexerto.com/gaming/drunken-goddess-reflux-is-already-being-cloned-on-roblox-after-devs-copying-fears-3436451/", "why": "The imitations after launch, and the rules for fan games." },
+  { "id": "three", "kind": "article", "title": "3 Million Copies Sold!", "by": "WHO YOU", "year": 2026, "url": "https://store.steampowered.com/news/app/4150720/view/1852363463747257", "why": "Two weeks after launch." },
+  { "id": "store", "kind": "article", "title": "Drunken Goddess Reflux on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4150720/", "why": "The price, read in December 2026." }
+ ]
+}

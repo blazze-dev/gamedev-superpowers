@@ -270,5 +270,40 @@
   "ok": true,
   "how": "manual",
   "note": "Open Library limits scripts; its search API returned this work as The Photographer's Eye"
+ },
+ "https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://80.lv/articles/steam-earned-usd16b-in-2025-but-nearly-half-of-19-000-games-got-under-10-reviews": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://80.lv/articles/the-secrets-to-viral-success-in-game-marketing-according-to-indie-game-joe": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://www.cbs.dk/en/latest/ai-labels-reduce-social-media-engagement": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://arxiv.org/abs/2504.03107": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
  }
 }

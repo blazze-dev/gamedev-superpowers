@@ -135,10 +135,7 @@
    "why": "What to transcribe, how to label speakers, how long a line may be and what the player must be able to change."
   },
   {
-   "kind": "docs",
-   "title": "BBC Subtitle Guidelines",
-   "by": "BBC",
-   "url": "https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/",
+   "source": "bbc-subtitle-guidelines",
    "why": "Reading speed, line breaks, speaker colors and labels from a broadcaster that has done this for decades. Written for video, so adapt it to a screen where the reader is also playing."
   },
   {

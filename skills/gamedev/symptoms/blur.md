@@ -100,3 +100,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - blocky or shimmering pixels at the edge of the headset view: [Foveated rendering](../lessons/foveated-rendering.md)
 - black or smeared edges at the side of the view during fast turns: [Reprojection and missed frames](../lessons/reprojection.md)
 - text in the headset gets blurry when the scene is busy: [Hidden-area mesh and adaptive quality](../lessons/vr-stereo-tricks.md)
+
+## Social media & community
+
+- the clip looks blurry or tiny on a phone: [Posts that show the game](../lessons/posts-that-show-the-game.md)

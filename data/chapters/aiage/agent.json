@@ -1,0 +1,219 @@
+{
+ "crowded-stores": {
+  "prompt": "Collect current counts before giving advice: releases for the year, the share with fewer than 10 reviews, the share that discloses AI. For each write the source, the date read, and what is counted (games only, or also demos and DLC). Then narrow to the project: list games of the last full year with its two or three main tags and count how many passed 10, 100 and 1,000 reviews. Name five real rivals and what each offers. Compare the project's capsule, first screenshot and short description with them, and report what a stranger could not tell apart. Present both views on whether more releases hurt, and label them as correlation. Do not estimate the project's sales. Leave genre, price and release date to the person.",
+  "symptoms": [
+   "too many games come out on Steam",
+   "is it still worth making an indie game",
+   "AI slop is burying my game",
+   "how many Steam games get no reviews",
+   "why does nobody notice my game"
+  ],
+  "engines": {
+   "unity": "Replace the default icon, splash screen, window title and UI skin before any public build, since they are the first signs of a throwaway project.",
+   "unreal": "Replace the default icon, splash, template character and sample materials before capturing anything for the store.",
+   "godot": "Replace the default icon, boot splash and theme before exporting, and set the project name shown in the window title."
+  },
+  "vr": "The VR shelf is smaller but not easier: in Chris Zukowski's 2025 count, 1 of 368 VR games on Steam reached 1,000 reviews. Count the headset's own store separately.",
+  "avoid": "Do not present a year that is still running as final, mix trackers in one trend line, or claim that AI caused a game to fail or succeed. Do not call a named game slop. Do not recommend a genre only from its success rate, and do not recommend shipping many small copies to beat the odds.",
+  "verify": "Check that every number has a source, a date and a unit, and that sums and percentages recompute. Confirm that compared years had the same time to collect reviews, or say that they did not. Show the capsule among eight current releases with the same tag to someone new for two seconds, and record what they say the game is.",
+  "terms": [
+   "steam releases per year",
+   "market saturation",
+   "oversupply",
+   "ai disclosure",
+   "fewer than 10 reviews",
+   "discoverability",
+   "indiepocalypse",
+   "release calendar"
+  ],
+  "levers": [
+   "genre and tags: which small crowd you are compared with",
+   "first glance: whether the capsule says what the game is",
+   "quality of the first hour: reviews and word of mouth",
+   "playing with friends: each buyer can bring another",
+   "price: what an unknown game may ask",
+   "release week: who else asks for the same players",
+   "audience before launch: how many buy on the first day",
+   "store review queue: submit early, since the wait has grown",
+   "updates: keep the game alive against older rivals"
+  ]
+ },
+ "slop-in-feeds": {
+  "prompt": "Audit the person's last twelve clips as a set. For each, note the opening shot, the event, the ending, the text template and the source of the footage, then mark pairs that share all of them. Propose the next clips from moments in the current build that the set does not show yet. Capture real gameplay; do not generate footage that could pass for gameplay. Before advising on labels, reach or money, read the platform's own current page and note the date. For every clip that uses generated images, voice, music or realistic scenes, write down what was generated and which label rule applies. Draft a short plain sentence on how the clip was made for the person to post if viewers ask. Leave uploading, labels and replies to the person.",
+  "symptoms": [
+   "my views dropped and I blame AI videos",
+   "people say my trailer is AI and it is not",
+   "can I post 10 AI clips a day",
+   "do I have to label AI on YouTube",
+   "YouTube says my content is inauthentic",
+   "our clips all look the same"
+  ],
+  "engines": {
+   "unity": "Record from Play mode with the Unity Recorder, or capture a build. Add a list of capture scenes so that each clip starts in a different place and state. Keep the raw take as proof.",
+   "unreal": "Record with Take Recorder and render with Movie Render Queue, or capture the packaged build. Keep the level sequence and the raw take as proof that it is real footage.",
+   "godot": "Run with --write-movie, or capture a build. Save the input or replay with the clip, so that the moment can be shown again from the editor."
+  },
+  "vr": "Mixed-reality or over-the-shoulder footage shows a real player with a real headset, which gives doubtful viewers something to check. Keep that take next to the first-person one.",
+  "avoid": "Do not mass-produce variants of one clip, or change only the caption, border, speed or background. Do not hide generated material or suggest ways around a label. Do not state that a platform punished an account without evidence from its own notices. Do not quote a share of AI content in feeds without the method and date.",
+  "verify": "Compare the last twelve clips pairwise: no two may share opening, event and ending. Check each generated element against the platform's label rule, with the date you read it. Confirm that raw footage exists for every gameplay clip. Compare views, watch time and followers before and after a change over at least ten clips, and report the spread, not one viral or dead post.",
+  "terms": [
+   "AI slop",
+   "inauthentic content",
+   "YouTube monetization policy",
+   "AI label",
+   "mass-produced content",
+   "original content",
+   "TikTok AI-generated content",
+   "reach"
+  ],
+  "levers": [
+   "variety: what changes between two clips, in event and not in wrapping",
+   "origin: recorded in the game, or generated",
+   "label: whether one is required, and what your own note adds",
+   "proof: cursor, editor, mistakes, a person",
+   "pace: how many clips you can make different",
+   "first seconds: whether the clip looks like a template",
+   "platform: each has its own rule for money, reach and labels"
+  ],
+  "bar": {
+   "shipped": "Videos may share an intro and a format, but the substance of each one differs: a distinct storyline, focus or concept, with something of value to the viewer.",
+   "tells": [
+    "The same situation with the same outcome in video after video",
+    "Slideshows or scrolling text with little story or comment",
+    "AI clips from a generic template with no view of your own",
+    "Clips copied from another source with nothing significant added"
+   ],
+   "source": "YouTube channel monetization policies"
+  }
+ },
+ "ai-in-marketing-work": {
+  "prompt": "Before drafting any marketing text, build a facts list from the project itself: player count, modes, platforms, languages, length, price if public, engine and build number. Give the file or setting each fact came from, and ask the person about the rest. Ask for two or three posts they wrote and like. Then draft in small batches, use only listed facts, and mark every uncertain claim with [?]. For feedback, group comments by theme with counts, and quote at least two original comments with links for each group. Keep a log of which public asset was made with which tool. For translations, flag length overflows, broken variables and terms that change between strings, and list the doubts for a native speaker. Leave everything as drafts in a file. The person reads, edits, publishes and replies.",
+  "symptoms": [
+   "write my Steam posts for me",
+   "our posts sound like every other game",
+   "I have 300 comments and no time to read them",
+   "the store text says we have a feature we do not have",
+   "players accuse our ad of being AI",
+   "can I let a bot run our social accounts"
+  ],
+  "engines": {
+   "unity": "Read facts from the project: Application.version, build targets, the locales in the Localization package, player counts in the input or network setup. Record clips from the running game with the Unity Recorder, not from generated images.",
+   "unreal": "Read the project version, packaged platforms and staged cultures from the project and packaging settings. Render clips with Movie Render Queue or record them with Take Recorder from real levels.",
+   "godot": "Read application/config/version from project.godot, platforms from export_presets.cfg and locales from the translation list. Capture real footage with Movie Maker mode (--write-movie)."
+  },
+  "vr": "Add supported headsets, play space, comfort options and hand tracking to the facts list, and check each one in every draft.",
+  "avoid": "Do not invent features, quotes, reviews, awards, player numbers or a developer's personal story. Do not post, reply, email or schedule anything. Do not generate key art, screenshots or gameplay images and pass them off as the game. Do not present a summary of feedback without counts and links to the originals.",
+  "verify": "Compare every claim in each draft with the facts list and the current build; the number of unsupported claims must be zero. Run a swap test: put another game's name in and count the lines that still work. For a feedback summary, draw 20 random comments, sort them by hand and report the agreement. Check that each public asset has an entry in the source log.",
+  "terms": [
+   "AI marketing",
+   "ChatGPT for game marketing",
+   "AI captions",
+   "feedback analysis",
+   "human in the loop",
+   "store description",
+   "AI ads",
+   "brand voice"
+  ],
+  "levers": [
+   "input: facts, clips and your own posts, or one line",
+   "task: drafting and sorting, or work that players see",
+   "check: who reads each line, and against what",
+   "variety: many drafts from different angles, or the first one",
+   "source log: whether you can answer \"was this made with AI?\"",
+   "disclosure: said by you first, or found by players",
+   "subject: a specific moment in the game, or a general claim"
+  ]
+ },
+ "clones-and-fakes": {
+  "prompt": "When somebody reports a copy, sort it before proposing action: copied files or art, copied name or impersonation, or only the idea. Collect evidence without running the other build: store links, publisher name, dates, screenshots beside the original. Say plainly when copyright does not cover the thing copied. Draft the notice for the store's own form with only claims the evidence supports, and tell the person that it is a legal statement, that false claims carry liability, and that a lawyer should see a serious case. The person signs and sends. For key requests, build a check that ignores tone and follower count: contact address found independently, channel history, one tagged key, Curator Connect for curators. For files, repositories or tests from strangers, do not run, build, open in an engine or install dependencies on the working machine; read them as text and list scripts that execute on open. Review the project for exposed secrets, signing keys in the repository and store accounts with unneeded rights. Do not send keys, messages or accusations.",
+  "symptoms": [
+   "someone cloned my game",
+   "my game is on the app store and I did not put it there",
+   "is this key request real",
+   "can I copyright my game mechanic",
+   "should I skip the demo so nobody copies it",
+   "someone sent me their game to test on discord"
+  ],
+  "engines": {
+   "unity": "Assume a shipped build can be unpacked. Use IL2CPP for release, leave development builds and symbols out of public demos, and strip unreleased scenes and assets. Treat a received project as code: editor scripts can run when it opens.",
+   "unreal": "Ship demos from their own cooked map list so that unreleased content is absent, use the Shipping configuration and keep pak encryption keys out of the repository. A received project can carry plugins and startup scripts, so inspect it as text first.",
+   "godot": "Exported scripts and resources can be recovered from a pack unless it is encrypted, and encryption only slows people down. Exclude unreleased files with export filters. Tool scripts and plugins in a received project run in the editor."
+  },
+  "vr": "A sideloaded headset build is easy to copy and repost. Give testers builds through the store's release channels, and put a tester or build number on screen.",
+  "avoid": "Do not call an independent game with the same idea theft, or draft a notice for mechanics, genre or title alone. Do not promise that a store will remove anything. Do not recommend hiding the game or dropping the demo as a default. Do not download or execute the suspected copy or a stranger's build. Do not suggest revenge: no mass reports, no false keys, no posting of private details.",
+  "verify": "For each claim in a notice, point to a dated original and the matching part of the copy. Open the store's current form and policy and note the date read. Send every key to an address found on the creator's own page, and compare issued with activated keys in the Steam key statistics. List what is inside the public demo package that has not been announced. Confirm that no secret or signing key is in the repository history, and that every store account with publishing rights uses two-step login.",
+  "terms": [
+   "game clone",
+   "copycat game",
+   "DMCA",
+   "takedown notice",
+   "steam key scam",
+   "fake playtest",
+   "infostealer",
+   "trademark",
+   "impersonation"
+  ],
+  "levers": [
+   "speed to a demo: who the creators and players meet first",
+   "quality of the first build: whether the lead holds",
+   "depth of the design: how much can be guessed from one clip",
+   "bespoke art and voice: hard to copy, and covered by copyright",
+   "community: who tells strangers which one is the original",
+   "evidence: dates and side-by-side pictures that make a notice work",
+   "trademark: a claim to the name",
+   "demo contents: how much unreleased work can be pulled out",
+   "key routine: how many keys reach resellers",
+   "separate machine and two-step login: what one bad file can reach"
+  ]
+ },
+ "found-by-ai-search": {
+  "prompt": "Collect the public facts about the game from the project and its store page: players, modes, platforms, languages, length, release state, price if public, studio and press contact. List every place where two sources disagree and ask the person which is right. Draft one facts page in semantic HTML with the facts as text in the initial response, a visible last-updated date and links to the store, press kit and trailer. Check that the page returns 200, is not blocked by robots.txt or noindex, and reads without JavaScript. Look up current crawler names in each company's documentation, note the date, and propose separate robots.txt rules for search and for training. Offer SoftwareApplication JSON-LD for normal rich results, only with values visible on the page and never with an invented rating. The person decides on training access and publishes.",
+  "symptoms": [
+   "ChatGPT says our game has no co-op",
+   "Google answers and nobody clicks our site",
+   "should I add llms.txt",
+   "an agency offers us GEO for a monthly fee",
+   "AI recommends our competitors and not us",
+   "should I block AI crawlers on our site"
+  ],
+  "engines": {
+   "unity": "Export the facts from Player Settings and build targets in a build step, so that version, platforms and languages on the page match the build.",
+   "unreal": "Take version, platforms and staged cultures from the project and packaging settings and write them to a small JSON file that the site reads at build time.",
+   "godot": "Read project.godot and export_presets.cfg in the release script and generate the facts block from them. A web export draws text on a canvas, so put the facts in the HTML around it."
+  },
+  "vr": "State headsets, standalone or PC, play space, seated play, hand tracking and comfort options as text. Buyers ask about each of them.",
+  "avoid": "Do not promise a position or a mention in an assistant. Do not create pages for every phrasing of a question: Google's spam policy covers scaled content. Do not plant fake mentions, reviews or forum posts, hide text for bots, or add markup for facts that are not on the page. Do not change robots.txt on a live site without the person's approval.",
+  "verify": "Fetch the page with curl and confirm that each fact is in the HTML. Test robots.txt against each bot name listed. Run the JSON-LD through the Rich Results Test. Compare the page with the store listing and the current build: zero differences. Ask five fixed questions at least three times each in fresh sessions, log date, answer and cited source, and report the share of right answers, not a rank. In Search Console, check that the site is included in generative AI features.",
+  "terms": [
+   "AI search",
+   "AI Overviews",
+   "generative engine optimization",
+   "GEO",
+   "answer engine",
+   "llms.txt",
+   "robots.txt",
+   "GPTBot",
+   "structured data"
+  ],
+  "levers": [
+   "access: whether search bots may open the page",
+   "form: facts as text, or locked in video and images",
+   "freshness: a date and an update with each release",
+   "agreement: site, store, press kit and wiki say the same",
+   "other people's pages: reviews, wikis and forums that an answer may use instead",
+   "originality: something only you can report",
+   "question type: an exact fact, or \"best cozy games\"",
+   "measurement: many runs and a share, or one lucky answer"
+  ],
+  "bar": {
+   "shipped": "The page is indexed, eligible to show a snippet, open to crawling and included in generative AI features in Search Console; its facts are accurate and updated when something changes; it is written for people.",
+   "tells": [
+    "Separate pages for every way to ask the same question",
+    "An llms.txt file while the facts page is missing or out of date",
+    "Text rewritten or cut into pieces for machines",
+    "Bought or invented mentions on other sites"
+   ],
+   "source": "Optimizing your website for generative AI features on Google Search"
+  }
+ }
+}

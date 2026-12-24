@@ -1,0 +1,155 @@
+{
+ "game": "Scale the Depths",
+ "studio": "Glass Gecko Games",
+ "genre": "Fishing and scaling",
+ "steam": 3198890,
+ "released": "2026-05-28",
+ "title": "How Scale the Depths was cloned for a year and launched with 175,000 wishlists",
+ "strategy": "Put a small free game where creators can find it, stop chasing the copies, and spend the time on a better version.",
+ "takeaway": "Takedowns could not keep up with the clones. The team made a better original instead, and says that bad copies even sent some players to it.",
+ "tldr": {
+  "play": "Friends from university made a fishing game ==in 96 hours==. After copies flooded the phone stores, they stopped fighting them and rebuilt the game for Steam.",
+  "payoff": "15,000 wishlists in February 2025, ==175,000 around launch==, and 100,000 copies in about two weeks.",
+  "catch": "YouTubers had found the jam version, with ==several million views== between them. Most new games never get that.",
+  "steal": "Tell people in your FAQ ==where the real game is, and that the others are not yours==."
+ },
+ "wishlists": {
+  "total": "175,000",
+  "when": "around launch",
+  "points": [
+   ["2025-02-28", 15000, "automaton", "After videos of the jam version", true],
+   ["2026-02-23", 100000, "update", "New demo for Next Fest, very close to", true],
+   ["2026-05-28", 175000, "automaton", "Launch", true]
+  ]
+ },
+ "setup": [
+  ["Team", "A group of friends", "from their university days. How many there are is not in our sources.", "automaton"],
+  ["Publisher", "Pretty Soon", "It helped with marketing and translation. Phoenix Games is on the store page too. [[store]]", "automaton"],
+  ["Experience", "Second game", "", "automaton"],
+  ["Funding", null],
+  ["Time to make", "96 hours, then almost 2 years", "The jam was in 2024.", "out"],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$9.99", "with 15 percent off at launch. [[price]]", "store"],
+  ["Sold", "100,000", "copies in about two weeks.", "hundred"]
+ ],
+ "story": [
+  {
+   "title": "Four days to make a fish",
+   "at": "2024-08",
+   "when": "2024",
+   "gain": ["96 hours", "to make the first version"],
+   "clip": [257344913, 0],
+   "text": [
+    "The GMTK Game Jam gave them ==96 hours==. You catch a fish, scrape off its scales, and feed it to a strange customer. It turned out to be hard to stop. [[out]]",
+    "It ended up in ==the top 100 of the jam==, and it was the most popular fishing game on Itch.io at the time. [[automaton]]"
+   ]
+  },
+  {
+   "title": "YouTube finds it",
+   "at": "2025-02",
+   "gain": ["15,000", "wishlists by the end of February"],
+   "clip": [257344913, 9],
+   "text": [
+    "YouTubers played the jam version, and together their videos had ==several million views==. More creators followed. [[automaton]]",
+    "At the end of February 2025 over ==15,000 people== had the game on their Steam wishlist. [[automaton]]"
+   ]
+  },
+  {
+   "title": "The copies start in March",
+   "at": "2025-03",
+   "clip": [257344913, 24],
+   "text": [
+    "A company that had nothing to do with them put the game on phones. It used ==their code and their pictures==, and added ads and things to buy. [[automaton]]",
+    "The team reported it. Then the pictures were ==changed with AI filters==, and a few details too, and the claim no longer worked. In the end the game was gone from Google Play, but not from the App Store. [[automaton]]",
+    "More copies came, ==too many to take down==. Looking back, the lead artist says the game was fairly easy to take apart. [[automaton]]"
+   ]
+  },
+  {
+   "title": "Stop chasing, start building",
+   "at": "2025-06-19",
+   "gain": ["100,000+", "players of the demo by November"],
+   "clip": [257344913, 27],
+   "text": [
+    "So they put their time into the real game. A new demo came out in June 2025, ==built from the ground up==. By November more than 100,000 people had played it. [[demo]] [[dives]]",
+    "A publisher joined and helped with ==marketing and translations==, which had been hard for them. Creators who had played the jam version came back for another look. [[automaton]]"
+   ]
+  },
+  {
+   "title": "“Are you aware of the copycats?”",
+   "at": "2026-01-15",
+   "gain": ["~100,000", "wishlists in February"],
+   "clip": [257344913, 33],
+   "watch": [
+    { "where": "Steam", "what": "Read the FAQ", "url": "https://store.steampowered.com/news/app/3198890/view/1821922921813273" }
+   ],
+   "text": [
+    "The question went into the FAQ. The answer was calm: ==yes, we know==. The real game is on Steam for PC, and nothing on phones is official. [[faq]]",
+    "They wrote that there was ==not much they could do==, and that they hoped to make a game far better than all of the clones. [[faq]]",
+    "In February the demo got new looks, a better save system and Chinese. The team was ==very close to 100,000 wishlists==. [[update]]"
+   ]
+  },
+  {
+   "title": "Bad copies, good advertising",
+   "at": "2026-05-28",
+   "gain": ["175,000", "wishlists, about"],
+   "clip": [257344913, 45],
+   "text": [
+    "The game came out on May 28. The lead artist told the story on Reddit, with 175,000 wishlists in the title, and added a surprise: ==many players had found the game through the copies==. [[automaton]]",
+    "Many copies used real footage and pictures of Scale the Depths in their ads. People tried them, ==did not like them==, and went looking for the original. [[automaton]]",
+    "That is the team’s own view, and ==we found no count of it==. They give their publisher and creators credit for the rest of the growth. [[automaton]]"
+   ]
+  },
+  {
+   "title": "100,000 fish buyers",
+   "at": "2026-06-17",
+   "gain": ["100,000", "copies in about two weeks"],
+   "clip": [257344913, 41],
+   "text": [
+    "==50,000 copies in four days==, and 100,000 in about two weeks. [[fifty]] [[hundred]]",
+    "In December came a free update with ==over 40 new fish, and crabs==. The store page showed 93 percent positive out of 1,439 reviews in English. [[depth]] [[store]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Game jam and Itch.io", "did": "A free version, finished in 96 hours.", "brought": "Creators found it there", "source": "automaton" },
+  { "name": "YouTubers", "did": "Played the jam version, and came back for the new demo.", "brought": "Several million views, and over 15,000 wishlists by the end of February 2025", "source": "automaton" },
+  { "name": "Demo", "did": "New in June 2025, and improved for Next Fest in February 2026.", "brought": "More than 100,000 players by November 2025", "source": "dives" },
+  { "name": "The copies", "did": "Used real footage of the game in their own ads.", "brought": "Some of their players came looking for the original. Not measured", "source": "automaton" }
+ ],
+ "misses": [
+  { "text": "The jam version was easy to take apart, and it was copied with code and pictures.", "source": "automaton" },
+  { "text": "Copyright claims took time and did not stop the clones.", "source": "automaton" }
+ ],
+ "luck": [
+  "YouTubers with large audiences found a small free game.",
+  "The copies were full of ads and got bad ratings, so the original looked good next to them.",
+  "Steam had a sale for fishing games around the time the demo was improved."
+ ],
+ "copy": [
+  "Put a small, finished version where people can play it for free.",
+  "Have a Steam page open when the videos arrive.",
+  "Report the worst copies, then go back to work.",
+  "Write one calm answer about clones and link to it.",
+  "Say on every page where the official game is.",
+  "Ask creators from the first version to come back for the new one."
+ ],
+ "quotes": [
+  { "text": "We hope to ultimately deliver a game that's leagues above all of these clones!", "by": "Glass Gecko Games", "source": "faq" }
+ ],
+ "lessons": ["store-page-and-wishlists", "rapid-prototyping", "localization-ready-text"],
+ "sources": [
+  { "id": "automaton", "kind": "article", "title": "The developers of a viral fishing game faced countless AI slop mobile clones, but the rip-offs were so bad they ended up promoting the real game", "by": "Akira Sada, Automaton West", "year": 2026, "url": "https://automaton-media.com/en/news/the-developers-of-a-viral-fishing-game-faced-countless-ai-slop-mobile-clones-but-the-rip-offs-were-so-bad-they-ended-up-promoting-the-real-game/", "first": true, "why": "A summary of the lead artist’s long post on Reddit, with the wishlists." },
+  { "id": "faq", "kind": "article", "title": "Scale the Depths FAQ + What’s in Development!", "by": "Glass Gecko Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1821922921813273", "why": "The calm answer about clones." },
+  { "id": "out", "kind": "article", "title": "SCALE THE DEPTHS IS OUT NOW!!!", "by": "Glass Gecko Games and Pretty Soon", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1833968530888086", "why": "From the jam to the full game." },
+  { "id": "demo", "kind": "article", "title": "Scale the Depths Demo Out Now!", "by": "Glass Gecko Games", "year": 2025, "url": "https://store.steampowered.com/news/app/3198890/view/1802893906731551", "why": "The first demo on Steam." },
+  { "id": "dives", "kind": "article", "title": "Thank you for 100,000+ dives, and what’s in development", "by": "Glass Gecko Games", "year": 2025, "url": "https://store.steampowered.com/news/app/3198890/view/1816849002013295", "why": "How many people played the demo." },
+  { "id": "update", "kind": "article", "title": "Scale the Depths - Major Demo Update (Version 2.0.0)", "by": "Glass Gecko Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1825093633192964", "why": "What changed for Next Fest, and the wishlists." },
+  { "id": "price", "kind": "article", "title": "Get Ready for May 28! Price, Discount & Release Time", "by": "Glass Gecko Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1832700592789114", "why": "The price two weeks before launch." },
+  { "id": "fifty", "kind": "article", "title": "50,000 Copies in 4 Days! Thank You!", "by": "Glass Gecko Games and Pretty Soon", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1833968530900931", "why": "The first four days." },
+  { "id": "hundred", "kind": "article", "title": "100,000 Copies in Just Two Weeks!", "by": "Glass Gecko Games and Pretty Soon", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1835871199300619", "why": "The first two weeks." },
+  { "id": "depth", "kind": "article", "title": "The Depth Update is OUT NOW + MUCH MORE!", "by": "Glass Gecko Games", "year": 2026, "url": "https://store.steampowered.com/news/app/3198890/view/1850460853003371", "why": "The free update in December." },
+  { "id": "store", "kind": "article", "title": "Scale the Depths on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/3198890/", "why": "The regular price and the reviews, read in December 2026." }
+ ]
+}

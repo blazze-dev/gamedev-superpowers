@@ -1,0 +1,396 @@
+[
+ {
+  "slug": "choosing-your-channels",
+  "num": "644",
+  "name": "Choosing your channels",
+  "title": "Which social media to use for your indie game",
+  "level": "intro",
+  "tagline": "Pick one or two places where your players already are, and keep them alive",
+  "text": "You open accounts on eight platforms in one evening. A month later, six of them show a single post, and you feel guilty about all eight. Nobody saw the two you cared about, because you were busy resizing videos for the others.\n\nEvery place has an ==upkeep==: its own video shape, its own tone, comments to answer. You pay that before you post anything. So choose by two questions. Are the people there players of your kind of game, or other developers? And can you still be there in six months?\n\nThe demo gives you five hours a week. Spread them over four phones and each one goes quiet for weeks. Close two, and the others come alive. Then swap the crowd for developers: the applause stays and the wishlists stop.\n\nReal numbers are thin, and they disagree. Kirill Oreshkin of Polden Publishing estimated in 2026 that creators making vertical videos bring about 35% of an indie game's wishlists, Steam itself 25%, and the developers' own posts 5%. That is one publisher's view. The best place also changes with the game. CloverPit's clips did best on ==Reels== and went nowhere on Shorts. For The Matriarch it was TikTok: one video took it from under 500 wishlists to thousands within days.\n\n==Links== work differently in each place. Buffer studied 18.8 million posts on X: since March 2025, the typical post with a link from an account that does not pay gets no engagement at all. X's head of product blames readers who open the link and forget to like the post. YouTube makes addresses under Shorts unclickable. Threads passed on 28 million visits in June 2025, from an app with over 115 million users a day. So put the game's name inside the clip, and the link in your profile or in a reply.\n\nThe cost of choosing is missing a place where you might have been lucky. You can test one more later. An account that looks abandoned makes the game look abandoned too.",
+  "sections": [
+   [
+    "When to use it",
+    "Before you open any account, and again every three months. Have a store page first, so that a lucky post has somewhere to send people. If your game is hard to understand from a clip, such as a deep strategy game, spend less here and more on a demo, festivals and creators."
+   ],
+   [
+    "Implementation example",
+    "```\nWhat each place is for (December 2026, check again before you rely on it)\n  TikTok, Reels, Shorts   strangers find you by clip; followers matter less\n  X                       developers, press, some players; link in a reply\n  Bluesky, Threads        conversation, many developers; try links in the post\n  Reddit                  players by genre; strict rules, few posts allowed\n  YouTube (long)          people who will watch ten minutes about your game\n  Discord                 people who already care; it will not find new ones\n\nScore each place 0-2, then keep the top one or two\n  my players are here (I found 5 similar games with real comments)   __\n  my game can be understood in the format this place shows            __\n  I already enjoy using it                                            __\n  I can hold it for six months: upkeep + posts = __ hours a week      __\n\nMain place: ______   Second place, reposts only: ______\nEverywhere else: reserve the name, one pinned post with the store link\nReview on: ____  Keep, swap or close?  Compare tagged visits and wishlists\n```"
+   ],
+   [
+    "Common mistakes",
+    "Being everywhere and alive nowhere. Counting likes from other developers as interest from players. Posting before the store page exists. Trusting a rule about links from two years ago. Judging a platform after four posts. Putting the same wide trailer, unchanged, in every feed. Treating Discord as a way to be found."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Find five games like yours that came out in the last two years. For each, open its accounts and write down the place with the most comments from people who talk about playing, not about making games. Then write how many hours a week you truly have, take away one hour per place, and see what remains for posts.\n\nIt worked if you can name one main place, give two of the five games as evidence, and say what you will not do."
+   ],
+   [
+    "Common myths",
+    "\"You need X, because everybody in games is there.\" Many people who make games are there. In an informal survey in 2023, Chris Zukowski found that Twitter gave between 0.08% and 1.78% of a game's total traffic. A post can still explode there: in 2026 a single account, IndieGameJoe, brought eight games between 300 and 25,000 wishlists each. That is one person with a rare skill, and the numbers come from the developers."
+   ]
+  ],
+  "related": [
+   [
+    "posts-that-show-the-game",
+    "Posts that show the game"
+   ],
+   [
+    "short-form-video",
+    "Short-form video"
+   ],
+   [
+    "measuring-social",
+    "Measuring social media"
+   ]
+  ]
+ },
+ {
+  "slug": "posts-that-show-the-game",
+  "num": "645",
+  "name": "Posts that show the game",
+  "title": "What to post about your game: GIFs, clips, questions",
+  "level": "intro",
+  "tagline": "Record the thing that moves, close enough to read on a phone",
+  "text": "You worked all day and want to post something. So you record your screen: the editor, the panels, a small character in the middle. It says a lot to you. On a phone it is a gray stamp, and a thumb has already moved on.\n\nA post has to show ==one thing happening==, large enough to read, to somebody who has never heard of the game. Your day is full of such moments. An action that loops. A ==before and after== of one room. A bug that made you laugh. Two versions of a jump, with a question.\n\nIn the demo, the monitor is on the left and the phone on the right. Record the whole editor, and the character arrives 16 pixels tall. Record the action, and the same character is 42.\n\nReal posts teach a second thing: ==nobody can predict them==. Rebecca Cordingley's first GIF of Ooblets, a tiny scene with one plant, did better than anything from the game they were making, so they changed games. A GIF they expected to take off, with two dancing office workers, took 45 minutes to make and got about three reposts. In 2025, vidhvat posted 15 seconds of TAMASHIKA with the words \"my indie game for 15 seconds\". It showed nearly the whole game, and they speak of a 1,000% increase in wishlists. Adrien Laurent posted almost the same video of The Matriarch twice: 10,000 views the first time, and 7 million after making the cuts faster.\n\nThese are the stories people tell because they went well. Most posts do little. One developer's Saturday screenshot got 891 likes and about 25 wishlists. So make posts cheap: record while you work, keep a folder, and give your best clips a second try.\n\nThe cost is attention. A day spent on what looks good in a clip is a day away from saving, menus and balance, which players need and no feed will ever praise.",
+  "sections": [
+   [
+    "When to use it",
+    "Whenever something in the game changed and a stranger could see it. Good moments: a new enemy, a room that got its light, a weapon with a new sound, a bug you will remember. Wait when the change is only visible to you, when the clip gives away the best secret of the story, or when there is no store page yet to send people to."
+   ],
+   [
+    "Implementation example",
+    "```\nWhile you work: one key that saves the last 30 seconds. Drop clips in a folder.\n\nTurn a day into a post\n  action        one move, 3 to 8 seconds, ends where it starts\n  before/after  same camera, same moment, old and new\n  bug           the funny second first, then one line on what you had changed\n  question      two real options you would both ship: \"A or B?\"\n\nCheck before it goes out\n  [ ] starts on the action, no logo, no fade\n  [ ] close: character about a quarter of the picture height\n  [ ] no debug text, no editor, no mouse unless it is the point\n  [ ] readable at arm's length on a phone, with the sound off\n  [ ] words in the video: line height 7-8% of the picture (4% if vertical)\n  [ ] captions if anybody speaks\n  [ ] alt text: who does what, in one sentence\n  [ ] first line says what you do in the game, not \"small update\"\n  [ ] name of the game in the clip, link where this place allows it\n\nAlt text   weak: \"Image of my game #indiedev\"\n           good: \"A small robot jumps over spikes and takes a coin.\"\n```"
+   ],
+   [
+    "Common mistakes",
+    "Showing the editor because it is true to your day. Starting with a logo or a slow camera move. Writing \"been working on the inventory\" with no picture of what changed. Asking a question whose answer you will ignore. Text only you can read, because you know what it says. Five hashtags where one plain sentence would do. Never using a good clip twice."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Record 60 seconds of your game, or of a game you like. Cut three clips from it: one action that loops, one before and after, one question. Send them to your phone and hold it at arm's length, with the sound off. Show each clip once to somebody who does not know the game, and ask: what is the player doing?\n\nIt worked if they answer in one sentence for at least one clip. Zoom in or cut the start of the others and try again."
+   ]
+  ],
+  "related": [
+   [
+    "first-three-seconds",
+    "The first three seconds"
+   ],
+   [
+    "short-form-video",
+    "Short-form video"
+   ],
+   [
+    "choosing-your-channels",
+    "Choosing your channels"
+   ]
+  ]
+ },
+ {
+  "slug": "first-three-seconds",
+  "num": "646",
+  "name": "The first three seconds",
+  "title": "The first 3 seconds: video hooks and how feeds rank",
+  "level": "core",
+  "tagline": "Open with the moment the clip is about, then keep the promise",
+  "text": "You hold your phone and swipe. Swipe. Swipe. You stop at a tiny crab dragging a sword. You never decided to stop. Somewhere else a developer is wondering why nobody saw their clip, which opens with \"Hi everyone, so this week\".\n\nThe opening has one job: to show ==what this is and why to stay==. Put the moment the clip is about in the first frame, already moving and clear without sound. The rest then has to deliver it. The demo shows both halves on a ==retention curve==, the line of how many are still there. A loud false promise holds people past three seconds, and then they go.\n\nFeeds react to what viewers do. TikTok's own page says it predicts whether you will ==finish or skip== a video, like it, share it, and how long you will watch. Instagram wrote in 2025 that a Reel is first shown to a small audience of people who do not follow you, and the best performing ones go to more. YouTube looks at whether people choose to watch, and whether they enjoy it. These pages were read in December 2026, and none of them gives the weights.\n\nSo why three seconds? Instagram measures it: its ==skip rate== is the share of views skipped in the first 3 seconds. TikTok tells advertisers to present the offer in the first 3 seconds and to put the hook in the first 6. For longer videos, YouTube reports who is left after 30. These are places to measure. None of these pages says that passing second three wins you reach.\n\nThe cost is that you give away your best moment. For most clips that is a fair trade, since few people wait for it. A joke or a slow reveal still needs time to build, so show at once that something is coming. And a better opening cannot make people want a game that is not for them.",
+  "sections": [
+   [
+    "When to use it",
+    "For anything that appears in a feed between other things: a short video, a GIF, the first image of a post. Also for the start of a long video, where the title made a promise and the opening should show it. It matters less for people who already chose to watch, such as a live show or a video for your own community."
+   ],
+   [
+    "Implementation example",
+    "```\nFour openings for the same clip, made from footage you have\n\nA  the result first    the bridge collapses, then how it was built\nB  the action          cut in at the middle of the jump\nC  a question          \"Can a crab lift this?\" over the crab, lifting\nD  before and after    old version, 1 second, new version\n\nCheck each one:\n  frame 1   not black, no logo, no greeting\n  second 1  something moves, and you can tell what it is\n  second 3  a stranger can say what the clip is about\n  the end   what the opening promised has been shown\n\nPost two of them a week or more apart. Write down:\n  skipped in first 3 s | average watch time | finished\n```"
+   ],
+   [
+    "Common mistakes",
+    "Starting with a logo, a greeting or a fade from black. Putting the only explanation in the sound. Text that takes four seconds to read. A shocking first line that the clip never answers. Placing the key action under the buttons of the app. Looking only at the first three seconds when the curve falls at second eight. Judging an opening from one post."
+   ],
+   [
+    "Common myths",
+    "\"You need 70 percent past three seconds.\" Numbers like this circulate in marketing posts, but none of the platform pages cited here gives one. \"A small account is not shown to anyone.\" TikTok wrote in 2020 that follower count and earlier hits are not direct factors, although a large account is still likely to get more views. \"There is a best hour to post.\" YouTube says the hour is not known to change how a video does in the long run. \"One flop ruins the channel.\" YouTube says one weak video does not, but that often sharing things people do not enjoy can hurt over time."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Choose a clip you have posted and open its retention curve. Note the second where the line falls most steeply, and look at what is on screen there. Export a new version that starts with your strongest moment. Send the first three seconds of the old and the new one to four people, two for each, and ask what they expect to see next. It worked if those who saw the new one describe what really happens in the clip."
+   ]
+  ],
+  "related": [
+   [
+    "short-form-video",
+    "Short videos that bring wishlists"
+   ],
+   [
+    "game-trailers",
+    "Trailers that show the game"
+   ],
+   [
+    "one-line-hook",
+    "The one line hook"
+   ],
+   [
+    "slop-in-feeds",
+    "Slop in the feeds"
+   ]
+  ],
+  "brain": {
+   "fact": "People skip early. In two public collections of short video viewing data, most of the skips came within the first five seconds.",
+   "source": {
+    "kind": "paper",
+    "title": "Exploiting Fine-Grained Skip Behaviors for Micro-Video Recommendation",
+    "by": "Sanghyuck Lee, Sangkeun Park, Jaesung Lee",
+    "year": 2025,
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2504.03107",
+    "why": "Shows when skips happen and treats an early one as a stronger sign of dislike than a late one."
+   },
+   "caveat": "In a third collection many people skipped after ten seconds, so the timing depends on the platform. The paper is about recommendation, and did not test different openings."
+  }
+ },
+ {
+  "slug": "short-form-video",
+  "num": "647",
+  "name": "Short videos that bring wishlists",
+  "title": "Short videos for your game: TikTok, Reels and Shorts",
+  "level": "core",
+  "tagline": "Judge a clip by who stays and who comes to the store, and only then by views",
+  "text": "You post a clip of your game before bed. In the morning it has 80,000 views, more than everything else you ever posted. You open Steam to see what it did. Eleven new wishlists.\n\nNothing broke. A ==view== is a cheap thing. YouTube has counted one from the first frame since August 24, 2026, so a person who swipes past still counts. What you want is further along: they stayed, they wanted the game, they found the store. Look at ==average watch time== first, and then at wishlists on the days around the post.\n\nThe demo does the division. Each dot is one view, and a heart is a wishlist. Mortal Rite's developers reported about ==1 wishlist in every 2,000 views== in 2022, after 126 million views across 253 clips. The same year, one clip of the main menu of a visual novel had 571,000 views and brought about 2,900 wishlists, or one in 200. These are two developers telling their own numbers, and both are stories of success. Your rate may be worse.\n\nThe gap probably has a reason. The visual novel's clip showed the game itself, on an app full of people who like that style. Views on a joke that has nothing to do with your game reach people who like jokes. Platforms differ too: for CloverPit in 2025, ==the same clips== did best on Reels, fairly well on TikTok and badly on Shorts. Its publisher called short video important, but not what made or broke the game.\n\nThe cost is your week. At Mortal Rite most clips took three to eight hours, with a new one about every two days. You can start smaller. The Matriarch reused a trailer, recut to be faster, and that version reached 7 million views where an almost identical one had 10,000. That is also a warning: ==luck is large==, so judge ten clips together.",
+  "sections": [
+   [
+    "When to use it",
+    "When something in your game can be understood in a few seconds without sound, and the store page is already open. It suits games that move, surprise or make people laugh. A slow or text heavy game can still work, but needs a clear idea for each clip. If one clip a week would take the time you need to finish the game, post less."
+   ],
+   [
+    "Implementation example",
+    "```\nOne row for each clip, filled in after 7 days\n\ndate | platform | idea | length | views | avg watch | finished\n     | shares | store visits | wishlists above normal\n\nwishlists above normal = wishlists on post day and the 2 days after\n                         - 3 x the daily average of the week before\nviews per wishlist     = views / wishlists above normal\n\nExample: 90,000 views, 38 + 21 + 12 = 71 wishlists, normal is 9 a day\n  71 - 27 = 44, and 90,000 / 44 = about 2,000 views for one\n\nAfter 10 clips: which idea has the best watch time?\nWhich has the fewest views per wishlist? Make three more like that.\n```"
+   ],
+   [
+    "Common mistakes",
+    "Posting before the store page exists, so that nobody can wishlist. Chasing a trend that has nothing to do with the game. Leaving out the name of the game. Comparing views between platforms as if they counted the same thing. Trusting link statistics alone: Steam says few people are logged in inside a social app's own browser, and it cannot follow someone who later searches for the game. Giving up after three clips, or changing everything after one."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Record one action from your game that needs no explanation, and cut it to under 15 seconds in a tall 9:16 frame. Put the most surprising second first and the game's name last. Show it once, muted, to someone who has never seen the game. It worked if they can say what the player does and what the game is called. Before you post it, write down your normal number of wishlists a day, so that you can measure it."
+   ]
+  ],
+  "related": [
+   [
+    "first-three-seconds",
+    "The first three seconds"
+   ],
+   [
+    "measuring-social",
+    "Measuring social media"
+   ],
+   [
+    "choosing-your-channels",
+    "Choosing your channels"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ]
+  ]
+ },
+ {
+  "slug": "streamers-and-creators",
+  "num": "648",
+  "name": "Streamers and creators",
+  "title": "Streamers and YouTubers: who to contact for your indie game",
+  "level": "core",
+  "tagline": "Choose creators whose viewers already like games like yours",
+  "text": "You have twenty keys and an evening. You could write to one star with two million followers, or to twenty people who play games like yours every week. The star feels like the bigger chance, and probably will not open the email.\n\nWhat counts is ==audience fit==: how many of the viewers would enjoy your game. People follow a star for the star. They follow a small deckbuilder channel for deckbuilders. A study of one game during a streaming outage found that watching more streams led to more play, most strongly when people watched ==micro streamers== and least with the biggest ones. It measured time played, which is a step away from sales.\n\nThe demo puts the two side by side. Fewer viewers can bring more wishlists. Raise the share of fans on the big channel and it wins, because size is fine when the fit is there.\n\nMost emails get no answer. Chris Zukowski, who advises small studios, tells them to write to hundreds and hope that one bites. One yes can be large: the publisher of Dreadmoor reports 25,000 wishlists in a week from one curator's posts, for free. Dark Queen reports about 400 in a day from a place in a YouTube list. These are the cases people like to share, so expect less.\n\nPaying is riskier. Researchers matched Twitch streams in 2021 with player and sales data and estimated a ==median return of -95%== on sponsored streams. Little-known games from small developers were an exception. Another study found that YouTube videos can cost sales, above all for story games.\n\nIf money, a free key or another favor changes hands, viewers have to be told. In the United States the FTC asks for the ==disclosure== inside the video, and repeated during a stream. The United Kingdom and the European Union have similar rules. The duty is also yours: the FTC went after Warner Bros. for paid videos that hid the deal under \"Show More\".",
+  "sections": [
+   [
+    "When to use it",
+    "When there is something to play: a demo, a playtest or a key that works today. It suits games that are fun to watch, change from run to run or put friends in a mess together. For a short story game, give creators the demo or ask them to stop after the first chapter."
+   ],
+   [
+    "Implementation example",
+    "```\nThe list, one row per creator\n  name | link | last game like mine, and its date\n  views on THAT video (not followers)\n  email, copied from their channel page\n  key sent on | played? | wishlists that day\n\nKeep a row only if\n  they played something like it in the last 3 months\n  the email comes from their own channel page\n\nThe email, under 100 words\n  Subject: [game]: [the hook in six words]\n  You played [similar game] in May and enjoyed [one detail].\n  Mine is [one line]. 10-second GIF: [link]\n  Key: [key]. A session takes [n] minutes.\n  You may stream it and earn from it.\n  You can show it from: [date].\n\nIf you pay, put in writing\n  what they make, when, and how much it costs\n  that they say it is paid, in the video and again during a stream\n  that the opinion stays theirs\n```"
+   ],
+   [
+    "Common mistakes",
+    "Sorting by followers. One text sent to everybody. Writing before there is anything to play. Adding creators to a mailing tool they never joined, which is how emails land in spam. Sending five keys to a stranger who asked for five. Buying a stream before a free one has shown that the game is fun to watch. Leaving the disclosure to the creator and never checking it."
+   ],
+   [
+    "Making a game that works on stream",
+    "Watch a recording of your game on a phone, without sound. Can you say what is happening and what the player wants? Text has to survive a small window, and a webcam covers one corner. Give players a reason to make a second video: one YouTuber made more than 20 about Dungeon Clawler, because each run could break the game in a new way. Offer a switch that turns off licensed music. For co-op, give one creator enough keys for the group. Friends who stream together show the same evening to several audiences."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Pick one released game that shares players with yours and find ten channels that made a video about it in the last three months. For each, write the views of that video next to the channel's usual views. Mark the ones where it did as well as normal or better. You did it right if at least three marked channels were unknown to you, and you can write a first sentence to each that would make no sense sent to anybody else."
+   ]
+  ],
+  "related": [
+   [
+    "press-kits-and-outreach",
+    "Press kits and outreach"
+   ],
+   [
+    "clones-and-fakes",
+    "Clones, fakes and scams"
+   ],
+   [
+    "demos-and-next-fest",
+    "Demos and Next Fest"
+   ],
+   [
+    "measuring-social",
+    "Measuring social media"
+   ]
+  ],
+  "brain": {
+   "fact": "Watching a game leads people to play it. In a study of one game, 10% more minutes watched gave about 3.4% more minutes played, and the effect was strongest for viewers of small streamers.",
+   "source": {
+    "kind": "paper",
+    "title": "Mega Influencers versus Niche Creators: An Empirical Study of Streamer Influence on Endorsed Product Usage",
+    "by": "Wooyong Jo, Mike Lewis, Yanwen Wang",
+    "year": 2026,
+    "venue": "arXiv (first version 2024)",
+    "url": "https://arxiv.org/abs/2411.01103",
+    "why": "Uses an unexpected outage of a streaming site to separate cause from habit."
+   },
+   "caveat": "It measures time played and says nothing direct about buying. It is a preprint."
+  }
+ },
+ {
+  "slug": "devlogs",
+  "num": "649",
+  "name": "Devlogs",
+  "title": "Devlogs: who watches them and do they bring wishlists?",
+  "level": "core",
+  "tagline": "Decide whether you are talking to players or to other developers",
+  "text": "You spend a weekend on a video about your new pathfinding. It gets 9,000 views and lovely comments, many of them with code in them. On Monday morning, the wishlist graph has not moved.\n\nYou made a good video for people who make games. A ==devlog==, a diary of the work in video or text, pulls in whoever the title speaks to. \"How I coded this\" calls developers. \"A hundred monsters attack my village\" shows the same work and calls ==players==. Developers are good company and give useful feedback. Most of them are busy with a game of their own.\n\nIn the demo a hundred people watch one video. Change the subject and see the crowd change color. Then bury the store link and watch the right people leave without finding it.\n\nDevelopers who tried report the same split. The makers of Forge Industry built much of their marketing on YouTube and launched with about 2,500 wishlists. One of them said their \"core audience is game developers\". Jonas Tyroller made four years of devlogs for Will You Snail and thinks most of its wishlists, 40,000 to 60,000 at launch, came from YouTube. For the next game, Thronefall, their own videos made no visible dent.\n\nPlayers can be the wrong players too. Gavin Eisenbeisz has a big channel full of horror fans. A video about their horror train could bring 20,000 wishlists. One about their prison comedy brought 2,000 or 3,000, for three or four days of work.\n\nWritten logs are cheaper and do another job. The team behind Factorio began a weekly post because it had told players too little, and passed number 447 in 2026. A post like that ==keeps== people who already care. It rarely finds new ones. The cost is always the same: these hours come out of the game. We found no study that measures devlogs across many games, so test your own.",
+  "sections": [
+   [
+    "When to use it",
+    "Video, when you enjoy making videos and would do it for a year even if the game got nothing from it. Text, when players already follow you and want news. Skip both if you need wishlists this month: a demo, a festival or a creator with the right audience is quicker."
+   ],
+   [
+    "Implementation example",
+    "```\nOne week of work, two ways to tell it\n\n  for developers                 for players\n  \"Fixing my pathfinding\"        \"The monsters finally find you\"\n  opens on code                  opens on monsters coming\n  \"here is the algorithm\"        \"watch what they do to my farm\"\n\nBefore you film\n  who would click this title: players or developers?\n  what does the viewer SEE in the first 10 seconds?\n  does somebody who missed the other videos understand it?\n\nThe way to the wishlist\n  say the game's name while it is on screen\n  store link in the first line of the description, and pinned\n  .../app/ID?utm_source=youtube&utm_campaign=devlog07\n\nAfter 5 videos\n  hours per video | views | wishlists above a normal day\n  wishlists / hours, next to your other channels. Keep or stop.\n```"
+   ],
+   [
+    "Common mistakes",
+    "Reading kind comments from developers as demand. Titles with \"Devlog #12\", which tell a stranger they are eleven videos late. Naming the game once, at the end. Promising features on camera that may be cut. A store page that does not exist yet when the video takes off. Letting the video schedule decide what you build."
+   ],
+   [
+    "Common myths",
+    "\"Devlogs are free marketing.\" They cost days. \"Views are players.\" Read the comments and see what people talk about. \"I must post every week.\" Post at a rhythm you can hold in a bad month."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Pick the last thing you built. Write three titles for a developer and three for somebody who plays your genre. Then sketch the first ten seconds of the best player title without a line of code or an engine window in it. Show the six titles to two people who play and do not make games, and ask which they would click. You did it right if they choose from the second group and can guess what one does in the game."
+   ]
+  ],
+  "related": [
+   [
+    "choosing-your-channels",
+    "Choosing your channels"
+   ],
+   [
+    "streamers-and-creators",
+    "Streamers and creators"
+   ],
+   [
+    "measuring-social",
+    "Measuring social media"
+   ],
+   [
+    "posting-without-burning-out",
+    "Posting without burning out"
+   ]
+  ]
+ },
+ {
+  "slug": "posting-without-burning-out",
+  "num": "650",
+  "name": "Posting without burning out",
+  "title": "How often to post about your game without burning out",
+  "level": "core",
+  "tagline": "Choose a rhythm you could hold in a bad month",
+  "text": "For three weeks you post every day. Then the build breaks, you skip two days, and opening the app begins to feel like opening a bill. The account goes quiet for two months, and you think you failed.\n\nYou planned for your best week. Plan for a bad one. Ask what you could still do with a cold and a broken build, and make that your ==floor==. Everything above it is extra.\n\nIn the demo, seven posts a week made one at a time end in silence, and leave almost no hours for the game. Move to three. Or make them in ==one batch==: the same clips, set up once. Then keep every fourth week free, and let the finished posts go out without you.\n\nDoes a gap hurt? Buffer looked at over 100,000 accounts across 26 weeks. Those that posted in 5 to 19 of those weeks got over four times the engagement per post of those that managed four or fewer. Posting in 20 or more added only 26% on top. Buffer sells a posting tool, and people with a lively account find it easier to continue, so read this as a hint: ==turning up most weeks== may be enough. YouTube said in 2019 that its system ignores how often you upload. Creators still fear a break. In a 2026 Cornell study with 78 interviews, one theme kept returning: if I stop, the algorithm will punish me.\n\nThe strain is real. A 2025 survey of 542 creators in North America found that 62% report burnout. Those who check numbers many times a day feel worse, though the survey cannot say which comes first. Many of them live from posting. You also have a game to make.\n\nDevelopers say the same in their own words. Han Jiang wrote that marketing took more than a third of the total time. The pair behind Ooblets tried many platforms, were overwhelmed, and went back to one. The cost of a slower rhythm is fewer chances for a lucky hit. The cost of a fast one can be the game.",
+  "sections": [
+   [
+    "When to use it",
+    "When you start posting, when a week without a post makes you feel guilty, and before any busy month such as a festival or a launch. If posting has already made you dread the work, stop first and plan later. If you cannot sleep, or nothing feels worth doing, talk to a doctor or somebody you trust: a schedule will not fix that."
+   ],
+   [
+    "Implementation example",
+    "```\nMy floor (what I can hold in a bad month): __ post(s) a week, one place\nMy ceiling (I stop here even when it goes well): __ hours a week\n\nOne batch, every second week, 2 to 3 hours\n  0:00  open the clips folder, pick the best 4\n  0:20  cut all four, same settings\n  1:20  write four first lines and alt texts\n  1:50  check on a phone, load into the scheduler\n  after that  close it; clips are saved while working, not hunted for\n\nReplies: 15 minutes, twice a week, timer on\nNumbers: once a month, on a set day, app off the phone's first screen\nEvery fourth week: no new posts; the queue may run\n\nWhen time is short, drop in this order\n  1 extra platforms   2 trends of the day   3 fancy edits\n  4 a post            5 replies to people who play (keep to the last)\n\nA pause, if you need one: \"Quiet here until March. The game is moving.\nThe demo is still up, and the newsletter will tell you when I am back.\"\n```"
+   ],
+   [
+    "Common mistakes",
+    "Copying the pace of somebody whose whole job is posting. Making each post from an empty page. Checking views before breakfast. Filling a quiet week with a post that says nothing. Starting on a fourth platform when the first one is going badly. Dropping sleep and playtests before you drop a clip. Apologizing for a break that nobody noticed."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Look at your last eight weeks and write down the hours that went into posts, replies and checking numbers. Phones keep a record of app time. Put the hours you worked on the game beside them. Now set a floor and a ceiling, and put one batch session and one free week in your calendar.\n\nIt worked if the plan still fits when you remove a third of your free time. Look again after four weeks: if you missed the floor twice, lower it."
+   ],
+   [
+    "Common myths",
+    "\"The people who succeed post every day.\" You hear from those who posted daily and won. Slotbound sold 200,000 copies in 2026, and Min Kim says that posts on Reddit and Threads, made whenever they remembered, had virtually no effect. The free demo did the work. On the other side, the publisher of DREADMOOR credits months of steady clips, and it had a team to make them."
+   ]
+  ],
+  "related": [
+   [
+    "choosing-your-channels",
+    "Choosing your channels"
+   ],
+   [
+    "posts-that-show-the-game",
+    "Posts that show the game"
+   ],
+   [
+    "scope-and-cutting",
+    "Scope and cutting"
+   ]
+  ]
+ },
+ {
+  "slug": "measuring-social",
+  "num": "651",
+  "name": "Measuring social media",
+  "title": "Track wishlists from social media with Steam UTM links",
+  "level": "deep",
+  "tagline": "Know what the report can see, then test for what it cannot",
+  "text": "Imagine your clip reaches 80,000 views on Monday. On Tuesday the link report shows four wishlists. Was the clip useless? Look at the whole game instead: a normal Tuesday brings ten wishlists, and this one brought 61.\n\nBoth numbers are true. A ==UTM link== is your store address with a label on the end, such as utm_source=tiktok. Steam reports visits for each label, and the wishlists, purchases and activations that follow within 72 hours. It can do that only for a ==tracked visit==, by somebody signed in to Steam in the place where they tapped.\n\nPeople in social apps rarely are. A tap often opens the app's own browser, where nobody has signed in. They close it, and some search for your game later on their computer. Valve's documentation says it cannot connect the two. When nine developers tried it with tweets in 2021, about 90% of the visitors were not signed in. The demo follows one such crowd down both roads.\n\nSo use a second method, ==lift==: this week minus a normal week. It catches the people who came back on their own. It also catches a festival, a streamer or a sale from the same days, so change one thing at a time and keep a diary.\n\nBe careful with averages. Eight games shared by one X account in 2026 reported 2.5 to 21 wishlists per 1,000 views, with a median of 7. Mortal Rite's totals on TikTok in 2022 come to about 0.5. Compare your posts with your own earlier posts.\n\nGood tests stay blurry too. In 25 large advertising experiments, most reaching millions of people, the median range of uncertainty on the return was over 100 percentage points wide. With forty wishlists you can tell a hit from a dud, and not a good caption from a slightly better one.\n\nA wishlist is also not a sale. Danchi Days tracked 3,000 from Reddit ads, and after launch its developer found that they converted worse than the others.",
+  "sections": [
+   [
+    "When to use it",
+    "When you post in more than one place and must choose where the next month goes, before paying for ads or a creator, and after any spike you want to repeat. With only a handful of wishlists a week, skip the arithmetic and ask new players where they heard of the game."
+   ],
+   [
+    "Implementation example",
+    "```\nOne link for each place and idea, always lower case:\n  https://store.steampowered.com/app/APP_ID/\n    ?utm_source=tiktok&utm_campaign=boss_reveal&utm_content=clip_a\n  sources: tiktok, reddit, youtube, newsletter, discord\n\nLift, with the noise included (made-up numbers):\n  quiet 14 days before         140 wishlists\n  expected in 7 days            70\n  counted in the 7 days after  118\n  lift                         118 - 70 = 48\n  noise, about                 2 x sqrt(118 + 70 x 0.5) = 25\n  read it as                   \"roughly 23 to 73\", and UTM said 6\n  lift smaller than the noise? you learned nothing yet\n\nDiary, one line a day:\n  date | posted where | link | views | anything else that happened\n```\nReal days vary more than this formula assumes, so treat 25 as the smallest honest error."
+   ],
+   [
+    "Common mistakes",
+    "Judging a clip by UTM wishlists alone. Reading the report the same evening: Steam finalizes conversions four days after the visit. Naming one source TikTok, tiktok and tt. Posting everywhere on one day, so nothing can be separated. Watching a test and stopping the moment it looks good. Ranking places by views. Forgetting that very small campaigns are hidden in the breakdown for privacy."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Export your daily wishlists, or invent 21 days with one spike. Mark the day you posted. Add up the 14 days before and halve the sum. Subtract that from the 7 days after, then work out the noise as in the example. Now make two links for your next post and check them with the \"Test a UTM Link\" button in Steamworks. It worked if both links pass and you can finish this sentence: \"that post brought between __ and __ wishlists, unless __ caused it.\""
+   ]
+  ],
+  "related": [
+   [
+    "short-form-video",
+    "Short-form video"
+   ],
+   [
+    "choosing-your-channels",
+    "Choosing your channels"
+   ],
+   [
+    "marketing-budget-and-paid-ads",
+    "Marketing budget and paid ads"
+   ],
+   [
+    "steam-visibility",
+    "Steam visibility"
+   ]
+  ]
+ }
+]

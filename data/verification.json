@@ -27136,5 +27136,2162 @@
   "final": "https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf",
   "blocked": false,
   "page_title": null
+ },
+ "https://www.gamedeveloper.com/business/data-deep-dive-meteorfall-krumit-s-tale-on-steam": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/data-deep-dive-meteorfall-krumit-s-tale-on-steam",
+  "blocked": false,
+  "page_title": "Data Deep Dive: 'Meteorfall: Krumit's Tale' on Steam"
+ },
+ "https://www.gamedeveloper.com/game-platforms/from-400-to-20-000-wishlists-with-1-video-how-tiktok-can-make-your-game-go-viral": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/from-400-to-20-000-wishlists-with-1-video-how-tiktok-can-make-your-game-go-viral",
+  "blocked": false,
+  "page_title": "From 400 to 20,000 wishlists with 1 video: How Tiktok can make your game go viral"
+ },
+ "https://partner.steamgames.com/doc/marketing/upcoming_events": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/upcoming_events",
+  "blocked": false,
+  "page_title": "Upcoming Steam Events (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/marketing/curators": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/curators",
+  "blocked": false,
+  "page_title": "Curators and Curator Connect (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/marketing/visibility/update_rounds": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/visibility/update_rounds",
+  "blocked": false,
+  "page_title": "Update Visibility Rounds (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/marketing/traffic_reporting": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/traffic_reporting",
+  "blocked": false,
+  "page_title": "Store and Platform Traffic Reporting (Steamworks Documentation)"
+ },
+ "https://www.gamedeveloper.com/business/building-audience-early-with-visuals-first-development-in-i-ooblets-i-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/building-audience-early-with-visuals-first-development-in-i-ooblets-i-",
+  "blocked": false,
+  "page_title": "Building audience early with visuals-first development in Ooblets"
+ },
+ "https://www.gamedeveloper.com/game-platforms/this-game-used-tiktok-to-get-120m-views-60k-steam-wishlists-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/this-game-used-tiktok-to-get-120m-views-60k-steam-wishlists-",
+  "blocked": false,
+  "page_title": "This game used TikTok to get 120m views, 60k Steam wishlists!"
+ },
+ "https://partner.steamgames.com/doc/marketing/utm_analytics": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/utm_analytics",
+  "blocked": false,
+  "page_title": "UTM Analytics (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/features/keys": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/features/keys",
+  "blocked": false,
+  "page_title": "Steam Keys (Steamworks Documentation)"
+ },
+ "https://fragwyz.substack.com/p/three-years-of-ai-on-steam": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam",
+  "blocked": false,
+  "page_title": "Three years of AI on Steam - Sulka Haro"
+ },
+ "https://partner.steamgames.com/doc/marketing/discounts": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/discounts",
+  "blocked": false,
+  "page_title": "Discounting (Steamworks Documentation)"
+ },
+ "https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://fragwyz.substack.com/p/ai-on-steam-part-2": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://fragwyz.substack.com/p/ai-on-steam-part-2",
+  "blocked": false,
+  "page_title": "AI flagged games on Steam, Part 2 - Sulka Haro"
+ },
+ "https://protos.com/steam-on-track-to-release-35000-games-this-year-but-whos-playing/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://protos.com/steam-on-track-to-release-35000-games-this-year-but-whos-playing/",
+  "blocked": false,
+  "page_title": "Steam on track to release 35,000 games this year — but who’s playing?"
+ },
+ "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+  "blocked": false,
+  "page_title": "What the hell happened in 2025? &#8211; How To Market A Game"
+ },
+ "https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696",
+  "blocked": false,
+  "page_title": "GameDiscoverCo: Most successful new releases on PC and Consoles in 2026 | GameDev Reports is powered by Mellow"
+ },
+ "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+  "blocked": false,
+  "page_title": "YouTube clarifies policies around AI slop and upsetting videos | TechCrunch"
+ },
+ "https://howtomarketagame.com/2026/05/07/2026-tips-for-making-your-tweets-go-viral/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/05/07/2026-tips-for-making-your-tweets-go-viral/",
+  "blocked": false,
+  "page_title": "2026 Tips for making your tweets go viral &#8211; How To Market A Game"
+ },
+ "https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam",
+  "blocked": false,
+  "page_title": "GameDiscoverCo: The Long Tail of Steam Game Sales in 2026 | GameDev Reports is powered by Mellow"
+ },
+ "https://pcgamer.com/software/ai/just-deleted-a-couple-terabytes-of-ai-slop-itch-io-pushes-back-against-the-flood-of-ai-on-its-storefront": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/software/ai/just-deleted-a-couple-terabytes-of-ai-slop-itch-io-pushes-back-against-the-flood-of-ai-on-its-storefront/",
+  "blocked": false,
+  "page_title": "'Just deleted a couple terabytes of AI slop': Itch.io pushes back against the flood of AI on its storefront | PC Gamer"
+ },
+ "https://www.pcgame.com/steam-ai-statistics": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgame.com/steam-ai-statistics",
+  "blocked": false,
+  "page_title": "AI on Steam in 2026: 45.1% of new games disclose AI content (statistics)"
+ },
+ "https://support.google.com/youtube/answer/1311392": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/1311392",
+  "blocked": false,
+  "page_title": "YouTube channel monetization policies - YouTube Help"
+ },
+ "https://support.google.com/youtube/answer/14328491": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/14328491",
+  "blocked": false,
+  "page_title": "Disclosing use of GenAI content - Computer - YouTube Help"
+ },
+ "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/",
+  "blocked": false,
+  "page_title": "AI Slop Report: The Global Rise of Low-Quality AI Videos"
+ },
+ "https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/",
+  "blocked": false,
+  "page_title": "Deconstructing the underwhelming launch of a automation builder game &#8211; How To Market A Game"
+ },
+ "https://arxiv.org/abs/2503.18238": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2503.18238",
+  "blocked": false,
+  "page_title": "[2503.18238] Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance"
+ },
+ "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was",
+  "blocked": false,
+  "page_title": "Danchi Days: 3600 wishlists through Reddit Ads... was it worth the money?? • Buttondown"
+ },
+ "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/",
+  "blocked": false,
+  "page_title": "GDC 2026 State of the Game Industry Reveals Impact of Layoffs, Generative AI, and More"
+ },
+ "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-",
+  "blocked": false,
+  "page_title": "Developers say they mostly use genAI it for 'brainstorming'"
+ },
+ "https://gdcvault.com/play/1026445/More-Feelings-Fewer-Features-Showcasing": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1026445/More-Feelings-Fewer-Features-Showcasing",
+  "blocked": false,
+  "page_title": "GDC Vault - More Feelings, Fewer Features: Showcasing Your Indie Game Through Messaging and Video"
+ },
+ "https://newsroom.pinterest.com/en-gb/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsroom.pinterest.com/en-gb/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content/",
+  "blocked": false,
+  "page_title": "Pinterest rolls out new tools to give users more control over GenAI content | Pinterest Newsroom"
+ },
+ "https://arxiv.org/abs/2504.00025": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2504.00025",
+  "blocked": false,
+  "page_title": "[2504.00025] Generalization Bias in Large Language Model Summarization of Scientific Research"
+ },
+ "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-peak-above-10-concurrent-players-as-discoverability-crisis-deepens": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-peak-above-10-concurrent-players-as-discoverability-crisis-deepens",
+  "blocked": false,
+  "page_title": "83% of New Steam Releases Failed to Peak Above 10 Concurrent Players as &#039;Discoverability&#039; Crisis Deepens - Inv"
+ },
+ "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+  "blocked": false,
+  "page_title": "Rewarding Original Creators on Facebook"
+ },
+ "https://www.columbia.edu/~on2110/Papers/AI_in_disguise.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.columbia.edu/~on2110/Papers/AI_in_disguise.pdf",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://gameworldobserver.com/2026/05/21/case-study-how-dreadmoor-reached-200000-wishlists-and-where-they-came-from": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameworldobserver.com/2026/05/21/case-study-how-dreadmoor-reached-200000-wishlists-and-where-they-came-from",
+  "blocked": false,
+  "page_title": "Case Study: How DREADMOOR Reached 200,000+ Wishlists and Where They Came From | Game World Observer"
+ },
+ "https://www.cbs.dk/en/latest/ai-labels-reduce-social-media-engagement": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://automaton-media.com/en/news/the-developers-of-a-viral-fishing-game-faced-countless-ai-slop-mobile-clones-but-the-rip-offs-were-so-bad-they-ended-up-promoting-the-real-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/news/the-developers-of-a-viral-fishing-game-faced-countless-ai-slop-mobile-clones-but-the-rip-offs-were-so-bad-they-ended-up-promoting-the-real-game/",
+  "blocked": false,
+  "page_title": "The developers of a viral fishing game faced countless AI slop mobile clones, but the rip-offs were so bad they ended up"
+ },
+ "https://www.gamedeveloper.com/programming/moonlighter-developer-delays-public-playtest-of-next-game-over-concerns-of-ai-cloning": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/programming/moonlighter-developer-delays-public-playtest-of-next-game-over-concerns-of-ai-cloning",
+  "blocked": false,
+  "page_title": "Digital Sun delays ReVamp playtest over AI cloning concerns"
+ },
+ "https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem",
+  "blocked": false,
+  "page_title": "Valve weighs in on Next Fest AI cloning phenomenon"
+ },
+ "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage",
+  "blocked": false,
+  "page_title": "YouTube’s AI slop purge is punishing the human creators who never showed their faces"
+ },
+ "https://automaton-media.com/en/news/japanese-indie-dev-issues-warning-about-sophisticated-steam-key-scam/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/news/japanese-indie-dev-issues-warning-about-sophisticated-steam-key-scam/",
+  "blocked": false,
+  "page_title": "Japanese indie dev issues warning about sophisticated Steam Key scam  - AUTOMATON WEST"
+ },
+ "https://en.wikipedia.org/wiki/Tetris_Holding,_LLC_v._Xio_Interactive,_Inc.": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Tetris_Holding,_LLC_v._Xio_Interactive,_Inc.",
+  "blocked": false,
+  "page_title": "Tetris Holding, LLC v. Xio Interactive, Inc. - Wikipedia"
+ },
+ "https://ssir.org/articles/entry/ai-disclosures-social-media-disengagement": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ssir.org/articles/entry/ai-disclosures-social-media-disengagement",
+  "blocked": false,
+  "page_title": "AI Disclosures on Social Media Posts Cause User Disengagement"
+ },
+ "https://www.copyright.gov/register/tx-games.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.copyright.gov/register/tx-games.html",
+  "blocked": false,
+  "page_title": "Games"
+ },
+ "https://itch.io/blog/848328/shield-your-indie-dreams-from-game-key-swindlers-a-survival-playbook": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://itch.io/blog/848328/shield-your-indie-dreams-from-game-key-swindlers-a-survival-playbook",
+  "blocked": false,
+  "page_title": "Shield Your Indie Dreams from Game Key Swindlers: A Survival Playbook - itch.io"
+ },
+ "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+  "blocked": false,
+  "page_title": "Do people click on links in Google AI summaries? | Pew Research Center"
+ },
+ "https://steamcommunity.com/dmca/create/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://steamcommunity.com/dmca/create/",
+  "blocked": false,
+  "page_title": "Steam Community :: Notice of Copyright Infringement"
+ },
+ "https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-content?lang=en-GB": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-content?lang=en-GB",
+  "blocked": false,
+  "page_title": "More ways to spot, shape and understand AI-generated content - Newsroom | TikTok"
+ },
+ "https://developers.openai.com/api/docs/bots": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://developers.openai.com/api/docs/bots",
+  "blocked": false,
+  "page_title": "Overview of OpenAI Crawlers"
+ },
+ "https://farid.berkeley.edu/downloads/publications/cvprw26a.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://hfarid.org/downloads/publications/cvprw26a.pdf",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/",
+  "blocked": false,
+  "page_title": "Legal - App Store Dispute Forms - Apple"
+ },
+ "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/",
+  "blocked": false,
+  "page_title": "AI Cloners Are Here. Are Indie Devs Cooked? &#8211; How To Market A Game"
+ },
+ "https://ahrefs.com/blog/llmstxt-study/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ahrefs.com/blog/llmstxt-study/",
+  "blocked": false,
+  "page_title": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read"
+ },
+ "https://docs.perplexity.ai/docs/resources/perplexity-crawlers": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+  "blocked": false,
+  "page_title": "Perplexity Crawlers - Perplexity"
+ },
+ "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/",
+  "blocked": false,
+  "page_title": "NEW Research: AIs are highly inconsistent when recommending brands or products; marketers should take care when tracking"
+ },
+ "https://gamedevreports.substack.com/p/gamediscoverco-how-players-of-different": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/gamediscoverco-how-players-of-different",
+  "blocked": false,
+  "page_title": "GameDiscoverCo: How Players of Different Ages Discover New Games - powered by Mellow"
+ },
+ "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+  "blocked": false,
+  "page_title": "Subnautica 2 Tar Trek ad sparks backlash over AI, leading Unknown Worlds to swiftly take it down and promise \"strict mea"
+ },
+ "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "blocked": false,
+  "page_title": "Google&apos;s Guide to Optimizing for Generative AI Features on Google Search | Google Search Central &nbsp;|&nbsp; Docu"
+ },
+ "https://www.tomshardware.com/tech-industry/cyber-security/north-korea-used-job-interviews-to-deploy-malware-on-30-000-devices-during-coding-tests-waterplum-group-loots-usd10-7-million-in-crypto-and-plants-persistent-rats": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.tomshardware.com/tech-industry/cyber-security/north-korea-used-job-interviews-to-deploy-malware-on-30-000-devices-during-coding-tests-waterplum-group-loots-usd10-7-million-in-crypto-and-plants-persistent-rats",
+  "blocked": false,
+  "page_title": "North Korea used job interviews to deploy malware on 30,000 devices during coding tests — WaterPlum group loots $10.7 mi"
+ },
+ "https://gdconf.com/article/gdc-2025-state-of-the-game-industry-devs-weigh-in-on-layoffs-ai-and-more/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdconf.com/article/gdc-2025-state-of-the-game-industry-devs-weigh-in-on-layoffs-ai-and-more/",
+  "blocked": false,
+  "page_title": "GDC 2025 State of the Game Industry: Devs Weigh in on Layoffs, AI, and More"
+ },
+ "https://partner.steamgames.com/doc/store/tags": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/tags",
+  "blocked": false,
+  "page_title": "Steam Tags (Steamworks Documentation)"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/",
+  "blocked": false,
+  "page_title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content - PMC"
+ },
+ "https://newsletter.gamediscover.co/p/which-genres-have-ruled-steam-a-new": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/which-genres-have-ruled-steam-a-new",
+  "blocked": false,
+  "page_title": "Which genres have &#x27;ruled&#x27; Steam? A new view!"
+ },
+ "https://arxiv.org/abs/2303.07179": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2303.07179",
+  "blocked": false,
+  "page_title": "[2303.07179] Data-Driven Classifications of Video Game Vocabulary"
+ },
+ "https://www.malwarebytes.com/blog/threat-intel/2025/10/can-you-test-my-game-fake-itch-io-pages-spread-hidden-malware-to-gamers": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.malwarebytes.com/blog/threat-intel/2025/10/can-you-test-my-game-fake-itch-io-pages-spread-hidden-malware-to-gamers",
+  "blocked": false,
+  "page_title": "“Can you test my game?” Fake itch.io pages spread hidden malware to gamers | Malwarebytes"
+ },
+ "https://www.apptweak.com/en/aso-blog/ai-app-discovery-survey": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.apptweak.com/en/aso-blog/ai-app-discovery-survey",
+  "blocked": false,
+  "page_title": "AI app discovery survey: what 1,000 U.S. adults say (2026)"
+ },
+ "https://www.gamedeveloper.com/business/-post-mortem-i-thought-i-could-ship-at-least-700-units-to-stay-in-business": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/-post-mortem-i-thought-i-could-ship-at-least-700-units-to-stay-in-business",
+  "blocked": false,
+  "page_title": ""
+ },
+ "https://80.lv/articles/the-secrets-to-viral-success-in-game-marketing-according-to-indie-game-joe": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+  "blocked": false,
+  "page_title": "Does Anthropic crawl data from the web, and how can site owners block the crawler? | Claude Help Center"
+ },
+ "https://developers.google.com/search/docs/appearance/structured-data/software-app": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+  "blocked": false,
+  "page_title": "Software App (SoftwareApplication) Schema | Google Search Central &nbsp;|&nbsp; Documentation &nbsp;|&nbsp; Google for D"
+ },
+ "https://www.gamedeveloper.com/business/indie-insights-hooks-and-anchors": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/indie-insights-hooks-and-anchors",
+  "blocked": false,
+  "page_title": "Indie Insights: Hooks and Anchors"
+ },
+ "https://partner.steamgames.com/doc/store/assets/standard": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/assets/standard",
+  "blocked": false,
+  "page_title": "Store Graphical Assets (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/store/assets/overrides": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/assets/overrides",
+  "blocked": false,
+  "page_title": "Store Asset Override (Steamworks Documentation)"
+ },
+ "https://howtomarketagame.com/2020/11/12/steam-101-how-to-tag-your-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2020/11/12/steam-101-how-to-tag-your-game/",
+  "blocked": false,
+  "page_title": "Steam 101: How to tag your game &#8211; How To Market A Game"
+ },
+ "https://partner.steamgames.com/doc/store/assets/libraryassets": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/assets/libraryassets",
+  "blocked": false,
+  "page_title": "Library Assets (Steamworks Documentation)"
+ },
+ "https://www.gamedeveloper.com/game-platforms/how-misunderstanding-our-own-product-ruined-its-chance-in-the-market": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/how-misunderstanding-our-own-product-ruined-its-chance-in-the-market",
+  "blocked": false,
+  "page_title": "How misunderstanding our own product ruined its chance in the market"
+ },
+ "https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content",
+  "blocked": false,
+  "page_title": "Largest study of its kind shows AI assistants misrepresent news content 45% of the time – regardless of language or terr"
+ },
+ "https://www.promarket.org/2026/08/17/how-to-preserve-the-online-information-ecosystem-in-the-presence-of-google-ai-overviews/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.promarket.org/2026/08/17/how-to-preserve-the-online-information-ecosystem-in-the-presence-of-google-ai-overviews/",
+  "blocked": false,
+  "page_title": "How To Preserve the Online Information Ecosystem in the Presence of Google AI Overviews - ProMarket"
+ },
+ "https://newsletter.gamediscover.co/p/game-trailers-breaking-down-a-key": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/game-trailers-breaking-down-a-key",
+  "blocked": false,
+  "page_title": "Game trailers: breaking down a key discovery mistake"
+ },
+ "https://howtomarketagame.com/2020/04/13/how-one-new-image-increased-sales-by-20x/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2020/04/13/how-one-new-image-increased-sales-by-20x/",
+  "blocked": false,
+  "page_title": "How one new image increased sales 20-fold. &#8211; How To Market A Game"
+ },
+ "https://gdcvault.com/play/1034289/Independent-Games-Summit-Make-the": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1034289/Independent-Games-Summit-Make-the",
+  "blocked": false,
+  "page_title": "GDC Vault - Independent Games Summit: Make the Trailer Before the Game: A Marketing First Way to Prototype"
+ },
+ "https://howtomarketagame.com/2020/12/21/how-to-increase-your-games-daily-wishlist-rate/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2020/12/21/how-to-increase-your-games-daily-wishlist-rate/",
+  "blocked": false,
+  "page_title": "How to drastically increase your game&#8217;s daily wishlist rate &#8211; How To Market A Game"
+ },
+ "https://www.pcgamer.com/the-art-of-making-effective-game-trailers": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/the-art-of-making-effective-game-trailers/",
+  "blocked": false,
+  "page_title": "The art of making great game trailers | PC Gamer"
+ },
+ "10.1167/11.5.8": {
+  "ok": true,
+  "how": "crossref",
+  "found_title": "Does print size matter for reading? A review of findings from vision science and typography",
+  "found_year": 2011,
+  "score": 1
+ },
+ "https://gdcvault.com/play/1026980/Independent-Games-Summit-Don-t": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1026980/Independent-Games-Summit-Don-t",
+  "blocked": false,
+  "page_title": "GDC Vault - Independent Games Summit: Don't Be a Copycat: Personalized Marketing for Your Game"
+ },
+ "https://howtomarketagame.com/2020/07/20/was-the-steam-summer-festival-worth-it/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2020/07/20/was-the-steam-summer-festival-worth-it/",
+  "blocked": false,
+  "page_title": "Was the Steam Summer Festival worth it? &#8211; How To Market A Game"
+ },
+ "https://store.steampowered.com/news/group/4145017/view/696530069632320391": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+  "blocked": false,
+  "page_title": "Steamworks Development - An update on February 2027 Next Fest - Steam News"
+ },
+ "https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october",
+  "blocked": false,
+  "page_title": "GameDiscoverCo: October 2026 Steam Next Fest Results | GameDev Reports is powered by Mellow"
+ },
+ "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips",
+  "blocked": false,
+  "page_title": "Steam Next Fest - Tips (Steamworks Documentation)"
+ },
+ "https://automaton-media.com/en/news/steam-next-fest-disappoints-japanese-indie-devs-with-meager-wishlist-gains-but-theres-an-important-catch-to-how-the-algorithm-works/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/news/steam-next-fest-disappoints-japanese-indie-devs-with-meager-wishlist-gains-but-theres-an-important-catch-to-how-the-algorithm-works/",
+  "blocked": false,
+  "page_title": "Steam Next Fest disappoints Japanese indie devs with meager Wishlist gains – but there’s an important catch to how the a"
+ },
+ "https://alineaanalytics.substack.com/p/wishlist-to-buyer-conversions-for": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://alineaanalytics.substack.com/p/wishlist-to-buyer-conversions-for",
+  "blocked": false,
+  "page_title": "Wishlist-to-buyer conversions for games with Steam Next Fest demos"
+ },
+ "https://gdcvault.com/play/1028869/The-Golden-Rule-of-Game": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1028869/The-Golden-Rule-of-Game",
+  "blocked": false,
+  "page_title": "GDC Vault - The Golden Rule of Game Promotion: No One Cares About Your Game"
+ },
+ "https://www.gdcvault.com/play/1027913/Independent-Games-Summit-If-You": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gdcvault.com/play/1027913/Independent-Games-Summit-If-You",
+  "blocked": false,
+  "page_title": "GDC Vault - Independent Games Summit: If You Build It They Won't Come: Marketing Fallacies & Missed Opportunities"
+ },
+ "https://www.gamedeveloper.com/business/emailing-the-press-and-youtubers-properly-or-at-least-trying-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/emailing-the-press-and-youtubers-properly-or-at-least-trying-",
+  "blocked": false,
+  "page_title": "Emailing the press and YouTubers properly (or at least trying)"
+ },
+ "https://www.gamedeveloper.com/business/concealed-intent-release-postmortem": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/concealed-intent-release-postmortem",
+  "blocked": false,
+  "page_title": "Concealed Intent Release Postmortem"
+ },
+ "https://automaton-media.com/en/news/trust-me-im-a-game-journalist-japanese-dev-analyzes-the-types-of-steam-key-scammers-theyve-encountered/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/news/trust-me-im-a-game-journalist-japanese-dev-analyzes-the-types-of-steam-key-scammers-theyve-encountered/",
+  "blocked": false,
+  "page_title": "&quot;Trust me, I&#039;m a game journalist&quot; Japanese dev analyzes the types of Steam Key scammers they&#039;ve enco"
+ },
+ "https://www.techpowerup.com/345913/gog-addresses-ai-art-banner-we-failed-on-two-levels": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://www.techpowerup.com/345913/gog-addresses-ai-art-banner-we-failed-on-two-levels",
+  "blocked": true
+ },
+ "https://www.pcgamer.com/valve-wont-let-devs-frontload-steam-screenshot-galleries-with-a-dozen-trailers-anymore-says-many-dont-know-how-best-to-manage-the-space/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/valve-wont-let-devs-frontload-steam-screenshot-galleries-with-a-dozen-trailers-anymore-says-many-dont-know-how-best-to-manage-the-space/",
+  "blocked": false,
+  "page_title": "Valve won't let devs frontload Steam screenshot galleries with a dozen trailers anymore, says many don't know 'how best "
+ },
+ "https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/",
+  "blocked": false,
+  "page_title": "Making sense of the February 2026 Steam Next Fest  &#8211; How To Market A Game"
+ },
+ "https://blog.trampolinetales.com/how-to-email-youtubers-and-get-them-to-play-your-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://blog.trampolinetales.com/how-to-email-youtubers-and-get-them-to-play-your-game/",
+  "blocked": false,
+  "page_title": "How to email YouTubers and get them to play your game"
+ },
+ "https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/",
+  "blocked": false,
+  "page_title": "Benchmarks: How Many Wishlists Can I get From Steam Next Fest &#8211; How To Market A Game"
+ },
+ "https://www.gamedeveloper.com/business/game-localization-for-discovery-it-s-trickier-than-you-think-2": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/game-localization-for-discovery-it-s-trickier-than-you-think-2",
+  "blocked": false,
+  "page_title": "Game localization for discovery: it's trickier than you think! 2"
+ },
+ "https://partner.steamgames.com/doc/store/localization": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/localization",
+  "blocked": false,
+  "page_title": "Localization and Languages (Steamworks Documentation)"
+ },
+ "https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/",
+  "blocked": false,
+  "page_title": "What is a good median play time for a demo? [Benchmark] &#8211; How To Market A Game"
+ },
+ "https://www.gamedeveloper.com/game-platforms/case-study-how-localization-amps-up-game-discovery": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/case-study-how-localization-amps-up-game-discovery",
+  "blocked": false,
+  "page_title": "Case study: how localization amps up game discovery"
+ },
+ "https://store.steampowered.com/hwsurvey/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/hwsurvey/",
+  "blocked": false,
+  "page_title": "Steam Hardware & Software Survey"
+ },
+ "https://www.gamedeveloper.com/business/china-is-kind-of-a-big-deal-for-indie-games": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/china-is-kind-of-a-big-deal-for-indie-games",
+  "blocked": false,
+  "page_title": "China is kind of a big deal for Indie Games"
+ },
+ "https://www.engadget.com/gaming/silksong-reviews-drop-to-mostly-negative-for-chinese-players-due-to-confusing-translations-162631762.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.engadget.com/gaming/silksong-reviews-drop-to-mostly-negative-for-chinese-players-due-to-confusing-translations-162631762.html",
+  "blocked": false,
+  "page_title": "Silksong reviews drop to mostly negative for Chinese players due to confusing translations"
+ },
+ "https://howtomarketagame.com/2022/07/18/how-do-you-get-streamers-to-cover-your-game-get-a-better-capsule/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/07/18/how-do-you-get-streamers-to-cover-your-game-get-a-better-capsule/",
+  "blocked": false,
+  "page_title": "How do you get streamers to cover your game? Get a better capsule.&nbsp; &#8211; How To Market A Game"
+ },
+ "https://gamedevreports.substack.com/p/newzoo-game-localization-on-pc-and": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/newzoo-game-localization-on-pc-and",
+  "blocked": false,
+  "page_title": "Newzoo: Game Localization on PC and Console in 2026 | GameDev Reports is powered by Mellow"
+ },
+ "https://www.gamedeveloper.com/business/-post-mortem---1-year-later-i-managed-to-ship-6000-copies-to-stay-in-business": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/-post-mortem---1-year-later-i-managed-to-ship-6000-copies-to-stay-in-business",
+  "blocked": false,
+  "page_title": ""
+ },
+ "https://rarykos.substack.com/p/winter-falling-steam-ea-postmortem": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://rarykos.substack.com/p/winter-falling-steam-ea-postmortem",
+  "blocked": false,
+  "page_title": "Winter Falling: Steam EA Postmortem  - Arkadiusz Rebacz"
+ },
+ "https://dopresskit.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://dopresskit.com/",
+  "blocked": false,
+  "page_title": "presskit() - spend time making games, not press"
+ },
+ "https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://80.lv/articles/steam-earned-usd16b-in-2025-but-nearly-half-of-19-000-games-got-under-10-reviews": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect",
+  "blocked": false,
+  "page_title": "What &#x27;long tail&#x27; should you expect for your PC game in 2026?"
+ },
+ "https://newsletter.gamediscover.co/p/how-that-game-sold-on-steam-using": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-that-game-sold-on-steam-using",
+  "blocked": false,
+  "page_title": "How that game sold on Steam, using the &#x27;NB number&#x27;."
+ },
+ "https://www.biggamesmachine.com/2024-game-journalist-survey/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.biggamesmachine.com/2024-game-journalist-survey/",
+  "blocked": false,
+  "page_title": "Passion Under Pressure: 2024 Game Journalist Survey - Big Games Machine"
+ },
+ "https://gamalytic.com/blog/how-to-accurately-estimate-steam-sales": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamalytic.com/blog/how-to-accurately-estimate-steam-sales",
+  "blocked": false,
+  "page_title": "How to accurately estimate Steam game sales | Gamalytic"
+ },
+ "https://arxiv.org/abs/2506.08881": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2506.08881",
+  "blocked": false,
+  "page_title": "[2506.08881] From Fads to Classics -- Analyzing Video Game Trend Evolutions through Steam Tags"
+ },
+ "https://weloveit.io/developers/steam-revenue-report/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://weloveit.io/developers/steam-revenue-report/",
+  "blocked": false,
+  "page_title": "The Steam Revenue Report - We Love It"
+ },
+ "https://partner.steamgames.com/doc/store/application/bundles": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/application/bundles",
+  "blocked": false,
+  "page_title": "Bundles (Steamworks Documentation)"
+ },
+ "https://www.gamedeveloper.com/business/-good-isn-t-good-enough-releasing-an-indie-game-in-2015": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/-good-isn-t-good-enough-releasing-an-indie-game-in-2015",
+  "blocked": false,
+  "page_title": "‘Good’ isn’t good enough - releasing an indie game in 2015"
+ },
+ "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/steamworks_docs/english/SteamVisibility102023.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/steamworks_docs/english/SteamVisibility102023.pdf",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://www.gamedeveloper.com/business/the-simplest-trailer-to-make-for-your-steam-page": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/the-simplest-trailer-to-make-for-your-steam-page",
+  "blocked": false,
+  "page_title": "The Simplest Trailer to Make For Your Steam Page 2"
+ },
+ "https://howtomarketagame.com/2022/10/05/should-i-translate-my-steam-page-and-other-effects-on-steam-traffic/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/10/05/should-i-translate-my-steam-page-and-other-effects-on-steam-traffic/",
+  "blocked": false,
+  "page_title": "Should I translate my steam page and other effects on Steam traffic &#8211; How To Market A Game"
+ },
+ "https://newsletter.gamediscover.co/p/how-steams-personal-calendar-is-supercharging": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/how-steams-personal-calendar-is-supercharging",
+  "blocked": false,
+  "page_title": "How Steam&#x27;s personal calendar is supercharging pre-launch discovery..."
+ },
+ "https://newsletter.gamediscover.co/p/what-steam-review-count-tells-us": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/what-steam-review-count-tells-us",
+  "blocked": false,
+  "page_title": "What &#x27;Steam review count&#x27; tells us about your game"
+ },
+ "https://gdcvault.com/play/1035084/Independent-Games-Summit-Hitting-the": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1035084/Independent-Games-Summit-Hitting-the",
+  "blocked": false,
+  "page_title": "GDC Vault - Independent Games Summit: Hitting the Bullseye: Crafting a Winning Strategy for Targeting Creators and Press"
+ },
+ "https://www.gamedeveloper.com/business/how-much-should-i-discount-my-game-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/how-much-should-i-discount-my-game-",
+  "blocked": false,
+  "page_title": "How much should I discount my game?"
+ },
+ "https://www.gamedeveloper.com/business/case-study-making-core-defense-a-solo-dev-success-2": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/case-study-making-core-defense-a-solo-dev-success-2",
+  "blocked": false,
+  "page_title": "Case study: making Core Defense a solo dev success 2"
+ },
+ "https://partner.steamgames.com/doc/webapi/IUserReviewsService": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+  "blocked": false,
+  "page_title": "IUserReviewsService (Steamworks Documentation)"
+ },
+ "https://www.gamedeveloper.com/business/mini-postmortem-on-a-steam-early-access-launch": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/mini-postmortem-on-a-steam-early-access-launch",
+  "blocked": false,
+  "page_title": "Mini Postmortem On A Steam Early Access Launch"
+ },
+ "https://www.gamedeveloper.com/game-platforms/running-a-steam-sales-promotion-real-numbers-data": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/running-a-steam-sales-promotion-real-numbers-data",
+  "blocked": false,
+  "page_title": "Running a Steam sales promotion: real numbers & data"
+ },
+ "https://insider-gaming.com/steam-discounts-are-becoming-more-dynamic-for-each-user/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://insider-gaming.com/steam-discounts-are-becoming-more-dynamic-for-each-user/",
+  "blocked": false,
+  "page_title": "Steam Discounts Are Becoming More &#039;Dynamic&#039; For Each User - Insider Gaming"
+ },
+ "https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions",
+  "blocked": false,
+  "page_title": "The state of Steam wishlist &#x27;conversions&#x27;: 2024-2025"
+ },
+ "https://partner.steamgames.com/doc/marketing/visibility/personalcalendar": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/visibility/personalcalendar",
+  "blocked": false,
+  "page_title": "Steam Personal Calendar (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/store/pricing": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/pricing",
+  "blocked": false,
+  "page_title": "Pricing (Steamworks Documentation)"
+ },
+ "https://newsletter.gamediscover.co/p/are-steam-game-prices-dropping-and": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/are-steam-game-prices-dropping-and",
+  "blocked": false,
+  "page_title": "Are Steam game prices dropping - and should you care?"
+ },
+ "https://partner.steamgames.com/doc/marketing/bestpractices": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/bestpractices",
+  "blocked": false,
+  "page_title": "Best Practices, Marketing (Steamworks Documentation)"
+ },
+ "https://partner.steamgames.com/doc/store/release_dates": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/store/release_dates",
+  "blocked": false,
+  "page_title": "Release Dates (Steamworks Documentation)"
+ },
+ "https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists",
+  "blocked": false,
+  "page_title": "How To Market A Game: Steam Wishlists Now Convert to Sales Half as Well | GameDev Reports is powered by Mellow"
+ },
+ "https://ernesernesto.github.io/writes/howispend1000onredditads/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ernesernesto.github.io/writes/howispend1000onredditads/",
+  "blocked": false,
+  "page_title": "How I Spend 1000$ On Reddit Ads | ernesernesto io"
+ },
+ "https://indiegamepublishing.com": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://indiegamepublishing.com",
+  "blocked": false,
+  "page_title": "2026 Publishing Agreement Market Report"
+ },
+ "https://partner.steamgames.com/pricing/explorer": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/pricing/explorer",
+  "blocked": false,
+  "page_title": "Steamworks"
+ },
+ "https://gamedevreports.substack.com/p/gamediscoverco-the-state-of-steam": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamedevreports.substack.com/p/gamediscoverco-the-state-of-steam",
+  "blocked": false,
+  "page_title": "GameDiscoverCo: The State of Steam Wishlist Conversions (2024–2025)"
+ },
+ "https://howtomarketagame.com/2026/06/25/how-the-steam-personal-calendar-affects-your-launch/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2026/06/25/how-the-steam-personal-calendar-affects-your-launch/",
+  "blocked": false,
+  "page_title": "How the Steam Personal Calendar affects your launch &#8211; How To Market A Game"
+ },
+ "https://allcorrectgames.com/insights/localization-pricing/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://allcorrectgames.com/insights/localization-pricing/",
+  "blocked": false,
+  "page_title": "Localization Pricing | Allcorrect Games"
+ },
+ "https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing",
+  "blocked": false,
+  "page_title": "What makes for a good game publishing contract?"
+ },
+ "https://www.gamedeveloper.com/marketing/five-key-publishing-contract-pitfalls-for-indies-to-avoid": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/marketing/five-key-publishing-contract-pitfalls-for-indies-to-avoid",
+  "blocked": false,
+  "page_title": "Five key publishing contract pitfalls for indies to avoid"
+ },
+ "https://howtomarketagame.com/2022/03/08/what-should-you-spend-money-on-if-you-have-a-small-marketing-budget/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/03/08/what-should-you-spend-money-on-if-you-have-a-small-marketing-budget/",
+  "blocked": false,
+  "page_title": "What should you spend money on if you have a small marketing budget &#8211; How To Market A Game"
+ },
+ "https://gameworldobserver.com/2026/09/01/the-median-revenue-of-games-on-steam-has-been-declining-for-12-consecutive-years": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameworldobserver.com/2026/09/01/the-median-revenue-of-games-on-steam-has-been-declining-for-12-consecutive-years",
+  "blocked": false,
+  "page_title": "The median revenue of games on Steam has been declining for 12 consecutive years | Game World Observer"
+ },
+ "https://rawfury.com/developer-resources/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://rawfury.com/developer-resources/",
+  "blocked": false,
+  "page_title": "Developer Resources - Raw Fury"
+ },
+ "https://docs.google.com/document/d/1IeRLLBHUIly9UD5PxXf8sWmaB-lGyTwf/edit": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://docs.google.com/document/d/1IeRLLBHUIly9UD5PxXf8sWmaB-lGyTwf/edit",
+  "blocked": false,
+  "page_title": "[ENG]20201109_Raw Fury Loves Publishing Your Games.docx - Google Docs"
+ },
+ "https://www.gamedeveloper.com/game-platforms/instruments-of-destruction-s-build-smash-launch---deconstructed": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/game-platforms/instruments-of-destruction-s-build-smash-launch---deconstructed",
+  "blocked": false,
+  "page_title": "Instruments Of Destruction's 'build & smash' launch - deconstructed"
+ },
+ "https://howtomarketagame.com/2025/02/19/what-is-the-post-launch-discovery-queue/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2025/02/19/what-is-the-post-launch-discovery-queue/",
+  "blocked": false,
+  "page_title": "What is the post launch Discovery Queue &#8211; How To Market A Game"
+ },
+ "https://www.pcgamer.com/what-a-good-and-bad-indie-game-publishing-deal-looks-like": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/what-a-good-and-bad-indie-game-publishing-deal-looks-like/",
+  "blocked": false,
+  "page_title": "What a good (and bad) indie game publishing deal looks like | PC Gamer"
+ },
+ "https://www.animenewsnetwork.com/press-release/2026-11-12/gdc-state-of-the-game-industry-report-insights-on-job-market-ai-next-gen-and-more/.243773": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.animenewsnetwork.com/press-release/2026-11-12/gdc-state-of-the-game-industry-report-insights-on-job-market-ai-next-gen-and-more/.243773",
+  "blocked": false,
+  "page_title": "GDC State of the Game Industry Report - Insights on Job Market, AI, Next-Gen and More - Anime News Network"
+ },
+ "https://www.niemanlab.org/2026/04/do-links-hurt-news-publishers-on-twitter-our-analysis-suggests-yes/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.niemanlab.org/2026/04/do-links-hurt-news-publishers-on-twitter-our-analysis-suggests-yes/",
+  "blocked": false,
+  "page_title": "Do links hurt news publishers on Twitter? Our analysis suggests yes | Nieman Journalism Lab"
+ },
+ "https://www.engadget.com/x-is-testing-a-new-way-of-opening-links-in-posts-to-improve-engagement-211210520.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.engadget.com/x-is-testing-a-new-way-of-opening-links-in-posts-to-improve-engagement-211210520.html",
+  "blocked": false,
+  "page_title": "X is testing a new way of opening links in posts to improve engagement"
+ },
+ "https://www.gamedeveloper.com/business/can-paid-ads-for-pc-console-games-give-you-positive-roi-2": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/can-paid-ads-for-pc-console-games-give-you-positive-roi-2",
+  "blocked": false,
+  "page_title": "Can paid ads for PC/console games give you positive ROI? 2"
+ },
+ "https://gamesbeat.com/shadow-publishing-gives-studios-more-control-as-developers-take-charge-of-their-own-success-gamesbeat-next-2026/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gamesbeat.com/shadow-publishing-gives-studios-more-control-as-developers-take-charge-of-their-own-success-gamesbeat-next-2026/",
+  "blocked": false,
+  "page_title": "Shadow publishing gives studios more control as developers take charge of their own success | GamesBeat Next 2026 - Game"
+ },
+ "https://www.gamedeveloper.com/business/what-are-game-developers-getting-out-of-bluesky-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/what-are-game-developers-getting-out-of-bluesky-",
+  "blocked": false,
+  "page_title": "What are game developers getting out of Bluesky?"
+ },
+ "https://www.engadget.com/social-media/threads-users-still-barely-click-links-170139103.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.engadget.com/social-media/threads-users-still-barely-click-links-170139103.html",
+  "blocked": false,
+  "page_title": "Threads users still barely click links"
+ },
+ "https://buffer.com/resources/links-on-x/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://buffer.com/resources/links-on-x/",
+  "blocked": false,
+  "page_title": "Do Posts with Links Affect Content Performance on X?"
+ },
+ "https://gameworldobserver.com/2024/05/31/paid-ads-steam-wishlists-this-grand-life-2-case-study": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gameworldobserver.com/2024/05/31/paid-ads-steam-wishlists-this-grand-life-2-case-study",
+  "blocked": false,
+  "page_title": "How solo dev spent $4,365 on paid ads to reach Popular Upcoming on Steam with his life sim This Grand Life 2 | Game Worl"
+ },
+ "https://www.pushtotalk.gg/p/tamashika-viral-tweet": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pushtotalk.gg/p/tamashika-viral-tweet",
+  "blocked": false,
+  "page_title": "On that super-viral &quot;my indie game for 15 seconds&quot; tweet"
+ },
+ "https://webaim.org/techniques/alttext/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://webaim.org/techniques/alttext/",
+  "blocked": false,
+  "page_title": "WebAIM: Alternative Text"
+ },
+ "https://www.gamesradar.com/indie-dev-cancels-contract-with-publisher-over-predatory-behaviour/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamesradar.com/indie-dev-cancels-contract-with-publisher-over-predatory-behaviour/",
+  "blocked": false,
+  "page_title": "Indie dev cancels contract with publisher over \"predatory\" behaviour | GamesRadar+"
+ },
+ "https://support.google.com/youtube/answer/13748639?hl=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/13748639?hl=en",
+  "blocked": false,
+  "page_title": "Sharing links with your audiences - YouTube Help"
+ },
+ "https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
+ },
+ "https://howtomarketagame.com/2021/11/14/beta-test-your-marketing/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2021/11/14/beta-test-your-marketing/",
+  "blocked": false,
+  "page_title": "Beta test your marketing &#8211; How To Market A Game"
+ },
+ "https://www.lewissilkin.com/insights/2026/08/18/game-developer-and-publisher-battle-over-step-in-rights-102nq8w": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.lewissilkin.com/insights/2026/08/18/game-developer-and-publisher-battle-over-step-in-rights-102nq8w",
+  "blocked": false,
+  "page_title": "Game developer and publisher battle over step in rights | Lewis Silkin"
+ },
+ "https://support.google.com/youtube/answer/16533387?hl=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/16533387?hl=en",
+  "blocked": false,
+  "page_title": "YouTube's Recommendation System - YouTube Help"
+ },
+ "https://support.google.com/youtube/answer/9314415?hl=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/9314415?hl=en",
+  "blocked": false,
+  "page_title": "Measure key moments for audience retention - Computer - YouTube Help"
+ },
+ "https://support.google.com/youtube/answer/12942217?hl=en&co=YOUTUBE._YTVideoType%3Dshorts": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://support.google.com/youtube/answer/12942217?hl=en&co=YOUTUBE._YTVideoType%3Dshorts",
+  "blocked": false,
+  "page_title": "Content tab insights tips - Shorts - YouTube Help"
+ },
+ "https://howtomarketagame.com/2023/07/10/where-visibility-comes-from/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2023/07/10/where-visibility-comes-from/",
+  "blocked": false,
+  "page_title": "Where visibility comes from &#8211; How To Market A Game"
+ },
+ "https://newsletter.gamediscover.co/p/winning-at-game-discovery-on-tiktok": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsletter.gamediscover.co/p/winning-at-game-discovery-on-tiktok",
+  "blocked": false,
+  "page_title": "Winning at game discovery on TikTok (&amp; Instagram Reels!)"
+ },
+ "https://arxiv.org/abs/2411.01103": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2411.01103",
+  "blocked": false,
+  "page_title": "[2411.01103] Mega Influencers versus Niche Creators: An Empirical Study of Streamer Influence on Endorsed Product Usage"
+ },
+ "https://wnhub.io/news/stores-and-publishing/item-51014": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://wnhub.io/news/stores-and-publishing/item-51014",
+  "blocked": false,
+  "page_title": "Vertical videos and friends — at Polden Publishing, they listed the main sources of wishlists for indie games on Steam |"
+ },
+ "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers": {
+  "ok": false,
+  "how": "http",
+  "status": 404,
+  "final": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+  "blocked": true
+ },
+ "https://www.ftc.gov/news-events/news/press-releases/2016/07/warner-bros-settles-ftc-charges-it-failed-adequately-disclose-it-paid-online-influencers-post": {
+  "ok": false,
+  "how": "http",
+  "status": 404,
+  "final": "https://www.ftc.gov/news-events/news/press-releases/2016/07/warner-bros-settles-ftc-charges-it-failed-adequately-disclose-it-paid-online-influencers-post",
+  "blocked": true
+ },
+ "https://insight.kellogg.northwestern.edu/article/video-game-companies-are-spending-big-on-sponsored-streams": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://insight.kellogg.northwestern.edu/article/video-game-companies-are-spending-big-on-sponsored-streams",
+  "blocked": false,
+  "page_title": "Video-Game Companies Are Spending Big on Sponsored Streams. Are They Getting Their Money’s Worth?"
+ },
+ "https://howtomarketagame.com/2022/02/07/seven-great-tips-for-marketing-your-indie-game-on-tiktok/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2022/02/07/seven-great-tips-for-marketing-your-indie-game-on-tiktok/",
+  "blocked": false,
+  "page_title": "Seven great tips for marketing your indie game on Tiktok &#8211; How To Market A Game"
+ },
+ "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
+  "blocked": false,
+  "page_title": "What are &#x27;Engaged&#x27; Views on YouTube?"
+ },
+ "https://www.gamedeveloper.com/business/how-a-groin-glitch-led-to-the-commercial-release-of-i-mount-your-friends-i-": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/how-a-groin-glitch-led-to-the-commercial-release-of-i-mount-your-friends-i-",
+  "blocked": false,
+  "page_title": "How a groin glitch led to the commercial release of Mount Your Friends"
+ },
+ "https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en",
+  "blocked": false,
+  "page_title": "How TikTok recommends videos #ForYou - Newsroom | TikTok"
+ },
+ "https://authors.library.caltech.edu/11195": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://authors.library.caltech.edu/records/hxx86-9wz14",
+  "blocked": false,
+  "page_title": "What do we perceive in a glance of a real-world scene? | CaltechAUTHORS"
+ },
+ "https://howtomarketagame.com/2025/01/20/steam-vs-people-algorithms/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2025/01/20/steam-vs-people-algorithms/",
+  "blocked": false,
+  "page_title": "Steam Vs People Algorithms &#8211; How To Market A Game"
+ },
+ "https://howtomarketagame.com/2023/03/14/frequently-asked-question-about-marketing-your-game/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2023/03/14/frequently-asked-question-about-marketing-your-game/",
+  "blocked": false,
+  "page_title": "Frequently Asked Questions (FAQ) about marketing your game &#8211; How To Market A Game"
+ },
+ "https://www.npr.org/2025/06/03/nx-s1-5422235/dev-logs-give-a-window-into-the-fun-and-messy-world-of-game-development": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.npr.org/2025/06/03/nx-s1-5422235/dev-logs-give-a-window-into-the-fun-and-messy-world-of-game-development",
+  "blocked": false,
+  "page_title": "'Dev Logs' give a window into the fun and messy world of game development : NPR"
+ },
+ "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/influencer-legal-hub_en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/influencer-legal-hub_en",
+  "blocked": false,
+  "page_title": "Influencer Legal Hub - European Commission"
+ },
+ "https://www.entrepreneur.com/living/i-cant-afford-to-take-breaks-content-creators-are/499525": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.entrepreneur.com/living/i-cant-afford-to-take-breaks-content-creators-are/499525",
+  "blocked": false,
+  "page_title": "&quot;I Can&#039;t Afford to Take Breaks&quot;: Content Creators Are Struggling With Mental Health, Report Says"
+ },
+ "https://www.asa.org.uk/advice-online/recognising-ads-social-media.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.asa.org.uk/advice-online/recognising-ads-social-media.html",
+  "blocked": false,
+  "page_title": "Recognising ads: Social media and influencer marketing - ASA | CAP"
+ },
+ "https://news.cornell.edu/stories/2026/07/what-social-media-creators-cant-say-about-their-job": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://news.cornell.edu/stories/2026/07/what-social-media-creators-cant-say-about-their-job",
+  "blocked": false,
+  "page_title": "What social media creators can’t say about their job | Cornell Chronicle"
+ },
+ "https://itch.io/updates/introducing-devlogs": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://itch.io/updates/introducing-devlogs",
+  "blocked": false,
+  "page_title": "Introducing devlogs - itch.io"
+ },
+ "https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/the-promotional-effects-of-live-streams-by-twitch-influencers/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/the-promotional-effects-of-live-streams-by-twitch-influencers/",
+  "blocked": false,
+  "page_title": "The Promotional Effects of Live Streams by Twitch Influencers | Kellogg School of Management"
+ },
+ "https://www.gamedeveloper.com/business/indie-marketing-is-a-fool-s-errand": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/business/indie-marketing-is-a-fool-s-errand",
+  "blocked": false,
+  "page_title": "Indie marketing is a fool's errand"
+ },
+ "https://www.factorio.com/blog/post/fff-1": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.factorio.com/blog/post/fff-1",
+  "blocked": false,
+  "page_title": "Friday Facts #1 | Factorio"
+ },
+ "https://www.engadget.com/2019-12-27-youtube-burnout-generation.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.engadget.com/2019-12-27-youtube-burnout-generation.html",
+  "blocked": false,
+  "page_title": "YouTube's burnout generation"
+ },
+ "https://www.factorio.com/blog/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.factorio.com/blog/",
+  "blocked": false,
+  "page_title": "Blog\n    \n    |\nFactorio"
+ },
+ "https://buffer.com/resources/consistent-posting-study/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://buffer.com/resources/consistent-posting-study/",
+  "blocked": false,
+  "page_title": "Consistent Posting Means 5x More Likes, Comments, and Shares: Study"
+ },
+ "https://partner.steamgames.com/doc/marketing/wishlist/reporting": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://partner.steamgames.com/doc/marketing/wishlist/reporting",
+  "blocked": false,
+  "page_title": "Wishlist Reporting (Steamworks Documentation)"
+ },
+ "https://buffer.com/resources/social-media-frequency-guide/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://buffer.com/resources/social-media-frequency-guide/",
+  "blocked": false,
+  "page_title": "How Often to Post on Social Media in 2027 — Data-Backed Guide"
+ },
+ "https://www.plagiarismtoday.com/2026/04/07/game-developer-falsely-accused-of-using-ai/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.plagiarismtoday.com/2026/04/07/game-developer-falsely-accused-of-using-ai/",
+  "blocked": false,
+  "page_title": "Game Developer Falsely Accused of Using AI - Plagiarism Today"
+ },
+ "10.1093/qje/qjv023": {
+  "ok": true,
+  "how": "crossref",
+  "found_title": "The Unfavorable Economics of Measuring the Returns to Advertising\n*",
+  "found_year": 2015,
+  "score": 1
+ },
+ "https://store.steampowered.com/news/app/1040200/view/1828441623110208": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/1828441623110208",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/1828894815558262": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/1828894815558262",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser",
+  "blocked": false,
+  "page_title": "iOS Privacy: Instagram and Facebook can track anything you do on any website in their in-app browser &middot; Felix Krau"
+ },
+ "https://www.tubefilter.com/2025/11/12/creators-4-mental-health-burnout-study-results/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.tubefilter.com/2025/11/12/creators-4-mental-health-burnout-study-results/",
+  "blocked": false,
+  "page_title": "In sweeping study, 89% of creators claim to lack access to specialized mental health resources - Tubefilter"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/1829528821309495": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/1829528821309495",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://howtomarketagame.com/2021/04/14/how-to-use-steams-utm-feature-to-track-the-number-of-wishlists-and-sales-your-marketing-is-generating/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://howtomarketagame.com/2021/04/14/how-to-use-steams-utm-feature-to-track-the-number-of-wishlists-and-sales-your-marketing-is-generating/",
+  "blocked": false,
+  "page_title": "How to use Steam&#8217;s UTM feature to track the number of wishlists and sales your marketing is generating &#8211; How"
+ },
+ "https://www.evanmiller.org/how-not-to-run-an-ab-test.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+  "blocked": false,
+  "page_title": "How Not To Run an A/B Test – Evan Miller"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/1827626365770716": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/1827626365770716",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/1811772772440432": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/1811772772440432",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/5875594803674565033": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/5875594803674565033",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/5963413728354152449": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/5963413728354152449",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/5756237364307897107": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/5756237364307897107",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://www.upworthy.com/an-indie-art-game-where-you-draw-your-own-fish-to-care-for-is-unexpectedly-making-people-cry/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.upworthy.com/an-indie-art-game-where-you-draw-your-own-fish-to-care-for-is-unexpectedly-making-people-cry/",
+  "blocked": false,
+  "page_title": "An indie art game where you draw your own fish to care for is unexpectedly making people cry - Upworthy"
+ },
+ "https://store.steampowered.com/news/app/1040200/view/5220292521195039516": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1040200/view/5220292521195039516",
+  "blocked": false,
+  "page_title": "Crime Scene Cleaner - Steam News Hub"
+ },
+ "https://www.creativebloq.com/news/an-anti-ai-indie-game-about-keeping-hand-drawn-fish-has-become-a-surprise-viral-hit": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.creativebloq.com/news/an-anti-ai-indie-game-about-keeping-hand-drawn-fish-has-become-a-surprise-viral-hit",
+  "blocked": false,
+  "page_title": "An anti-AI indie game about keeping hand-drawn fish has become a surprise viral hit | Creative Bloq"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1847920302251691": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1847920302251691",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1849192144183280": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1849192144183280",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1830163047260868": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1830163047260868",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1830163047262248": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1830163047262248",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1847286114045126": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1847286114045126",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1844115010495016": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1844115010495016",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1850460853003452": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1850460853003452",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4045480/view/1846651706690994": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4045480/view/1846651706690994",
+  "blocked": false,
+  "page_title": "Drawquarium - Steam News Hub"
+ },
+ "https://automaton-media.com/en/indie-games/puke-or-be-puked-on-for-your-soul-russian-roulette-drinking-game-drunken-goddess-reflux-gets-over-200000-wishlists-on-steam/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://automaton-media.com/en/indie-games/puke-or-be-puked-on-for-your-soul-russian-roulette-drinking-game-drunken-goddess-reflux-gets-over-200000-wishlists-on-steam/",
+  "blocked": false,
+  "page_title": "“Puke or be puked on for your soul.” Russian Roulette drinking game Drunken Goddess Reflux gets over 200,000 Wishlists o"
+ },
+ "https://store.steampowered.com/app/1040200/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/1040200/",
+  "blocked": false,
+  "page_title": "Save 30% on Crime Scene Cleaner on Steam"
+ },
+ "https://ads.tiktok.com/help/article/creative-best-practices?lang=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en",
+  "blocked": false,
+  "page_title": "Creative best practices for performance ads"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1846651706680891": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1846651706680891",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+  "blocked": false,
+  "page_title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list w"
+ },
+ "https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux devs respond as viral Steam hit sells over 500,000 copies - Dexerto"
+ },
+ "https://www.tiktok.com/safety/en/policies-and-engagement/recommendation-system?lang=en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.tiktok.com/safety/en/policies-and-engagement/recommendation-system?lang=en",
+  "blocked": false,
+  "page_title": "Introduction to the TikTok recommendation system | Policies &amp; engagement"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1851095567591105": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1851095567591105",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/4045480/?l=english": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4045480/?l=english",
+  "blocked": false,
+  "page_title": "Save 25% on Drawquarium on Steam"
+ },
+ "https://www.dexerto.com/gaming/drunken-goddess-reflux-is-already-being-cloned-on-roblox-after-devs-copying-fears-3436451/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.dexerto.com/gaming/drunken-goddess-reflux-is-already-being-cloned-on-roblox-after-devs-copying-fears-3436451/",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux is already being cloned on Roblox after devs’ copying fears - Dexerto"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1847286114036304": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1847286114036304",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1851095567571689": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1851095567571689",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/",
+  "blocked": false,
+  "page_title": "Steam game that axed its demo over AI cloning fears hits 109,934 players on launch day - Dexerto"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1851729137123581": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1851729137123581",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/4150720/view/1852363463747257": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/4150720/view/1852363463747257",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1833968530888086": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1833968530888086",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1821922921813273": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1821922921813273",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1802893906731551": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1802893906731551",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/4150720/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4150720/",
+  "blocked": false,
+  "page_title": "Drunken Goddess Reflux on Steam"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1816849002013295": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1816849002013295",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1825093633192964": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1825093633192964",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/4045480/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/4045480/",
+  "blocked": false,
+  "page_title": "Save 25% on Drawquarium on Steam"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1832700592789114": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1832700592789114",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://www.pcgamer.com/gaming-industry/steam-week-in-review-a-touch-of-ai-is-all-it-takes-to-trigger-backlash-as-a-promising-new-indie-falls-afoul-of-slop-skeptics/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.pcgamer.com/gaming-industry/steam-week-in-review-a-touch-of-ai-is-all-it-takes-to-trigger-backlash-as-a-promising-new-indie-falls-afoul-of-slop-skeptics/",
+  "blocked": false,
+  "page_title": "Steam Week in Review: A touch of AI is all it takes to trigger backlash, as a promising new indie falls afoul of slop sk"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1833968530900931": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1833968530900931",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1835871199300619": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1835871199300619",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://www.gamesradar.com/games/devs-are-canceling-their-demos-to-stop-ai-users-from-stealing-their-games-creator-of-one-of-steams-most-wishlisted-is-concerned-it-may-be-ripped-off-and-beaten-to-its-own-launch/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamesradar.com/games/devs-are-canceling-their-demos-to-stop-ai-users-from-stealing-their-games-creator-of-one-of-steams-most-wishlisted-is-concerned-it-may-be-ripped-off-and-beaten-to-its-own-launch/",
+  "blocked": false,
+  "page_title": "Devs are canceling their demos to stop AI users from stealing their games – creator of one of Steam's most-wishlisted is"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1841579228661867": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1841579228661867",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1841579228666453": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1841579228666453",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1841579228662637": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1841579228662637",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/3198890/view/1850460853003371": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/3198890/view/1850460853003371",
+  "blocked": false,
+  "page_title": "Scale the Depths - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1841579228661595": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1841579228661595",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/5035620840535509077": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/5035620840535509077",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/3198890/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/3198890/",
+  "blocked": false,
+  "page_title": "Save 25% on Scale the Depths on Steam"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/5382426458996024104": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/5382426458996024104",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1841579228676289": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1841579228676289",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1825727806714268": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1825727806714268",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/news/app/1996090/view/1849827110428050": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/news/app/1996090/view/1849827110428050",
+  "blocked": false,
+  "page_title": "Vapor World: Over The Mind - Steam News Hub"
+ },
+ "https://store.steampowered.com/app/1996090/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://store.steampowered.com/app/1996090/",
+  "blocked": false,
+  "page_title": "Save 30% on Vapor World: Over The Mind on Steam"
+ },
+ "https://www.eurekalert.org/news-releases/1141025": {
+  "ok": false,
+  "how": "http",
+  "status": 0,
+  "final": "https://www.eurekalert.org/news-releases/1141025",
+  "blocked": true
+ },
+ "https://www.eurekalert.org/news-releases/1077007": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.eurekalert.org/news-releases/1077007",
+  "blocked": false,
+  "page_title": "YouTube influencers: gaming’s best friend or worst enemy?  | EurekAlert!"
+ },
+ "https://arxiv.org/abs/2504.03107": {
+  "ok": true,
+  "how": "manual",
+  "note": "opened in a browser on 2026-12-24; the site refuses the checker"
  }
 }

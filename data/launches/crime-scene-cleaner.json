@@ -1,0 +1,155 @@
+{
+ "game": "Crime Scene Cleaner",
+ "studio": "President Studio",
+ "genre": "Cleaning up for the mob",
+ "steam": 1040200,
+ "released": "2024-08-14",
+ "title": "How Crime Scene Cleaner answered “this is AI” after a million sales",
+ "strategy": "Let people play early and often, make them part of the game, and answer a hard accusation in one clear place.",
+ "takeaway": "“We do not use AI” was not enough, because some pictures had been bought from stores. The studio said so, asked players to report what looked wrong, and replaced some of it.",
+ "tldr": {
+  "play": "After reviews said the game used AI, the studio wrote ==one long post==: what it makes, what it buys, and what it cannot be sure of.",
+  "payoff": "At least ==560,000 wishlists at launch==, a million copies in 14 months, and 98 percent positive reviews in English today.",
+  "catch": "The game was ==already loved== when the trouble began. A new game with ten reviews has no such cushion.",
+  "steal": "Keep ==a list of every asset you buy==, with the store, the date and the artist."
+ },
+ "wishlists": {
+  "total": "560,000+",
+  "when": "at launch",
+  "points": [
+   ["2024-08-14", 560000, "contest", "Launch, at least", true]
+  ]
+ },
+ "setup": [
+  ["Team", "A small studio in Warsaw", "How many people work there is not in our sources.", "plagiarism"],
+  ["Publisher", "President Studio and PlayWay", "Both are named as publishers on the store page.", "store"],
+  ["Experience", "A studio since 2018", "", "plagiarism"],
+  ["Funding", null],
+  ["Time to make", null],
+  ["Audience before", null],
+  ["Ad spend", null],
+  ["Engine", null],
+  ["Price", "$29.99", "on Steam. It launched with 12 percent off. [[out]]", "store"],
+  ["Sold", "1 million+", "copies on Steam by October 1, 2025.", "million"]
+ ],
+ "story": [
+  {
+   "title": "Come and clean",
+   "at": "2023-10-09",
+   "when": "October 2023 to April 2024",
+   "clip": [257042377, 36.5],
+   "text": [
+    "You clean up after the mob, with a mop and a power washer. A demo was in ==Next Fest in October 2023==. [[nextfest]]",
+    "Then came a ==free prologue== in April 2024, with one whole mission in a villa. The studio asked people to stream it and to review it. [[prologue]]"
+   ]
+  },
+  {
+   "title": "A discount you unlock together",
+   "at": "2024-08-06",
+   "gain": ["560,000+", "wishlists at launch"],
+   "clip": [257045037, 54],
+   "watch": [
+    { "where": "Steam", "what": "Look at the discount steps", "url": "https://store.steampowered.com/news/app/1040200/view/5963413728354152449" }
+   ],
+   "text": [
+    "A week before launch the studio made a deal with its players: ==more wishlists, bigger discount==. 540,000 gave 10 percent off, and 750,000 would have given 20. [[contest]]",
+    "They got to the third step, ==560,000 wishlists and 12 percent==. Launch day had exactly that discount. [[contest]] [[out]]",
+    "Players had also voted on ==an idea for a new level==, sent in by one of them. It reached a test version in 2025. [[contest]] [[million]]"
+   ]
+  },
+  {
+   "title": "One million, and thank you",
+   "at": "2025-10-01",
+   "gain": ["1 million", "copies on Steam"],
+   "clip": [257045037, 57],
+   "text": [
+    "After about 14 months ==a million copies== were sold on Steam. The studio thanked the players and gave them a new test version. [[million]]"
+   ]
+  },
+  {
+   "title": "“This is AI”",
+   "at": "2026-03-26",
+   "gain": ["4 days", "to the first replaced pictures"],
+   "clip": [257042377, 20],
+   "text": [
+    "A big free update, Act 2, came out with ==five new missions==. It should have been a good week. [[act]]",
+    "But many negative reviews said the studio had ==used AI==. Some even said it about the voices, although the actors are credited. [[clarify]]",
+    "Four days later the studio replaced the pictures on ==some arcade machines==. It had bought those, players had reported them, and it thanked them for it. [[patch]]"
+   ]
+  },
+  {
+   "title": "One post with everything",
+   "at": "2026-04-02",
+   "clip": [257042377, 15],
+   "watch": [
+    { "where": "Steam", "what": "Read the post", "url": "https://store.steampowered.com/news/app/1040200/view/1828894815558262" }
+   ],
+   "text": [
+    "Answering reviews one by one no longer worked, so the studio wrote it down ==in one place==. It does not use AI art, dialogue or voices. Its artists make things, and it also buys them from asset stores and photo libraries. [[clarify]]",
+    "Then came the honest part. It checks what it buys, but ==something could slip through==. Players should report it on Discord, and the studio would look into it and replace it if there was a real sign of AI. [[clarify]]",
+    "It also explained ==photobashing==, which means building a picture out of photos. Artists did that long before AI, and the two can look alike. One family picture that people suspected was made that way. [[clarify]]"
+   ]
+  },
+  {
+   "title": "It hurts real artists",
+   "at": "2026-04-02",
+   "clip": [257045037, 24.5],
+   "text": [
+    "The studio had a request. It is fine to ask, but ==being called a liar without evidence== is exhausting, and it is unfair to the artists who drew the pictures. [[clarify]]",
+    "It warned about ==AI detectors== as well, because they often call human work AI. [[clarify]]",
+    "Jonathan Bailey of Plagiarism Today thinks the studio did a good job by talking openly. Bailey’s advice: ==say it early==, and give people a way to reach you that is not a review. [[plagiarism]]"
+   ]
+  },
+  {
+   "title": "Say it on the store page",
+   "at": "2026-04-10",
+   "gain": ["98%", "positive reviews in English"],
+   "clip": [257045037, 90],
+   "text": [
+    "A week later ==a few posters== were replaced too. Bailey had written that the post and a patch seemed to have calmed much of the anger. [[posters]] [[plagiarism]]",
+    "In December the store page has a short version in ==the box where Steam shows notes about AI==. The studio never uses it on purpose, sometimes buys art, and wants to hear about anything suspicious. [[store]]",
+    "==98 percent of 16,134 reviews== in English were positive when we looked. [[store]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Next Fest demo", "did": "Free in October 2023, with a form for feedback.", "brought": "No count is public", "source": "nextfest" },
+  { "name": "Free prologue", "did": "One complete mission, on its own store page.", "brought": "Praise and streamers, says Plagiarism Today. No count is public", "source": "plagiarism" },
+  { "name": "Wishlist contest", "did": "A bigger launch discount for every step.", "brought": "Three steps, from 540,000 to at least 560,000", "source": "contest" },
+  { "name": "The post about AI", "did": "One clear answer to link to, and a place to report pictures.", "brought": "Not measured", "source": "clarify" }
+ ],
+ "misses": [
+  { "text": "Bought pictures went into the game, and players doubted them before the studio did.", "source": "patch" },
+  { "text": "The clear answer came a week after the update, when many reviews were already written.", "source": "clarify" }
+ ],
+ "luck": [
+  "The game had very good reviews before the first bad ones about AI.",
+  "The studio’s own artists could explain how a suspected picture was made.",
+  "The bought pictures were small things, like posters and arcade machines, and easy to replace."
+ ],
+ "copy": [
+  "Write down where every bought picture, sound and model comes from.",
+  "Keep sketches and layered files. They are your proof.",
+  "Say what you make, what you buy and what you cannot know.",
+  "Give people one place to report a picture, and answer there.",
+  "Replace a doubtful picture even if you cannot prove it is AI.",
+  "Put a short version on the store page."
+ ],
+ "quotes": [
+  { "text": "At this point, it feels like the backlash against AI is starting to turn into backlash against actual artists.", "by": "President Studio", "source": "clarify" }
+ ],
+ "lessons": ["store-page-and-wishlists", "ai-default-look"],
+ "sources": [
+  { "id": "clarify", "kind": "article", "title": "AI Use Concerns: Clarification", "by": "President Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1040200/view/1828894815558262", "first": true, "why": "The whole answer. A good model if this ever happens to you." },
+  { "id": "plagiarism", "kind": "article", "title": "Game Developer Falsely Accused of Using AI", "by": "Jonathan Bailey, Plagiarism Today", "year": 2026, "url": "https://www.plagiarismtoday.com/2026/04/07/game-developer-falsely-accused-of-using-ai/", "why": "The case from outside, by a writer on plagiarism who says openly that they are a fan of the game." },
+  { "id": "patch", "kind": "article", "title": "Hotfix 4.0.2e", "by": "President Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1040200/view/1828441623110208", "why": "The first bought pictures that were replaced." },
+  { "id": "posters", "kind": "article", "title": "Hotfix 4.0.4a", "by": "President Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1040200/view/1829528821309495", "why": "The posters." },
+  { "id": "act", "kind": "article", "title": "\"Act 2\" is NOW AVAILABLE on Steam!", "by": "President Studio", "year": 2026, "url": "https://store.steampowered.com/news/app/1040200/view/1827626365770716", "why": "The update that started it." },
+  { "id": "million", "kind": "article", "title": "1,000,000 Copies Sold – Thank You, Cleaners!", "by": "President Studio", "year": 2025, "url": "https://store.steampowered.com/news/app/1040200/view/1811772772440432", "why": "The first million, and the level made from a player’s idea." },
+  { "id": "contest", "kind": "article", "title": "COMMUNITY WISHLIST CONTEST for Crime Scene Cleaner", "by": "President Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/1040200/view/5963413728354152449", "why": "The steps, and which ones were reached." },
+  { "id": "out", "kind": "article", "title": "Pick up your mop! Crime Scene Cleaner NOW AVAILABLE", "by": "President Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/1040200/view/5875594803674565033", "why": "Launch day, with the discount." },
+  { "id": "prologue", "kind": "article", "title": "The Prologue is OUT TODAY!", "by": "President Studio", "year": 2024, "url": "https://store.steampowered.com/news/app/1040200/view/5756237364307897107", "why": "One mission for free." },
+  { "id": "nextfest", "kind": "article", "title": "Crime Scene Cleaner DEMO featuring at STEAM NEXT FEST!", "by": "President Studio", "year": 2023, "url": "https://store.steampowered.com/news/app/1040200/view/5220292521195039516", "why": "The first demo." },
+  { "id": "store", "kind": "article", "title": "Crime Scene Cleaner on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/1040200/", "why": "The regular price, the reviews and the note about AI, read in December 2026." }
+ ]
+}

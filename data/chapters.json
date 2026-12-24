@@ -876,11 +876,50 @@
    },
    "marketing": {
     "title": "Marketing & launch",
-    "description": "How players find a game and decide to try it: a store page that shows the play first, wishlists, demos and a launch you can plan for.",
+    "description": "How players find a game and decide to buy it: who it is for, the hook, the store page, trailers, demos, press, price, launch week and the years after.",
     "lessons": [
      "store-page-and-wishlists",
+     "know-your-audience",
+     "one-line-hook",
+     "capsule-art",
+     "game-trailers",
+     "demos-and-next-fest",
+     "press-kits-and-outreach",
+     "store-localization",
      "early-access",
-     "age-ratings"
+     "age-ratings",
+     "after-launch-sales",
+     "market-research",
+     "steam-visibility",
+     "pricing-and-discounts",
+     "launch-week",
+     "marketing-budget-and-paid-ads",
+     "publisher-or-self-publish"
+    ]
+   },
+   "social": {
+    "title": "Social media & community",
+    "description": "Where to show a game, what to post, how clips and creators bring people to the store page, how to measure it, and how to keep doing it without wearing out.",
+    "lessons": [
+     "choosing-your-channels",
+     "posts-that-show-the-game",
+     "first-three-seconds",
+     "short-form-video",
+     "streamers-and-creators",
+     "devlogs",
+     "posting-without-burning-out",
+     "measuring-social"
+    ]
+   },
+   "aiage": {
+    "title": "Selling games in the age of AI",
+    "description": "What cheap generated content changed for small games: fuller stores and feeds, assistants that answer instead of linking, copies and scams, and what still works.",
+    "lessons": [
+     "crowded-stores",
+     "slop-in-feeds",
+     "ai-in-marketing-work",
+     "clones-and-fakes",
+     "found-by-ai-search"
     ]
    }
   }

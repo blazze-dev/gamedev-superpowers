@@ -1216,5 +1216,40 @@
   "shells": [
    "#82932f"
   ]
+ },
+ "Crime Scene Cleaner": {
+  "steam": 1040200,
+  "slug": "crime-scene-cleaner",
+  "shells": [
+   "#933f2f"
+  ]
+ },
+ "Drawquarium": {
+  "steam": 4045480,
+  "slug": "drawquarium",
+  "shells": [
+   "#2f8293"
+  ]
+ },
+ "Drunken Goddess Reflux": {
+  "steam": 4150720,
+  "slug": "drunken-goddess-reflux",
+  "shells": [
+   "#932f61"
+  ]
+ },
+ "Scale the Depths": {
+  "steam": 3198890,
+  "slug": "scale-the-depths",
+  "shells": [
+   "#2f6193"
+  ]
+ },
+ "Vapor World: Over The Mind": {
+  "steam": 1996090,
+  "slug": "vapor-world-over-the-mind",
+  "shells": [
+   "#34363a"
+  ]
  }
 }

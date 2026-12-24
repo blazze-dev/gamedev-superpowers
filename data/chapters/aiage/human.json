@@ -1,0 +1,241 @@
+[
+ {
+  "slug": "crowded-stores",
+  "num": "652",
+  "name": "Crowded stores",
+  "title": "How many games release on Steam, and does it hurt yours?",
+  "level": "intro",
+  "tagline": "Most new games are barely seen, so look at who you really compete with",
+  "text": "You open a news site and read that almost a hundred games now launch on Steam every day. Your own has taken three years. It feels like whispering in a stadium. Before you despair, ask how many of those hundred anyone is playing.\n\nPCGame.com counted 35,468 releases in 2026 by December 24, against 20,508 in 2025. SteamDB's total is slightly lower. Consoles grew too: 27% more games on Switch, 36% on PlayStation and 49% on Xbox. ==AI disclosure== grew faster, from 13% of Steam's 2024 releases to 24% in 2025 and 45% this year. That is what developers report themselves, and it covers one generated picture as well as a whole game.\n\nNow sort 2026 by reviews, as the demo does. ==63% have fewer than ten==. In that group 52% disclose AI. Among games with a thousand reviews or more, 16% do. The flood is real, and it mostly lands where hardly anybody looks.\n\nDoes it hurt a good game? One view says no. Games reaching 1,000 reviews by the following January rose from 337 for 2022 to 608 for 2025. Those above 500 stayed nearly level through 2026. Analyst Rhys Elliott reads his figures as a sign that mass-made games do not take sales from good ones.\n\nThe other view points at ==attention==. Elliott also says they bury new games, slow Valve's review and make cloning easy. Two GameDiscoverCo surveys put first-year revenue at 3 times the first week in 2021 and 2.5 times in 2026. And players gave 2026 releases only 10% of their time, so older games are your largest rival. None of this proves cause, because prices, tastes and store pages changed as well.\n\nSo what stands out? The data offers hints. In the 2026 survey, co-op games kept selling 35% better after their first week than the median game. Games tagged hand-drawn or cozy disclosed AI about half as often as the rest. A small crowd has to recognize your game at a glance and tell friends. The cost of a crowded store is that decent and unknown is no longer enough.",
+  "sections": [
+   [
+    "When to use it",
+    "When you decide what to build, set expectations with a partner or publisher, choose a launch week, or feel that the numbers in the news make the work pointless. Update the counts before you quote them, because they change every month."
+   ],
+   [
+    "Implementation example",
+    "```\nTurn the scary number into yours (use 2025, so games had time):\n\n  released on Steam in the year             about 20,000\n  with my two or three main tags            ____\n  of those, 10 reviews or more              ____   somebody noticed\n  of those, 100 or more                     ____\n  of those, 1,000 or more                   ____\n  my real rivals: same wish, same price     ____   write 5 names\n\nExample, from Chris Zukowski's 2025 table:\n  puzzle                   14 of 4,022 reached 1,000 reviews   0.3%\n  roguelike deckbuilder    11 of 212                           5.2%\n\nThen one sentence:\n  \"Someone who loves ____ would pick mine over ____ because ____.\"\n```\nTags are messy and the rates describe the past. Use them to ask better questions."
+   ],
+   [
+    "Common mistakes",
+    "Treating every release as a rival. Comparing this December's games with last year's, when new ones have had weeks to gather reviews. Quoting 11,000 releases a month: that count includes demos and DLC. Reading \"discloses AI\" as \"made by AI\", or taking a missing disclosure as proof of none. Picking a genre by its success rate alone. Blaming the flood before a stranger has looked at your page."
+   ],
+   [
+    "Common myths",
+    "\"AI games come from a few factories\": in Sulka Haro's count of 53,600 releases to mid-2026, developers with 20 or more games used it only slightly more than those with one. PCGame.com finds a stronger tilt in 2026 alone: 65% for developers with ten or more games that year, 42% for those with one. \"Players hate every game with AI\": games that disclose it average 79% positive reviews against 83%, a small gap that does not show its cause."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. On Steam, open new releases for your main tag and list the last 20 games. Give each capsule two seconds and mark it: I know what I would do in it, or not. Then open the marked ones and note the reviews. Finally put your own capsule in the row and show it to someone for ten seconds. It worked if they can point to yours afterward and say what kind of game it is, and if you can name which of the 20 really compete with you."
+   ]
+  ],
+  "related": [
+   [
+    "market-research",
+    "Market research"
+   ],
+   [
+    "one-line-hook",
+    "One-line hook"
+   ]
+  ]
+ },
+ {
+  "slug": "slop-in-feeds",
+  "num": "653",
+  "name": "Slop in the feeds",
+  "title": "AI slop and small creators: labels, reach and rules",
+  "level": "core",
+  "tagline": "Platforms act against clips that feel the same, whatever tool made them",
+  "text": "You spent an evening on a twelve-second clip of your game. In the feed it lands between a talking cat and a rescued puppy that never existed. People call that ==slop==: careless clips, produced by the hundred to farm views. You now share a screen with it.\n\nHow much is there? We found no count for a whole platform. Kapwing, which sells a video editor, opened a new YouTube account in October 2025 and counted 104 AI videos in its first 500 Shorts. That is one account. TikTok said in November 2025 that it had labeled over 1.3 billion videos.\n\nThe rules aim at sameness more than at the tool. YouTube's policy, read in December 2026, refuses ad money to channels whose videos feel ==interchangeable==, and looks at the channel as a whole. Facebook lowers the reach of unoriginal clips. In the demo, twelve copies fail, and so do twelve copies with new backgrounds. A new idea in each clip passes.\n\nLabels are a second gate. TikTok announced a test of a control for seeing less AI content, and Pinterest has one for images in some categories. In two online experiments with almost 700 people, an ==AI label== lowered engagement with the same post. On YouTube, gameplay footage needs no label, nor does help with a title or script. A realistic scene that never happened does.\n\nCan viewers tell? Partly. In a 2026 Berkeley study, people caught 75% of AI clips after eight seconds, but were right about real ones only about 60% of the time. So your honest footage may be called fake. Show the cursor, the editor and the mistakes.\n\nThe cost is that filters miss. The Next Web reported in 2026 that channels run by people who never show their face were losing income in YouTube's cleanup. We found no solid number for what slop does to ==small creators==, so be careful with anyone who quotes one.",
+  "sections": [
+   [
+    "When to use it",
+    "When you plan a series of clips, when you are tempted to post ten versions of one video, or when your reach falls and somebody blames AI. Also before you put generated footage, voices or music in a public clip. If you do not want ad money from a channel, the rules on reach and labels matter more to you than the ones on monetization."
+   ],
+   [
+    "Implementation example",
+    "```\nBefore a clip goes out\n  1 What does this one show that the last three did not?\n  2 Is it recorded in the game? (say so if people may doubt)\n  3 Could a stranger swap in another game? then recut\n  4 Generated and realistic, a real person made to say or\n    do something, or music as the main focus?\n    -> switch on the platform's AI label\n  5 Reposted from somebody else? what did you add?\n\nOnce a month: open your channel, look at the last 12\n  thumbnails side by side\n  same start + same event + same end = one clip, not twelve\n```"
+   ],
+   [
+    "Common mistakes",
+    "Posting one clip with twelve captions. Changing the background and calling it new. Hiding generated footage and being found out in the comments. Answering \"is this AI?\" with anger instead of with a screen recording. Reading one bad week as a punishment for AI. Copying a popular format so closely that only the logo is yours."
+   ],
+   [
+    "Common myths",
+    "\"AI videos are banned.\" YouTube allows them and can pay for them; it refuses to pay for ones that feel mass produced. \"Any AI help needs a label.\" YouTube lists titles, outlines, captions and thumbnails as exempt. \"No label means it is real.\" TikTok itself says labels may be lost when a file is edited or uploaded again."
+   ],
+   [
+    "Practice",
+    "Take your last twelve clips and write one line for each: what happens, and what is new. Cross out every line that repeats another. For the next clip, choose something from the game that no line mentions. Then show the clip without sound to two people who do not know your game and ask whether it is real gameplay, and what made them think so. It worked if both name something you put there on purpose."
+   ]
+  ],
+  "related": [
+   [
+    "short-form-video",
+    "Short videos"
+   ],
+   [
+    "posting-without-burning-out",
+    "Posting without burning out"
+   ]
+  ],
+  "brain": {
+   "fact": "People read \"made with AI\" as \"less work went into this\". In a study of about a million TikTok posts and a set of experiments, disclosing AI lowered engagement, because it weakened the bond with the person who made the post.",
+   "source": {
+    "kind": "article",
+    "title": "AI disclosures and social media disengagement",
+    "by": "Chana R. Schoenberger, on a study by Stephan Carney, Ignacio Riveros and Stephanie M. Tully",
+    "year": 2026,
+    "venue": "Stanford Social Innovation Review",
+    "url": "https://ssir.org/articles/entry/ai-disclosures-social-media-disengagement",
+    "why": "Reports a natural experiment on TikTok after its 2023 disclosure rule, plus controlled experiments."
+   },
+   "caveat": "The article gives no size for the effect. A detailed note written by the creator hurt less than the standard label, and none of it is about games."
+  }
+ },
+ {
+  "slug": "ai-in-marketing-work",
+  "num": "654",
+  "name": "AI in marketing work",
+  "title": "AI for indie game marketing: what to hand over",
+  "level": "core",
+  "tagline": "Let the assistant draft and sort, and keep the facts and the last word",
+  "text": "It is ten at night, the build is finally stable, and you still owe the world a store text, five posts and a reply to 200 comments. An assistant could write all of it before your tea cools. Some of that is a good trade. Some of it costs you more than the evening you saved.\n\nTwo questions sort the jobs. Can you ==check the result== faster than you could make it? And does a player see it? Sorting feedback, cutting a caption to length, listing tags to consider: easy to check, seen by you alone. In GDC's November 2026 survey, 40% of professionals use these tools at work. Of those, 73% use them for research and brainstorming, 62% for analysis and summaries, and 6% for content players will see.\n\nThe demo shows a belt of drafts. With a one-line prompt, they are lines any game could post, and two are false. Give the assistant your own ==facts and notes== and the drafts improve, but one still promises co-op that does not exist. Only a reader stops it.\n\nWhat do studies say about quality? In an experiment with 2,234 people making ads, teams of a person and an AI made 50% more ads per worker, with better text. People working with people made better images. The AI teams' ads were also ==more alike==. A study of display ads found that AI images got more clicks than human ones only when they did not look like AI. These were ordinary ads, not games, so treat them as hints.\n\nThe cost is ==trust==, and it falls on what players see. In December 2026 fans spotted that one word, \"update\", in a Subnautica 2 ad had been made with AI. The studio had promised not to use it, said it had not known, and replaced the ad. GOG apologized after a work-in-progress AI banner reached its front page. In both cases nobody caught it before it went out.",
+  "sections": [
+   [
+    "When to use it",
+    "For first drafts, shorter versions, sorting feedback, tag ideas and spotting problems in a translation, when you have the facts at hand and time to read the result. Not for a claim you cannot check, a personal reply to an upset player, a developer's story you did not live, or public art you are not ready to say was generated."
+   ],
+   [
+    "Implementation example",
+    "```\nFACTS (you write this once, update it with each build)\n  players: 1   co-op: no   platforms: PC\n  length: about 4 h   languages: EN, PT\n  never say: open world, roguelike, \"soon\"\nVOICE: paste 3 posts you wrote and liked\n\nASK: \"Ten captions under 90 characters for this clip.\n  Use only the facts above. Mark anything you are\n  not sure of with [?].\"\n\nBEFORE IT GOES OUT, line by line\n  [ ] true in the build a player can get today\n  [ ] another game could not post the same line\n  [ ] I would say it aloud to a player\n  [ ] picture, logo, font: I know who or what made it\n```"
+   ],
+   [
+    "Common mistakes",
+    "Asking for posts with no facts and publishing what comes back. Checking the grammar and not the claims. Trusting a summary of comments without opening the comments behind it: in one 2025 test on scientific papers, AI summaries were almost five times as likely as human ones to generalize too broadly. Accepting assets from an agency or a partner without asking how they were made. Letting a tool post by itself."
+   ],
+   [
+    "Common myths",
+    "\"AI ads always do worse.\" Not in the data: one company's Instagram campaign got 0.98% clicks from AI images against 0.65% from a designer's. \"Then I can let it run.\" In that study marketers vetted the images for the brand, and a purpose-built system chose among them. The choosing was part of the result."
+   ],
+   [
+    "Practice",
+    "Take a recent clip. Write three captions yourself in five minutes. Then ask an assistant for ten with one line, and ten more with your facts and three old posts. Shuffle all 23 and give them to a friend who knows your game. Ask which ones could belong to any other game, and which are false. It worked if you can name the one job you will hand over next week and the check it needs."
+   ]
+  ],
+  "related": [
+   [
+    "ai-default-look",
+    "The default look of AI"
+   ]
+  ],
+  "brain": {
+   "fact": "Ideas from an AI can help one writer and make the group more alike. In an experiment, people offered AI ideas wrote short stories that readers rated as more creative, but the stories resembled each other more than those written without help.",
+   "source": {
+    "kind": "paper",
+    "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+    "by": "Anil R. Doshi, Oliver P. Hauser",
+    "year": 2024,
+    "venue": "Science Advances",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532",
+    "why": "293 writers and 600 readers compared stories written with and without AI ideas."
+   },
+   "caveat": "Eight-sentence stories, one model (GPT-4) and no back and forth. It did not test marketing, and the writers were not professionals."
+  }
+ },
+ {
+  "slug": "clones-and-fakes",
+  "num": "655",
+  "name": "Clones, fakes and scams",
+  "title": "Game clones, fake key requests and scams: what to do",
+  "level": "deep",
+  "tagline": "Protect your keys and your computer, and beat a copy by being first and better",
+  "text": "Your clip goes viral on Tuesday. By Friday one stranger has a store page for your idea, another has put your demo on a phone store, and forty people with nice emails want keys. These are different problems, and each has its own answer.\n\n==A clone== is a new game with your idea. In 2026 it can take days. After a clip about one needle in five million pieces of hay, two copies got Steam pages on the same day as the original. One published a demo first, YouTubers played it, and it passed the original in followers. A copy that rushed out a full release stalled. Chris Zukowski read this from public follower counts. It is one case, and their advice is to get a good ==demo== out first and not to hide.\n\nThe law helps less than people hope. In the United States, copyright leaves out the idea, the title and the way of playing. It covers ==expression==, such as your art, text and music. A court stopped a Tetris copy in 2012 because it took the look, while falling blocks as such stayed free. Asked in October 2026, Valve staff put the job on developers: build a community that wants the original.\n\n==A rip== is your own files under another name, and there you can act. Steam, Apple and Google take copyright notices. Scale the Depths got a stolen version off Google Play. The App Store copy stayed, after its makers had run the art through AI filters. The team went back to its game, and says the awful copies even advertised it.\n\n==A fake request== wants a key to sell. In the demo, reading the email is a poor check, since anybody can write a good one now. Shunsuke Miyake of Pico Park checked badges, subscribers and recent videos, sent the keys, and later found that 70% of those channels had vanished.\n\nThe worst fakes want your computer. \"Can you test my game?\" arrives from a friend's stolen account. A recruiter sends a coding test with malware inside: in 2026, agencies in four countries counted over 30,000 devices infected by one such group. You have more to lose than a player, from source code to signing keys. No check is perfect, so keep those away from the machine that opens strangers' files.",
+  "sections": [
+   [
+    "When to use it",
+    "Before your first public clip, when an hour of preparation is cheap: page ready, dated files, accounts locked. Again when a copy appears, when key requests start after a page goes up, and any time a stranger wants you to run something."
+   ],
+   [
+    "Implementation example",
+    "```\nA copy appeared. Which one is it?\n  my files, art, text or music inside   -> notice to the store\n  my name, logo or fake \"official\" page -> report, trademark claim\n  my idea, their own art and code       -> no notice. Out-ship it.\n\nThe notice (Steam, Apple and Google have forms)\n  link to the copy | link to the original, with its date\n  each copied thing side by side, with time stamps\n  only what is yours: a false claim can cost you damages\n  your name and email may go to the other side\n\nA key request\n  1 find the address on their channel yourself, write to THAT one\n  2 old videos: same person, same kind of game, for years?\n  3 one key, tagged with the name. Curators: Curator Connect only\n\nA file or a job from a stranger\n  ask through another route if it was really them\n  open it on a spare or virtual machine, never where you build\n  store account: own email, two-step login, few people with rights\n```"
+   ],
+   [
+    "Common mistakes",
+    "Sending a copyright notice about a game idea. Going silent or skipping the demo from fear of copies. Judging an email by its spelling. Trusting a subscriber count. Sending keys to the address in the email. Answering a clone with insults, which sends people to look at it. Building the game, reading email and testing strangers' games on the same login."
+   ],
+   [
+    "Common myths",
+    "\"My title is protected by copyright.\" In the United States it is not. Names are a matter for trademarks. \"A clone kills the original.\" In the haystack case the original kept growing, and most of the copies stayed unseen. \"The store will settle it.\" Apple says it passes most disputes to the other developer and asks the two sides to resolve them."
+   ],
+   [
+    "Timeline",
+    "2012: an American court sides with Tetris against a close copy. November 2024: Pico Park's developer describes the vanishing channels. March 2025: the first rip of Scale the Depths appears, more than a year before the game is out. October 2025: Malwarebytes describes fake itch.io pages with malware. August to October 2026: haystack copies reach Steam, some studios pull playtests and demos, and Valve is asked about it in Korea."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Search your inbox, or a friend's, for the last five key requests. For each, open the channel by searching for it, never through the link in the email, and find three things: the contact address shown there, the oldest video, and a video about a game like yours. Write \"send\", \"ask\" or \"ignore\" with the reason in five words. You did it right if none of your reasons mentions how the email was written. Then turn on two-step login for your store account and remove anybody who no longer needs access."
+   ]
+  ],
+  "related": [
+   [
+    "streamers-and-creators",
+    "Streamers and creators"
+   ],
+   [
+    "demos-and-next-fest",
+    "Demos and Next Fest"
+   ]
+  ]
+ },
+ {
+  "slug": "found-by-ai-search",
+  "num": "656",
+  "name": "Found by AI search",
+  "title": "AI search for indie games: be found and quoted right",
+  "level": "deep",
+  "tagline": "Write your facts where a machine can read them, and expect fewer clicks",
+  "text": "Somebody types \"does this game have co-op?\" and reads the answer at the top of the page. They never open your site. If the answer says no and your game has it, you may lose a sale, and no report will show it.\n\nThese answers are often built in two steps. The system ==retrieves pages== from a search index, then writes a reply from what it found. So your job is to make sure that a page with the truth on it can be found, opened and read.\n\nIn the demo, a bot goes looking for one fact. When the fact lives only in a video, or robots.txt shuts the bot out, an old forum post answers for you. Write it as current text on a page the bot may read, and the answer is right. Below it are the clicks.\n\nThose clicks are real. Pew followed 900 US adults through Google in March 2025. With a summary on the page they clicked a normal result in ==8% of visits==, against 15% without one, and a source inside the summary in 1%. That compares different searches. In a 2026 experiment, about 1,000 people got an extension that kept or hid the summaries at random, and the summaries cut clicks to outside sites by 39.8%. That is early work by two researchers, on Chrome only.\n\nHow much does it matter for a game? The evidence is thin. In a 2026 survey of 1,000 US adults, 10% said an assistant was where they first heard of their latest app or game. A company that sells app store tools ran it. A survey of 16,152 Steam players puts long YouTube videos (57%) and Steam itself (55.8%) on top, and the summary we read gives no figure for assistants.\n\nSo keep the effort small. A clear ==facts page==, open to search bots, costs an afternoon and also helps press and players. Past that, a whole trade sells tricks, and much of it is ==folklore==. The lasting cost is keeping the page true after every update.",
+  "sections": [
+   [
+    "When to use it",
+    "Once your game has a name, a store page and facts that people ask about. It matters most for questions with an exact answer: platforms, co-op, languages, length, controller support. Do it before a launch or a festival. Not as a replacement for videos, festivals and the store page."
+   ],
+   [
+    "Implementation example",
+    "```\nyourgame.example/facts   (plain HTML text, one page)\n\n  Fog Ferry: facts            Last updated: 2026-12-20\n  What it is     a ferry game about cargo and bad weather\n  Players        1 to 2, online and on one screen\n  Platforms      Windows, Steam Deck\n  Languages      English, Portuguese\n  Length         about 4 hours\n  Not included   no VR, no mobile version\n  Studio         name, country, press email\n  Links          store page, press kit, trailer\n\nrobots.txt      (names read in December 2026)\n  # answers and search: let them in\n  User-agent: OAI-SearchBot\n  User-agent: Claude-SearchBot\n  User-agent: Claude-User\n  User-agent: PerplexityBot\n  Allow: /\n\n  # training: your choice, separate from search\n  User-agent: GPTBot\n  User-agent: ClaudeBot\n  Disallow: /\n```"
+   ],
+   [
+    "Common mistakes",
+    "Facts that exist only in a trailer, an image or a Discord channel. Blocking every AI bot and expecting to be quoted. A store page, press kit and site that disagree about platforms or players. Asking one assistant one question, once, and calling the reply your rank. Paying for \"AI visibility\" before the page exists."
+   ],
+   [
+    "Common myths",
+    "\"You need an llms.txt file.\" Google says its search ignores it, and Ahrefs found that 97% of the files on the sites it measures got no request in May 2026. \"Chop pages into chunks and write for robots.\" Google's guide lists both as things to ignore. \"Special markup gets you into summaries.\" Google says none is required, though structured data still helps with rich results in normal search. \"I rank third in ChatGPT.\" In 2,961 runs of 12 prompts, the same list of brands almost never came back twice. How often you appear over many runs means something; the position hardly does."
+   ],
+   [
+    "Practice",
+    "Write three questions a buyer would ask about your game. Ask each one three times in two assistants, in a fresh chat with web search on. Note the answer, right or wrong, and the source it shows. Pick the worst answer and find the page it came from. If that page is yours, correct it. If it is not, publish the fact in plain text on yours. Ask again in two weeks. It worked if the wrong answer changed or now has a source you control."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "press-kits-and-outreach",
+    "Press kits and outreach"
+   ],
+   [
+    "measuring-social",
+    "Measuring social media"
+   ],
+   [
+    "steam-visibility",
+    "Where Steam traffic comes from"
+   ]
+  ]
+ }
+]

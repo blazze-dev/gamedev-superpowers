@@ -115,3 +115,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 
 - subtitles flash by too fast: [Subtitles and captions](../lessons/subtitles-and-captions.md)
 - the screen flashes a lot; add a reduce flashing option: [Flashing and photosensitivity](../lessons/photosensitivity.md)
+
+## Selling games in the age of AI
+
+- should I block AI crawlers on our site: [Found by AI search](../lessons/found-by-ai-search.md)

@@ -1,0 +1,168 @@
+{
+ "game": "Drawquarium",
+ "studio": "byKaleb",
+ "genre": "Draw fish and watch them live",
+ "steam": 4045480,
+ "released": "2026-11-13",
+ "title": "How a trailer about AI and children’s drawings took Drawquarium past 200,000 wishlists",
+ "strategy": "Tell a short story about why people stop drawing, and show the game only after viewers care.",
+ "takeaway": "The trailer worked because the game makes the same point as the story: the drawing is yours. The next thing the developer did was to tell people who should not buy it.",
+ "tldr": {
+  "play": "Kaleb Lechowski, a 3D artist from the film industry, made ==a three-minute story== about a child who draws, an adult who types prompts, and a fish.",
+  "payoff": "65,000 wishlists in a week, and ==more than 200,000== the day before launch.",
+  "catch": "Lechowski had ==ten years in film== and a short film that went viral in 2013. A publisher and a creator campaign helped to spread the trailer.",
+  "steal": "The day before launch, post ==who the game is for and who it is not for==."
+ },
+ "wishlists": {
+  "total": "200,000+",
+  "when": "the day before launch",
+  "points": [
+   ["2026-04-17", 35000, "delay", "Demo announced, almost", true],
+   ["2026-11-12", 200000, "before", "The day before launch"]
+  ]
+ },
+ "setup": [
+  ["Team", "1 person", "Kaleb Lechowski made all the artwork and animation too.", "date"],
+  ["Publisher", "rokaplay", "It got interested after the first trailer did well.", "thanks"],
+  ["Experience", "First game", "After about ten years in the film industry. [[thanks]]", "before"],
+  ["Funding", null],
+  ["Time to make", "About 1.5 years", "The first playable version took four weeks. [[thanks]]", "date"],
+  ["Audience before", null],
+  ["Ad spend", "A creator campaign, cost not public", "It brought more than 8 million views.", "thanks"],
+  ["Engine", null],
+  ["Price", "$11.99", "on Steam.", "store"],
+  ["Sold", null]
+ ],
+ "story": [
+  {
+   "title": "Paper turtles by the pool",
+   "at": "2025-07",
+   "when": "Summer 2025",
+   "gain": ["~300,000", "views of the first trailer"],
+   "clip": [257503688, 39],
+   "text": [
+    "On a summer holiday Kaleb Lechowski was cutting sea turtles out of paper with their children. What if you could ==drop your drawing into a fish tank==, and it came alive? Four weeks later there was a first version. [[thanks]]",
+    "Lechowski believed in it when one child told the other that ==they wanted to draw a fish now==. [[thanks]]",
+    "The first trailer on Lechowski’s own YouTube channel had ==almost 300,000 views==. That is when the publisher rokaplay got interested. [[thanks]]"
+   ]
+  },
+  {
+   "title": "The surprise that was late",
+   "at": "2026-04-17",
+   "gain": ["~35,000", "wishlists before the demo"],
+   "clip": [257503688, 48],
+   "watch": [
+    { "where": "Steam", "what": "Read the apology", "url": "https://store.steampowered.com/news/app/4045480/view/1830163047260868" }
+   ],
+   "text": [
+    "The demo was meant to surprise ==almost 35,000 people== who had the game on their wishlist. A showcase and IGN were ready. But one required image was missing, and the demo did not go through. [[delay]]",
+    "Lechowski ==told everybody what had gone wrong==. The demo came out a day later. [[delay]] [[demo]]",
+    "People loved the idea and wanted ==more to do==. So Lechowski spent months on it. Fish can now have babies, and the tank needs cleaning. [[changed]]"
+   ]
+  },
+  {
+   "title": "No AI fish, please",
+   "at": "2026-10-19",
+   "clip": [257503688, 66],
+   "text": [
+    "During Next Fest there was a drawing contest with 30 keys as prizes. The rules said ==no imported art and no AI==. Some of the winning fish could become part of the game. [[contest]]",
+    "A contest like that makes ==new pictures of your game==, drawn by the people who like it. [[contest]]"
+   ]
+  },
+  {
+   "title": "Three minutes about a drawing",
+   "at": "2026-10-26",
+   "gain": ["3 minutes", "and more than half without the game"],
+   "clip": [257503708, 79],
+   "watch": [
+    { "where": "Steam", "what": "Watch the story trailer", "url": "https://store.steampowered.com/app/4045480/" }
+   ],
+   "text": [
+    "Then came the release date trailer. A child draws a cat in an old paint program. The child grows up, gets letters from a finance school and an art school, and one day ==types a prompt for a painting of a whale==. Perfect whales fill the screen. Then somebody draws a simple fish by hand. [[story]]",
+    "Creative Bloq noticed that you see ==no gameplay until past the halfway mark==. For most games that would be a bad idea. [[bloq]]",
+    "Lechowski joked that they come from film and ==could not help it==. [[date]]"
+   ]
+  },
+  {
+   "title": "Millions of people watch",
+   "at": "2026-11-03",
+   "gain": ["65,000", "wishlists in a week"],
+   "clip": [257503708, 115],
+   "watch": [
+    { "where": "Steam", "what": "Read the long post", "url": "https://store.steampowered.com/news/app/4045480/view/1847920302251691" }
+   ],
+   "text": [
+    "IGN’s copy had 1.6 million views, and one post on X had 160,000 likes. ==65,000 people== added the game to their wishlist in a week. [[thanks]]",
+    "People wrote that the trailer ==made them cry==. Some comments were about choosing finance over art, and some were about AI. [[upworthy]]",
+    "Lechowski answered with a long post about their own life. They do not see technology as the enemy, but wrote that ==AI is flooding us== until art makes us numb. [[thanks]]"
+   ]
+  },
+  {
+   "title": "Please don’t buy it yet",
+   "at": "2026-11-12",
+   "gain": ["200,000+", "wishlists"],
+   "clip": [257503688, 72],
+   "watch": [
+    { "where": "Steam", "what": "Copy these two lists", "url": "https://store.steampowered.com/news/app/4045480/view/1849192144183280" }
+   ],
+   "text": [
+    "One day before launch there were over 200,000 wishlists, and Lechowski was ==a little scared==. People might expect too much. [[before]]",
+    "So they wrote two lists. The game is for you if you like calm, creative games. It is ==not for you if you want action, long goals or Photoshop==. Above both lists it says: play the free demo first. [[before]]"
+   ]
+  },
+  {
+   "title": "Out, with a few leaks",
+   "at": "2026-11-13",
+   "gain": ["98%", "positive reviews"],
+   "clip": [257503688, 90],
+   "text": [
+    "The launch was ==not perfect==. Some players had crashes, and Lechowski spent most of two weeks fixing them. [[crash]]",
+    "There were copies too. Creative Bloq reported ==unauthorized copies of the demo== in the Google Play store before launch. [[bloq]]",
+    "The people who reviewed it are happy: ==98 percent of 937 reviews== were positive when we looked in December. How many copies were sold is not public. [[store]]"
+   ]
+  }
+ ],
+ "channels": [
+  { "name": "Story trailer", "did": "Three minutes about growing up, AI and a fish.", "brought": "65,000 wishlists in a week, together with the next three rows", "source": "thanks" },
+  { "name": "IGN and Indie Game Hub", "did": "Showed the trailer on their channels.", "brought": "1.6 million and 800,000 views", "source": "thanks" },
+  { "name": "X", "did": "One post with the trailer, and people who shared it.", "brought": "160,000 likes and over 6 million views", "source": "thanks" },
+  { "name": "Creator campaign", "did": "What it cost is not public.", "brought": "More than 8 million views", "source": "thanks" },
+  { "name": "Drawing contest", "did": "Prizes for fish drawn in the demo during Next Fest.", "brought": "Not measured in wishlists", "source": "contest" }
+ ],
+ "misses": [
+  { "text": "The demo missed its date because one required image was not uploaded, while a showcase was already announcing it.", "source": "delay" },
+  { "text": "Early demo players wanted more to do.", "source": "changed" },
+  { "text": "Some players had crashes at launch, above all with rocks and plants on older graphics cards.", "source": "crash" }
+ ],
+ "luck": [
+  "The trailer came out when many people were tired of AI pictures.",
+  "Lechowski had worked in film for years and knew how to tell a story without a voice.",
+  "Elijah Wood shared the trailer."
+ ],
+ "copy": [
+  "Find the sentence your game believes in, and make the trailer about that.",
+  "Only leave out gameplay if the story leads straight to it.",
+  "Put “no AI” into the rules of an art contest if it matters to your players.",
+  "Check every required image a week before your demo goes live.",
+  "Write “for you if” and “not for you if” before launch.",
+  "Send unsure buyers to the free demo."
+ ],
+ "quotes": [
+  { "text": "I don't want everyone to buy Drawquarium. I want the people who buy it to genuinely enjoy it.", "by": "Kaleb Lechowski", "source": "before" }
+ ],
+ "lessons": ["store-page-and-wishlists", "ai-default-look", "running-a-playtest"],
+ "sources": [
+  { "id": "thanks", "kind": "article", "title": "I don't know how to thank you all.", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1847920302251691", "first": true, "why": "The whole story by the developer, with views and wishlists." },
+  { "id": "before", "kind": "article", "title": "Before You Buy Drawquarium!", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1849192144183280", "why": "Who should buy the game and who should not. Copy this one." },
+  { "id": "date", "kind": "article", "title": "Drawquarium is Coming to Steam on November 13!", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1847286114045126", "why": "The post that came with the trailer." },
+  { "id": "story", "kind": "article", "title": "Drawquarium: Story Trailer", "by": "byKaleb", "year": 2026, "url": "https://store.steampowered.com/app/4045480/", "why": "The trailer itself, on the store page." },
+  { "id": "bloq", "kind": "article", "title": "An anti-AI indie game about keeping hand-drawn fish has become a surprise viral hit", "by": "Joe Foley, Creative Bloq", "year": 2026, "url": "https://www.creativebloq.com/news/an-anti-ai-indie-game-about-keeping-hand-drawn-fish-has-become-a-surprise-viral-hit", "why": "Why the trailer breaks a rule, and the copies on phones." },
+  { "id": "upworthy", "kind": "article", "title": "An indie art game where you draw your own fish to care for is unexpectedly making people cry", "by": "Annie Reneau, Upworthy", "year": 2026, "url": "https://www.upworthy.com/an-indie-art-game-where-you-draw-your-own-fish-to-care-for-is-unexpectedly-making-people-cry/", "why": "What people wrote under the trailer." },
+  { "id": "delay", "kind": "article", "title": "The Demo Is Delayed", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1830163047260868", "why": "What went wrong, on the day it went wrong." },
+  { "id": "demo", "kind": "article", "title": "The Demo Is Out Now", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1830163047262248", "why": "One day later." },
+  { "id": "changed", "kind": "article", "title": "Drawquarium has changed a LOT since the demo in May", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1844115010495016", "why": "What demo players asked for, and what they got." },
+  { "id": "contest", "kind": "article", "title": "Drawquarium Creative Event", "by": "byKaleb and rokaplay", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1846651706690994", "why": "The rules of the contest." },
+  { "id": "crash", "kind": "article", "title": "Update: Major Crash Fixes, Improvements & A HUGE Thank You!", "by": "Kaleb Lechowski", "year": 2026, "url": "https://store.steampowered.com/news/app/4045480/view/1850460853003452", "why": "Two weeks after launch." },
+  { "id": "store", "kind": "article", "title": "Drawquarium on Steam", "by": "Steam", "year": 2026, "url": "https://store.steampowered.com/app/4045480/?l=english", "why": "The regular price and the reviews, read in December 2026." }
+ ]
+}

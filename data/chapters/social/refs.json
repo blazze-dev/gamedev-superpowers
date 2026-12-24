@@ -1,0 +1,557 @@
+{
+ "choosing-your-channels": [
+  {
+   "kind": "article",
+   "title": "Vertical videos and friends: at Polden Publishing, they listed the main sources of wishlists for indie games on Steam",
+   "by": "WN Hub, with Kirill Oreshkin",
+   "year": 2026,
+   "url": "https://wnhub.io/news/stores-and-publishing/item-51014",
+   "first": true,
+   "why": "A publisher's estimate of the share each source brings, with the developers' own posts at 5%."
+  },
+  {
+   "kind": "data",
+   "title": "Do Posts with Links Affect Content Performance on X?",
+   "by": "Tamilore Oladipo, Buffer",
+   "year": 2025,
+   "url": "https://buffer.com/resources/links-on-x/",
+   "why": "18.8 million posts from 71,000 accounts, split by kind of post and by paid or free account. Buffer sells a posting tool."
+  },
+  {
+   "kind": "article",
+   "title": "X is testing a new way of opening links in posts to improve engagement",
+   "by": "Cheyenne MacDonald, Engadget",
+   "year": 2025,
+   "url": "https://www.engadget.com/x-is-testing-a-new-way-of-opening-links-in-posts-to-improve-engagement-211210520.html",
+   "why": "The explanation X's head of product gives for why posts with links do badly."
+  },
+  {
+   "kind": "article",
+   "title": "Do links hurt news publishers on Twitter? Our analysis suggests yes",
+   "by": "Laura Hazard Owen, Nieman Journalism Lab",
+   "year": 2026,
+   "url": "https://www.niemanlab.org/2026/04/do-links-hurt-news-publishers-on-twitter-our-analysis-suggests-yes/",
+   "why": "A second, smaller analysis half a year later, of 18 news accounts, that points the same way."
+  },
+  {
+   "kind": "docs",
+   "title": "Sharing links with your audiences",
+   "by": "YouTube Help",
+   "year": 2026,
+   "url": "https://support.google.com/youtube/answer/13748639?hl=en",
+   "why": "Which links on YouTube can be clicked, read in December 2026."
+  },
+  {
+   "kind": "article",
+   "title": "Threads users still barely click links",
+   "by": "Karissa Bell, Engadget",
+   "year": 2025,
+   "url": "https://www.engadget.com/social-media/threads-users-still-barely-click-links-170139103.html",
+   "why": "Similarweb and Chartbeat numbers on how little traffic Threads passes on, after it began to favor links."
+  },
+  {
+   "kind": "article",
+   "title": "What are game developers getting out of Bluesky?",
+   "by": "Bryant Francis, Game Developer",
+   "year": 2024,
+   "url": "https://www.gamedeveloper.com/business/what-are-game-developers-getting-out-of-bluesky-",
+   "why": "Many developers on why they moved, what they get there, and what they miss. Written in the month of the rush."
+  },
+  {
+   "source": "real-data-how-cloverpit-hit-750k-sales",
+   "why": "The publisher on which short video platform worked for one hit, and how small a part it played next to the demo."
+  },
+  {
+   "source": "from-400-to-20-000-wishlists-with",
+   "why": "A solo developer tries four places with little result and then finds the one that fits the game."
+  },
+  {
+   "kind": "article",
+   "title": "Where visibility comes from",
+   "by": "Chris Zukowski",
+   "year": 2023,
+   "url": "https://howtomarketagame.com/2023/07/10/where-visibility-comes-from/",
+   "why": "The informal survey on Twitter's share of traffic, and what brings more."
+  },
+  {
+   "source": "2026-tips-for-making-your-tweets-go",
+   "why": "Views and wishlists for eight games that one account posted about, with the failures too."
+  },
+  {
+   "source": "building-audience-early-with-visuals-first-development",
+   "where": "The part called \"Spread too thin\"",
+   "why": "A two-person team that tried many platforms at once and went back to one."
+  }
+ ],
+ "posts-that-show-the-game": [
+  {
+   "source": "building-audience-early-with-visuals-first-development",
+   "why": "The artist on how the first GIFs were made, which ones did well, and why they cannot guess which will.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "On that super-viral \"my indie game for 15 seconds\" tweet",
+   "by": "Ryan K. Rigney, Push to Talk",
+   "year": 2025,
+   "url": "https://www.pushtotalk.gg/p/tamashika-viral-tweet",
+   "why": "A close look at one clip, with its maker, and at the luck and the angry replies that spread it."
+  },
+  {
+   "source": "from-400-to-20-000-wishlists-with",
+   "why": "The same video twice with very different results, and what players do when you ask them for ideas."
+  },
+  {
+   "source": "2026-tips-for-making-your-tweets-go",
+   "why": "Advice on openings, captions and picture quality, with posts that failed and what the author would change."
+  },
+  {
+   "kind": "article",
+   "title": "Beta test your marketing",
+   "by": "Chris Zukowski",
+   "year": 2021,
+   "url": "https://howtomarketagame.com/2021/11/14/beta-test-your-marketing/",
+   "why": "One GIF tested in an easy place and reused in a hard one, with likes and wishlists side by side."
+  },
+  {
+   "kind": "article",
+   "title": "How a groin glitch led to the commercial release of Mount Your Friends",
+   "by": "Mike Rose, with Daniel Steger",
+   "year": 2014,
+   "url": "https://www.gamedeveloper.com/business/how-a-groin-glitch-led-to-the-commercial-release-of-i-mount-your-friends-i-",
+   "why": "A bug that drew a laughing crowd around a desk and convinced the developer to finish the game."
+  },
+  {
+   "source": "bbc-subtitle-guidelines",
+   "where": "Section 9.2, Size",
+   "why": "Recommended text sizes for wide and vertical video, and how many people use subtitles."
+  },
+  {
+   "kind": "docs",
+   "title": "Alternative Text",
+   "by": "WebAIM",
+   "url": "https://webaim.org/techniques/alttext/",
+   "why": "How to write a short description that does the job of the picture, with worked examples."
+  }
+ ],
+ "first-three-seconds": [
+  {
+   "kind": "docs",
+   "title": "Introduction to the TikTok recommendation system",
+   "by": "TikTok",
+   "url": "https://www.tiktok.com/safety/en/policies-and-engagement/recommendation-system?lang=en",
+   "first": true,
+   "why": "The things TikTok says it predicts, including finishing, skipping and time spent, and the signals it uses."
+  },
+  {
+   "kind": "article",
+   "title": "How TikTok recommends videos #ForYou",
+   "by": "TikTok",
+   "year": 2020,
+   "url": "https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en",
+   "why": "Finishing a longer video is a strong sign of interest, and follower count is not a direct factor. An older statement."
+  },
+  {
+   "kind": "article",
+   "title": "Helping creators of all sizes break through",
+   "by": "Instagram",
+   "url": "https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through",
+   "year": 2025,
+   "why": "Reels start with a small audience outside your followers and spread in steps. Names watch time, retention, likes and comments as signals."
+  },
+  {
+   "source": "instagram-media-insights-instagram-platform-reference",
+   "why": "The definition of skip rate: views skipped in the first 3 seconds, still marked as an estimate."
+  },
+  {
+   "kind": "docs",
+   "title": "YouTube's Recommendation System",
+   "by": "YouTube Help",
+   "url": "https://support.google.com/youtube/answer/16533387?hl=en",
+   "why": "What the system is for, and why publishing hour and one failed experiment matter less than people believe."
+  },
+  {
+   "kind": "docs",
+   "title": "Measure key moments for audience retention",
+   "by": "YouTube Help",
+   "url": "https://support.google.com/youtube/answer/9314415?hl=en",
+   "why": "How to read flat parts, dips and spikes, and the advice to move strong moments earlier."
+  },
+  {
+   "kind": "docs",
+   "title": "Content tab insights tips: Shorts",
+   "by": "YouTube Help",
+   "url": "https://support.google.com/youtube/answer/12942217?hl=en&co=YOUTUBE._YTVideoType%3Dshorts",
+   "why": "The report on how many chose to view a Short and how many swiped away."
+  },
+  {
+   "kind": "docs",
+   "title": "Creative best practices for performance ads",
+   "by": "TikTok for Business",
+   "year": 2025,
+   "url": "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+   "why": "Where the advice about 3 and 6 seconds appears. It is written for paid ads."
+  },
+  {
+   "kind": "paper",
+   "title": "Exploiting Fine-Grained Skip Behaviors for Micro-Video Recommendation",
+   "by": "Sanghyuck Lee, Sangkeun Park, Jaesung Lee",
+   "year": 2025,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2504.03107",
+   "why": "When people skip in public viewing data."
+  },
+  {
+   "source": "why-did-this-game-s-trailer-spawn",
+   "why": "Quotes Joe Henson of Don't Scream Together on showing what a game is in three seconds of silence."
+  }
+ ],
+ "short-form-video": [
+  {
+   "source": "this-game-used-tiktok-to-get-120m",
+   "why": "Full account numbers, the types of clip that worked, hours per clip and the rate of about one wishlist in 2,000 views.",
+   "first": true
+  },
+  {
+   "source": "from-400-to-20-000-wishlists-with",
+   "why": "The Matriarch: two nearly equal cuts with 10,000 and 7 million views, and the help of a demo and a Steam festival."
+  },
+  {
+   "kind": "article",
+   "title": "Seven great tips for marketing your indie game on Tiktok",
+   "by": "Chris Zukowski, with the developer of I Just Want to be Single!!",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/02/07/seven-great-tips-for-marketing-your-indie-game-on-tiktok/",
+   "why": "571,000 views and about 2,900 wishlists from one clip, and the Steam searches that followed it."
+  },
+  {
+   "source": "real-data-how-cloverpit-hit-750k-sales",
+   "why": "A publisher compares the same clips on Reels, TikTok and Shorts, and says how much they mattered."
+  },
+  {
+   "source": "steamworks-utm-analytics",
+   "why": "What a tagged link can measure, and why visits from social apps mostly cannot be tied to a wishlist."
+  },
+  {
+   "kind": "article",
+   "title": "What are 'Engaged' Views on YouTube?",
+   "by": "YouTube",
+   "year": 2026,
+   "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
+   "why": "The change of August 24, 2026: a view counts from the first frame, and an engaged view is the older, stricter count."
+  },
+  {
+   "source": "instagram-media-insights-instagram-platform-reference",
+   "why": "How Instagram defines views, average watch time and skip rate."
+  },
+  {
+   "kind": "article",
+   "title": "Winning at game discovery on TikTok (& Instagram Reels!)",
+   "by": "Simon Carless, with Adriaan de Jongh",
+   "year": 2023,
+   "url": "https://newsletter.gamediscover.co/p/winning-at-game-discovery-on-tiktok",
+   "why": "Secret Shuffle: one clip with 6.9 million views on TikTok, later posted on Reels, and the installs that followed."
+  }
+ ],
+ "streamers-and-creators": [
+  {
+   "source": "steamworks-curators-and-curator-connect",
+   "why": "How to send copies inside Steam with no keys: up to 100 curators, five copies each, and why a small curator with a close fit can be worth as much as a large one. Read in December 2026.",
+   "first": true
+  },
+  {
+   "source": "steamworks-steam-keys",
+   "why": "Which type of key opens the game before release, the usual limit of 2,500 of them, and the three-week wait on a first game. Read in December 2026."
+  },
+  {
+   "kind": "paper",
+   "title": "The Promotional Effects of Live Streams by Twitch Influencers",
+   "by": "Ilya Morozov, Yufeng Huang",
+   "year": 2025,
+   "venue": "Marketing Science",
+   "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2025/the-promotional-effects-of-live-streams-by-twitch-influencers/",
+   "why": "The abstract: sponsored streams give a small, short rise and are mostly not worth the price, and lesser-known games gain more."
+  },
+  {
+   "kind": "article",
+   "title": "Video-Game Companies Are Spending Big on Sponsored Streams. Are They Getting Their Money’s Worth?",
+   "by": "Susie Allen, Kellogg Insight",
+   "year": 2024,
+   "url": "https://insight.kellogg.northwestern.edu/article/video-game-companies-are-spending-big-on-sponsored-streams",
+   "why": "The same study in plain words, with the method, the median return of -95% and the exceptions."
+  },
+  {
+   "kind": "paper",
+   "title": "Mega Influencers versus Niche Creators: An Empirical Study of Streamer Influence on Endorsed Product Usage",
+   "by": "Wooyong Jo, Mike Lewis, Yanwen Wang",
+   "year": 2026,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2411.01103",
+   "why": "Evidence that viewing small streamers moves play time more than viewing the largest."
+  },
+  {
+   "kind": "article",
+   "title": "YouTube influencers: gaming’s best friend or worst enemy?",
+   "by": "INFORMS",
+   "year": 2025,
+   "url": "https://www.eurekalert.org/news-releases/1077007",
+   "why": "A summary of a Marketing Science study in which videos raised play time and lowered purchases, most of all for story games."
+  },
+  {
+   "kind": "docs",
+   "title": "Disclosures 101 for Social Media Influencers",
+   "by": "Federal Trade Commission",
+   "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+   "why": "What counts as a connection, free products included, and where the disclosure goes in a video and in a stream."
+  },
+  {
+   "kind": "article",
+   "title": "Warner Bros. Settles FTC Charges It Failed to Adequately Disclose It Paid Online Influencers to Post Gameplay Videos",
+   "by": "Federal Trade Commission",
+   "year": 2016,
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2016/07/warner-bros-settles-ftc-charges-it-failed-adequately-disclose-it-paid-online-influencers-post",
+   "why": "A game company held responsible for what its paid creators left out."
+  },
+  {
+   "kind": "docs",
+   "title": "Recognising ads: Social media and influencer marketing",
+   "by": "ASA and CAP",
+   "url": "https://www.asa.org.uk/advice-online/recognising-ads-social-media.html",
+   "why": "The British rules: gifts count, the label comes first, and brand and creator share the duty."
+  },
+  {
+   "kind": "docs",
+   "title": "Influencer Legal Hub",
+   "by": "European Commission",
+   "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/influencer-legal-hub_en",
+   "why": "The European side: content made in exchange for money or products is advertising and has to be disclosed."
+  },
+  {
+   "source": "case-study-how-dreadmoor-reached-200-000",
+   "why": "Each spike with its size, including 25,000 in a week from one person who was asked directly and not paid. Told by the publisher."
+  },
+  {
+   "kind": "article",
+   "title": "Steam Vs People Algorithms",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2025,
+   "url": "https://howtomarketagame.com/2025/01/20/steam-vs-people-algorithms/",
+   "why": "Why silence usually means a creator was not interested, why bulk mail goes wrong, and how capsule art becomes a thumbnail."
+  }
+ ],
+ "devlogs": [
+  {
+   "kind": "article",
+   "title": "What Jonas Tyroller’s Games reveal about the Steam Algorithm",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2024,
+   "url": "https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/",
+   "first": true,
+   "where": "The part on whether a YouTube audience is worth building",
+   "why": "One developer with a large channel compares three games and says what the videos did for each."
+  },
+  {
+   "source": "deconstructing-the-underwhelming-launch-of-a-automation",
+   "why": "Forge Industry: a team marketing through YouTube finds that its viewers are developers. Also the source of the five-video test."
+  },
+  {
+   "kind": "article",
+   "title": "Deep dive: how Thronefall went 'minimal' to hit 300k sales",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2023,
+   "url": "https://newsletter.gamediscover.co/p/deep-dive-how-thronefall-went-minimal",
+   "why": "The other half of the story: a devlog brought many early players, and the demo in Next Fest made the spike."
+  },
+  {
+   "kind": "video",
+   "title": "Make Your Indie Game Go Viral",
+   "by": "Jonas Tyroller, with Gavin Eisenbeisz",
+   "year": 2025,
+   "url": "https://www.youtube.com/watch?v=2BsC1ywTHKU",
+   "where": "From 53:31, on having your own channel",
+   "why": "Two developers with big channels talk about what a channel does for a game. Our case study of Cuffbust takes Eisenbeisz's numbers from their interviews."
+  },
+  {
+   "kind": "article",
+   "title": "Frequently Asked Questions (FAQ) about marketing your game",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2023,
+   "url": "https://howtomarketagame.com/2023/03/14/frequently-asked-question-about-marketing-your-game/",
+   "why": "The hard line on YouTube: it can work, and it is close to a full-time job."
+  },
+  {
+   "kind": "article",
+   "title": "'Dev Logs' give a window into the fun and messy world of game development",
+   "by": "Vincent Acovino, NPR",
+   "year": 2025,
+   "url": "https://www.npr.org/2025/06/03/nx-s1-5422235/dev-logs-give-a-window-into-the-fun-and-messy-world-of-game-development",
+   "why": "The case for them, with Kevin Andersson, who filmed years of work on PaperKlay, and Mark Brown on why people like to look inside."
+  },
+  {
+   "kind": "article",
+   "title": "Friday Facts #1",
+   "by": "Wube Software",
+   "url": "https://www.factorio.com/blog/post/fff-1",
+   "why": "The first post of a very long written devlog, and the reason for starting: the team felt it had done a poor job of telling players about its progress."
+  },
+  {
+   "kind": "article",
+   "title": "Factorio blog",
+   "by": "Wube Software",
+   "url": "https://www.factorio.com/blog/",
+   "why": "Hundreds of posts to study, from new enemies to a table-top version of the game."
+  },
+  {
+   "kind": "article",
+   "title": "Introducing devlogs",
+   "by": "itch.io",
+   "year": 2017,
+   "url": "https://itch.io/updates/introducing-devlogs",
+   "why": "How written logs on itch.io reach followers and the site's feed."
+  },
+  {
+   "source": "steamworks-utm-analytics",
+   "why": "How to give each video its own link, and which visits Steam cannot connect to a wishlist."
+  }
+ ],
+ "posting-without-burning-out": [
+  {
+   "kind": "article",
+   "title": "What social media creators can't say about their job",
+   "by": "Tom Fleischman, Cornell Chronicle",
+   "year": 2026,
+   "url": "https://news.cornell.edu/stories/2026/07/what-social-media-creators-cant-say-about-their-job",
+   "first": true,
+   "why": "The researchers explain their study, with 78 interviews: why creators hide burnout, and why they fear a break."
+  },
+  {
+   "kind": "article",
+   "title": "\"I Can't Afford to Take Breaks\": Content Creators Are Struggling With Mental Health, Report Says",
+   "by": "Jason Feifer, Entrepreneur",
+   "year": 2025,
+   "url": "https://www.entrepreneur.com/living/i-cant-afford-to-take-breaks-content-creators-are/499525",
+   "why": "The survey's findings on burnout, years in the job and checking numbers, with creators in their own words."
+  },
+  {
+   "kind": "article",
+   "title": "In sweeping study, 89% of creators claim to lack access to specialized mental health resources",
+   "by": "Sam Gutelle, Tubefilter",
+   "year": 2025,
+   "url": "https://www.tubefilter.com/2025/11/12/creators-4-mental-health-burnout-study-results/",
+   "why": "How many people the same survey asked, where, and which sponsors backed it."
+  },
+  {
+   "kind": "data",
+   "title": "Consistent Posting Means 5x More Likes, Comments, and Shares: Study",
+   "by": "Kirsti Lang, Buffer",
+   "year": 2025,
+   "url": "https://buffer.com/resources/consistent-posting-study/",
+   "why": "Over 100,000 users grouped by the number of weeks they posted, including where the gains flatten."
+  },
+  {
+   "kind": "data",
+   "title": "How Often to Post on Social Media in 2027: A Data-Backed Guide",
+   "by": "Rochi Zalani, Buffer",
+   "year": 2026,
+   "url": "https://buffer.com/resources/social-media-frequency-guide/",
+   "why": "Numbers per platform. On TikTok, more posts give more chances while the typical post stays the same."
+  },
+  {
+   "kind": "article",
+   "title": "YouTube's burnout generation",
+   "by": "Chris Ip, Engadget",
+   "year": 2019,
+   "url": "https://www.engadget.com/2019-12-27-youtube-burnout-generation.html",
+   "why": "YouTubers a year after they took a break, YouTube's statement on upload frequency, and a researcher who doubts that breaks are safe."
+  },
+  {
+   "kind": "article",
+   "title": "Indie marketing is a fool's errand",
+   "by": "Han Jiang",
+   "year": 2019,
+   "url": "https://www.gamedeveloper.com/business/indie-marketing-is-a-fool-s-errand",
+   "why": "A tired first-time developer, days before launch, counts what each kind of marketing gave back."
+  },
+  {
+   "source": "building-audience-early-with-visuals-first-development",
+   "where": "The part called \"Spread too thin\"",
+   "why": "Two people who shared widely, were overwhelmed, and cut back to one platform."
+  },
+  {
+   "kind": "article",
+   "title": "Slotbound sold 200,000 copies, made solo by a first-time developer",
+   "by": "Inven Global, with Min Kim",
+   "year": 2026,
+   "url": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer",
+   "why": "A success where the developer's own posts did almost nothing and the demo did the work."
+  },
+  {
+   "source": "case-study-how-dreadmoor-reached-200-000",
+   "why": "The case for steady posting, from a publisher whose clips took off after months."
+  }
+ ],
+ "measuring-social": [
+  {
+   "source": "steamworks-utm-analytics",
+   "where": "\"Conversions\" and \"Known Challenges\"",
+   "why": "What counts as a tracked visit, the 72-hour window, and why social apps hide much of the result.",
+   "first": true
+  },
+  {
+   "kind": "docs",
+   "title": "Wishlist Reporting",
+   "by": "Valve",
+   "venue": "Steamworks Documentation",
+   "url": "https://partner.steamgames.com/doc/marketing/wishlist/reporting",
+   "why": "The daily and regional data you need for lift, and the monthly cohorts that show later whether wishlists became sales."
+  },
+  {
+   "kind": "article",
+   "title": "How to use Steam’s UTM feature to track the number of wishlists and sales your marketing is generating",
+   "by": "Chris Zukowski",
+   "year": 2021,
+   "url": "https://howtomarketagame.com/2021/04/14/how-to-use-steams-utm-feature-to-track-the-number-of-wishlists-and-sales-your-marketing-is-generating/",
+   "why": "A small test with nine developers on Twitter: about 90% of visitors were not signed in, and five wishlists were tracked in total."
+  },
+  {
+   "source": "2026-tips-for-making-your-tweets-go",
+   "where": "the table under \"How many wishlists\"",
+   "why": "Views and self-reported wishlists for eight games shared by one account, so you can see how wide the range is."
+  },
+  {
+   "source": "this-game-used-tiktok-to-get-120m",
+   "why": "Mortal Rite's own totals: 126 million views and 61,749 wishlists, from a team with one person on marketing."
+  },
+  {
+   "source": "danchi-days-3600-wishlists-through-reddit-ads",
+   "why": "A developer sets tracked wishlists beside an estimate of the total, then returns after launch to report that they converted poorly."
+  },
+  {
+   "kind": "paper",
+   "title": "The Unfavorable Economics of Measuring the Returns to Advertising",
+   "by": "Randall A. Lewis, Justin M. Rao",
+   "year": 2015,
+   "venue": "The Quarterly Journal of Economics 130(4)",
+   "url": "https://doi.org/10.1093/qje/qjv023",
+   "doi": "10.1093/qje/qjv023",
+   "where": "the abstract",
+   "why": "Twenty-five large field experiments that show how blurry the return on advertising stays even with huge samples."
+  },
+  {
+   "kind": "article",
+   "title": "How Not To Run an A/B Test",
+   "by": "Evan Miller",
+   "year": 2010,
+   "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+   "why": "Why stopping a test the moment it looks good produces false winners."
+  },
+  {
+   "kind": "article",
+   "title": "iOS Privacy: Instagram and Facebook can track anything you do on any website in their in-app browser",
+   "by": "Felix Krause",
+   "year": 2022,
+   "url": "https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser",
+   "why": "Shows that these apps open links in a browser of their own instead of Safari."
+  }
+ ]
+}

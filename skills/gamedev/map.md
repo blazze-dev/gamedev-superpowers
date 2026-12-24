@@ -52,4 +52,6 @@ Every lesson by area. A slug is the file `lessons/<slug>.md`.
 - **Making the game:** `roles-on-a-game-team`, `scope-and-cutting`, `one-page-design-docs`, `preproduction-first-playable`, `vertical-slice`, `small-mixed-teams`, `fixed-time-variable-scope`, `finishing-a-game`, `learning-from-postmortems`, `version-control-for-games`, `build-automation`
 - **Playtests & QA:** `running-a-playtest`, `bug-reports-and-triage`, `embedded-qa`, `automated-gameplay-tests`, `store-review-and-compatibility`
 - **Accessibility & localization:** `planning-accessibility`, `readable-text`, `subtitles-and-captions`, `more-than-one-cue`, `remappable-controls`, `photosensitivity`, `localization-ready-text`, `pseudolocalization`
-- **Marketing & launch:** `store-page-and-wishlists`, `early-access`, `age-ratings`
+- **Marketing & launch:** `store-page-and-wishlists`, `know-your-audience`, `one-line-hook`, `capsule-art`, `game-trailers`, `demos-and-next-fest`, `press-kits-and-outreach`, `store-localization`, `early-access`, `age-ratings`, `after-launch-sales`, `market-research`, `steam-visibility`, `pricing-and-discounts`, `launch-week`, `marketing-budget-and-paid-ads`, `publisher-or-self-publish`
+- **Social media & community:** `choosing-your-channels`, `posts-that-show-the-game`, `first-three-seconds`, `short-form-video`, `streamers-and-creators`, `devlogs`, `posting-without-burning-out`, `measuring-social`
+- **Selling games in the age of AI:** `crowded-stores`, `slop-in-feeds`, `ai-in-marketing-work`, `clones-and-fakes`, `found-by-ai-search`

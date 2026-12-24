@@ -1,0 +1,337 @@
+{
+ "choosing-your-channels": {
+  "prompt": "Before advising on channels, collect facts from the person: genre, store page link, hours a week available, places they already use. List 5 comparable games and, for each, the public account with the most comments by players, with links. Score each place on audience, fit with the format, and hours; recommend one main place and at most one second place for reposts, and state what evidence is missing. Subtract upkeep from the hours before proposing a number of posts. Read each platform's current page about links and self-promotion, and write the date you read it next to the rule. Prepare a tagged store link for each place, profile texts and a pinned post as drafts. The person opens accounts, posts and replies.",
+  "symptoms": [
+   "which social media should I use for my game",
+   "I post everywhere and nothing happens",
+   "is Twitter still worth it for game developers",
+   "only other developers like my posts",
+   "my posts with a Steam link get no views"
+  ],
+  "engines": {
+   "unity": "Set up Unity Recorder with one wide preset and one 9:16 preset, so that the same moment can be captured for each chosen place without cutting it by hand.",
+   "unreal": "Create two Movie Render Queue presets, 16:9 and 9:16, for sequences. For live play, record a standalone window at a fixed size with a screen recorder.",
+   "godot": "Record with Movie Maker mode (--write-movie) and set the window size to 1080x1920 for vertical places and 1920x1080 for the others."
+  },
+  "vr": "Prefer places where a flat clip of hands and movement reads at once. Capture a smoothed spectator view, not the raw headset picture, and say in the profile which headsets the game runs on.",
+  "avoid": "Do not open accounts, post, follow or message for the person. Do not recommend a platform on its user count alone, and do not present one studio's result as typical. Do not promise a number of wishlists per view. Do not repeat a claim about how a feed ranks links without a source and date.",
+  "verify": "Click every profile and pinned link on a phone without being signed in: each must reach the store page with its own tag. Check that upkeep plus posts fits the hours the person gave. After 8 weeks, compare tagged visits and wishlists per place in the store's traffic report and count weeks without a post: a place with more than two silent weeks in a row is one too many.",
+  "terms": [
+   "social media platforms",
+   "indie game marketing",
+   "bluesky",
+   "tiktok",
+   "reddit",
+   "link in bio",
+   "outbound links",
+   "wishlist sources"
+  ],
+  "levers": [
+   "number of places: hours left for each post",
+   "audience: players of the genre or other developers",
+   "format: wide, vertical, text or a thread",
+   "place of the link: post, reply, profile or inside the clip",
+   "store page: whether interest can turn into a wishlist",
+   "replies: whether a visitor becomes a regular",
+   "creators: reach you do not have to build",
+   "time: how many months a place gets before you judge it"
+  ]
+ },
+ "posts-that-show-the-game": {
+  "prompt": "Turn recent work into post drafts. Read the commits or notes since the last post and list changes a stranger could see. For each, propose one form: looping action, before and after, bug clip or question. Record at the game's native frame rate with debug drawing, editor and cursor hidden. Crop so that the main character fills about a quarter of the picture height. Export an MP4, plus a GIF only where the target needs one, and check the target's current size and length limits on its own page. Write one plain first line, one sentence of alt text that says who does what, and captions for any speech. Save drafts and clips in a folder and give the person the list. The person chooses, edits and posts.",
+  "symptoms": [
+   "I never know what to post about my game",
+   "my gifs get no likes",
+   "how do I make a good gif of my game",
+   "my work is not visual enough to post",
+   "the clip looks blurry or tiny on a phone"
+  ],
+  "engines": {
+   "unity": "Use Unity Recorder for clean clips at a fixed frame rate. Add a capture mode that hides the debug interface and moves the camera closer.",
+   "unreal": "Record in a standalone window with DisableAllScreenMessages and ShowFlag.HUD 0, or render a Sequencer shot with Movie Render Queue. Use a cine camera for close framing.",
+   "godot": "Start with --write-movie out.avi for a clip with even frames, then convert it. Hide debug layers behind one exported flag."
+  },
+  "vr": "Record a smoothed spectator camera with a narrower field of view. Raw headset video shakes and shows hands at the edge. For a before and after, replay the same recorded hand movement.",
+  "avoid": "Do not post, reply or run a poll for the person. Do not show generated pictures or edited footage as if they were the game. Do not stage a bug or invent a story around one. Do not post spoilers, other people's art or a player's name without asking. Do not predict views or wishlists for a clip.",
+  "verify": "Scale the clip to 360 px wide and take a still from the first second: the character, the action and all text must be readable. Watch it muted. Play the loop three times and look for a jump at the seam. Count black or logo frames at the start: there must be none. Read the alt text without the picture and check that it says what happens. Confirm that the footage comes from the current build.",
+  "terms": [
+   "gif",
+   "gameplay clip",
+   "before and after",
+   "screenshot saturday",
+   "alt text",
+   "captions",
+   "social media post",
+   "capture mode"
+  ],
+  "levers": [
+   "framing: how large the action is on a phone",
+   "first second: whether the thumb stops",
+   "length: one event or several",
+   "loop: whether it is watched twice",
+   "kind of post: action, comparison, bug or question",
+   "first line: what a stranger understands",
+   "text size and captions: who can follow it without sound",
+   "alt text: who can follow it without the picture",
+   "reuse: how many chances a good clip gets"
+  ],
+  "bar": {
+   "shipped": "The clip goes straight to the gameplay or the strongest visual idea, makes the viewer feel one thing quickly, and is rendered cleanly, with no blur or stutter.",
+   "tells": [
+    "Opens on a cutscene or slow shots with no gameplay",
+    "The text says how long the game took instead of what it is",
+    "Blurry, stuttering or badly compressed footage",
+    "A whole trailer where one clip from it would do"
+   ],
+   "source": "2026 Tips for making your tweets go viral"
+  }
+ },
+ "first-three-seconds": {
+  "prompt": "Get the clip and, if available, its retention export. Extract the frames at 0, 0.5, 1, 2 and 3 seconds and state what each shows, muted. Flag black frames, logos, greetings and text longer than a viewer can read in the time it is shown. Find the strongest moment in the clip and draft two to four openings that start on it, each paired with the later shot that keeps its promise. Mark the steepest drop on the curve and name what is on screen then. Check the platform's current help page before stating how it ranks or counts, and give the date. Separate what a platform says from what other people claim. The person picks the version and posts it.",
+  "symptoms": [
+   "people swipe away right away",
+   "my retention drops in the first seconds",
+   "what is a good hook for a game video",
+   "how does the TikTok algorithm work",
+   "my videos never leave a few hundred views",
+   "people leave after the hook"
+  ],
+  "engines": {
+   "unity": "Keep a scene or save for each strong moment, so that a clip starts in the middle of the action. Record with the Unity Recorder and leave a few seconds before and after for the edit.",
+   "unreal": "Use the Replay System or a Sequencer take to capture one moment from several cameras, then cut in on the action. Warm up shaders and streaming first, so that frame one is clean.",
+   "godot": "Add a debug command that loads a moment from a saved state, then record with --write-movie. Trim the frames in which the scene is still loading."
+  },
+  "vr": "Start on the hands doing something. A first frame from a headset often shows an empty room or a turning head, so begin when the object is already held, with smoothed motion.",
+  "avoid": "Do not state a target percentage as if a platform had published it. Do not write a hook the clip does not fulfill. Do not promise reach from a better opening. Do not quote a ranking rule from a marketing blog when the platform has its own page. Do not flash bright frames to get attention: it can harm viewers.",
+  "verify": "Export the first three seconds as frames and confirm that the subject is visible in frame one and nameable by second three without sound. Check that every opening has its payoff later in the timeline. Compare skip rate, average watch time and finish rate for several posts of similar length, on one platform at a time. Report how many posts the comparison rests on.",
+  "terms": [
+   "video hook",
+   "first three seconds",
+   "audience retention",
+   "skip rate",
+   "average watch time",
+   "For You feed",
+   "recommendation system",
+   "viewed vs swiped away"
+  ],
+  "levers": [
+   "first frame: whether the thumb stops",
+   "motion: whether the picture says that something is happening",
+   "clarity without sound: how many understand it muted",
+   "payoff: how many stay after the hook",
+   "length: how many reach the end",
+   "text on screen: whether it can be read in time",
+   "topic: whether these viewers care at all",
+   "competition: what other videos are offered at that moment"
+  ]
+ },
+ "short-form-video": {
+  "prompt": "Ask which platforms the person uses and whether the store page is live. If it is not, say that first. Build a clip log with one row per post and the fields: date, platform, idea, length, views, average watch time, finish rate, shares, store visits, wishlists above the normal day. Read exports the person provides and compute views per wishlist over groups of at least ten clips. Label it an estimate, because Steam cannot attribute most of it. Find candidate moments in the build that read without sound, and prepare tall captures with the interface inside the safe area. Draft captions and tagged store links. The person chooses, posts and answers comments. Never post, buy views or run accounts.",
+  "symptoms": [
+   "my TikTok got views but no wishlists",
+   "how many views do I need for a wishlist",
+   "my shorts are stuck at a few hundred views",
+   "is TikTok worth it for an indie game",
+   "what should I post about my game",
+   "Steam does not show where the wishlists came from"
+  ],
+  "engines": {
+   "unity": "Add a 1080x1920 Game view preset and record it with the Unity Recorder. Frame with a second camera for tall clips, and move interface elements with a tall Canvas layout instead of cropping the wide one.",
+   "unreal": "Set a 1080x1920 output in Movie Render Queue, or run the game in a tall window with -ResX=1080 -ResY=1920 -windowed. Check the field of view: the horizontal one becomes very narrow.",
+   "godot": "Override the window size to 1080x1920 and record with --write-movie. Use a separate export preset or feature tag so that the capture layout never ships by accident."
+  },
+  "vr": "Show the player and what they see together, because a headset view alone hides the body movement. Smooth the head motion, keep the hands in the tall frame, and leave out shots with fast turns.",
+  "avoid": "Do not present views per wishlist as a forecast or a benchmark. Do not add up views from different platforms without saying that they are counted differently. Do not suggest bought views, engagement groups or clips of features that do not exist. Do not use songs without checking that the license covers a business account.",
+  "verify": "Recompute views per wishlist from the raw export and show the baseline that was subtracted. Check that each clip has the game name on screen or in the caption and a working tagged link. Watch each clip muted on a phone with the platform buttons over it. Compare groups of ten or more clips, and list sales, festivals and press in the same days.",
+  "terms": [
+   "short-form video",
+   "TikTok",
+   "Instagram Reels",
+   "YouTube Shorts",
+   "average watch time",
+   "views per wishlist",
+   "engaged views",
+   "UTM link",
+   "vertical video"
+  ],
+  "levers": [
+   "the moment shown: whether it says anything about playing the game",
+   "audience fit: how many viewers buy this kind of game",
+   "opening: how many stay long enough to understand",
+   "length: how many finish",
+   "name and call to action: whether they can find the store",
+   "platform: the same clip can do well on one and nothing on another",
+   "number of clips: how many chances luck gets",
+   "store page: how many visitors become wishlists",
+   "demo: something to do right away for people who arrive"
+  ]
+ },
+ "streamers-and-creators": {
+  "prompt": "Help the person choose and prepare creator outreach; never send an email, a key, an offer or a payment yourself. First check what can be played today and whether it survives a stream. Ask for two or three comparable games, then build a table of creators who covered them in the last 90 days: link, date, views on that video, the usual views of the channel, and the contact shown on the channel itself. Rank by fit and recency, with followers last. Leave a field empty when you could not open the page; never guess an address. Draft one email under 100 words per creator, with one true detail from a video of theirs, a GIF, a session length and permission to stream and monetize. For Steam, propose Curator Connect for curators and tagged Release State Override keys for others, after reading the current limits. For any paid or gifted deal, add a disclosure clause that covers the video itself and repeats during a stream, name the countries involved, and tell the person to have the contract checked. Prepare a sheet to log date, creator and wishlists of the day.",
+  "symptoms": [
+   "how do I get streamers to play my game",
+   "no YouTuber answers my emails",
+   "should I pay a streamer",
+   "a streamer asked for keys, is it real",
+   "big streamer played it and nothing happened",
+   "do creators have to say they got a free key"
+  ],
+  "engines": {
+   "unity": "Add a streamer option that mutes a separate AudioMixer group for licensed music. Check text at 1280x720 in the Game view, and keep Application.version on screen in preview builds.",
+   "unreal": "Put licensed music in its own Sound Class with a setting to mute it. Test UMG text at 1280x720 with the project's DPI scaling, and send a Shipping build without console and debug commands.",
+   "godot": "Route licensed music to its own bus and expose AudioServer.set_bus_mute() as a setting. Check the interface at 1280x720 with the project's stretch mode, and export a release build for creators."
+  },
+  "vr": "Creators need a smooth spectator view: offer a stabilized desktop camera with a wider field of view, and say which headsets the key supports and how long a session is.",
+  "avoid": "Do not rank by follower count, invent contact details, or write praise for a video nobody opened. Do not import scraped addresses into a mailing tool. Do not answer unsolicited key requests with keys. Do not suggest asking for a positive review, hiding a deal, or leaving disclosure only in the description. Do not promise wishlists.",
+  "verify": "Open every link in the table and confirm that the video, its date and the contact are there. Play the exact build a creator would get, from key or demo, on a clean account. Record five minutes, watch at phone size without sound, and list what cannot be read. After coverage, compare wishlists that day with the average of the seven days before. Watch paid videos and note the time at which the disclosure is spoken or shown.",
+  "terms": [
+   "streamers",
+   "influencer marketing",
+   "youtubers",
+   "steam curator connect",
+   "review keys",
+   "sponsored stream",
+   "ftc disclosure",
+   "creator outreach"
+  ],
+  "levers": [
+   "audience fit: the share of viewers who would want the game",
+   "something to play: demo, playtest or key",
+   "number of creators written to: how many chances there are",
+   "first line and GIF: whether the email is read to the end",
+   "timing: before a demo, a festival or launch, with days to make a video",
+   "watchability: whether a viewer understands the screen in seconds",
+   "replay value: whether there is a second video",
+   "payment: guarantees a video and changes who believes it",
+   "store page: how many visitors become wishlists",
+   "capsule: art a creator can use in a thumbnail"
+  ]
+ },
+ "devlogs": {
+  "prompt": "Before drafting a devlog, ask who it is for: players of the genre, developers, or people who already follow the game. Write title, first ten seconds and call to action for that one reader. Build the material from the real history: read the commit log, changelog and screenshots since the last post, and list changes a player could see. Keep internal work out unless the reader is a developer. For video, deliver a shot list with the scene, the camera and the seconds of each clip, plus a script in the person's own words that they will edit. For text, deliver one topic per post, an image or GIF every few paragraphs and plain notes. Put the store link first, with UTM parameters. Never state a date or a feature the person has not confirmed. Set up a sheet with hours spent, views, visits and wishlists per post, and propose a review after five. Do not publish, upload or reply in the person's name.",
+  "symptoms": [
+   "my devlog gets views but no wishlists",
+   "only other developers watch my videos",
+   "should I start a youtube channel for my game",
+   "what should I write in a devlog",
+   "devlogs take too much time",
+   "nobody reads my updates"
+  ],
+  "engines": {
+   "unity": "Record with the Unity Recorder package at a fixed frame rate from a scene without debug overlays, and keep a saved scene and camera for before and after shots.",
+   "unreal": "Capture with Movie Render Queue from a Level Sequence, and hide on-screen debug text with the console command DisableAllScreenMessages. Keep one level and camera for before and after shots.",
+   "godot": "Record with Movie Maker mode, which writes frames at a steady rate, and hide debug nodes behind a project setting. Keep one scene and camera for before and after shots."
+  },
+  "vr": "Film a smoothed spectator camera, since raw headset footage shakes. Show hands and what they touch, because a flat video hides the thing that makes VR interesting.",
+  "avoid": "Do not count developer comments as player interest, and do not report views as success. Do not write in a voice the person does not use, invent struggles or anecdotes, or announce unconfirmed features. Do not recommend a weekly schedule without asking how many hours there are. Do not present another developer's wishlist rate as a forecast.",
+  "verify": "Show the title and thumbnail alone and check that they say what is seen in the game. Confirm the game is on screen in the first ten seconds and named aloud. Open the store link in a private window and check that it reaches the right page and that the parameters appear in the UTM report. Sort the last 50 comments into players and developers. After five posts, compare wishlists per hour with the other channels.",
+  "terms": [
+   "devlog",
+   "development log",
+   "youtube channel",
+   "dev diary",
+   "steam announcements",
+   "utm link",
+   "wishlists",
+   "build in public"
+  ],
+  "levers": [
+   "subject and title: whether players or developers come",
+   "first seconds: whether a stranger stays",
+   "game on screen: how much of the video shows play",
+   "store link: how many interested viewers reach the page",
+   "genre match: whether the channel's viewers play this kind of game",
+   "format: a text costs hours, a video costs days",
+   "rhythm: what the team can hold",
+   "demo: gives other creators a reason to do the talking",
+   "store page: how many visits become wishlists"
+  ]
+ },
+ "posting-without-burning-out": {
+  "prompt": "Help the person set a posting rhythm that survives a bad month. Ask for hours available a week, current platforms, and what they dislike most about posting. Estimate hours per post from their last posts, including editing, replies and checking numbers. Propose a floor (posts a week they could keep with a third less time) and a ceiling in hours, one main place, one batch session, and a free week each month. Collect clips automatically during work so that a batch starts with material. Draft a batch of posts from real changes in the project with first lines, captions and alt text, and leave them unscheduled for approval. If the person says they are exhausted, propose what to drop before proposing anything new. The person approves, schedules and posts.",
+  "symptoms": [
+   "I can't keep up with posting every day",
+   "marketing takes all my development time",
+   "I feel guilty when I don't post",
+   "how often should I post about my game",
+   "I stopped posting and don't know how to start again"
+  ],
+  "engines": {
+   "unity": "Keep a rolling buffer of the last 30 seconds in development builds, and save it to a clips folder with one key.",
+   "unreal": "Bind one key to save a replay or clip while playtesting, and write files to a dated folder outside the project's content.",
+   "godot": "Add a debug autoload that saves screenshots or a short frame buffer to user://clips with one key, and strip it from release builds."
+  },
+  "vr": "Capturing means putting on the headset, so record during playtests that happen anyway, from a spectator camera that needs no setup.",
+  "avoid": "Do not schedule or publish anything. Do not set a daily target, streak or alarm. Do not suggest another platform before the current one is stable. Do not write filler posts, or replies that pretend to be the person. Do not diagnose the person: if they describe lasting exhaustion or hopelessness, say plainly that a professional or somebody close can help.",
+  "verify": "Add up the plan: posts x hours each + replies + numbers must stay under the ceiling, and still fit with a third less time. Check that each batch session starts with at least four usable clips. After four weeks report posts made, weeks missed, hours spent on posts and hours spent on the game. If the floor was missed twice, propose a lower one. If hours on the game fell, cut a platform.",
+  "terms": [
+   "posting schedule",
+   "content batching",
+   "creator burnout",
+   "content calendar",
+   "consistency",
+   "solo developer",
+   "time budget"
+  ],
+  "levers": [
+   "posts a week: hours spent and chances for a hit",
+   "batching: the setup cost of each post",
+   "number of places: upkeep and replies",
+   "clip collection: whether a batch starts from an empty page",
+   "reuse: posts gained from one good clip",
+   "free weeks: recovery",
+   "numbers: how often you look at them",
+   "help: a friend, a freelancer or a publisher who takes a part",
+   "goal: whether these posts have to bring wishlists at all"
+  ]
+ },
+ "measuring-social": {
+  "prompt": "Read Valve's UTM page and note the date. Write one naming table for sources, campaigns and contents, lower case, and generate the links from it. Ask for the daily wishlist export, the UTM CSV and the dates of posts, sales, festivals and creator videos. For each post report side by side: views, total visits, tracked visits, UTM wishlists, lift over the previous 14 quiet days, and the noise of that lift. Do not add UTM wishlists to lift, because lift already contains them. Mark any window that overlaps another event as mixed. Propose one test at a time with its length written down before it starts. Never post, message a creator, spend on ads or add tracking to the game: the person decides.",
+  "symptoms": [
+   "my video got 100k views but UTM shows no wishlists",
+   "which social network brings wishlists",
+   "Steam UTM shows visits but zero conversions",
+   "how many wishlists per view is normal",
+   "did that Reddit post help or was it the festival"
+  ],
+  "engines": {
+   "unity": "In a demo, open the store page with Application.OpenURL and a link labeled utm_source=demo. Keep the address in a config asset so it can change without touching code.",
+   "unreal": "In a demo, open the labeled store page with FPlatformProcess::LaunchURL or the Launch URL node. Keep the address in a data asset or config file.",
+   "godot": "In a demo, open the labeled store page with OS.shell_open. Keep the address in a Resource or project setting."
+  },
+  "vr": "Someone who sees the clip on a phone buys on a headset or a computer, so expect the link report to miss a lot. Rely on lift, and on asking players.",
+  "avoid": "Do not call a post useless because its UTM count is low. Do not scale the UTM count by a factor from another game, give wishlists per view without the range, or rank posts whose lifts are within the noise. Do not store personal data, or try to identify who wishlisted. Do not build a rewards program on UTM: Valve warns that it is easy to abuse.",
+  "verify": "Pass every link through the \"Test a UTM Link\" tool in Steamworks and open it on a phone and a computer. Recompute one lift by hand from the raw days. Check that the report was read at least four days after the last visit. Check that the 14 quiet days hold no sale, festival or other post. Confirm that the conclusion gives a range and names any other event in the window.",
+  "terms": [
+   "utm",
+   "wishlist attribution",
+   "tracked visits",
+   "in-app browser",
+   "lift",
+   "baseline",
+   "conversion rate",
+   "wishlists per view",
+   "a/b test"
+  ],
+  "levers": [
+   "link labels: which posts can be told apart",
+   "place: how many visitors are signed in where they tap",
+   "call to action: whether people know the name to search for later",
+   "name of the game: how easily it is found by searching",
+   "timing: one push at a time keeps the weeks comparable",
+   "window: 72 hours for UTM, a week or more for lift",
+   "baseline: how quiet the days before were",
+   "sample: how small a difference can be seen",
+   "store page: turns the same visit into more wishlists"
+  ],
+  "bar": {
+   "shipped": "Every outside link is labeled and has passed Steam's test tool, and results are read after conversions are final, with the known limits written beside them.",
+   "tells": [
+    "The same place appears under three spellings",
+    "A report made on the day of the post",
+    "Untracked visitors are treated as uninterested"
+   ],
+   "source": "UTM Analytics (Steamworks Documentation)"
+  }
+ }
+}

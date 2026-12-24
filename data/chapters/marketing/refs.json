@@ -9,38 +9,23 @@
    "why": "When to publish the page, what it needs and how early wishlisters behave."
   },
   {
-   "kind": "docs",
-   "title": "Wishlists (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/marketing/wishlist",
+   "source": "steamworks-wishlists",
    "why": "Which emails wishlisters get, and why the count does not forecast sales."
   },
   {
-   "kind": "docs",
-   "title": "Trailers (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/store/trailer",
+   "source": "steamworks-trailers",
    "why": "How little time a trailer has and what Valve advises it should show."
   },
   {
-   "kind": "docs",
-   "title": "Graphical Asset Rules (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/store/assets/rules",
+   "source": "steamworks-graphical-asset-rules",
    "why": "What capsule art may and may not contain."
   },
   {
-   "kind": "docs",
-   "title": "Demos (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/store/application/demos",
+   "source": "steamworks-demos",
    "why": "When a demo helps, and what releasing one involves."
   },
   {
-   "kind": "docs",
-   "title": "Steam Next Fest (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest",
+   "source": "steamworks-steam-next-fest",
    "why": "Dates, eligibility and deadlines for the demo festival."
   },
   {
@@ -58,24 +43,15 @@
    "why": "How fast people judge the look of a page."
   },
   {
-   "kind": "article",
-   "title": "How Steam users see your game",
-   "by": "Chris Zukowski",
-   "url": "https://www.gamedeveloper.com/business/how-steam-users-see-your-game",
+   "source": "how-steam-users-see-your-game",
    "why": "Notes from watching people shop: the four hover screenshots, skipped trailers, and the interface as a sign of genre."
   },
   {
-   "kind": "docs",
-   "title": "Visibility on Steam",
-   "by": "Valve, Steamworks",
-   "url": "https://partner.steamgames.com/doc/marketing/visibility",
+   "source": "visibility-on-steam",
    "why": "What does and does not affect where a game appears. Wishlists mostly do not, outside lists such as Popular Upcoming."
   },
   {
-   "kind": "docs",
-   "title": "Store Page Written Description",
-   "by": "Valve, Steamworks",
-   "url": "https://partner.steamgames.com/doc/store/page/description",
+   "source": "store-page-written-description",
    "why": "How to write the short description: what is different first, details later, no dates."
   }
  ],
@@ -212,10 +188,7 @@
    "why": "One questionnaire for ratings in many territories on participating digital stores."
   },
   {
-   "kind": "docs",
-   "title": "Content Survey (Steamworks documentation)",
-   "by": "Valve",
-   "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey",
+   "source": "steamworks-content-survey",
    "why": "What Steam asks about, including content that players cannot reach."
   },
   {
@@ -268,6 +241,1001 @@
    "by": "CERO",
    "url": "https://www.cero.gr.jp/en/publics/index/17/",
    "why": "The list of expressions Japan reviews, with a limit above which a game gets no rating at all."
+  }
+ ],
+ "know-your-audience": [
+  {
+   "kind": "docs",
+   "title": "Steam Tags (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/tags",
+   "first": true,
+   "why": "How the top 20 tags decide where a game appears and what it is compared with, and why rare tags count for more."
+  },
+  {
+   "kind": "article",
+   "title": "How misunderstanding our own product ruined its chance in the market",
+   "by": "Alexander Jonassen, Studio Gauntlet",
+   "year": 2022,
+   "url": "https://www.gamedeveloper.com/game-platforms/how-misunderstanding-our-own-product-ruined-its-chance-in-the-market",
+   "why": "The makers of Bonkies on selling a hard co-op game as a family game, with their sales."
+  },
+  {
+   "kind": "article",
+   "title": "Steam 101: How to tag your game",
+   "by": "Chris Zukowski",
+   "year": 2020,
+   "url": "https://howtomarketagame.com/2020/11/12/steam-101-how-to-tag-your-game/",
+   "why": "Common tagging mistakes with examples, and how to read the More Like This row as a test."
+  },
+  {
+   "kind": "article",
+   "title": "Which genres have 'ruled' Steam? A new view!",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2025,
+   "url": "https://newsletter.gamediscover.co/p/which-genres-have-ruled-steam-a-new",
+   "why": "Why overlapping tags make it hard to say how big a market is, and one attempt to give each game a single genre."
+  },
+  {
+   "kind": "paper",
+   "title": "Data-Driven Classifications of Video Game Vocabulary",
+   "by": "Nicolas Grelier, Stéphane Kaufmann",
+   "year": 2023,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2303.07179",
+   "why": "Uses the tags players give on Steam to study which words they need to describe a game and which they can do without."
+  },
+  {
+   "kind": "article",
+   "title": "[Post Mortem]: I thought I could ship at least 700 units to stay in business",
+   "by": "Constantin Bacioiu",
+   "year": 2017,
+   "url": "https://www.gamedeveloper.com/business/-post-mortem-i-thought-i-could-ship-at-least-700-units-to-stay-in-business",
+   "why": "A niche game planned around 700 sales had 500 wishlists on launch day and 68 copies sold by the next morning."
+  },
+  {
+   "kind": "talk",
+   "title": "If You Build It They Won't Come: Marketing Fallacies & Missed Opportunities",
+   "by": "Derek Lieu, Dana Trebella",
+   "year": 2022,
+   "venue": "GDC Independent Games Summit",
+   "url": "https://www.gdcvault.com/play/1027913/Independent-Games-Summit-If-You",
+   "why": "Its description takes aim at the belief that a good game finds its intended audience without help."
+  },
+  {
+   "kind": "talk",
+   "title": "Don't Be a Copycat: Personalized Marketing for Your Game",
+   "by": "Derek Lieu, Dana Trebella",
+   "year": 2021,
+   "venue": "GDC Independent Games Summit",
+   "url": "https://gdcvault.com/play/1026980/Independent-Games-Summit-Don-t",
+   "why": "Its description says that not every game needs every marketing piece, and asks what each one is for."
+  }
+ ],
+ "one-line-hook": [
+  {
+   "kind": "article",
+   "title": "The secrets to viral success in game marketing, according to Indie Game Joe",
+   "by": "David Jagneaux, with Joe Henson, 80 Level",
+   "year": 2026,
+   "url": "https://80.lv/articles/the-secrets-to-viral-success-in-game-marketing-according-to-indie-game-joe",
+   "first": true,
+   "why": "What a good sentence has to tell, with a weak and a strong example, from a co-creator of Don't Scream."
+  },
+  {
+   "kind": "article",
+   "title": "Don't Scream: jumpscaring a giant 'hook' to >100k sales in 2 weeks!",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2023,
+   "url": "https://newsletter.gamediscover.co/p/dont-scream-jumpscaring-a-giant-hook",
+   "why": "The wishlists, sales and refunds of a game built around one rule."
+  },
+  {
+   "kind": "article",
+   "title": "Indie Insights: Hooks and Anchors",
+   "by": "David Logan",
+   "year": 2020,
+   "url": "https://www.gamedeveloper.com/business/indie-insights-hooks-and-anchors",
+   "why": "Why the new part needs a familiar part beside it, with the hook and anchor of Spinch and other games."
+  },
+  {
+   "kind": "video",
+   "title": "What Sells on Steam: You Don't Need a Hook",
+   "by": "Jonas Tyroller",
+   "year": 2025,
+   "url": "https://www.youtube.com/watch?v=uiBDyZ-Pf2M",
+   "why": "The other side: its description claims that you do not need a gameplay hook, with chapters on experience and on why hooks are dangerous."
+  },
+  {
+   "kind": "article",
+   "title": "Thronefall's Paul Schnepf: \"I Want to Take the Headache Out of Strategy Games\"",
+   "by": "Shu Chiba and Jini, I.N.T",
+   "year": 2025,
+   "url": "https://int-magazine.com/interview/paul-schnepf-of-thronefall/",
+   "why": "What stands behind the plain store line of Thronefall: fewer headaches, for the players and for the makers."
+  },
+  {
+   "source": "store-page-written-description",
+   "why": "Valve's advice for the short description: what sets the game apart, the genre, and no full feature list."
+  },
+  {
+   "source": "more-feelings-fewer-features-showcasing-your-indie",
+   "why": "Its description says to show the feelings a game evokes, without leaning on features or on other games."
+  },
+  {
+   "kind": "talk",
+   "title": "The Golden Rule of Game Promotion: No One Cares About Your Game",
+   "by": "Thomas Reisenegger",
+   "year": 2023,
+   "venue": "GDC",
+   "url": "https://gdcvault.com/play/1028869/The-Golden-Rule-of-Game",
+   "why": "Its description says that assuming nobody cares helps you focus posts, trailers and emails."
+  },
+  {
+   "kind": "talk",
+   "title": "Make the Trailer Before the Game: A Marketing First Way to Prototype",
+   "by": "Derek Lieu",
+   "year": 2024,
+   "venue": "GDC Independent Games Summit",
+   "url": "https://gdcvault.com/play/1034289/Independent-Games-Summit-Make-the",
+   "why": "Its description proposes a mockup trailer during prototyping, to judge the appeal of an idea early."
+  }
+ ],
+ "capsule-art": [
+  {
+   "kind": "docs",
+   "title": "Store Graphical Assets (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/assets/standard",
+   "first": true,
+   "why": "Every store size, where each one appears, and Valve's own good and bad example of a small capsule."
+  },
+  {
+   "source": "steamworks-graphical-asset-rules",
+   "why": "What may not appear on a capsule since September 2022, and what a game loses if it ignores the rules."
+  },
+  {
+   "kind": "docs",
+   "title": "Store Asset Override (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/assets/overrides",
+   "why": "The only way to put news on a capsule for a while. This page says up to 30 days and the rules page says 14, so check what Steamworks accepts."
+  },
+  {
+   "kind": "docs",
+   "title": "Library Assets (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/assets/libraryassets",
+   "why": "Sizes and rules for the pictures people see after they own the game."
+  },
+  {
+   "source": "steamworks-store-and-platform-traffic-reporting",
+   "why": "What an impression, a visit and the click-through rate really count, which you need before you compare two capsules."
+  },
+  {
+   "source": "steamworks-utm-analytics",
+   "why": "How to give two pictures in a post or an ad separate links, and see the visits and wishlists each one brought."
+  },
+  {
+   "kind": "article",
+   "title": "How one new image increased sales 20-fold.",
+   "by": "Chris Zukowski",
+   "year": 2020,
+   "url": "https://howtomarketagame.com/2020/04/13/how-one-new-image-increased-sales-by-20x/",
+   "why": "Imagine Earth's two capsules and its sales graph, with a price range for hiring an artist."
+  },
+  {
+   "kind": "article",
+   "title": "How to drastically increase your game's daily wishlist rate",
+   "by": "Chris Zukowski",
+   "year": 2020,
+   "url": "https://howtomarketagame.com/2020/12/21/how-to-increase-your-games-daily-wishlist-rate/",
+   "why": "Kingdom Workshop replaced a screenshot with an illustrated dwarf and changed its tags, with the dates marked on its wishlist graph."
+  },
+  {
+   "kind": "data",
+   "title": "Was the Steam Summer Festival worth it?",
+   "by": "Chris Zukowski",
+   "year": 2020,
+   "url": "https://howtomarketagame.com/2020/07/20/was-the-steam-summer-festival-worth-it/",
+   "why": "Click-through rates reported by the developers of 56 games: average 0.61%, median 0.35%, best 3.95%."
+  },
+  {
+   "source": "how-steam-users-see-your-game",
+   "why": "Seven people were watched while they shopped on Steam: the capsule made them point, and the pop-up with screenshots made them click."
+  },
+  {
+   "kind": "paper",
+   "title": "Does print size matter for reading? A review of findings from vision science and typography",
+   "by": "Gordon E. Legge, Charles A. Bigelow",
+   "year": 2011,
+   "venue": "Journal of Vision 11(5)",
+   "url": "https://doi.org/10.1167/11.5.8",
+   "doi": "10.1167/11.5.8",
+   "why": "The smallest letters people can read at full speed, from which we worked out the 8 pixel check."
+  }
+ ],
+ "game-trailers": [
+  {
+   "source": "steamworks-trailers",
+   "why": "What Valve recommends for the first trailer, the ten second warning, the order of trailers on the page and the file format.",
+   "first": true
+  },
+  {
+   "source": "how-steam-users-see-your-game",
+   "why": "Seven recorded shopping sessions, with people skipping through trailers in search of play."
+  },
+  {
+   "kind": "article",
+   "title": "Game trailers: breaking down a key discovery mistake",
+   "by": "Simon Carless, with Derek Lieu",
+   "year": 2022,
+   "url": "https://newsletter.gamediscover.co/p/game-trailers-breaking-down-a-key",
+   "why": "Why a slow reveal suits a show and fails on a store page, and how a few seconds of play up front help."
+  },
+  {
+   "kind": "article",
+   "title": "The Simplest Trailer to Make For Your Steam Page",
+   "by": "Derek Lieu",
+   "year": 2021,
+   "url": "https://www.gamedeveloper.com/business/the-simplest-trailer-to-make-for-your-steam-page",
+   "why": "A first trailer from raw play: show the loop, keep the interface on, hold shots for three to five seconds."
+  },
+  {
+   "kind": "article",
+   "title": "The art of making great game trailers",
+   "by": "PC Gamer, with Derek Lieu",
+   "year": 2018,
+   "url": "https://www.pcgamer.com/the-art-of-making-effective-game-trailers",
+   "why": "How five hours of capture became a trailer of under two minutes, and why Lieu worries little about exact length."
+  },
+  {
+   "source": "why-did-this-game-s-trailer-spawn",
+   "why": "A 2025 case where people understood the game from the first second of the trailer. Part of it is for subscribers."
+  },
+  {
+   "kind": "article",
+   "title": "Valve won't let devs frontload Steam screenshot galleries with a dozen trailers anymore",
+   "by": "PC Gamer",
+   "year": 2023,
+   "url": "https://www.pcgamer.com/valve-wont-let-devs-frontload-steam-screenshot-galleries-with-a-dozen-trailers-anymore-says-many-dont-know-how-best-to-manage-the-space/",
+   "why": "Quotes Valve asking developers to save logos and story for later in the trailer, once a player is interested."
+  },
+  {
+   "source": "more-feelings-fewer-features-showcasing-your-indie",
+   "why": "Its description promises a step by step way to find a game's message and show its hook in a trailer."
+  }
+ ],
+ "demos-and-next-fest": [
+  {
+   "source": "steamworks-demos",
+   "why": "How a demo is set up, its optional store page, the single notification and Valve’s advice on timing and length.",
+   "first": true
+  },
+  {
+   "source": "steamworks-steam-next-fest",
+   "why": "Who may enter, the deadlines before the event, and how games are shown at random at first and by taste later."
+  },
+  {
+   "kind": "docs",
+   "title": "Steam Next Fest Tips (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips",
+   "why": "Small things that are easy to forget, such as a feedback link and a notice before the demo goes away."
+  },
+  {
+   "kind": "docs",
+   "title": "An update on February 2027 Next Fest",
+   "by": "Valve",
+   "year": 2026,
+   "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+   "why": "The cancellation, its three reasons and what registered developers should do."
+  },
+  {
+   "kind": "data",
+   "title": "Benchmarks: How Many Wishlists Can I get From Steam Next Fest",
+   "by": "Chris Zukowski, How To Market A Game",
+   "url": "https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/",
+   "why": "Results of the February 2026 fest by wishlists before it, from 182 survey answers."
+  },
+  {
+   "kind": "data",
+   "title": "Making sense of the February 2026 Steam Next Fest",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2026,
+   "url": "https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/",
+   "why": "Compares four editions, and finds that demos out for more than a month did better in the survey."
+  },
+  {
+   "kind": "data",
+   "title": "GameDiscoverCo: October 2026 Steam Next Fest Results",
+   "by": "Dmitriy Byshonkov, GameDev Reports",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october",
+   "why": "Estimates across the whole edition of 7,319 demos, including games a survey never hears from."
+  },
+  {
+   "kind": "data",
+   "title": "What is a good median play time for a demo? [Benchmark]",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/",
+   "why": "Playtimes of 130 demos, and one that went from 15 to 42 minutes after balance changes and an easier default."
+  },
+  {
+   "source": "the-balatro-timeline",
+   "why": "Why a demo limited to 50 rounds was replaced by one limited in content."
+  },
+  {
+   "kind": "article",
+   "title": "Steam Next Fest disappoints Japanese indie devs with meager Wishlist gains",
+   "by": "Amber V, Automaton West",
+   "year": 2025,
+   "url": "https://automaton-media.com/en/news/steam-next-fest-disappoints-japanese-indie-devs-with-meager-wishlist-gains-but-theres-an-important-catch-to-how-the-algorithm-works/",
+   "why": "Developers who got little from the June 2025 edition say so, one with a gain in the double digits."
+  },
+  {
+   "kind": "data",
+   "title": "Wishlist-to-buyer conversions for games with Steam Next Fest demos",
+   "by": "Rhys Elliott, Alinea Analytics",
+   "year": 2026,
+   "url": "https://alineaanalytics.substack.com/p/wishlist-to-buyer-conversions-for",
+   "why": "Estimates for four games from October 2025, one with a much-played demo and weak sales. The author’s company sells this data."
+  }
+ ],
+ "press-kits-and-outreach": [
+  {
+   "kind": "article",
+   "title": "How to email YouTubers and get them to play your game",
+   "by": "Dan, TrampolineTales",
+   "year": 2024,
+   "url": "https://blog.trampolinetales.com/how-to-email-youtubers-and-get-them-to-play-your-game/",
+   "first": true,
+   "why": "The developer of Luck be a Landlord shows the list, the subject line, the email and the pace of sending that worked for one game."
+  },
+  {
+   "kind": "data",
+   "title": "Passion Under Pressure: 2024 Game Journalist Survey",
+   "by": "Big Games Machine",
+   "year": 2024,
+   "url": "https://www.biggamesmachine.com/2024-game-journalist-survey/",
+   "why": "Over 150 games journalists on how many pitches they get, what a good one contains and how early they want a review copy, asked by a PR agency."
+  },
+  {
+   "kind": "article",
+   "title": "Concealed Intent Release Postmortem",
+   "by": "Charles Cordingley",
+   "year": 2016,
+   "url": "https://www.gamedeveloper.com/business/concealed-intent-release-postmortem",
+   "why": "One developer's count of about 200 keys: 90 redeemed, and how often YouTubers and websites published something."
+  },
+  {
+   "kind": "article",
+   "title": "How do you get streamers to cover your game? Get a better capsule.",
+   "by": "Chris Zukowski",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/07/18/how-do-you-get-streamers-to-cover-your-game-get-a-better-capsule/",
+   "why": "A YouTuber complains about a kit with nothing to build a thumbnail from, and the list of files that fixes it."
+  },
+  {
+   "kind": "article",
+   "title": "Emailing the press and YouTubers properly (or at least trying)",
+   "by": "Dave Toulouse",
+   "year": 2014,
+   "url": "https://www.gamedeveloper.com/business/emailing-the-press-and-youtubers-properly-or-at-least-trying-",
+   "why": "How a developer picked the one writer at a site who liked turn-based games, and how often even careful emails get no answer."
+  },
+  {
+   "source": "steamworks-steam-keys",
+   "why": "The types of key, which one opens a game before release, the limits, and how to look up or ban a key."
+  },
+  {
+   "source": "steamworks-curators-and-curator-connect",
+   "why": "How to give a Steam curator a copy inside Steam, with no key that could be sold."
+  },
+  {
+   "kind": "article",
+   "title": "\"Trust me, I'm a game journalist\" Japanese dev analyzes the types of Steam Key scammers they've encountered",
+   "by": "Amber V, Automaton West",
+   "year": 2024,
+   "url": "https://automaton-media.com/en/news/trust-me-im-a-game-journalist-japanese-dev-analyzes-the-types-of-steam-key-scammers-theyve-encountered/",
+   "why": "The three disguises key resellers use, and the signs that give each one away."
+  },
+  {
+   "kind": "article",
+   "title": "Mini Postmortem On A Steam Early Access Launch",
+   "by": "Jamie Fristrom",
+   "year": 2015,
+   "url": "https://www.gamedeveloper.com/business/mini-postmortem-on-a-steam-early-access-launch",
+   "why": "What happens when press get the wrong kind of key, and when fake YouTubers get a yes."
+  },
+  {
+   "kind": "code",
+   "title": "presskit()",
+   "by": "Rami Ismail, Vlambeer",
+   "url": "https://dopresskit.com/",
+   "why": "A free tool for press pages, built with feedback from journalists, and a good checklist of what belongs on one."
+  },
+  {
+   "kind": "talk",
+   "title": "Independent Games Summit: Hitting the Bullseye: Crafting a Winning Strategy for Targeting Creators and Press",
+   "by": "Dana and Jenny (first names in the description)",
+   "venue": "GDC",
+   "url": "https://gdcvault.com/play/1035084/Independent-Games-Summit-Hitting-the",
+   "why": "The description, which is all we read, says to choose timing, audience and outreach from a competitive analysis, and calls \"this streamer means this many sales\" a misconception."
+  }
+ ],
+ "store-localization": [
+  {
+   "kind": "docs",
+   "title": "Localization and Languages (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/localization",
+   "first": true,
+   "why": "The difference between page and in-game languages, how to order them, and the tip to translate the page first and watch regional wishlists."
+  },
+  {
+   "kind": "data",
+   "title": "Steam Hardware & Software Survey: November 2026",
+   "by": "Valve",
+   "year": 2026,
+   "url": "https://store.steampowered.com/hwsurvey/",
+   "why": "The share of each language among the Steam users who took part. The page always shows the latest month."
+  },
+  {
+   "source": "visibility-on-steam",
+   "why": "States that Steam is more likely to show a game to players who speak a language it supports."
+  },
+  {
+   "kind": "article",
+   "title": "Game localization for discovery: it's trickier than you think",
+   "by": "Simon Carless, with Tim Bender and Chris Wright",
+   "year": 2021,
+   "url": "https://www.gamedeveloper.com/business/game-localization-for-discovery-it-s-trickier-than-you-think-2",
+   "why": "Two publishers on which languages bring players, with an estimate of how many wishlists came from the translation itself."
+  },
+  {
+   "kind": "article",
+   "title": "Should I translate my steam page and other effects on Steam traffic",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/10/05/should-i-translate-my-steam-page-and-other-effects-on-steam-traffic/",
+   "why": "Survey data where translated pages do better, the reasons why that proves little, and a notice for a page whose game is not translated."
+  },
+  {
+   "kind": "article",
+   "title": "Case study: how localization amps up game discovery",
+   "by": "Ryan of Squeaky Wheel, for GameDiscoverCo",
+   "year": 2021,
+   "url": "https://www.gamedeveloper.com/game-platforms/case-study-how-localization-amps-up-game-discovery",
+   "why": "Revenue per language six months before and after adding translations to Academia: School Simulator, including the ones that disappointed."
+  },
+  {
+   "kind": "article",
+   "title": "China is kind of a big deal for indie games",
+   "by": "Lars Doucet, Level Up Labs",
+   "year": 2017,
+   "url": "https://www.gamedeveloper.com/business/china-is-kind-of-a-big-deal-for-indie-games",
+   "why": "An older success: in the week of a partial Chinese translation and a 50% sale, Defender’s Quest made 45% of all it had ever earned in China."
+  },
+  {
+   "kind": "data",
+   "title": "Newzoo: Game Localization on PC and Console in 2026",
+   "by": "Dmitriy Byshonkov, GameDev Reports, on a report by Newzoo",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/newzoo-game-localization-on-pc-and",
+   "why": "How many languages games ship with and how player share differs, with notes on what the method leaves open."
+  },
+  {
+   "kind": "article",
+   "title": "Localization Pricing",
+   "by": "Igor Sheinikov, Allcorrect Games",
+   "year": 2026,
+   "url": "https://allcorrectgames.com/insights/localization-pricing/",
+   "why": "A public price list per word and per testing hour. It is one seller’s list, useful for a first estimate."
+  },
+  {
+   "kind": "article",
+   "title": "Silksong reviews drop to mostly negative for Chinese players due to confusing translations",
+   "by": "Engadget",
+   "year": 2025,
+   "url": "https://www.engadget.com/gaming/silksong-reviews-drop-to-mostly-negative-for-chinese-players-due-to-confusing-translations-162631762.html",
+   "why": "What players objected to, the gap between languages, and the team’s promise to improve the text."
+  }
+ ],
+ "after-launch-sales": [
+  {
+   "kind": "data",
+   "title": "What ‘long tail’ should you expect for your PC game in 2026?",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2026,
+   "url": "https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect",
+   "first": true,
+   "why": "Median multiples of week one for about 5,000 games, split by price, size and co-op. These are estimates, not store data."
+  },
+  {
+   "source": "steamworks-update-visibility-rounds",
+   "why": "Five rounds, up to 30 days or a million impressions each, and why a seasonal sale swallows part of one."
+  },
+  {
+   "source": "steamworks-discounting",
+   "why": "The cooldowns, the limits and Valve’s advice to deepen discounts slowly and pair them with updates."
+  },
+  {
+   "kind": "docs",
+   "title": "Bundles (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/application/bundles",
+   "why": "How a complete-the-set bundle charges people only for what they do not own."
+  },
+  {
+   "source": "steamworks-upcoming-steam-events",
+   "why": "Dates of the seasonal sales, open to games released at least 30 days before, and of the themed ones."
+  },
+  {
+   "source": "steamworks-wishlists",
+   "why": "What triggers an email to wishlisters, and the two weeks of silence after each one."
+  },
+  {
+   "source": "lessons-learned-lost-ember-post-mortem-part",
+   "why": "Copies after one week, one year and two years, with the costs, from the studio itself."
+  },
+  {
+   "kind": "article",
+   "title": "[Post Mortem - 1 year later]: I managed to ship 6000 copies to stay in business",
+   "by": "Constantin Bacioiu",
+   "year": 2018,
+   "url": "https://www.gamedeveloper.com/business/-post-mortem---1-year-later-i-managed-to-ship-6000-copies-to-stay-in-business",
+   "why": "A tiny launch that grew, by a developer open about how much of it was luck."
+  },
+  {
+   "kind": "article",
+   "title": "Winter Falling: Steam EA Postmortem",
+   "by": "Arkadiusz Rebacz",
+   "year": 2025,
+   "url": "https://rarykos.substack.com/p/winter-falling-steam-ea-postmortem",
+   "why": "A weak tail in plain words, and what two and a half years on sale paid one person."
+  },
+  {
+   "source": "data-deep-dive-meteorfall-krumit-s-tale",
+   "why": "Two visibility rounds with modest bumps, next to larger ones from a streamer and version 1.0."
+  }
+ ],
+ "market-research": [
+  {
+   "source": "what-the-hell-happened-in-2025",
+   "why": "Hits against total releases for each genre in 2024 and 2025, with the author's own warnings about tags. The numbers in the demo come from here.",
+   "first": true
+  },
+  {
+   "kind": "data",
+   "title": "The Steam Revenue Report",
+   "by": "Ichiro Lambe, Matt Martindale, Tim Ermilov, We Love It",
+   "year": 2026,
+   "url": "https://weloveit.io/developers/steam-revenue-report/",
+   "why": "A live estimate for every paid game with a multiplier you can move, and a clear list of what it cannot count."
+  },
+  {
+   "kind": "article",
+   "title": "The median revenue of games on Steam has been declining for 12 consecutive years",
+   "by": "Alexander Semenov, Game World Observer",
+   "year": 2026,
+   "url": "https://gameworldobserver.com/2026/09/01/the-median-revenue-of-games-on-steam-has-been-declining-for-12-consecutive-years",
+   "why": "The same report as it stood on September 1, 2026, with the $1,728 median for games of that year."
+  },
+  {
+   "kind": "article",
+   "title": "Analysts Report Drop in Game Revenue on Steam Despite Growing Number of Releases",
+   "by": "Theodore McKenzie, 80 Level",
+   "year": 2025,
+   "url": "https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases",
+   "why": "Gamalytic's figures for games released by October 21, 2025: a median of $249 against an average of $358,900."
+  },
+  {
+   "kind": "article",
+   "title": "Steam: $16B+ in 2025, Nearly Half of 19,000 Games Got Under 10 Reviews",
+   "by": "Arti Sergeev, 80 Level",
+   "year": 2025,
+   "url": "https://80.lv/articles/steam-earned-usd16b-in-2025-but-nearly-half-of-19-000-games-got-under-10-reviews",
+   "why": "SteamDB's review counts for the releases of 2025, with about 2,200 games that had none."
+  },
+  {
+   "kind": "data",
+   "title": "How that game sold on Steam, using the 'NB number'",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2020,
+   "url": "https://newsletter.gamediscover.co/p/how-that-game-sold-on-steam-using",
+   "why": "A survey of 237 games by their developers: sales per review by launch year, and why copies times price is not income."
+  },
+  {
+   "kind": "data",
+   "title": "How to accurately estimate Steam game sales",
+   "by": "Gamalytic",
+   "year": 2023,
+   "url": "https://gamalytic.com/blog/how-to-accurately-estimate-steam-sales",
+   "why": "Tests several ways of estimating against about 120 games with public sales. Written by a seller of estimates."
+  },
+  {
+   "kind": "article",
+   "title": "What 'Steam review count' tells us about your game",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2023,
+   "url": "https://newsletter.gamediscover.co/p/what-steam-review-count-tells-us",
+   "why": "How age, discounts, play time and size change the number of sales behind each review."
+  },
+  {
+   "kind": "paper",
+   "title": "From Fads to Classics -- Analyzing Video Game Trend Evolutions through Steam Tags",
+   "by": "Nicolas Grelier, Johannes Pfau, Nicolas Mathieu, Stéphane Kaufmann",
+   "year": 2025,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2506.08881",
+   "why": "Sorts Steam trends into fads, fashions and classics, and finds that the surge of a trend averages about four years."
+  },
+  {
+   "kind": "article",
+   "title": "'Good' isn't good enough - releasing an indie game in 2015",
+   "by": "Daniel West",
+   "year": 2015,
+   "url": "https://www.gamedeveloper.com/business/-good-isn-t-good-enough-releasing-an-indie-game-in-2015",
+   "why": "About 150 copies sold, and the regret of having read famous hard games as average examples instead of outliers."
+  },
+  {
+   "kind": "docs",
+   "title": "IUserReviewsService (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+   "why": "The public way to read review totals, which replaces the old /appreviews address."
+  }
+ ],
+ "steam-visibility": [
+  {
+   "source": "visibility-on-steam",
+   "why": "The plain list of what counts and what does not: purchases, languages and tags do; page traffic and conversion rate do not; wishlists and review score mostly do not.",
+   "first": true
+  },
+  {
+   "kind": "talk",
+   "title": "Steam Visibility: How Games Get Surfaced to Players",
+   "by": "Erik Peterson, Valve",
+   "year": 2023,
+   "venue": "Steamworks Development",
+   "url": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/steamworks_docs/english/SteamVisibility102023.pdf",
+   "where": "the slides",
+   "why": "Names each front page list and its input, and says there is no one algorithm and no magic number."
+  },
+  {
+   "kind": "docs",
+   "title": "Steam Personal Calendar",
+   "by": "Valve",
+   "venue": "Steamworks Documentation",
+   "url": "https://partner.steamgames.com/doc/marketing/visibility/personalcalendar",
+   "why": "How games are matched to players, the 60-day and three-week marks, and what a late delay costs."
+  },
+  {
+   "source": "steamworks-wishlists",
+   "why": "Which events send an email, the pause between emails, and why no formula turns wishlists into sales."
+  },
+  {
+   "source": "steamworks-update-visibility-rounds",
+   "why": "Five rounds shared by early access and 1.0, who sees them, and why seasonal sales waste them."
+  },
+  {
+   "source": "steamworks-store-and-platform-traffic-reporting",
+   "why": "What an impression, a visit and a click-through rate mean in the report you will read."
+  },
+  {
+   "kind": "article",
+   "title": "How the Steam Personal Calendar affects your launch",
+   "by": "Chris Zukowski",
+   "year": 2026,
+   "url": "https://howtomarketagame.com/2026/06/25/how-the-steam-personal-calendar-affects-your-launch/",
+   "why": "Real traffic tables from two games, and estimated thresholds next to a list that partly contradicts them."
+  },
+  {
+   "kind": "article",
+   "title": "How Steam's personal calendar is supercharging pre-launch discovery...",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2026,
+   "url": "https://newsletter.gamediscover.co/p/how-steams-personal-calendar-is-supercharging",
+   "why": "Several developers' wishlist jumps in June 2026, with a warning that novelty helped and that many of these wishlists may convert poorly."
+  }
+ ],
+ "pricing-and-discounts": [
+  {
+   "source": "steamworks-discounting",
+   "why": "Every rule in the demo: the three 30-day waits, the seasonal exception, limits of length and percent, and worked examples. Read in December 2026.",
+   "first": true
+  },
+  {
+   "kind": "docs",
+   "title": "Pricing (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/pricing",
+   "why": "How to think about a first price, the three conversion methods, minimum prices, and what a price increase does to a 1.0 launch."
+  },
+  {
+   "source": "steamworks-wishlists",
+   "why": "When a discount notifies the people who wishlisted a game, and the one to two weeks between emails."
+  },
+  {
+   "source": "steamworks-upcoming-steam-events",
+   "why": "The dates of the next seasonal sales, and the note that Black Friday week is not exempt from the usual wait."
+  },
+  {
+   "kind": "data",
+   "title": "About Regional Pricing",
+   "by": "Valve",
+   "year": 2026,
+   "url": "https://partner.steamgames.com/pricing/explorer",
+   "why": "A public tool that shows what each conversion method suggests in every currency for a chosen dollar price."
+  },
+  {
+   "kind": "article",
+   "title": "Case study: making Core Defense a solo dev success",
+   "by": "Mario Kaiser, for GameDiscoverCo",
+   "year": 2020,
+   "url": "https://www.gamedeveloper.com/business/case-study-making-core-defense-a-solo-dev-success-2",
+   "why": "One developer on choosing $9.99 for a game that looks simpler than it is, with first-week numbers."
+  },
+  {
+   "kind": "article",
+   "title": "20 Minutes Till Dawn's half-million-dollar week",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/06/14/20-minutes-till-dawn/",
+   "why": "The opposite choice: $2.99 to match a rival, with no launch discount, and the gross after four days."
+  },
+  {
+   "kind": "article",
+   "title": "How much should I discount my game?",
+   "by": "The developer of Academia: School Simulator",
+   "year": 2021,
+   "url": "https://www.gamedeveloper.com/business/how-much-should-i-discount-my-game-",
+   "why": "Units sold at 20%, 25% and 30% off across two years of sales, with an honest word on how few data points there are."
+  },
+  {
+   "kind": "article",
+   "title": "Running a Steam sales promotion: real numbers & data",
+   "by": "The developer of Abandon Ship, for GameDiscoverCo",
+   "year": 2022,
+   "url": "https://www.gamedeveloper.com/game-platforms/running-a-steam-sales-promotion-real-numbers-data",
+   "why": "The same festival at 30% and at 60% off: more copies, less gross revenue."
+  },
+  {
+   "kind": "data",
+   "title": "Are Steam game prices dropping, and..?",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2025,
+   "url": "https://newsletter.gamediscover.co/p/are-steam-game-prices-dropping-and",
+   "why": "Median and average prices of the top 50 new paid games each month from February 2023 to October 2025. Launch discounts are not taken out."
+  },
+  {
+   "kind": "article",
+   "title": "Steam Discounts Are Becoming More Dynamic For Each User",
+   "by": "Insider Gaming",
+   "year": 2026,
+   "url": "https://insider-gaming.com/steam-discounts-are-becoming-more-dynamic-for-each-user/",
+   "why": "Reports Valve’s announcement that the curated calendar of deals ends in early 2027."
+  }
+ ],
+ "launch-week": [
+  {
+   "source": "steamworks-release-process",
+   "why": "The two reviews, the two weeks a page must be public, and the button that only you can press.",
+   "first": true
+  },
+  {
+   "kind": "docs",
+   "title": "Release Dates (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/store/release_dates",
+   "why": "You can move the date yourself until two weeks before it, and Valve advises against weekends."
+  },
+  {
+   "kind": "docs",
+   "title": "Best Practices, Marketing (Steamworks Documentation)",
+   "by": "Valve",
+   "url": "https://partner.steamgames.com/doc/marketing/bestpractices",
+   "why": "Launch day as the starting line, a team ready for surprises, and distance from big releases."
+  },
+  {
+   "source": "visibility-on-steam",
+   "why": "Which lists a new game can appear in and what does not count, such as page traffic and conversion rate."
+  },
+  {
+   "kind": "data",
+   "title": "The state of Steam wishlist ‘conversions’: 2024-2025",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2025,
+   "url": "https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions",
+   "why": "Estimated medians of 0.15 and 0.10 copies per wishlist, with a clear warning about a spread of 10 to 20 times."
+  },
+  {
+   "source": "data-deep-dive-meteorfall-krumit-s-tale",
+   "why": "A developer’s own first week: 1,165 copies from about 1,400 wishlists, with 370 of them on day one."
+  },
+  {
+   "kind": "article",
+   "title": "Instruments Of Destruction’s ‘build & smash’ launch - deconstructed",
+   "by": "Simon Carless, with Luke Schneider",
+   "year": 2022,
+   "url": "https://www.gamedeveloper.com/game-platforms/instruments-of-destruction-s-build-smash-launch---deconstructed",
+   "why": "A close look at one month: 40,432 wishlists, 11,167 copies in week one and 16% refunded."
+  },
+  {
+   "source": "deconstructing-the-underwhelming-launch-of-a-automation",
+   "why": "The low end, with the team’s permission: Forge Industry sold 104 copies in its first week."
+  },
+  {
+   "kind": "data",
+   "title": "What is the post launch Discovery Queue",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2025,
+   "url": "https://howtomarketagame.com/2025/02/19/what-is-the-post-launch-discovery-queue/",
+   "why": "Daily traffic from a survey of 75 launches, where stronger and weaker sellers separate around day three."
+  },
+  {
+   "kind": "article",
+   "title": "Dev says Steam bug ruined “more than 10 years” of work and tanked their game’s 1.0 launch",
+   "by": "Austin Wood, GamesRadar+",
+   "year": 2025,
+   "url": "https://www.gamesradar.com/games/action/dev-says-steam-bug-ruined-more-than-10-years-of-work-and-tanked-their-games-1-0-launch-valve-says-oops-and-offers-a-daily-deal-slot-to-help-make-up-for-lost-visibility",
+   "why": "Planet Centauri’s missing launch emails, in the developer’s and Valve’s words."
+  },
+  {
+   "source": "real-data-how-cloverpit-hit-750k-sales",
+   "why": "A refund rate of 6.4% next to the 9.5% median the newsletter found in its own survey."
+  },
+  {
+   "source": "lessons-learned-lost-ember-post-mortem-part",
+   "why": "The fourth dot in the demo: 17,000 copies on Steam in week one from 100,000 wishlists, below what the studio expected."
+  }
+ ],
+ "marketing-budget-and-paid-ads": [
+  {
+   "source": "danchi-days-3600-wishlists-through-reddit-ads",
+   "why": "The most detailed account here: $7,000 month by month, a payback formula, and a later note that the bought wishlists converted badly.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "How solo dev spent $4,365 on paid ads to reach Popular Upcoming on Steam with his life sim This Grand Life 2",
+   "by": "Evgeny Obedkov, Game World Observer",
+   "year": 2024,
+   "url": "https://gameworldobserver.com/2024/05/31/paid-ads-steam-wishlists-this-grand-life-2-case-study",
+   "why": "A campaign for a tycoon game: cost per ad group, the communities that worked and a rule for stopping an ad. Written before release, so it has no sales."
+  },
+  {
+   "kind": "article",
+   "title": "How I Spend 1000$ On Reddit Ads",
+   "by": "ernesernesto",
+   "year": 2025,
+   "url": "https://ernesernesto.github.io/writes/howispend1000onredditads/",
+   "why": "A small campaign in the holiday season, day by day, with the mistakes left in: about 600 tracked wishlists for $925."
+  },
+  {
+   "source": "steamworks-utm-analytics",
+   "why": "What Steam can and cannot credit to an ad: signed-in visits, a window of 72 hours, and why phones and app browsers lose people."
+  },
+  {
+   "kind": "article",
+   "title": "What should you spend money on if you have a small marketing budget",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2022,
+   "url": "https://howtomarketagame.com/2022/03/08/what-should-you-spend-money-on-if-you-have-a-small-marketing-budget/",
+   "why": "An order of spending with prices, which starts with cover art and trailer and doubts the return on ads."
+  },
+  {
+   "kind": "article",
+   "title": "Can paid ads for PC & console games give you positive ROI?",
+   "by": "Simon Carless, with Tim Bender of Hooded Horse",
+   "year": 2021,
+   "url": "https://www.gamedeveloper.com/business/can-paid-ads-for-pc-console-games-give-you-positive-roi-2",
+   "why": "A publisher on targeting Reddit against Facebook, and why a $30 game has far more room than a $15 one."
+  },
+  {
+   "kind": "data",
+   "title": "How To Market A Game: Steam Wishlists Now Convert to Sales Half as Well",
+   "by": "Dmitriy Byshonkov, GameDev Reports, on data by Chris Zukowski",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists",
+   "why": "First-month sales per launch wishlist for 160 games sent in by readers: 0.45 for 2020 to 2022 and 0.22 for 2023 to 2025."
+  },
+  {
+   "kind": "data",
+   "title": "GameDiscoverCo: The State of Steam Wishlist Conversions (2024–2025)",
+   "by": "Dmitriy Byshonkov, GameDev Reports, on data by GameDiscoverCo",
+   "year": 2025,
+   "url": "https://gamedevreports.substack.com/p/gamediscoverco-the-state-of-steam",
+   "why": "A second set, for bigger games: a median of 0.15 first-week sales per wishlist, 0.10 above $10, with differences of ten times between games."
+  }
+ ],
+ "publisher-or-self-publish": [
+  {
+   "kind": "data",
+   "title": "2026 Publishing Agreement Market Report",
+   "by": "Kellen Voyer and Haley Maclean, Voyer Law",
+   "year": 2026,
+   "url": "https://indiegamepublishing.com",
+   "first": true,
+   "why": "Advances, shares, recoup, ownership and length in over 130 agreements dated 2017 to 2026, collected by a law firm."
+  },
+  {
+   "kind": "docs",
+   "title": "Development and Publishing Agreement (Raw Fury template, with a developer's comments)",
+   "by": "Raw Fury, comments by Jan Willem Nijman",
+   "year": 2020,
+   "url": "https://docs.google.com/document/d/1IeRLLBHUIly9UD5PxXf8sWmaB-lGyTwf/edit",
+   "why": "A complete contract from a known publisher, with a developer's objections beside the clauses."
+  },
+  {
+   "kind": "docs",
+   "title": "Developer Resources",
+   "by": "Raw Fury",
+   "year": 2026,
+   "url": "https://rawfury.com/developer-resources/",
+   "why": "Why the publisher made its agreement public, what it does for its share, and which costs it recovers, with templates for a pitch and a budget."
+  },
+  {
+   "kind": "article",
+   "title": "What makes for a good game publishing contract?",
+   "by": "Simon Carless, GameDiscoverCo",
+   "year": 2020,
+   "url": "https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing",
+   "why": "Works a $500,000 deal through to the sales it needs, and collects the arguments for and against its terms."
+  },
+  {
+   "kind": "article",
+   "title": "What a good (and bad) indie game publishing deal looks like",
+   "by": "Tyler Wilde, PC Gamer",
+   "year": 2020,
+   "url": "https://www.pcgamer.com/what-a-good-and-bad-indie-game-publishing-deal-looks-like",
+   "why": "Voyer's earlier sample of 30 contracts, and the list of terms he tells developers to refuse."
+  },
+  {
+   "kind": "article",
+   "title": "Five key publishing contract pitfalls for indies to avoid",
+   "by": "Danielle Riendeau, Game Developer",
+   "year": 2023,
+   "url": "https://www.gamedeveloper.com/marketing/five-key-publishing-contract-pitfalls-for-indies-to-avoid",
+   "why": "Report of a GDC talk by the same lawyer on license scope, recovered costs, marketing promises, extra content and shared ownership."
+  },
+  {
+   "kind": "article",
+   "title": "Game developer and publisher battle over step in rights",
+   "by": "Aaron Trebble, Lewis Silkin",
+   "year": 2026,
+   "url": "https://www.lewissilkin.com/insights/2026/08/18/game-developer-and-publisher-battle-over-step-in-rights-102nq8w",
+   "why": "What a court saw in one contract: up to $8 million of funding, a rejected milestone and a clause that hands over development."
+  },
+  {
+   "kind": "data",
+   "title": "GDC State of the Game Industry Report - Insights on Job Market, AI, Next-Gen and More",
+   "by": "GDC Festival of Gaming, press release on Anime News Network",
+   "year": 2026,
+   "url": "https://www.animenewsnetwork.com/press-release/2026-11-12/gdc-state-of-the-game-industry-report-insights-on-job-market-ai-next-gen-and-more/.243773",
+   "why": "Where studios say their money comes from, from over 2,600 respondents, with a warning about who tends to answer."
+  },
+  {
+   "kind": "article",
+   "title": "Shadow publishing gives studios more control as developers take charge of their own success",
+   "by": "Sam Smith, GamesBeat",
+   "year": 2026,
+   "url": "https://gamesbeat.com/shadow-publishing-gives-studios-more-control-as-developers-take-charge-of-their-own-success-gamesbeat-next-2026/",
+   "why": "A publisher on selling single services to self-funded studios, told at an event sponsored by the other speaker's company."
+  },
+  {
+   "source": "the-balatro-timeline",
+   "why": "A solo developer's own account of choosing a publisher: several offers, a lawyer, calls to other studios and a release plan."
+  },
+  {
+   "kind": "article",
+   "title": "Indie dev cancels contract with publisher over \"predatory\" behaviour",
+   "by": "Hirun Cryer, GamesRadar+",
+   "year": 2022,
+   "url": "https://www.gamesradar.com/indie-dev-cancels-contract-with-publisher-over-predatory-behaviour/",
+   "why": "Mojiken's accusation and PQube's answer, side by side, in a dispute about a grant and console rights."
   }
  ]
 }

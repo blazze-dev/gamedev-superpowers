@@ -1,0 +1,438 @@
+{
+ "crowded-stores": [
+  {
+   "kind": "data",
+   "title": "AI on Steam in 2026: 45.1% of new games disclose AI content (statistics)",
+   "by": "PCGame.com",
+   "year": 2026,
+   "url": "https://www.pcgame.com/steam-ai-statistics",
+   "where": "read December 24, 2026; the page updates daily",
+   "first": true,
+   "why": "Counts every Steam release by year, month and number of reviews, and explains how disclosures were read and what is missed."
+  },
+  {
+   "kind": "article",
+   "title": "Three years of AI on Steam",
+   "by": "Sulka Haro",
+   "year": 2026,
+   "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam",
+   "why": "A separate census of about 53,600 releases with its method and limits. Games that disclose AI reached 100 reviews at about 55% of the rate of the others."
+  },
+  {
+   "kind": "article",
+   "title": "AI flagged games on Steam, Part 2",
+   "by": "Sulka Haro",
+   "year": 2026,
+   "url": "https://fragwyz.substack.com/p/ai-on-steam-part-2",
+   "why": "Who makes these games, how players rate them and which genres use AI most and least."
+  },
+  {
+   "source": "what-the-hell-happened-in-2025",
+   "why": "Games that reached 1,000 reviews each year, counted every January, and the rate for each genre with a warning about messy tags."
+  },
+  {
+   "kind": "article",
+   "title": "GameDiscoverCo: Most successful new releases on PC and Consoles in 2026",
+   "by": "Dmitriy Byshonkov, GameDev Reports",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696",
+   "why": "Release counts for Steam and the three consoles, and the 10% of playtime that went to new games in Steam Replay."
+  },
+  {
+   "kind": "article",
+   "title": "GameDiscoverCo: The Long Tail of Steam Game Sales in 2026",
+   "by": "Dmitriy Byshonkov, GameDev Reports",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam",
+   "why": "About 5,000 games followed for a year or more: a shorter tail than in 2021, and a longer one for co-op."
+  },
+  {
+   "kind": "article",
+   "title": "83% of New Steam Releases Failed to Peak Above 10 Concurrent Players as 'Discoverability' Crisis Deepens",
+   "by": "Minwoo Kang, Inven Global",
+   "year": 2026,
+   "url": "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-peak-above-10-concurrent-players-as-discoverability-crisis-deepens",
+   "why": "Reports Rhys Elliott of Alinea Analytics on both sides: money still goes to good games, while attention and Valve's review time suffer. Its count includes demos and DLC."
+  },
+  {
+   "kind": "article",
+   "title": "Steam on track to release 35,000 games this year — but who's playing?",
+   "by": "Protos Staff",
+   "year": 2026,
+   "url": "https://protos.com/steam-on-track-to-release-35000-games-this-year-but-whos-playing/",
+   "why": "SteamDB numbers for games above 500 reviews: 1,433 in 2024, 1,494 in 2025 and about 1,550 in 2026."
+  },
+  {
+   "kind": "article",
+   "title": "'Just deleted a couple terabytes of AI slop': Itch.io pushes back against the flood of AI on its storefront",
+   "by": "Andy Chalk, PC Gamer",
+   "year": 2026,
+   "url": "https://pcgamer.com/software/ai/just-deleted-a-couple-terabytes-of-ai-slop-itch-io-pushes-back-against-the-flood-of-ai-on-its-storefront",
+   "why": "The same wave on a smaller store: new pages per day doubled in two months, while downloads and purchases did not."
+  }
+ ],
+ "slop-in-feeds": [
+  {
+   "kind": "docs",
+   "title": "YouTube channel monetization policies",
+   "by": "YouTube",
+   "url": "https://support.google.com/youtube/answer/1311392",
+   "first": true,
+   "why": "The rule itself, with examples of what may and may not earn ad money. Read in December 2026."
+  },
+  {
+   "kind": "docs",
+   "title": "Disclosing use of GenAI content",
+   "by": "YouTube",
+   "url": "https://support.google.com/youtube/answer/14328491",
+   "why": "Lists what needs a label and what does not, with gameplay footage on the exempt side."
+  },
+  {
+   "kind": "article",
+   "title": "YouTube clarifies policies around AI slop and upsetting videos",
+   "by": "Sarah Perez, TechCrunch",
+   "year": 2026,
+   "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+   "why": "The July 2026 wording and how YouTube's trust and safety chief explains its aim."
+  },
+  {
+   "kind": "article",
+   "title": "Rewarding Original Creators on Facebook",
+   "by": "Meta",
+   "year": 2026,
+   "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+   "why": "What Facebook counts as original, what it ranks lower, and Meta's own figures on the result."
+  },
+  {
+   "kind": "article",
+   "title": "More ways to spot, shape and understand AI-generated content",
+   "by": "TikTok",
+   "year": 2025,
+   "url": "https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-content?lang=en-GB",
+   "why": "The announced control for seeing less AI content, the label count and the limits of labels."
+  },
+  {
+   "kind": "article",
+   "title": "Pinterest rolls out new tools to give users more control over GenAI content",
+   "by": "Pinterest",
+   "year": 2025,
+   "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content/",
+   "why": "A setting to see fewer generated images by category, art and entertainment included."
+  },
+  {
+   "kind": "data",
+   "title": "AI Slop Report: The Global Rise of Low-Quality AI Videos",
+   "by": "Liam Curtis, Kapwing",
+   "year": 2025,
+   "url": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/",
+   "why": "The origin of the \"one in five Shorts\" figure, with its small method: one new account, 500 videos."
+  },
+  {
+   "kind": "paper",
+   "title": "Perceptual Judgments of Video Authenticity: An Examination of Viewing Duration, Confidence, Content, and Strategies",
+   "by": "Catherine E. Davodi, Sarah Barrington, Hany Farid, Emily A. Cooper",
+   "year": 2026,
+   "url": "https://farid.berkeley.edu/downloads/publications/cvprw26a.pdf",
+   "why": "376 people judged real and generated clips: more time exposes fakes and does not raise trust in real video. Stock scenes, not games."
+  },
+  {
+   "kind": "article",
+   "title": "AI labels reduce social media engagement",
+   "by": "Copenhagen Business School",
+   "year": 2026,
+   "venue": "On a study by Freya Seeger, Michael Wessel and Christiane Lehrer in Electronic Markets",
+   "url": "https://www.cbs.dk/en/latest/ai-labels-reduce-social-media-engagement",
+   "why": "The same posts with different labels: the drop was largest for emotional posts and smaller for factual ones."
+  },
+  {
+   "kind": "article",
+   "title": "AI disclosures and social media disengagement",
+   "by": "Chana R. Schoenberger, Stanford Social Innovation Review",
+   "year": 2026,
+   "url": "https://ssir.org/articles/entry/ai-disclosures-social-media-disengagement",
+   "why": "A study of about a million TikTok posts, and why a detailed note from the creator does less harm than a bare label."
+  },
+  {
+   "kind": "article",
+   "title": "YouTube's AI slop purge is punishing the human creators who never showed their faces",
+   "by": "Ana Maria Constantin, The Next Web",
+   "year": 2026,
+   "url": "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage",
+   "why": "Reports 16 channels closed in January 2026 and complaints from people caught by mistake. It rests on creators' accounts, not on data from YouTube."
+  }
+ ],
+ "ai-in-marketing-work": [
+  {
+   "kind": "paper",
+   "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
+   "by": "Harang Ju, Sinan Aral",
+   "year": 2026,
+   "venue": "arXiv, version 4",
+   "url": "https://arxiv.org/abs/2503.18238",
+   "first": true,
+   "why": "An experiment with 11,024 ads that measures both sides: more ads and better text with AI, and ads that are more alike."
+  },
+  {
+   "kind": "article",
+   "title": "GenAI-using developers say they mostly employ it for 'research and brainstorming'",
+   "by": "Bryant Francis, Game Developer",
+   "year": 2026,
+   "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-",
+   "why": "What the 40% who use these tools do with them, from GDC's November 2026 survey."
+  },
+  {
+   "kind": "data",
+   "title": "GDC 2026 State of the Game Industry Reveals Impact of Layoffs, Generative AI, and More",
+   "by": "Beth Elderkin, GDC",
+   "year": 2026,
+   "url": "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/",
+   "why": "The January 2026 edition: 58% use at publishing, support and marketing firms against 30% at studios, and 52% who call the effect on the industry negative."
+  },
+  {
+   "kind": "data",
+   "title": "GDC 2025 State of the Game Industry: Devs Weigh In on Layoffs, AI, and More",
+   "by": "GDC",
+   "year": 2025,
+   "url": "https://gdconf.com/article/gdc-2025-state-of-the-game-industry-devs-weigh-in-on-layoffs-ai-and-more/",
+   "why": "The year before, for comparison: 30% said negative, and community, marketing and PR was among the groups using it most."
+  },
+  {
+   "kind": "paper",
+   "title": "AI in disguise: How AI-generated ads' visual cues shape consumer perception and performance",
+   "by": "Yannick Exner, Jochen Hartmann, Oded Netzer, Shunyuan Zhang",
+   "year": 2025,
+   "url": "https://www.columbia.edu/~on2110/Papers/AI_in_disguise.pdf",
+   "why": "Clicks on real display ads, shown more than 16 billion times: AI images win only when they do not look like AI."
+  },
+  {
+   "kind": "article",
+   "title": "AI-generated ads outperform human designers in live campaign, advantage holds 18 months later",
+   "by": "INFORMS",
+   "year": 2026,
+   "venue": "EurekAlert, on a paper by Remi Daviet and Yohei Nishimura in Marketing Science",
+   "url": "https://www.eurekalert.org/news-releases/1141025",
+   "why": "A strong case for AI images, from one outdoor company, with vetting and selection built in. It is a press release."
+  },
+  {
+   "kind": "paper",
+   "title": "Generalization Bias in Large Language Model Summarization of Scientific Research",
+   "by": "Uwe Peters, Benjamin Chin-Yee",
+   "year": 2025,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2504.00025",
+   "why": "Measures how summaries stretch what the original said, a reason to open the comments behind a summary."
+  },
+  {
+   "kind": "article",
+   "title": "Subnautica 2 Tar Trek ad sparks backlash over AI",
+   "by": "Anna Koselke, GamesRadar+",
+   "year": 2026,
+   "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+   "why": "One generated word in a logo, a studio that did not know, and its full statement."
+  },
+  {
+   "kind": "article",
+   "title": "GOG Addresses AI Art Banner: \"We Failed On Two Levels\"",
+   "by": "Cpt.Jank, TechPowerUp",
+   "year": 2026,
+   "url": "https://www.techpowerup.com/345913/gog-addresses-ai-art-banner-we-failed-on-two-levels",
+   "why": "A small team explains how a draft banner reached the front page, with the statement in full."
+  },
+  {
+   "source": "steamworks-content-survey",
+   "why": "Read in December 2026: Steam asks about AI content that ships with the game and players consume, and says efficiency tools are not the focus."
+  }
+ ],
+ "clones-and-fakes": [
+  {
+   "kind": "article",
+   "title": "AI Cloners Are Here. Are Indie Devs Cooked?",
+   "by": "Chris Zukowski, How To Market A Game",
+   "year": 2026,
+   "url": "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/",
+   "first": true,
+   "why": "The haystack case day by day, with the follower counts of the original and its copies, and an argument against hiding."
+  },
+  {
+   "kind": "article",
+   "title": "Valve weighs in on Next Fest AI cloning phenomenon",
+   "by": "Imran Khan, Game Developer",
+   "year": 2026,
+   "url": "https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem",
+   "why": "What Valve staff answered in Korea in October 2026, reported through a translation."
+  },
+  {
+   "kind": "article",
+   "title": "Moonlighter developer delays public playtest of next game over concerns of AI cloning",
+   "by": "Bryant Francis, Game Developer",
+   "year": 2026,
+   "url": "https://www.gamedeveloper.com/programming/moonlighter-developer-delays-public-playtest-of-next-game-over-concerns-of-ai-cloning",
+   "why": "The other choice: a known studio that moved its test to a closed group, in its own words."
+  },
+  {
+   "kind": "article",
+   "title": "The developers of a viral fishing game faced countless AI slop mobile clones, but the rip-offs were so bad they ended up promoting the real game",
+   "by": "Akira Sada, Automaton West",
+   "year": 2026,
+   "url": "https://automaton-media.com/en/news/the-developers-of-a-viral-fishing-game-faced-countless-ai-slop-mobile-clones-but-the-rip-offs-were-so-bad-they-ended-up-promoting-the-real-game/",
+   "why": "Scale the Depths: where a notice worked, where it did not, and when the team stopped chasing copies."
+  },
+  {
+   "kind": "article",
+   "title": "Japanese indie dev issues warning about sophisticated Steam Key scam",
+   "by": "Automaton West",
+   "year": 2024,
+   "url": "https://automaton-media.com/en/news/japanese-indie-dev-issues-warning-about-sophisticated-steam-key-scam/",
+   "why": "Pico Park's developer on channels that looked trustworthy and then disappeared."
+  },
+  {
+   "kind": "article",
+   "title": "Shield Your Indie Dreams from Game Key Swindlers: A Survival Playbook",
+   "by": "Scarecrow Studio",
+   "year": 2024,
+   "url": "https://itch.io/blog/848328/shield-your-indie-dreams-from-game-key-swindlers-a-survival-playbook",
+   "why": "A small studio lists the signs it learned to see, including copied channels and requests from bots."
+  },
+  {
+   "kind": "docs",
+   "title": "Games",
+   "by": "U.S. Copyright Office",
+   "url": "https://www.copyright.gov/register/tx-games.html",
+   "why": "Half a page on what is left out, the idea, the name and the methods of play, and what can be registered."
+  },
+  {
+   "kind": "article",
+   "title": "Tetris Holding, LLC v. Xio Interactive, Inc.",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tetris_Holding,_LLC_v._Xio_Interactive,_Inc.",
+   "why": "Where one American court drew the line between rules anybody may use and a look that was copied."
+  },
+  {
+   "kind": "docs",
+   "title": "Notice of Copyright Infringement",
+   "by": "Valve",
+   "url": "https://steamcommunity.com/dmca/create/",
+   "why": "The form itself, with the warning about false claims and the note that your name may be passed on."
+  },
+  {
+   "kind": "docs",
+   "title": "App Store Dispute Forms",
+   "by": "Apple",
+   "url": "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/",
+   "why": "Where to file against an app that uses your work, and what Apple does next: it puts you in contact with the other developer."
+  },
+  {
+   "kind": "article",
+   "title": "“Can you test my game?” Fake itch.io pages spread hidden malware to gamers",
+   "by": "Stefan Dasic, Malwarebytes",
+   "year": 2025,
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2025/10/can-you-test-my-game-fake-itch-io-pages-spread-hidden-malware-to-gamers",
+   "why": "How the message from a stolen account leads to a loader, and the signs of it on a computer."
+  },
+  {
+   "kind": "article",
+   "title": "North Korea used job interviews to deploy malware on 30,000 devices during coding tests",
+   "by": "Jowi Morales, Tom’s Hardware",
+   "year": 2026,
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/north-korea-used-job-interviews-to-deploy-malware-on-30-000-devices-during-coding-tests-waterplum-group-loots-usd10-7-million-in-crypto-and-plants-persistent-rats",
+   "why": "The warning from four countries about fake recruiters and coding tests. It is about software developers in general."
+  }
+ ],
+ "found-by-ai-search": [
+  {
+   "kind": "data",
+   "title": "Google users are less likely to click on links when an AI summary appears in the results",
+   "by": "Athena Chapekis, Anna Lieb, Pew Research Center",
+   "year": 2025,
+   "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+   "first": true,
+   "why": "Real browsing by 900 people and 68,879 searches, with the method explained: clicks, summaries and which sites get cited."
+  },
+  {
+   "kind": "article",
+   "title": "How To Preserve the Online Information Ecosystem in the Presence of Google AI Overviews",
+   "by": "Saharsh Agarwal, Ananya Sen",
+   "year": 2026,
+   "venue": "ProMarket",
+   "url": "https://www.promarket.org/2026/08/17/how-to-preserve-the-online-information-ecosystem-in-the-presence-of-google-ai-overviews/",
+   "why": "The researchers describe their random experiment, which ties the drop in clicks to the summary itself."
+  },
+  {
+   "kind": "docs",
+   "title": "Optimizing your website for generative AI features on Google Search",
+   "by": "Google",
+   "year": 2026,
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "why": "How Google says its summaries find pages, and a list of popular tricks it calls unnecessary."
+  },
+  {
+   "kind": "docs",
+   "title": "Overview of OpenAI Crawlers",
+   "by": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/bots",
+   "why": "Separates OAI-SearchBot (search) from GPTBot (training), so you can allow one and block the other."
+  },
+  {
+   "kind": "docs",
+   "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
+   "by": "Anthropic",
+   "year": 2026,
+   "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+   "why": "The three bots behind Claude and what you lose by blocking each one."
+  },
+  {
+   "kind": "docs",
+   "title": "Perplexity Crawlers",
+   "by": "Perplexity",
+   "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+   "why": "Names its search bot, and says that visits a user asks for generally ignore robots.txt."
+  },
+  {
+   "kind": "data",
+   "title": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read",
+   "by": "Louise Linehan, Xibeijia Guan, Ahrefs",
+   "year": 2026,
+   "url": "https://ahrefs.com/blog/llmstxt-study/",
+   "why": "Request logs, from a seller of SEO tools, on who fetches the file and who does not."
+  },
+  {
+   "kind": "data",
+   "title": "NEW Research: AIs are highly inconsistent when recommending brands or products",
+   "by": "Rand Fishkin, SparkToro",
+   "year": 2026,
+   "url": "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/",
+   "why": "600 volunteers ran the same prompts 2,961 times: lists change on every run, while how often a name appears is steadier. Done with a founder in the tracking business."
+  },
+  {
+   "kind": "data",
+   "title": "Largest study of its kind shows AI assistants misrepresent news content 45% of the time",
+   "by": "BBC and EBU",
+   "year": 2025,
+   "url": "https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content",
+   "why": "Journalists checked more than 3,000 answers about news and found serious sourcing problems in 31%: a reason to check what is said about you."
+  },
+  {
+   "kind": "data",
+   "title": "The state of AI app discovery: what 1,000 U.S. adults told us about how they find apps",
+   "by": "Micah Motta, AppTweak",
+   "year": 2026,
+   "url": "https://www.apptweak.com/en/aso-blog/ai-app-discovery-survey",
+   "why": "One of few numbers on assistants and app choice. It mixes apps with games and comes from a company that sells app store tools."
+  },
+  {
+   "kind": "data",
+   "title": "GameDiscoverCo: How Players of Different Ages Discover New Games",
+   "by": "Dmitriy Byshonkov, GameDev Reports",
+   "year": 2026,
+   "url": "https://gamedevreports.substack.com/p/gamediscoverco-how-players-of-different",
+   "why": "Where 16,152 Steam players say they find games, to keep AI search in proportion."
+  },
+  {
+   "kind": "docs",
+   "title": "Software app (SoftwareApplication) structured data",
+   "by": "Google",
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+   "why": "The markup Google documents for apps, with a game as the example, for rich results in normal search."
+  }
+ ]
+}

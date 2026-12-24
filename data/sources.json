@@ -3426,5 +3426,211 @@
   "title": "Zone System",
   "by": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Zone_System"
+ },
+ "bbc-subtitle-guidelines": {
+  "kind": "docs",
+  "title": "BBC Subtitle Guidelines",
+  "by": "BBC",
+  "url": "https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/"
+ },
+ "steamworks-wishlists": {
+  "kind": "docs",
+  "title": "Wishlists (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/wishlist"
+ },
+ "steamworks-trailers": {
+  "kind": "docs",
+  "title": "Trailers (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/store/trailer"
+ },
+ "steamworks-graphical-asset-rules": {
+  "kind": "docs",
+  "title": "Graphical Asset Rules (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/store/assets/rules"
+ },
+ "steamworks-demos": {
+  "kind": "docs",
+  "title": "Demos (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/store/application/demos"
+ },
+ "steamworks-steam-next-fest": {
+  "kind": "docs",
+  "title": "Steam Next Fest (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest"
+ },
+ "how-steam-users-see-your-game": {
+  "kind": "article",
+  "title": "How Steam users see your game",
+  "by": "Chris Zukowski",
+  "url": "https://www.gamedeveloper.com/business/how-steam-users-see-your-game"
+ },
+ "visibility-on-steam": {
+  "kind": "docs",
+  "title": "Visibility on Steam",
+  "by": "Valve, Steamworks",
+  "url": "https://partner.steamgames.com/doc/marketing/visibility"
+ },
+ "store-page-written-description": {
+  "kind": "docs",
+  "title": "Store Page Written Description",
+  "by": "Valve, Steamworks",
+  "url": "https://partner.steamgames.com/doc/store/page/description"
+ },
+ "steamworks-content-survey": {
+  "kind": "docs",
+  "title": "Content Survey (Steamworks documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey"
+ },
+ "more-feelings-fewer-features-showcasing-your-indie": {
+  "kind": "talk",
+  "title": "More Feelings, Fewer Features: Showcasing Your Indie Game Through Messaging and Video",
+  "by": "Derek Lieu, Dana Trebella",
+  "year": 2019,
+  "venue": "GDC Independent Games Summit",
+  "url": "https://gdcvault.com/play/1026445/More-Feelings-Fewer-Features-Showcasing"
+ },
+ "steamworks-store-and-platform-traffic-reporting": {
+  "kind": "docs",
+  "title": "Store and Platform Traffic Reporting (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/traffic_reporting"
+ },
+ "steamworks-utm-analytics": {
+  "kind": "docs",
+  "title": "UTM Analytics (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/utm_analytics"
+ },
+ "why-did-this-game-s-trailer-spawn": {
+  "kind": "article",
+  "title": "Why did this game's trailer spawn ~150k Steam wishlists?",
+  "by": "Simon Carless, GameDiscoverCo",
+  "year": 2025,
+  "url": "https://newsletter.gamediscover.co/p/why-did-this-games-trailer-spawn"
+ },
+ "the-balatro-timeline": {
+  "kind": "article",
+  "title": "The Balatro Timeline",
+  "by": "LocalThunk",
+  "year": 2025,
+  "url": "https://localthunk.com/blog/balatro-timeline-3aarh"
+ },
+ "steamworks-steam-keys": {
+  "kind": "docs",
+  "title": "Steam Keys (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/features/keys"
+ },
+ "steamworks-curators-and-curator-connect": {
+  "kind": "docs",
+  "title": "Curators and Curator Connect (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/curators"
+ },
+ "steamworks-update-visibility-rounds": {
+  "kind": "docs",
+  "title": "Update Visibility Rounds (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/visibility/update_rounds"
+ },
+ "steamworks-discounting": {
+  "kind": "docs",
+  "title": "Discounting (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/discounts"
+ },
+ "steamworks-upcoming-steam-events": {
+  "kind": "docs",
+  "title": "Upcoming Steam Events (Steamworks Documentation)",
+  "by": "Valve",
+  "url": "https://partner.steamgames.com/doc/marketing/upcoming_events"
+ },
+ "lessons-learned-lost-ember-post-mortem-part": {
+  "kind": "article",
+  "title": "Lessons Learned: Lost Ember Post Mortem, Part Four",
+  "by": "Mooneye Studios",
+  "year": 2022,
+  "url": "https://www.mooneyestudios.com/news/games/lostember/lessons-learned-lost-ember-post-mortem-part-four/"
+ },
+ "data-deep-dive-meteorfall-krumit-s-tale": {
+  "kind": "article",
+  "title": "Data Deep Dive: ‘Meteorfall: Krumit’s Tale’ on Steam",
+  "by": "Eric Farraro, Slothwerks",
+  "url": "https://www.gamedeveloper.com/business/data-deep-dive-meteorfall-krumit-s-tale-on-steam"
+ },
+ "what-the-hell-happened-in-2025": {
+  "kind": "data",
+  "title": "What the hell happened in 2025?",
+  "by": "Chris Zukowski",
+  "year": 2026,
+  "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/"
+ },
+ "deconstructing-the-underwhelming-launch-of-a-automation": {
+  "kind": "article",
+  "title": "Deconstructing the underwhelming launch of a automation builder game",
+  "by": "Chris Zukowski, How To Market A Game",
+  "year": 2023,
+  "url": "https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/"
+ },
+ "real-data-how-cloverpit-hit-750k-sales": {
+  "kind": "data",
+  "title": "Real data: how CloverPit hit 750k sales in 2 weeks",
+  "by": "Simon Carless, GameDiscoverCo",
+  "year": 2025,
+  "url": "https://newsletter.gamediscover.co/p/real-data-how-cloverpit-hit-750k"
+ },
+ "danchi-days-3600-wishlists-through-reddit-ads": {
+  "kind": "article",
+  "title": "Danchi Days: 3600 wishlists through Reddit Ads... was it worth the money??",
+  "by": "Melos Han-Tani",
+  "year": 2026,
+  "url": "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was"
+ },
+ "from-400-to-20-000-wishlists-with": {
+  "kind": "article",
+  "title": "From 400 to 20,000 wishlists with 1 video: How Tiktok can make your game go viral",
+  "by": "Adrien Laurent",
+  "year": 2022,
+  "url": "https://www.gamedeveloper.com/game-platforms/from-400-to-20-000-wishlists-with-1-video-how-tiktok-can-make-your-game-go-viral"
+ },
+ "2026-tips-for-making-your-tweets-go": {
+  "kind": "article",
+  "title": "2026 Tips for making your tweets go viral",
+  "by": "Chris Zukowski, with IndieGameJoe",
+  "year": 2026,
+  "url": "https://howtomarketagame.com/2026/05/07/2026-tips-for-making-your-tweets-go-viral/"
+ },
+ "building-audience-early-with-visuals-first-development": {
+  "kind": "article",
+  "title": "Building audience early with visuals-first development in Ooblets",
+  "by": "Chris Priestman, with Rebecca Cordingley",
+  "year": 2017,
+  "url": "https://www.gamedeveloper.com/business/building-audience-early-with-visuals-first-development-in-i-ooblets-i-"
+ },
+ "instagram-media-insights-instagram-platform-reference": {
+  "kind": "docs",
+  "title": "Instagram media insights (Instagram Platform reference)",
+  "by": "Meta",
+  "url": "https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights"
+ },
+ "this-game-used-tiktok-to-get-120m": {
+  "kind": "article",
+  "title": "This game used TikTok to get 120m views, 60k Steam wishlists!",
+  "by": "Simon Carless, with Alex Estevan of Round Toast Studios",
+  "year": 2022,
+  "url": "https://www.gamedeveloper.com/game-platforms/this-game-used-tiktok-to-get-120m-views-60k-steam-wishlists-"
+ },
+ "case-study-how-dreadmoor-reached-200-000": {
+  "kind": "article",
+  "title": "Case Study: How DREADMOOR Reached 200,000+ Wishlists and Where They Came From",
+  "by": "Irene Borodina, Game World Observer",
+  "year": 2026,
+  "url": "https://gameworldobserver.com/2026/05/21/case-study-how-dreadmoor-reached-200000-wishlists-and-where-they-came-from"
  }
 }

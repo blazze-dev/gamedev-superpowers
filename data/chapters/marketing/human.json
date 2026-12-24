@@ -50,6 +50,351 @@
   }
  },
  {
+  "slug": "know-your-audience",
+  "num": "630",
+  "name": "Know your audience",
+  "title": "Who is your game for? Audience, tags and similar games",
+  "level": "intro",
+  "tagline": "Name the players and the games they already love, before you spend a day on marketing",
+  "text": "Someone asks who your game is for, and you say \"everyone, really\". It feels generous. Now try to choose a screenshot, a price or a streamer for everyone. You can't, so you guess.\n\nYour ==audience== is a group you can point at: people who play certain games and come back for a certain feeling. The quickest way to describe them is with ==comparable games==, a handful of titles your player has probably finished. Those games show you what your player expects, how they talk, and what they pay.\n\nStores think in a similar way. Steam looks at the top 20 ==tags== on your page to decide which games yours resembles. Valve's guide, read in December 2026, says that a rare tag such as Party-Based RPG counts for much more there than a common one such as Action. In the demo, change one tag of a made-up platformer. It lands beside other games, and other people walk toward it.\n\nGetting this wrong is easy when a game looks unlike it plays. Studio Gauntlet made Bonkies, a co-op game with cute monkeys and brutal levels, and sold it as family fun. It came out in 2021, and by February 2022 it had sold about 4,000 copies. Looking back, the team decided that its real players were groups of experienced friends who want a hard challenge, and nothing on the store page told them so. That is the team's own reading of one game. They did not know yet if a new page would help.\n\nChoosing has a price. A page that speaks clearly to one group leaves others cold, and you will feel every person you turned away. You also have to check your guess with strangers, because the people around you are being kind.",
+  "sections": [
+   [
+    "When to use it",
+    "When the idea is first playable, and again before you open a store page, order the store image or write to creators. Repeat it when playtesters enjoy something you did not expect. A game made only for yourself, or for a jam, does not need it."
+   ],
+   [
+    "Implementation example",
+    "```\nAUDIENCE CARD (one page, change it when you learn)\n\nMy player already finished:   game A, game B, game C\n  one of them is small and from the last two years\nThey come back for:           a feeling, in their words\nThey would leave because of:  length / difficulty / no co-op / ...\nWhere they talk about games:  one or two real places\nNot for:                      a group I am happy to lose\n\nTAGS, most specific first\n  1 sub-genre       Precision Platformer\n  2 genre           Platformer\n  3 what you do     Fishing\n  4 mood            Cozy\n  5 look            Hand-drawn\n  ... up to 20, all of them true; Indie and Singleplayer last\n\nCHECK\n  Do games A, B and C carry most of these tags?\n  Do 5 strangers who like A say yes to a 10-minute build?\n```"
+   ],
+   [
+    "Common mistakes",
+    "Naming an age and a gender instead of games and feelings. Comparing yourself only with a famous hit. Adding every tag that could fit: Chris Zukowski calls it tag FOMO, and says the store then cannot tell what your game is. Spending the top tags on Indie or Action. Cute art on a cruel game with nothing on the page to warn people. Asking other developers and calling them your players."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Find three games your player has finished, one of them small and recent. Read ten positive and ten negative reviews of each, and copy the phrases that come back. Write one sentence: \"For people who loved A and wanted more ___\". Then show your page or a clip to someone who plays A, and ask which game it reminds them of. If they name one from your list without help, the card works. If they name something else, believe them."
+   ]
+  ],
+  "related": [
+   [
+    "one-line-hook",
+    "The hook: one line, one image"
+   ],
+   [
+    "market-research",
+    "Reading demand and supply in a genre"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "running-a-playtest",
+    "Running a playtest"
+   ]
+  ]
+ },
+ {
+  "slug": "one-line-hook",
+  "num": "631",
+  "name": "The one-line hook",
+  "title": "Game hook: say what your game is in one line and one image",
+  "level": "intro",
+  "tagline": "One line and one picture that a stranger can repeat to a friend",
+  "text": "You post your game, and somebody's thumb is already moving. They were not waiting for you. For a moment your picture and your line are on the screen, and then a cat is.\n\nA ==hook== is what stays with that person. It is the thing in your game that makes someone stop and want to know more, small enough to repeat. David Logan, who wrote the messages for Spinch, pairs it with an ==anchor==: the familiar part, usually the genre. The anchor tells people what they are looking at. The hook tells them why this one.\n\nThe demo shows a post for two seconds and then asks three people about it. Begin with the bit of story. Then choose the line that says what you do, and see how the answers change when the line and the picture show the same thing.\n\nDon't Scream shows how far this can go. You walk through a forest with a microphone on, and ==if you scream, you restart==. The rule is the pitch. The game gathered 130,000 wishlists in the two weeks before its release in 2023. One of its two makers was already known for marketing games, so do not read that number as a forecast. Buyers also gave back 29% of the copies. A hook gets people in the door, and the game has to do the rest.\n\nNot everybody agrees that you need one. Jonas Tyroller, who made Thronefall with Paul Schnepf, claims in a 2025 video that you can do without a gameplay hook. Their store line is plain: \"A minimalist game about building and defending your little kingdom.\" You can picture it at once. If your idea is not strange, aim for clear.\n\nThe cost is everything you leave out. The crafting, the story and the 40 levels will not fit, and it hurts.",
+  "sections": [
+   [
+    "When to use it",
+    "Before you build much, to compare ideas, and again before the store page, the trailer and each post. If nobody can repeat the idea after hearing it once, work on the line or on the idea. A sequel to a game people know can lean on its name instead."
+   ],
+   [
+    "Implementation example",
+    "```\nLINE    You [do this] as [who], but [the twist or the danger].\n        You are a lighthouse. Look away and the ships sink.\nANCHOR  the genre, in the words a player uses\nIMAGE   the one moment where the twist is visible, no logo needed\n\nCross out of the line:\n  the name of the world and the hero\n  unique, epic, immersive, journey\n  every feature after the first\n  any word that fits a thousand other games\n\nTWO-SECOND TEST (5 people who have not seen the game)\n  show image + line for 2 seconds, then hide them\n  ask: what do you do in this game?      ___ of 5 right\n       what did you see?                 ___ of 5 right\n       a day later: what do you remember?\n  keep the version that more people can retell\n```"
+   ],
+   [
+    "Common mistakes",
+    "Opening with the lore. A list of features, where nothing is first. A genre and a mood with no action: Joe Henson's example is \"a charming cozy pixel-art game with a heartfelt story\", which could be thousands of games. A picture and a line about two different things. A promise the game keeps for five minutes. Testing on friends who already know the game."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Write ten lines for your game, each beginning with \"You\". Choose three that differ. Put each one under the same screenshot, show one version for two seconds to somebody new, and ask what they would do in the game. Use a new person for each version. It works when a stranger says the action and the twist in their own words. If they only say \"it looks nice\", the picture worked and the line did not."
+   ]
+  ],
+  "related": [
+   [
+    "know-your-audience",
+    "Who your game is for"
+   ],
+   [
+    "capsule-art",
+    "The store image at thumbnail size"
+   ],
+   [
+    "game-trailers",
+    "Trailers that start with play"
+   ],
+   [
+    "first-three-seconds",
+    "The first three seconds of a clip"
+   ]
+  ],
+  "brain": {
+   "fact": "One short look is enough for the gist of a picture. People who saw photographs for 27 to 500 milliseconds could already report many of the objects and the kind of scene.",
+   "source": {
+    "kind": "paper",
+    "title": "What do we perceive in a glance of a real-world scene?",
+    "by": "Fei-Fei Li, Asha Iyer, Christof Koch, Pietro Perona",
+    "year": 2007,
+    "venue": "Journal of Vision",
+    "url": "https://authors.library.caltech.edu/11195",
+    "why": "22 people described photographs in their own words after a very short look."
+   },
+   "caveat": "They were paying attention to one gray photograph at a time in a lab. A feed is crowded and people are distracted, and the study says nothing about wanting a game."
+  }
+ },
+ {
+  "slug": "capsule-art",
+  "num": "632",
+  "name": "Capsule art",
+  "title": "Steam capsule art: sizes, rules and how to test it",
+  "level": "core",
+  "tagline": "Design the store picture at its smallest size first",
+  "text": "You open the finished picture for your store page and it fills the screen. Every character is there, the light is lovely, and the title sits in a corner. Then you search for your game on Steam and see a stamp of colored dust.\n\nSteam calls these pictures ==capsules==, and most people meet your game through one. You upload the ==small capsule== at 462 x 174 pixels, and Steam also makes versions of 184 x 69 and 120 x 45 for its lists. Its documentation, read in December 2026, says the title should be readable even at the smallest size, which usually means that the logo nearly fills the picture. The art there does not have to match the other capsules.\n\nThe demo puts a made-up game in a list at those sizes. Widen the title, change the crowd of small things for one big character, and watch the smallest version. Then add an award and \"wishlist now\". Steam forbids both: only art, the name and an official subtitle are allowed.\n\nA better picture can matter a lot. Imagine Earth sold 0 to 3 copies a day, changed only its capsule in 2015, and went to 40 to 60, by its developers' account. Kingdom Workshop went from about 5 wishlists a day to 20 in 2020, but it changed its tags and trailers too. Nobody writes articles about a new capsule that did nothing, so read these as what is possible, not as what to expect.\n\nExpect small numbers when you measure. In a survey of 56 games in a 2020 Steam festival, half got a ==click-through rate== of 0.35% or less. A good illustration also costs real money: one marketing writer put it at $500 to $1,000 in 2020, and it will not rescue a game people do not want once they click.",
+  "sections": [
+   [
+    "When to use it",
+    "Before the store page goes public, and again when the page gets many views and few visits. Also before a festival or launch, with enough weeks to compare. Start with the small capsule. If people click and then leave, the capsule did its job and the problem is on the page: screenshots, trailer, tags or price."
+   ],
+   [
+    "Implementation example",
+    "```\nSTEAM SIZES, read December 2026 (check before you order)\n  small      462 x 174   also becomes 184 x 69 and 120 x 45\n  header     920 x 430   top of the store page, recommendations\n  main      1232 x 706   front page carousel, wishlist emails\n  vertical   748 x 896   seasonal sales\n  library    600 x 900   the player's own library\n  library hero 3840 x 1240, no text; library logo, transparent PNG\n\nBRIEF FOR THE ARTIST\n  the game in one sentence, and the feeling it should give\n  one character or object, doing one thing\n  5 capsules of similar games, and what they have in common\n  1 thing that must look different from them\n  title lettering is part of the job\n  first delivery: 3 rough ideas, each shown at 120 x 45\n  final: every size above, layered file, cut-out character and logo\n  no quotes, awards, dates, prices or \"wishlist now\"\n  rights: store, ads, press kit, merchandise? AI tools used?\n  number of revisions, dates, price\n\nCHECK\n  shrink to 120 x 45, view at 100%, from your normal distance\n  letters at least 8 pixels tall there (30 in the 462 file)\n  readable in gray, among 10 capsules of similar games\n```"
+   ],
+   [
+    "Common mistakes",
+    "Shrinking the big illustration instead of composing the small one. Using a screenshot. Letting the artist paint and then typing the title yourself. Hiding the title in detail of the same brightness. Changing capsule, tags and trailer in the same week, which leaves you with no idea what worked. Comparing a sale week with a quiet one. Copying old advice: Kingdom Workshop's capsule said \"Add to wishlist\", which the rules have banned since September 2022."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Save the capsules of nine games like yours, add yours, and shrink all ten to 120 x 45. Arrange them in a list. Show it for three seconds to somebody who does not know your game, hide it, and ask which names they remember and what kind of game yours is. Now make one change, a wider title or fewer things, and ask a different person. It worked if the second person can name your game or its kind and the first could not. Two people are a hint, not a proof."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "thumbnails-and-iteration",
+    "Thumbnails and iteration"
+   ],
+   [
+    "one-line-hook",
+    "The one-line hook"
+   ],
+   [
+    "steam-visibility",
+    "Steam visibility"
+   ]
+  ],
+  "brain": {
+   "fact": "Letters have a size below which reading slows down. A review of reading studies puts the range for full speed at about 0.2 to 2 degrees of view, measured on the height of a lowercase x. On a common desktop monitor at 60 cm, 0.2 degrees is close to 8 pixels.",
+   "source": {
+    "kind": "paper",
+    "title": "Does print size matter for reading? A review of findings from vision science and typography",
+    "by": "Gordon E. Legge, Charles A. Bigelow",
+    "year": 2011,
+    "venue": "Journal of Vision 11(5)",
+    "doi": "10.1167/11.5.8",
+    "why": "Compares the sizes people can read at full speed with the sizes printers have used."
+   },
+   "caveat": "The studies are about reading text, not logos, and we read the abstract. The 8 pixels are our own arithmetic for a pixel of 0.277 mm. A thin or low-contrast title needs more."
+  }
+ },
+ {
+  "slug": "game-trailers",
+  "num": "633",
+  "name": "Trailers that show the game",
+  "title": "How to make a game trailer: put gameplay first",
+  "level": "core",
+  "tagline": "Show what the player does before you show who made it",
+  "text": "You open a store page and press play. A studio logo fades in. Then black, and a line about an ancient war. Then a slow flight over mountains. You drag the progress bar to the right, looking for the moment when somebody plays. Visitors do this to your trailer too.\n\nA store trailer answers one question: ==what will I be doing?== Valve writes that most Steam users are looking for gameplay. It recommends that the first trailer is mostly ==gameplay from the player's view==, often with the health bars and menus left visible. It also warns that someone in the Discovery Queue may give you less than ten seconds, perhaps without sound. That was the page in December 2026.\n\nThe demo is a trailer cut into clips. Drag them around and read the number of ==seconds before the first play==. The logo can stay. Move it behind one good shot of play and it stops costing you those first seconds.\n\nIn 2019 Chris Zukowski published what they saw when seven people shopped on Steam. Those who touched a trailer almost always skipped ahead to find the gameplay. Seven is a small group, but it fits Valve's advice. Derek Lieu, who has cut trailers for Half-Life: Alyx and Among Us, often opens with ==a few seconds of play== so that the game is running before anyone reaches for the bar. The studio Randwerk says people understood its game from the first second. Two versions of its trailer, together with Steam events, brought nearly 150,000 wishlists in about five months of 2025.\n\nThe cost is time, and shots you love. Lieu once cut five hours of footage down to under two minutes. The mood shot that took you a week may have to go. A trailer for a live show can build slowly, because that audience is already seated, so you may need two cuts. And no edit can rescue a game whose play looks unclear.",
+  "sections": [
+   [
+    "When to use it",
+    "For the first trailer on any store page, as soon as you have a minute of play that is honest about the game. Recut it when the game looks clearly better. A story teaser suits a show, a known series or the second slot on the page. If the core action still changes every week, start with a simple cut of raw play and replace it later."
+   ],
+   [
+    "Implementation example",
+    "```\nShot list for a 60 second store trailer (a starting point)\n\n0:00  the main action, clear without sound          4 s\n0:04  title or logo, if you want one                 2 s\n0:06  the loop: act, get something, use it          18 s\n0:24  variety: new place, new enemy, new tool       18 s\n0:42  the most surprising thing you can show        10 s\n0:52  title, wishlist line, date only if certain     8 s\n\nFor each shot, write:\n  what the player does here, as a verb\n  what a stranger learns that the last shot did not show\nNo verb? Move it after 0:24 or cut it.\n```"
+   ],
+   [
+    "Common mistakes",
+    "Opening with logos, a black screen or a slow camera move. Hiding the interface so well that nobody can tell the genre. Shots too short to read. Repeating one kind of moment for a minute. A joke or an explanation that only works with sound. Footage that looks better than the game people will download. Leaving a three year old trailer in first place."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Play your trailer with the sound off and write down the second when a player first does something. Then move your clearest shot of play to the front and export again. Show only the first ten seconds of each version to two people who do not know the game, one version each. Ask what you do in it. It worked if the person who saw the new cut answers with a verb from your game, and not only with a mood or a place."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "first-three-seconds",
+    "The first three seconds"
+   ],
+   [
+    "capsule-art",
+    "Capsule art"
+   ],
+   [
+    "one-line-hook",
+    "The one line hook"
+   ]
+  ]
+ },
+ {
+  "slug": "demos-and-next-fest",
+  "num": "634",
+  "name": "Demos and Next Fest",
+  "title": "Steam demos and Next Fest: when, how long, what to expect",
+  "level": "core",
+  "tagline": "Test the demo on strangers before you spend your one festival on it",
+  "text": "Your demo is almost ready, and Steam’s big festival for demos is coming. It is tempting to keep yours secret and reveal it that morning. Then half the visitors get lost in your second room, and the week you waited a year for is over.\n\nA ==demo== lets people decide with their hands. The number to watch is ==median playtime==, the minutes that half your players reach. In surveys of 130 demos from 2022, the median was 14 minutes. In our picture, a confusing room stops people at minute seven. Releasing two months earlier gives you time to find it.\n\nWhere the demo ends matters too. Balatro’s first one stopped after 50 rounds. Its developer took it down and built one that ==limits the content== and lets people keep playing. A timer mostly stops the people who like your game best. A story game can end on a question instead.\n\n==Steam Next Fest== takes only unreleased games, needs a public demo, and each game may enter once. Valve’s page speaks of three editions a year. The February 2027 one was canceled in November 2026 because reviews were backed up and the event needed rework, with no replacement. The next is set for June 14 to 21, 2027. Check the page again before you plan around it.\n\nResults are uneven. In a February 2026 survey, games that entered with under 1,000 wishlists earned a median of 322. Those with 10,000 to 99,999 earned 5,215. Developers chose to answer, so the real middle is probably lower. For October 2026, with 7,319 demos, GameDiscoverCo estimated a median of 60 new wishlists. A festival seems to amplify interest that exists already.\n\nA demo costs real work: a second build, its own review, its own bugs. It can also show people that the game is not for them. That hurts, but it is cheaper to learn before launch.",
+  "sections": [
+   [
+    "When to use it",
+    "When the fun of your game is hard to explain and easy to feel, and a part of it is already polished. Valve’s own page generally suggests a demo at launch and names this case as an exception. Wait if the first ten minutes are still changing every week, and use a private playtest until then."
+   ],
+   [
+    "Implementation example",
+    "```\nPlan backwards (Steam rules read December 2026)\n  5 weeks before  build in review if press should see the demo\n  3 weeks before  last call for demo review\n  fest, 7 days    fix, answer, stream if you like it\n  after           leave the demo up, or say when it goes\n\nBetter: demo public 1 to 3 months before the fest\n  week 1  watch median playtime and where people quit\n  week 2  fix the worst place, send it to creators\n  repeat\n\nWhat goes in the demo\n  playing within a minute, no logo parade\n  the one thing that makes the game different\n  an ending that leaves a question, or a replayable loop\n  wishlist button: main menu, pause menu and end screen\n  feedback link, version number, no achievements\n  a save the full game can read, if that is cheap\n\nOne notification to your wishlisters\n  a button you press once, within 14 days of the demo release\n  2 weeks away from other wishlist emails\n```"
+   ],
+   [
+    "Common mistakes",
+    "Putting the demo out for the first time on the morning of the festival. Ending on a timer in the middle of the fun. A demo that shows everything, so nobody needs the game. Forgetting to republish the main store page, so the demo button never appears. Taking the demo down the day after, while people still have it in their library. Entering the festival a year before release because it is there: you get one."
+   ],
+   [
+    "Practice",
+    "Give your demo to three people who have never seen it and stay silent. Note the minute when each first smiles, first gets stuck and first wants to stop. Fix the earliest place where somebody got stuck, then repeat with two new people. It works if both get past that place without help. If nobody wanted to continue at the end, change the ending before you touch anything else."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages and wishlists"
+   ],
+   [
+    "running-a-playtest",
+    "Running a playtest"
+   ],
+   [
+    "streamers-and-creators",
+    "Streamers and creators"
+   ],
+   [
+    "launch-week",
+    "Launch week"
+   ]
+  ]
+ },
+ {
+  "slug": "press-kits-and-outreach",
+  "num": "635",
+  "name": "Press kits and outreach",
+  "title": "Press kits and how to email press and YouTubers",
+  "level": "core",
+  "tagline": "Write a short email to somebody who already plays games like yours",
+  "text": "You have a trailer, a store page and a list of the biggest gaming channels. You write one long email, send it to all of them, and hear nothing. The game may be fine. Most of those people never play that kind of game, and the few who do had to search your email for a picture and a link.\n\nTwo things fix most of it. A ==press kit== is one page where somebody can take everything they need to cover the game: facts, screenshots, a trailer they can download, and a logo with no background. A ==pitch== is an email of a few lines that says what the game is, why you wrote to this person, and where the key and the kit are.\n\nIn the demo a made-up digging game writes to made-up channels. Start with the three biggest, then switch to the ones that already play digging games, and count the videos.\n\nThe developer of Luck be a Landlord found much more success with YouTubers who cover similar games than with variety channels. Concealed Intent's developer counted: of the keys sent to YouTubers, 23% became a video, and of those sent to websites, 15% became a review. That was one small game in 2016. In a 2024 survey of over 150 games journalists, 62% said they get 11 to 50 pitches a day, and 72% put a relevant trailer, media kit and assets among the three things that matter most in one. A PR agency ran that survey, so it has a reason to like pitches.\n\nIt costs days of reading and watching before you write a word, and silence is the normal answer. Strangers will also ask you for keys. Some pretend to be a creator and sell what you send, so check that the address is the one ==on the channel itself==.",
+  "sections": [
+   [
+    "When to use it",
+    "When there is something to show: a store page, a trailer and a build that a stranger can play. Build the kit before the first announcement, and write again when there is real news, such as a demo, a date or a big update. Not when the only news is that the game exists, and not as a replacement for a store page that explains itself."
+   ],
+   [
+    "Implementation example",
+    "```\nPRESS KIT, one public page, no login\n  one sentence: what you do in the game\n  facts: developer, platforms, price, date, languages, contact\n  8 to 12 screenshots of play, full size, no text on them\n  trailer: a link to watch and a file to download\n  2 or 3 short GIFs\n  logo and main character as PNG with no background\n  key art as a layered file, for thumbnails\n  may people earn money from videos of the game? say yes or no\n  one .zip with all of it\n\nEMAIL\n  Subject: <Game>, <what kind of game>, out <date>, key inside\n  Hi <name>,\n  You played <similar game> last month, so I think this fits you.\n  <Game> is <one sentence>. <GIF>\n  Key: XXXXX-XXXXX-XXXXX   Embargo: none / <date, time, zone>\n  Store page: <link>   Trailer: <link>   Press kit: <link>\n  <your name>, <studio>\n\nLIST, one row per person\n  name | outlet | similar game they covered, with link\n  address, and where you found it | key | sent | reply | result\n```"
+   ],
+   [
+    "Common mistakes",
+    "Writing to the biggest names instead of the closest ones. Pasting the store description into the email. Leaving out the store link. Sending press a key that does not open before release: on Steam, early access for press needs a Release State Override key. Asking for coverage on launch day, when two thirds of the journalists in the 2024 survey wanted review copies three weeks ahead or more. Giving keys to whoever asks. Keeping the kit in a shared folder that asks people to request access."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Pick one game that is close to yours and search for its name with \"review\" and \"first look\". Write down five people who covered it in the last year, and for each one the link that proves it and the public address they give. Then write the email to the first of them in 80 words or fewer. Show it to a friend for ten seconds and take it away. It works if they can tell you what you do in the game and why you wrote to that person."
+   ]
+  ],
+  "related": [
+   [
+    "streamers-and-creators",
+    "Streamers and creators"
+   ],
+   [
+    "capsule-art",
+    "Capsule art"
+   ],
+   [
+    "one-line-hook",
+    "The one-line hook"
+   ],
+   [
+    "clones-and-fakes",
+    "Clones, fakes and scams"
+   ]
+  ]
+ },
+ {
+  "slug": "store-localization",
+  "num": "636",
+  "name": "Translating the store page and the game",
+  "title": "Which languages to translate your Steam game into",
+  "level": "core",
+  "tagline": "Translate the page first, watch who answers, then pay for the game",
+  "text": "Your game has a page in English and a budget for two or three languages. French, Italian, German and Spanish come to mind, because that used to be the standard set. Then look at who is on Steam now.\n\nValve's survey of November 2026 gives English 39.5% and ==Simplified Chinese== 21.9%. Russian follows with 10.2%, then Spanish from Spain and Brazilian Portuguese with more than 4% each. Italian has 0.7%. The demo gives two teams the same number of languages in a different order, and the second crowd lights up much faster.\n\nShare is only half of the choice. The other half is ==who cannot manage in English==. Tim Bender of the publisher Hooded Horse estimated that localization caused 35 to 40% of the new French and German wishlists, and over 90% of the new East Asian ones. That was a couple of its games in 2021, so use the direction, not the exact figure.\n\nStart with the ==store page==. It is a few hundred words, and Valve itself suggests watching wishlists by region afterward to choose languages for the game. Say on the page which languages the game has. Then the bill grows with every word. One agency listed 0.09 to 0.14 euros a word for most big languages in March 2026. At 0.12, a page of 600 words costs 72 euros per language, and a story game of 60,000 words costs 7,200.\n\nIt does not always pay. When Academia: School Simulator added more languages after release, only Thai had covered its cost after six months. And a bad translation reaches the very people you wanted. In 2025, Hollow Knight: Silksong was praised in English while its Simplified Chinese reviews fell to Mostly Negative, with the translation as a common complaint. Two credited translators had worked on it. ==Raw machine text== that no speaker has read is a bigger gamble, and you cannot see the mistakes yourself.",
+  "sections": [
+   [
+    "When to use it",
+    "As soon as the English page is stable, and before a festival or launch, when the most new people see it. Translate the game when a language shows real demand, or when few players of your genre in that market read English. Wait if the text still changes every week, or if you cannot keep the language up to date after release."
+   ],
+   [
+    "Implementation example",
+    "```\nRANK (one line per language)\n  language | % of Steam (survey month) | reads English? | my wishlists there\n  Simplified Chinese | 21.9 (Nov 2026) | my guess: ____ | ____\n  Russian            | 10.2            | ____           | ____\n  Portuguese-Brazil  |  4.3            | ____           | ____\n  German             |  2.9            | ____           | ____\n\nCOST = words x rate x languages\n  page   600 x 0.12 x 3 = 216 euros\n  game 5,000 x 0.12 x 3 = 1,800 euros, plus testing by the hour\n\nCOPIES TO PAY IT BACK\n  1,800 / 3 languages = 600 each\n  600 / what one copy leaves you in that country = ____ copies\n\nSEND THE TRANSLATOR\n  a build or video, screenshots, a list of names and terms,\n  who speaks each line, the space available, what the jokes mean\n\nBEFORE RELEASE\n  a second speaker plays the game and reads the page\n  fonts show every letter; the language list is true\n```"
+   ],
+   [
+    "Common mistakes",
+    "Ticking a language on the store when only the menu is translated. Choosing languages by country instead of by what people set Steam to. Translating the page and never saying that the game is in English. Pasting the page into a translator and publishing it unread. Mixing up Simplified and Traditional Chinese, or the Portuguese of Portugal and Brazil. Forgetting patch notes and new content, so the translation ages with each update. Reading only the overall review score, which can hide trouble in one language."
+   ],
+   [
+    "Why it matters today",
+    "Many small games still ship in one or two languages. Newzoo, as summarized in 2026, counted a median of 10 among the 1,000 biggest games on Steam. It also found that text in a language went with a player share 1.41 times as large on PC. The summary could not find how that figure was calculated, and games that can pay for translation differ in many other ways."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Open Valve's hardware survey, expand the language row and copy the top ten. Next to each, write how likely those players are to be comfortable in English, and the number of your wishlists from there if you have a page. Choose three languages and defend each in one sentence. Then find one released game like yours and filter its reviews by one of those languages, using your browser's translator to read ten of them. You did it well if you can name something that those players praise or complain about and the English reviews do not mention."
+   ]
+  ],
+  "related": [
+   [
+    "localization-ready-text",
+    "Text that is ready to translate"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "pricing-and-discounts",
+    "Pricing and discounts"
+   ],
+   [
+    "steam-visibility",
+    "Where store traffic comes from"
+   ]
+  ]
+ },
+ {
   "slug": "early-access",
   "num": "423",
   "name": "Early access",
@@ -133,6 +478,349 @@
    [
     "reward-schedules",
     "Reward schedules and drops"
+   ]
+  ]
+ },
+ {
+  "slug": "after-launch-sales",
+  "num": "637",
+  "name": "After launch",
+  "title": "After launch on Steam: updates, sales and the long tail",
+  "level": "core",
+  "tagline": "Give people a reason to come back, and know when the work stops paying",
+  "text": "Three weeks after launch, the graph looks like a cliff. You sold hundreds of copies in a day, and now it is six. It feels like the end. For most games this is the normal shape, and a good part of the copies are still to come.\n\nThat later part is the ==long tail==. GameDiscoverCo looked at about 5,000 Steam games released from mid-2023 to mid-2025. By its estimates, a median game had sold 2.59 times its first-week copies after one year and 3.32 times after two. The sample leaves out games with 1,000 copies or fewer in the first month, so a small launch may do worse.\n\nThe tail is a few spikes with quiet weeks between them. In the demo, compare doing nothing with joining the big sales. Then add updates and make each one cost more work. Some earn their weeks back. Later ones often do not.\n\nLost Ember shows a good case on Steam: 17,000 copies in week one, 74,000 after a year, 134,000 after two, most of them in promotions. Ebony Spire sold 120 in three weeks and more than 6,000 in a year, and its developer credits lucky attention for most of it. Winter Falling passed 13,000 copies in two and a half years. Its developer still calls the tail bad, with small rises at sales, videos and big updates.\n\nYou have a few tools to make a spike. A discount of 20% or more can send an email to people with the game on their wishlist. An ==update visibility round== shows your update on Steam’s front page to owners and wishlisters, and you start with only five. The developer of Krumit’s Tale used two and saw modest bumps. A ==bundle== lets fans pay only for the parts they are missing.\n\nEvery update also costs weeks you could give to the next game. Decide before you begin what result would make you continue. Fixing what you sold is a duty. Adding to it forever is a choice.",
+  "sections": [
+   [
+    "When to use it",
+    "From the second week after release until you decide to stop. Content updates suit games people replay or play together. For a short story game, fixes, sales, translations and new platforms usually make more sense than extra content."
+   ],
+   [
+    "Implementation example",
+    "```\nOne year, planned on one page (Steam rules read December 2026)\n  week 0-2    launch discount (7 to 14 days), fixes only\n  next        no discount until the 30-day cooldowns are over\n  month 4     update 1 + visibility round\n  next season seasonal sale, 20% or more to trigger wishlist emails\n  month 8     update 2 on the same day as a discount\n  each sale   same discount or slightly deeper, never a jump\n\nBefore a visibility round\n  a real update, announced in a post under 30 days old\n  no seasonal sale inside it: hidden days still count\n\nAfter each update, compare with the four weeks before it\n  extra copies x money kept per copy = earned\n  weeks of work x cost of a week     = spent\n  400 x $7 = $2,800    3 x $1,000 = $3,000\n\nStop adding content when two updates in a row earn less than\nthey cost, unless you chose to make them for another reason\n```"
+   ],
+   [
+    "Common mistakes",
+    "Judging the whole game by week three. Using all five visibility rounds on small patches. Reaching 75% off within months, which tells early buyers they paid too much. Raising the price just before a sale, which blocks discounts for 30 days. Announcing an update without a post a newcomer can understand. Promising a year of content before knowing whether anybody plays. Disappearing without a last word when you stop."
+   ],
+   [
+    "Practice",
+    "Open the public page of a game like yours that is two or three years old. In 20 minutes, note the dates of its updates from its news posts and of its discounts from a price-tracking site. Mark both on one timeline, and look at whether they come together. Now draw the same line for your game’s first year. It works if every mark has a reason, the 30-day gaps are respected, and you have written the result that would make you stop."
+   ]
+  ],
+  "related": [
+   [
+    "pricing-and-discounts",
+    "Prices and discounts"
+   ],
+   [
+    "launch-week",
+    "Launch week"
+   ],
+   [
+    "steam-visibility",
+    "How Steam shows your game"
+   ],
+   [
+    "finishing-a-game",
+    "Finishing a game"
+   ]
+  ]
+ },
+ {
+  "slug": "market-research",
+  "num": "638",
+  "name": "Market research",
+  "title": "Game market research: is there room in your Steam genre?",
+  "level": "deep",
+  "tagline": "Count the games that failed too, and treat every sales estimate as a range",
+  "text": "You want to make a puzzle game, so you look up the puzzle games you admire. They all did well. Of course they did: that is why you have heard of them.\n\nThis is ==survivorship bias==, and counting everything is the cure. Chris Zukowski does it every January. Of the puzzle games released on Steam in 2025, 14 passed 1,000 reviews. So did 15 open world survival craft games. On a list of hits the two look the same. Then the demo pours in the rest: about 4,000 puzzle games against 57. The ==hit rate== is about 1 in 287 for one and 1 in 5 for the other. The totals rest on tags, which many developers set wrong, and a survival game is usually a much bigger job.\n\nSteam does not publish sales, but anyone can count reviews. So people multiply. This number, ==sales per review==, moves. Among games launched in 2020, a survey of developers found a median of 38 and a usual range of 20 to 60. In a 2023 test on about 120 games, multiplying by 35 got the total right and landed within 30% of the truth for only 43% of the games. The tester sells estimates made another way, so read that with care. For one game, always write a range.\n\nThen ask what a normal game earns. The average follows a few giants, so look at the ==median==, and at who was counted. For games of 2025, Gamalytic's figure that October was $249. For games of 2026, We Love It had $1,728 in September. The second leaves out free games and paid ones without a single review, and both looked at games still young. Neither is \"what an indie game earns\".\n\nResearch cannot tell you if your game is good. By the time you ship, the numbers will be old. Use it to turn down bad bets, not to find a sure one.",
+  "sections": [
+   [
+    "When to use it",
+    "Before you commit more than a few months, when you choose between two ideas, and before you promise a sales number to a partner or to yourself. A jam game or a small game made to learn does not need it. Do it again if the project runs longer than a year."
+   ],
+   [
+    "Implementation example",
+    "```\n1  FENCE   one year, 2 tags together, paid games, at least 12 months old\n           example: Puzzle + Physics, checked by hand on 20 games\n2  COUNT   every release, also the ones with 0 reviews        N = 200\n3  SORT    by reviews in all languages, copy the quartiles\n             bottom quarter 2 | median 9 | top quarter 60\n             over 500 reviews: 6 games              hit rate 3%\n4  RANGE   copies = reviews x 20 / 35 / 60\n             median game   9 ->    180 /    315 /    540 copies\n             top quarter  60 ->  1,200 /  2,100 /  3,600 copies\n5  MONEY   copies x price x 0.4 to 0.6  (sales, tax, refunds, store cut)\n             top quarter at $10, low to high:  $4,800 to $21,600\n6  COMPARE with what the game costs you, your own months included\n7  LOOK    play 3 hits and 3 flops of the same size. What differs?\n\nMade-up counts. Write the date and the source beside your real ones.\n```\n\nThe 0.4 to 0.6 in step 5 is a rough share. GameDiscoverCo has called 58% of the gross normal, and warned that heavy discounts can push it far lower."
+   ],
+   [
+    "Common mistakes",
+    "Studying hits only. Quoting an average. Treating the output of a tool as sales data. Multiplying copies by today's full price. Comparing a game from last month with one from five years ago. Counting reviews in one language. Reading \"few games\" as an open gap, when it can also mean that few people want it or that the games are hard to make. Copying what is on top now, although it takes you two years to ship."
+   ],
+   [
+    "Common myths",
+    "\"There is one correct multiplier.\" It changes with the year, the price, discounts, how long people play and who they are. In 2023 GameDiscoverCo reported about 36 copies per review for games with under 100 reviews, and 53 for those with 1,000 to 10,000.\n\n\"More releases means fewer hits.\" In Zukowski's January counts, 2.4% of the games of 2024 passed 1,000 reviews and 3.0% of those of 2025. We Love It's median per game has meanwhile gone down from one release year to the next. More hits and more games that nobody sees can grow together."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes. Write down the three games you have in mind when you think of your genre. Then open the store search and filter by two tags that describe your idea. Pick one week from last year and note the review count of every game in it, the zeros too. Mark the median. It worked if you can say how far above the median your three games sit, and if you can name one flop that looks good to you. Ask yourself what kept it from being seen."
+   ]
+  ],
+  "related": [
+   [
+    "know-your-audience",
+    "Who your game is for"
+   ],
+   [
+    "crowded-stores",
+    "How crowded the stores are"
+   ],
+   [
+    "scope-and-cutting",
+    "Scope and cutting"
+   ],
+   [
+    "learning-from-postmortems",
+    "Learning from postmortems"
+   ]
+  ]
+ },
+ {
+  "slug": "steam-visibility",
+  "num": "639",
+  "name": "Steam visibility",
+  "title": "How Steam visibility works and what wishlists really do",
+  "level": "deep",
+  "tagline": "Learn what each part of the store reacts to, then feed that part",
+  "text": "A friend tells you that 7,000 wishlists switch on \"the algorithm\". A video says it is 100,000 now. You have 2,300 and a release date, and you wonder whether to cancel. Start with Valve's own answer, from a 2023 talk: there is no one algorithm. The store is a set of places, and each place listens to a different signal.\n\nThe signal behind most of them is ==player interest==, which Valve measures mainly by money and time spent. New & Trending takes new releases that pass a threshold Valve does not publish. Top Sellers ranks by revenue. Tags and languages decide who gets to see you. Clicks on your page do not count by themselves, and neither does your conversion rate. The review score matters mostly when it falls below 40% positive.\n\nA ==wishlist== does less than people say, and more than nothing. It puts a game on lists of upcoming releases, and it allows an email at launch, at 1.0, when a demo arrives, and for discounts of 20% or more. Beyond those lists, Valve says, wishlists are mostly not a factor. In the demo, change what you bring and watch which places light up.\n\nSince June 2026 the front page also carries the ==Personal Calendar==. It finds players with tastes like yours and shows what they wishlisted. Focus Grove got 10,538 visits from 1.3 million impressions on Popular Upcoming, and 27,001 visits from only 79,820 on the calendar. That is one game, in the first weeks of the new front page.\n\nNow the guesses. Chris Zukowski estimated that June that Popular Upcoming had moved from about 7,000 wishlists to about 100,000. His own list from the same month shows games with around 6,000 still on it. Valve says the calendar has no minimum. Treat every threshold as somebody's estimate with a date on it.\n\nBelieving in a magic number can cost you a good launch date, or money for wishlists from people who will never play. Steam can amplify interest. You still have to bring the first of it.",
+  "sections": [
+   [
+    "When to use it",
+    "When you plan a launch, a big update or a sale on Steam, when traffic falls and you want to know why, and when somebody quotes a wishlist threshold at you. Other stores work differently, so read their own pages."
+   ],
+   [
+    "Implementation example",
+    "```\nBefore launch (Valve's pages, read December 2026)\n  60 days ahead   exact release date public: calendar page possible\n  3 weeks ahead   front page part of the calendar possible\n  last 2 weeks    a delay of over 24 h removes you until release\n  tags, languages complete and true, checked against similar games\n\nAfter launch\n  5 update rounds to start with, each up to 30 days or 1M impressions,\n  shown to owners and wishlisters. Not during seasonal sales.\n\nRead the traffic report once a week, one line per place\n(the numbers here are Focus Grove's, June 2026):\n  place              impressions   visits   visits / impressions\n  Popular Upcoming   1,297,384     10,538    0.8%\n  Personal Calendar     79,820     27,001   33.8%\nThen ask: which signal feeds this place, and did I change it?\n```"
+   ],
+   [
+    "Common mistakes",
+    "Waiting for a wishlist number that Valve never published. Pushing clicks to the page and expecting rank. Adding popular tags that do not fit, which shows the game to people who will skip it. Moving the date in the last two weeks. Spending all five update rounds in early access and having none for 1.0. Starting a round just before a seasonal sale, when the days still count but the section is gone."
+   ],
+   [
+    "Common myths",
+    "\"You must know someone at Valve\": the 2023 talk says most visibility happens automatically, and even the promotions chosen by people are earned with sales and other player signals. \"A bad launch is final\": the same talk says Steam never makes a permanent decision about a game. \"A better review score lifts you\": from 40% positive up, Valve says the score is not a factor in automatic featuring."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes with a pencil. Open the Steam front page signed in, scroll down slowly, and list ten places where a game appears. Beside each, write the signal you think feeds it: wishlists, money and playtime, tags, or a person at Valve. Then check with Valve's Visibility page and mark each line known or guessed. Repeat in a private window. It worked if you can name two places that changed between the windows, and say which of your ten lines nobody outside Valve can confirm."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "know-your-audience",
+    "Know your audience"
+   ],
+   [
+    "launch-week",
+    "Launch week"
+   ],
+   [
+    "demos-and-next-fest",
+    "Demos and Next Fest"
+   ]
+  ]
+ },
+ {
+  "slug": "pricing-and-discounts",
+  "num": "640",
+  "name": "Pricing and discounts",
+  "title": "How to price an indie game and plan Steam discounts",
+  "level": "deep",
+  "tagline": "Pick a price you can defend, then plan the year of sales around the store’s waiting rules",
+  "text": "Launch is a month away and the price field is still empty. Ten dollars feels safe, twenty feels bold, and a friend says to start high because you can always discount. All three are guesses. You can do better in an afternoon by looking at what players already pay for games like yours.\n\nYour ==base price== is a comparison. Valve's advice is to buy and play similar games, read their reviews and learn what buyers feel they got for the money. It also says that undercutting is not the goal. Mario Kaiser chose $9.99 for Core Defense, mostly because its minimalist graphics hid the work in it, and grossed $20,186 in the first week. 20 Minutes Till Dawn matched the price of Vampire Survivors, $2.99, had no launch discount, and grossed about $538,000 in four days. Nobody knows what another price would have earned.\n\nThen come the other currencies. Steam sells in 37 of them, and a missing one makes your game impossible to buy there. It can convert your dollar price by ==exchange rate==, by purchasing power, or by a mix. Those are suggestions, and you set the final number.\n\nDiscounts follow a calendar, which the demo lets you fill. Read in December 2026, Steam's rules block sales for 30 days after release, after a price increase and after another discount. The big ==seasonal sales== skip only that last wait. A sale of ==20% or more== can email the people who wishlisted your game. At 15%, no email goes out.\n\nA deep cut has a cost too. When Abandon Ship went from 30% off in one festival to 60% off a year later, it sold 51% more copies and made about 20% less money. A low price is also hard to take back, because regular buyers have seen it. Go down slowly, and give each step a reason, such as an update.",
+  "sections": [
+   [
+    "When to use it",
+    "Before you announce a price, before you pick a release date, and every time a sale or a price change is on the table. Check again at the end of early access, when a price increase and a launch discount can block each other. The dates and limits here are Steam's; other stores have their own."
+   ],
+   [
+    "Implementation example",
+    "```\nPRICE\n  8 games a player would buy instead of mine:\n    name | price today | hours | review score | what looks richer than mine\n  my price: ____   because: ____\n  other currencies: which conversion? checked by hand: ____\n\nWHAT A SALE HAS TO SELL  (same money as at full price)\n  copies needed = 1 / (1 - discount)\n  20% off -> 1.25x    33% -> 1.5x    50% -> 2x    75% -> 4x\n\nYEAR  (example: release 3 February 2027, launch discount 10 days)\n  3 Feb    launch discount 15%, set before release\n  5 Mar    30 days since release: seasonal sales allowed\n  15 Mar   30 days since the launch discount: own sales allowed\n  18 Mar   Spring Sale 20%          email\n  27 Apr   own sale 20% + update    email\n  24 Jun   Summer Sale 25%          email\n  after each own sale: 30 days before the next own sale\n  price increase: no sale of any kind for 30 days\n```"
+   ],
+   [
+    "Common mistakes",
+    "Releasing less than 30 days before a seasonal sale and finding out that you cannot join it. Raising the price for 1.0 and losing the launch discount, because the increase starts its own 30 days. Forgetting to set the launch discount before release; it cannot be added after. Running 15% sales and wondering why no wishlist email went out. Accepting converted prices without looking at them, or leaving a currency empty. Reaching 50% off in the first weeks, which punishes the people who paid full price."
+   ],
+   [
+    "Common myths",
+    "\"Start high, you can always discount.\" Steam caps a launch discount at 40% and suggests 10% to 15%. After that you wait, and the high price is what every new visitor sees in the meantime.\n\n\"A bigger discount always earns more.\" It usually sells more copies. The developer of Academia: School Simulator counted about five times the usual units at both 20% and 25% off, and about ten times at 30%, though the last figure rests on two sales. Compare money as well as units."
+   ],
+   [
+    "Why it matters today",
+    "GameDiscoverCo looked at the 50 best-selling new paid games of each month. On the trend line, the median price fell from $19.50 in February 2023 to $15.64 in October 2025, while the average hardly moved. Cheaper hits have become more common. In September 2026 the trade press also reported that Valve will end its hand-picked calendar of deals in early 2027, in favor of offers chosen for each player. Read the discount page again before you plan next year."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes and a game you know that has been on Steam for about a year. Look up its price history on a public tracker and write down every sale: start, end and percent. Mark each one as launch, seasonal or its own. Now count the days between them and find one sale that the developer could not have started a week earlier, and say which rule stops it. You did it right if every gap you found obeys the 30-day rules, or if you can explain the exception. Then draw the next six months for your own game."
+   ]
+  ],
+  "related": [
+   [
+    "after-launch-sales",
+    "Updates, bundles and the long tail"
+   ],
+   [
+    "steam-visibility",
+    "Where store traffic comes from"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "early-access",
+    "Early access"
+   ]
+  ]
+ },
+ {
+  "slug": "launch-week",
+  "num": "641",
+  "name": "Launch week",
+  "title": "Steam launch week: checklist, first-week sales and refunds",
+  "level": "deep",
+  "tagline": "Prepare the week before it starts, then read it one day at a time",
+  "text": "You have 5,000 wishlists and a release date. A friend asks how many copies you will sell, and you would love a number to plan rent around. There is a sum for it, and it is much less certain than it looks.\n\nMultiply your wishlists by a ==sales-to-wishlist ratio==. GameDiscoverCo estimated a median of 0.15 copies per wishlist in the first week for games that launched with more than 25,000 wishlists between September 2024 and August 2025, and 0.10 for those priced above $10. The same article warns that results vary 10 to 20 times. In the demo, 5,000 wishlists become 750 copies. Four real launches are marked on the line. Forge Industry sold 104 copies from 2,500 wishlists. Krumit’s Tale sold 1,165 from about 1,400, a result its own article calls the very high end.\n\nSo plan for a ==range==, with a low case you can survive. Then prepare what you do control. On Steam, read in December 2026, both the page and the build are reviewed, the page must have been public for two weeks, and nothing goes live until you press the button. Valve says page reviews usually take 3 to 5 business days, but in November 2026 it also admitted significant delays. Submit weeks ahead.\n\nDuring the week, look at sales, ==refunds==, reviews and crashes each day, and fix what most people hit. Wishlist data arrives a day late. In a survey of 75 games, Steam’s Discovery Queue sent the better sellers similar traffic on day one and began to separate them by day three.\n\nSometimes the machine itself fails. Planet Centauri reached version 1.0 with 138,675 wishlists and sold 581 copies in five days. Nine months later Valve told the team that the launch emails had never gone out. Tell people yourself, everywhere you have an audience.\n\nThe cost is a week without new features, and probably a tired one. Valve calls launch day the starting line. Keep some energy for the week after.",
+  "sections": [
+   [
+    "When to use it",
+    "For any paid release, early access included, from about six weeks before the date until two weeks after it. A free game or a very small release can use the same checklist without the sales forecast. If the build still crashes or the page is not approved, move the date first: on Steam you can do that yourself until two weeks before it."
+   ],
+   [
+    "Implementation example",
+    "```\nSix weeks before\n  submit store page and build for review, leave room for a second try\n  check which big games and sales land on the same dates\nTwo weeks before (Steam locks the date)\n  set the launch discount now: it cannot be added after release\n  freeze features, fix crashes, test on a clean computer\n  write the launch post, creator emails and support replies\nLaunch day\n  release on a weekday, in hours when the whole team is awake\n  buy the game from a normal account, install, play, save, reload\n  check that the launch email reached a test wishlist\n  tell your Discord, newsletter and creators yourself\nEvery day, same hour\n  copies / refunds / new wishlists / reviews / crashes / top 3 complaints\n  one decision: what we fix today\n\nForecast: wishlists x ratio x (1 - refunds)\n  low     5,000 x 0.04 x 0.85 =   170 copies kept\n  middle  5,000 x 0.12 x 0.90 =   540\n  high    5,000 x 0.28 x 0.90 = 1,260\n```"
+   ],
+   [
+    "Common mistakes",
+    "Spending the middle forecast before it arrives. Submitting for review in the last week. Shipping a large untested patch on day two, which can break everyone’s saves. Asking for a review inside the game, which Steam’s rules forbid. Hoping for a second discount to rescue the week: after the launch discount, Steam allows no other for 30 days. Arguing with a bad review instead of fixing what it describes."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes and write your low, middle and high forecast with the sum above. For each one, write what you would do on day eight: the next patch, the next job, the next game. Then hand your launch-day list to somebody who has not worked on the release and ask them to explain each step back. It works if they never ask where something is or who does it, and if your low case does not end in debt."
+   ]
+  ],
+  "related": [
+   [
+    "store-page-and-wishlists",
+    "Store pages and wishlists"
+   ],
+   [
+    "steam-visibility",
+    "How Steam shows your game"
+   ],
+   [
+    "after-launch-sales",
+    "After launch: updates and sales"
+   ],
+   [
+    "early-access",
+    "Early access"
+   ]
+  ]
+ },
+ {
+  "slug": "marketing-budget-and-paid-ads",
+  "num": "642",
+  "name": "Marketing budget and paid ads",
+  "title": "Indie game marketing budget: do paid ads pay back?",
+  "level": "deep",
+  "tagline": "Work out what a wishlist is worth to you before you buy the first one",
+  "text": "You have $3,000 left for marketing. An ad platform offers a coupon, and somebody online says that a dollar buys a wishlist. Three thousand dollars, three thousand wishlists: it sounds like a shop. Before you pay, ask how much of each dollar can come back.\n\nThe sum is short. Take your price, the average discount and what is left after the store's cut, tax and refunds. Multiply by the share of those wishlists that buy. The result is your ==break-even cost==. For a $15 game sold on average at 85% of its price, with 60% reaching you and 10% of wishlists buying, it is about 77 cents. The demo puts that line next to three costs that developers really paid.\n\nThey paid more. Patrick Tang spent $4,365 on This Grand Life 2 in 2024, at about $1.10 per wishlist. The developer of Match Morphosis got around 600 for $925 in 2025. Melos Han-Tani spent $7,000 on Danchi Days at $1.79 to $1.94, and expected it to pay back over five years. After release came a correction: Reddit wishlists had bought less often than other wishlists, and the ads were ==likely not worth it== except for very big games or an obvious niche.\n\nSo where can ads pay? With a higher price, a genre people recognize in one picture, and a page that already turns visitors into wishlists. A ==small test== tells you. Chris Zukowski suggests $10 to $20 a day, raised only once wishlists follow. All of these are single cases, and people whose ads failed may be less eager to write about it.\n\nYour numbers will also be blurry. Steam credits an ad only if the person is signed in and acts within ==72 hours==. Somebody who sees it on a phone and searches later on a PC is not counted. And money spent on ads is gone from the cover art and the trailer, which also work on everybody who finds you for free.",
+  "sections": [
+   [
+    "When to use it",
+    "When you have money to spend on being seen and must choose where. Consider ads if the store page already works and your break-even is above what others paid, which is easier at $30 than at $15. A grant that has to be spent on marketing is another fair reason. Leave ads out if the budget is your living money, the page is unfinished, or you count on them to rescue a game that people see and pass by."
+   ],
+   [
+    "Implementation example",
+    "```\nSPEND IN THIS ORDER, stop when the money ends\n  1. store cover art        2. trailer\n  3. page text in 2 or 3 languages\n  4. fees of festivals that guarantee a place on the store\n  5. an ad test you can afford to lose\n\nBREAK-EVEN\n  price                          $15.00\n  x average after discounts        0.85\n  x left after cut, tax, refunds   0.60   = $7.65 per copy\n  x wishlists that buy             0.10   = $0.77 per wishlist\n  try 0.03 and 0.15 too: that is your honest range\n\nTEST  (2 weeks at $20 a day = $280)\n  audience: 2 communities of close relatives of your game\n  ads: 3 pictures of play, one line each, a UTM link per ad\n  day 0: write down wishlists per day over the last 14 days\n  every 3 days: visits, wishlists, cost per wishlist\n  stop an ad: 100 tracked visits and no wishlist\n  stop everything: day 14, or cost above twice the break-even\n```"
+   ],
+   [
+    "Common mistakes",
+    "Judging ads by clicks or views. Aiming at every gamer instead of the communities of similar games. Sending one link for all ads, so that no result can be traced. Spending everything in launch week, before you know which picture works. Changing the ad daily, which keeps the platform from settling. Counting the wishlists of a festival week as the work of the ads. Cutting phones because the game is for PC: in two of these cases about 90% of the visits came from phones."
+   ],
+   [
+    "Common myths",
+    "\"One dollar, one wishlist.\" That was one person's experience in 2022, and the newer cases here cost more. Its author also guessed that bought wishlists convert at 1% to 10%, and wrote that he did not know whether ads return their cost.\n\n\"All wishlists are the same.\" In data on 160 games, those released in 2023 to 2025 sold a median of 0.22 copies in the first month per wishlist at launch. That counts every buyer, also those who never wishlisted, so do not use it as the rate for wishlists you bought."
+   ],
+   [
+    "Practice",
+    "Take 20 minutes and a spreadsheet. Put in your price, 0.85 and 0.60, and calculate the break-even cost for 3%, 10% and 15% of wishlists buying. Next, open the pages of three games like yours and write one ad line for each of your two best screenshots. Show both to somebody who does not know the game, for three seconds, and ask what you do in it. You did it well if you can state the most you would pay per wishlist, and one result that would make you stop. If your break-even is under a dollar, write down what you would buy with the money instead."
+   ]
+  ],
+  "related": [
+   [
+    "measuring-social",
+    "UTM links and what cannot be tracked"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "capsule-art",
+    "The store image"
+   ],
+   [
+    "pricing-and-discounts",
+    "Pricing and discounts"
+   ]
+  ]
+ },
+ {
+  "slug": "publisher-or-self-publish",
+  "num": "643",
+  "name": "Publisher or self-publish",
+  "title": "Game publisher or self-publish: deals, recoup, contracts",
+  "level": "deep",
+  "tagline": "Work out when you get paid before you look at the percentage",
+  "text": "A publisher offers $300,000 to finish your game, and then half of the income. It sounds like the money is yours and the rest is shared. In most deals the ==advance== is closer to a loan that only the game repays: if the game fails you owe nothing, but until it is paid back, much or all of the income goes to the publisher.\n\nThat phase is called ==recoup==, and it decides more than the split does. Say the publisher may recover the $300,000 plus $100,000 of outside costs, and takes everything until then. The game has to earn $400,000 after the store's cut before you see a dollar. In the demo, deal A works like that and then pays you 50%. Deal B pays you 40% from the first sale and 60% after. When the game has earned $1 million, A has paid you $300,000 and B about $467,000.\n\nReal contracts vary widely. Voyer Law, a firm that advises studios and publishers, studied over 130 agreements signed between 2017 and 2026. With an advance, the median advance was $270,000, developers got 57.9% on average, and in 37% of deals the publisher was repaid before any sharing began. Without an advance they got 67.9%. These are contracts the firm could collect, not a survey of the whole market.\n\nA good publisher also brings testers, translations, console contacts and people who know the press. LocalThunk hired a lawyer, called studios that had worked with Playstack, and signed because of its plan for Balatro. The other side is control. Mojiken said in 2022 that its publisher hid a grant and would not return console rights to A Space for the Unbound. The publisher said it had honored the contract.\n\nMoney is hard to find now. In GDC's survey of November 2026, half of respondents said their company runs mainly on its own money, and 15% said publishing deals. One publisher says about 75% of its business is now paid services for studios that fund themselves. So there is a middle road: keep the rights, and ==hire the missing skill==.",
+  "sections": [
+   [
+    "When to use it",
+    "Look for a publisher when you can name what is missing: money to finish, console ports, languages, or marketing you cannot do. Publish yourself when the game is nearly done, you can pay for the rest, and somebody on the team will really do the store page, the festivals and the emails. A company that brings neither money nor a written plan has to explain what its share is for."
+   ],
+   [
+    "Implementation example",
+    "```\nAll amounts are after store cut, refunds and sales tax.\n\nowed     = advance x (1 + markup) + costs they may recover\nrepaid   = owed / publisher share during recoup\nyou(R)   = R x your early share                      while R < repaid\n         = repaid x early share + (R - repaid) x your later share\n\nadvance $300K, no markup, outside costs $100K, owed $400K\n\ngame earns     A: 0% then 50%    B: 40% then 60%\n$200K          $0                $80K\n$400K          $0                $160K\n$667K          $133K             $267K   (B is repaid here)\n$1M            $300K             $467K\n$1.6M          $600K             $827K\n\nA 15% markup makes owed $445K, and A starts to pay later.\n\nWould you earn more alone?\n  alone, the game earns $1M and you paid the $400K: $600K left\n  deal A pays you $600K when the game earns $1.6M\n  so this publisher must lift income by 60% for you to be even\n  but alone, you must find the $400K, and lose it if the game fails\n```"
+   ],
+   [
+    "Clauses to take to a lawyer",
+    "Read each one as \"what are they allowed to do\", and ask what happens on the worst day. Definition of net revenue: list every cost that may be deducted, with a cap and written approval. Recoup: ask for a share from the first sale, and no markup. Statements and audit: monthly or quarterly, with the right to inspect the books. Milestones: who approves, how fast, and how many tries. Rights: name the platforms and languages, and get back any that are not used by a date. Ownership: the game, name and code stay yours, even after a breach. Term: a number of years, not forever, with a short clear exit. Sequels: a right to negotiate, not a right to publish on the same terms. Competing games: strike it or narrow it. Price cuts and bundles: your approval. Store page: who owns the Steam app, and how it is transferred. Bankruptcy or sale of the publisher: rights return to you."
+   ],
+   [
+    "Common mistakes",
+    "Comparing the final split and ignoring what is repaid first. Signing without a lawyer who knows game contracts. Budgeting on royalties for the months right after launch: under a deal like A there may be none, so plan the cash. Taking a \"50% share\" of ownership as harmless: a lawyer who negotiates these deals warns that in North America each co-owner may be able to use the whole. Asking the publisher for references instead of finding the studios yourself, including those whose games sold badly."
+   ],
+   [
+    "Why it matters today",
+    "Public examples are rare but they exist. Raw Fury still shares its agreement on its site, on a page updated in October 2026. The version published in 2020 took 100% until the advance plus 15% was repaid, then split 50/50, and let the publisher stop payments with 30 days' notice. The copy annotated by developer Jan Willem Nijman marks what they would refuse. A dispute that reached the High Court in London in 2026 shows the milestone risk: under the agreement for Six Days in Fallujah, a publisher that rejected a milestone and two new tries could take over development and ask for the source code. The court refused to give either side control before trial, so nobody had won."
+   ],
+   [
+    "Practice",
+    "Take 25 minutes. Open the annotated Raw Fury agreement in the sources and find four things: what is deducted before the split, when the publisher can stop paying, who owns the game after a breach, and how you leave. Write one sentence for each in plain words. Then put your own budget into the formula above and mark the income at which you are first paid. It worked if you can tell a friend that number and one clause you would ask to change, without opening the contract."
+   ]
+  ],
+  "related": [
+   [
+    "market-research",
+    "Market research"
+   ],
+   [
+    "marketing-budget-and-paid-ads",
+    "Marketing budget and paid ads"
+   ],
+   [
+    "scope-and-cutting",
+    "Scope and cutting"
+   ],
+   [
+    "pricing-and-discounts",
+    "Pricing and discounts"
    ]
   ]
  }

@@ -112,5 +112,510 @@
     "why": "PEGI names games of chance normally played in casinos and puts their simulation at 18, whatever the coins are worth. ESRB draws a line at real money. A gentle style does not cancel one strict item, so swap the machine for a game of skill."
    }
   ]
+ },
+ "know-your-audience": {
+  "question": "Your platformer has soft, cute art and levels that take thirty tries. Playtesters who love very hard platformers have a great time. How should the page present it?",
+  "answers": [
+   "As a hard platformer, with a failed jump and a retry in the first pictures",
+   "As a cozy platformer, because the art is the first thing that people notice",
+   "As a game for all ages, so that neither of the two groups feels left out"
+  ],
+  "why": "The people who enjoy it are looking for difficulty, so the page has to show it. Following the art brings in people who want to relax and will be disappointed. Speaking to everyone hides the game from the group that would love it.",
+  "practice": [
+   {
+    "question": "You have one free place among your top five tags, and all of these are true of your game. Which adds the most?",
+    "answers": [
+     "Party-Based RPG",
+     "Singleplayer",
+     "Adventure"
+    ],
+    "why": "Few games carry the first tag, so sharing it says a lot. Singleplayer and Adventure sit on so many games that they hardly separate yours from the rest."
+   },
+   {
+    "question": "Which list of comparable games tells you the most about your small farming game?",
+    "answers": [
+     "Two small recent farming games and one older favorite",
+     "The three farming games that have sold the most copies",
+     "Three great games you love, each from another genre"
+    ],
+    "why": "Small recent games show what players expect and pay now from a team like yours. The best sellers are exceptions. Games from other genres describe your taste, not your player."
+   },
+   {
+    "question": "Five strangers see your page. Four of them name the same game, and it is not on your list. What now?",
+    "answers": [
+     "Look into that game, since it is what your page says to people",
+     "Explain your list to them, since they have not played it yet",
+     "Keep your list, since five people are too few to learn from"
+    ],
+    "why": "You will not be there to explain when a visitor sees the page. Five people cannot give you a percentage, but four with the same answer is a strong hint about what the page is saying."
+   }
+  ]
+ },
+ "one-line-hook": {
+  "question": "You make a puzzle game in which your shadow can pick up things that you cannot. Which line should go on the page?",
+  "answers": [
+   "Send your shadow to grab the things you cannot reach. A puzzle game.",
+   "In a fading realm, a lone wanderer must face the shadow within them.",
+   "A puzzle game with 60 levels, two endings and a hand-drawn world."
+  ],
+  "why": "The first line gives the action, the twist and the genre, so a stranger could repeat it. The second is a mood that fits many games. The third is true and useful further down, but nothing in it belongs to this game only.",
+  "practice": [
+   {
+    "question": "After two seconds, testers say \"beautiful, a forest\" but cannot say what you do. What do you change first?",
+    "answers": [
+     "The picture, so that it shows the player in the middle of the action",
+     "The time, so that the testers get ten seconds to take in the details",
+     "The colors, so that the forest looks unlike any other in the feed"
+    ],
+    "why": "The picture says forest and nothing else. More time hides the problem, because a feed does not give it. New colors would only give you a prettier forest."
+   },
+   {
+    "question": "A line tests well: everybody remembers \"the horse eats the level\". In the build, this happens once. What should you do?",
+    "answers": [
+     "Build the game around it, or find a line for what the player mostly does",
+     "Keep the line, since the trailer can show people the rest of the game",
+     "Keep the line and add a note at the bottom of the page about the horse"
+    ],
+    "why": "A hook is a promise about what the game is like. If it appears once, buyers will feel tricked, and a trailer or a small note will not change that. A strong reaction can also be a reason to change the game."
+   },
+   {
+    "question": "Your game is a calm, well-made city builder with no strange idea in it. What is the most sensible line?",
+    "answers": [
+     "A plain one that says which city you build and how it feels to build it",
+     "A bold one that calls it a unique new take on the classic city builder",
+     "A mysterious one that makes people click to find out what the genre is"
+    ],
+    "why": "A clear promise of an experience people already want can be enough. Calling it unique says nothing they can picture. Hiding the genre loses the people who are looking for it."
+   }
+  ]
+ },
+ "capsule-art": {
+  "question": "Your illustration looks great on the front page, but nobody can read the title in search results. You have one day. What do you change?",
+  "answers": [
+   "Compose a new small capsule where the title nearly fills the picture",
+   "Raise the resolution of the file, so that the letters stay sharp in the list",
+   "Brighten the whole illustration, so that it stands out among its neighbors"
+  ],
+  "why": "The list shows 120 x 45 pixels whatever you upload, so extra resolution is thrown away. More brightness does not make small letters bigger. Steam lets the small capsule differ from the other art, so give that size its own layout.",
+  "practice": [
+   {
+    "question": "You changed the capsule on Monday. By Friday the click-through rate rose from 0.8% to 1.1%, on 3,000 impressions each week. What can you say?",
+    "answers": [
+     "Not much yet: that is about 24 clicks against 33, which chance can explain",
+     "It worked: a rise of more than a third is far too large to be an accident",
+     "It failed: a capsule that works should at least double the rate in a week"
+    ],
+    "why": "The percentages hide how few clicks there are. Seeing a change of this size with confidence takes about 20,000 impressions per version. Until then neither success nor failure is shown, so keep everything else still and wait."
+   },
+   {
+    "question": "Your game wins a festival prize. Where should the award appear on Steam?",
+    "answers": [
+     "In the awards space on the store page, with the capsules left as they are",
+     "On the small capsule only, since that is the one that most shoppers will see",
+     "On every capsule for two weeks, using a time-limited asset override for it"
+    ],
+    "why": "Awards are not allowed on capsules. An override is for new content that players can use now, such as an update, so it does not make an award acceptable. The store page has a space made for it."
+   },
+   {
+    "question": "An artist asks what to paint for your base-building game about beavers. Which brief gives the best chance of a capsule that works small?",
+    "answers": [
+     "One beaver placing a log, title included, and roughs shown at 120 x 45",
+     "The whole colony at work across the valley, with room for a title on top",
+     "Full freedom to interpret the game, followed by a review of the final art"
+    ],
+    "why": "One subject doing one thing survives shrinking and shows the kind of game. A valley full of animals becomes texture. Seeing the small size only at the end means that a problem of composition is found when it is expensive to fix."
+   }
+  ]
+ },
+ "game-trailers": {
+  "question": "Your trailer opens with a four second logo, six seconds of story text, then combat. You may change one thing before it goes on the store page. Which change helps most?",
+  "answers": [
+   "Put one clear shot of combat in front, and let the logo and text follow it",
+   "Shorten the logo to two seconds, so that the story begins sooner for viewers",
+   "Add a voice that reads the story text, so that the opening feels less empty"
+  ],
+  "why": "A visitor wants to know what they will do, and may be gone in ten seconds. A shorter logo still leaves eight seconds without play, and a voice does nothing for someone who watches muted.",
+  "practice": [
+   {
+    "question": "You have a slow, beautiful trailer that worked in a live showcase. What should go first on the Steam page?",
+    "answers": [
+     "A cut that starts with play, with the showcase version in the second slot",
+     "The showcase version, as it has already proved that it can hold an audience",
+     "Both joined into one long video, so that no visitor has to choose between them"
+    ],
+    "why": "A show audience sits and waits. A store visitor has other games one click away. Steam shows two trailers before the screenshots, so both can have a place."
+   },
+   {
+    "question": "A friend says your strategy game trailer looks clean because you hid the interface. Strangers cannot name the genre. What do you try?",
+    "answers": [
+     "Show the interface again in the shots where the player gives orders",
+     "Write the genre in large letters over the first shot of the trailer",
+     "Replace the wide shots with close views of the units in the battle"
+    ],
+    "why": "People read an interface as a sign of the genre. A label tells them without showing them, and close views hide the orders that make it a strategy game."
+   }
+  ]
+ },
+ "demos-and-next-fest": {
+  "question": "Your roguelike demo ends after 20 minutes on a timer. Median playtime is 19 minutes, and many players ask for more. What should you change first?",
+  "answers": [
+   "Remove the timer and limit the content, so that keen players can replay it",
+   "Shorten it to ten minutes, so that people leave while they still want more",
+   "Keep it, because a median this close to the limit shows the length is right"
+  ],
+  "why": "The players who like the game most are the ones hitting the wall. A median right under the limit says that the timer is setting the number, so you cannot see how long people would stay.",
+  "practice": [
+   {
+    "question": "You have 400 wishlists, a demo nobody outside the team has played, and a Next Fest in three weeks. Release is a year away. What is the best plan?",
+    "answers": [
+     "Skip this one, release the demo, improve it, and enter closer to launch",
+     "Enter now, since the festival gives every game the same traffic all week",
+     "Enter now, and enter again next year with a better version of the demo"
+    ],
+    "why": "A game may enter once. The random exposure lasts only the first few days, and in surveys games with few wishlists earned little. A year leaves time to improve both the demo and the audience."
+   },
+   {
+    "question": "Your demo is released, but no wishlisters have heard about it. Which step is easy to miss on Steam?",
+    "answers": [
+     "Pressing the notification button within two weeks of the release",
+     "Waiting for the email that goes out when a festival has opened",
+     "Asking Valve to include the demo in the next wishlist email"
+    ],
+    "why": "The demo notification is sent only if you trigger it, once, within 14 days. It is separate from Next Fest, which does not give you a second one."
+   }
+  ]
+ },
+ "press-kits-and-outreach": {
+  "question": "You made a small train puzzle game and have one afternoon for outreach. Which plan is most likely to get it played?",
+  "answers": [
+   "Five personal emails to channels that covered a train or puzzle game this year",
+   "One email to the fifty largest gaming channels, with a key and a full press kit",
+   "One press release sent to two hundred sites, with a trailer and clear dates in it"
+  ],
+  "why": "All three have good material, so the difference is who gets it. People who already play this kind of game have an audience waiting for it. Large variety channels and long lists mostly reach people with no reason to open the email.",
+  "practice": [
+   {
+    "question": "An email says it comes from a YouTuber with 300,000 subscribers and asks for three keys. The channel is real and fits your game. What do you do first?",
+    "answers": [
+     "Compare the sender with the contact address shown on the channel itself",
+     "Send one key instead of three, since the channel fits and the risk is small",
+     "Ask for a link to the channel and its latest videos before you send a key"
+    ],
+    "why": "The channel is real, but that says nothing about who wrote the email. A scammer can send you the links too. Only the address published on the channel connects the two, and one key is still a key to sell."
+   },
+   {
+    "question": "Your game comes out on Steam in four weeks. Reviewers write back that the key works but the game will not start. What went wrong?",
+    "answers": [
+     "They got standard release keys, which unlock only once the game is out",
+     "They activated keys too early, and have to wait for the embargo to end",
+     "They need to be added to a test branch before any key can be activated"
+    ],
+    "why": "A default release key can be activated at any time but the game stays locked until release. Press need Release State Override keys. An embargo is a request to people, and Steam knows nothing about it."
+   },
+   {
+    "question": "A creator loved your game but says making the thumbnail was painful. What was most likely missing from the press kit?",
+    "answers": [
+     "The character and the logo as separate images with no background",
+     "A longer fact sheet with the story of the studio and its past games",
+     "More screenshots, at least thirty, from every area of the finished game"
+    ],
+    "why": "A thumbnail is assembled from pieces. Cut-out art and a cut-out logo save an hour of erasing backgrounds. More text or more full screenshots do not help with that."
+   }
+  ]
+ },
+ "store-localization": {
+  "question": "You can pay for one translation of a text-heavy game that is new on Steam. Your page is in English and the visits come from everywhere. Which choice has the best reason behind it?",
+  "answers": [
+   "Simplified Chinese: a large share of Steam, and few would buy in English",
+   "German: a large market in Europe, and its players spend freely on PC games",
+   "Italian: a small market, so your game would face fewer translated rivals"
+  ],
+  "why": "You want many people who would not have come otherwise. Many German players manage in English, so part of those sales happen anyway. Few rivals do not help if few players use the language.",
+  "practice": [
+   {
+    "question": "You translated only the store page into Japanese. What belongs near the top of that page?",
+    "answers": [
+     "A clear line that the game itself is in English for now",
+     "A line asking people to excuse the quality of the text",
+     "Nothing special, since the language table already says it"
+    ],
+    "why": "People who read a Japanese page expect a Japanese game. Saying it early avoids refunds and angry reviews. The table is easy to miss, and an apology for the text answers another question."
+   },
+   {
+    "question": "The overall score is 88% positive. Sales in one region stopped a week after you added its language. What do you check first?",
+    "answers": [
+     "The reviews written in that language, read by a fluent speaker",
+     "The overall score again next month, once more reviews arrive",
+     "The price in that region, since the score shows the game is fine"
+    ],
+    "why": "An overall score can hide one language where the game reads badly. The timing points to the new text. The price is worth a look later, but it did not change that week."
+   },
+   {
+    "question": "A friend offers to run all 8,000 words through a machine translator tonight. The festival is in five weeks. What is the best use of that offer?",
+    "answers": [
+     "As a draft that a paid fluent speaker corrects with the game open",
+     "As the final text, with a note that players may report mistakes",
+     "As the final text in minor languages, where fewer people will read it"
+    ],
+    "why": "You cannot judge the result, and the first readers are the people you wanted to win. A note shifts the work to them, and a small audience notices errors just as much. A speaker with context can turn a draft into real text in five weeks."
+   }
+  ]
+ },
+ "after-launch-sales": {
+  "question": "Your third update took five weeks and shipped on the first day of a 40% sale. Copies that week were eight times normal. What did the update bring?",
+  "answers": [
+   "Unknown: compare with an earlier sale that had no update beside it",
+   "Eight times normal sales, so the next one deserves five weeks too",
+   "Nothing, because people who buy in a sale only respond to the price"
+  ],
+  "why": "Two things happened on the same day. A similar sale without an update tells you roughly what the discount does alone, and the rest may belong to the update.",
+  "practice": [
+   {
+    "question": "A small balance patch is ready, five days before the Steam Summer Sale. Should you start an update visibility round?",
+    "answers": [
+     "No, keep the round for a large update away from a seasonal sale",
+     "Yes, because the sale brings the biggest crowd to the front page",
+     "Yes, since a patch that small would go unnoticed without a round"
+    ],
+    "why": "Rounds are normally hidden during seasonal sales while their 30 days keep running. They are also meant for major updates, and you start with only five."
+   },
+   {
+    "question": "A six-hour story game sold 900 copies in week one, and most owners have finished it. Which plan fits best?",
+    "answers": [
+     "Fix problems, join the sales, and start on the next game",
+     "Release a free chapter each month to keep the owners playing",
+     "Go to 80% off at once, while people still remember the launch"
+    ],
+    "why": "Monthly chapters cost a lot for a game people play once, at a size where extra copies pay little. Rushing to a deep discount uses up every later step."
+   }
+  ]
+ },
+ "market-research": {
+  "question": "Two genres each had 12 games with over 1,000 reviews last year. What do you need next to compare your chances?",
+  "answers": [
+   "How many games each genre released, the unnoticed ones included",
+   "How much the best of the 12 games earned in each of the genres",
+   "How many reviews the 12 games have on average in each genre"
+  ],
+  "why": "Twelve out of 60 and twelve out of 4,000 are very different bets. The other two answers look only at games that already made it, so the failures stay hidden.",
+  "practice": [
+   {
+    "question": "A game has 400 reviews. A partner asks how many copies it sold. What is the honest answer?",
+    "answers": [
+     "Somewhere around 8,000 to 24,000, estimated from its reviews",
+     "About 14,000, since 35 copies per review is the usual number",
+     "Nobody can say anything, because Steam does not publish sales"
+    ],
+    "why": "With 20 to 60 copies per review, 400 reviews gives that range, and some games fall outside it. A single number hides an error that is often large. A range is still far more useful than nothing."
+   },
+   {
+    "question": "One report says that the median new game earned $249, another says $1,728. What do you check first?",
+    "answers": [
+     "Which games and which months each of the reports counted",
+     "Which of the reports comes from the better-known company",
+     "Which of the numbers is closer to what other people quote"
+    ],
+    "why": "Leaving out games without reviews raises a median, and so does more time on sale. A known name does not tell you what was counted, and a number can be quoted often and still answer another question."
+   },
+   {
+    "question": "Your tags match only nine games in three years, and all nine had few reviews. What is the best reading?",
+    "answers": [
+     "A warning: play them and find out if anybody wants this",
+     "A gap: with so little competition you will be easy to find",
+     "An accident: nine games are too few to say anything at all"
+    ],
+    "why": "Low supply is good only when there is demand, and nine quiet games are a reason to doubt it. Nine games prove nothing, but playing them can show whether the idea or the execution failed."
+   }
+  ]
+ },
+ "steam-visibility": {
+  "question": "Your game launches in ten weeks with 2,300 wishlists. A forum says you need 100,000 to be seen. What do you do?",
+  "answers": [
+   "Publish an exact date, fix tags and languages, and keep bringing players",
+   "Move the launch back until the page passes the number the forum gives",
+   "Buy traffic to the page, since more visits raise the rank by themselves"
+  ],
+  "why": "The number is an outside estimate for one list, and Valve says the calendar has no minimum. An exact early date opens the calendar. Page traffic by itself does not affect visibility, so ads would help only if those people buy or play.",
+  "practice": [
+   {
+    "question": "Nine days before release you find a bug and think of moving the date by a week. What should weigh in the decision?",
+    "answers": [
+     "The delay takes you off the Personal Calendar until the game is out",
+     "The delay deletes the wishlists, so the launch email reaches nobody",
+     "The delay costs nothing, since the calendar follows the newest date"
+    ],
+    "why": "Inside two weeks, a delay of over 24 hours removes the game until it releases. Wishlists stay. Shipping a broken build can still be worse, so weigh the two."
+   },
+   {
+    "question": "A post sent 20,000 visitors to your page, yet the store shows the game no more than before. Why?",
+    "answers": [
+     "Visits alone are not a signal; purchases and playtime are",
+     "Visits from outside Steam lower the rank for some weeks",
+     "Visits count only once the page has passed ten reviews"
+    ],
+    "why": "Valve says page traffic is not a factor. It helps only through what people do next. Its documentation mentions no penalty for outside visits, and no review count that makes them matter."
+   },
+   {
+    "question": "Popular Upcoming gave 700,000 impressions and 11,000 visits. The calendar gave 105,000 and 33,000. What does that tell you?",
+    "answers": [
+     "The calendar showed the game to people who were more likely to care",
+     "The calendar is broken, as fewer impressions must mean less interest",
+     "The list is better, since impressions are what the store rewards you for"
+    ],
+    "why": "Matching beats volume: about 31% clicked in one place and 1.6% in the other. Impressions are an opportunity, and the store does not reward them."
+   }
+  ]
+ },
+ "pricing-and-discounts": {
+  "question": "You release on 3 June with a launch discount. The Summer Sale starts on 24 June. What happens?",
+  "answers": [
+   "You cannot join: fewer than 30 days have passed since release",
+   "You can join: seasonal sales are exempt from the 30-day waits",
+   "You can join only if you skip the launch discount in early June"
+  ],
+  "why": "Seasonal sales are exempt from the wait after another discount, and from nothing else. The wait after a release still applies, with or without a launch discount.",
+  "practice": [
+   {
+    "question": "Your game leaves early access on 1 October. You want a higher price and a launch discount. Which plan works?",
+    "answers": [
+     "Raise the price in August, then release in October with the discount",
+     "Raise the price on 1 October and start the launch discount that day",
+     "Start the launch discount on 1 October and raise the price during it"
+    ],
+    "why": "Any price increase blocks discounts for 30 days, so it has to come well before the launch. The price also cannot change while a discount is running."
+   },
+   {
+    "question": "You have 6,000 wishlists and want them to hear about your spring update. Which sale do you pick?",
+    "answers": [
+     "20% off, a month and a half after your last sale has ended",
+     "15% off, a month and a half after your last sale has ended",
+     "30% off, two weeks after your last custom sale has ended"
+    ],
+    "why": "The wishlist email needs 20% or more, so 15% is silent. The 30% sale never starts, because two weeks is less than the 30-day wait."
+   },
+   {
+    "question": "At full price you sell 40 copies in a normal week. At 50% off you sell 70. What did the sale do that week?",
+    "answers": [
+     "Earned less than usual, since it needed 80 copies to match",
+     "Earned more than usual, since it sold 30 copies more than before",
+     "Earned the same, since half the price brought twice the interest"
+    ],
+    "why": "At half price you need twice the copies for the same money. The extra players may still be worth having, but that is a reason to write down, not income."
+   }
+  ]
+ },
+ "launch-week": {
+  "question": "You launch with 8,000 wishlists at $15. A ratio of 0.10 gives 800 copies in week one. How should you use that number?",
+  "answers": [
+   "As the middle of a wide range, with a plan that survives a far lower week",
+   "As the goal for the week, to be reached with discounts if sales run behind",
+   "As the least you will sell, since people who wishlisted already want the game"
+  ],
+  "why": "The ratios in this lesson alone run from about 0.04 to 0.83. A median is not a minimum, and Steam gives you no second discount to chase it with in the first 30 days.",
+  "practice": [
+   {
+    "question": "On day two, a third of the new reviews mention the same crash. A larger balance patch is also nearly ready. What do you ship?",
+    "answers": [
+     "The crash fix alone, tested on saves from the launch build",
+     "Both together, so that players only have to download once",
+     "The balance patch first, as it shows the game is still growing"
+    ],
+    "why": "The crash is costing refunds and reviews now. Adding untested changes to an urgent fix makes a second problem more likely, and hides which change caused it."
+   },
+   {
+    "question": "Sales on day one are close to zero, with 30,000 wishlists and good early reviews. What is the best first step?",
+    "answers": [
+     "Check that the launch email arrived, and ask Valve the same day",
+     "Wait until the week ends, because one day of data says very little",
+     "Assume the wishlists were weak and start on the next game"
+    ],
+    "why": "A result that makes no sense may be a fault. Planet Centauri’s team went nine months before learning that the emails were never sent."
+   },
+   {
+    "question": "Your release is ten days away and the build has not been sent for review. What went wrong in the plan?",
+    "answers": [
+     "Review was treated as a formality, with no time for delay or a second try",
+     "The build should only be sent once it is final, so ten days is about right",
+     "The page was reviewed already, and one approval covers the build as well"
+    ],
+    "why": "Page and build are reviewed separately, and Valve accepts a mostly finished build that you go on updating. Waiting for the final one leaves no room if something is refused."
+   }
+  ]
+ },
+ "marketing-budget-and-paid-ads": {
+  "question": "Your $10 game earns you about $5 per copy, and you expect one in ten bought wishlists to buy. Ads bring wishlists at $1.20. What do the numbers say?",
+  "answers": [
+   "Each wishlist brings about $0.50, so you lose money on each one",
+   "Each wishlist brings about $5, so you earn more than $3 on each",
+   "Each wishlist brings about $1, so a slightly better ad would do"
+  ],
+  "why": "Only the share that buys pays you: $5 times 0.10 is $0.50. Taking the whole $5 forgets the nine who do not buy, and a small gain in ad quality does not close a gap of more than two times.",
+  "practice": [
+   {
+    "question": "After three days, ad A has 400 visits and 2 wishlists. Ad B has 120 visits and 18 wishlists. Both cost the same. What next?",
+    "answers": [
+     "Stop A and keep B, since it brings people who want the game",
+     "Keep A and stop B, since it brings over three times the traffic",
+     "Keep both for a month, since three days are never enough to tell"
+    ],
+    "why": "You are paying for wishlists, and this gap is far too large to be luck. Visits from people who leave are cost, not reach."
+   },
+   {
+    "question": "Steam's report credits 300 wishlists to your ads, but the total rose by 700 in a week that also had a festival. What do you write down?",
+    "answers": [
+     "300 tracked, some more untracked, and a week too mixed to split",
+     "700 from the ads, since the tracking is known to miss phone users",
+     "300 exactly, since anything that was not tracked did not happen"
+    ],
+    "why": "Tracking misses people, so 300 is a floor. The festival also brought some, so 700 is not the work of the ads. A quiet week gives a cleaner estimate."
+   },
+   {
+    "question": "You have $1,500. The cover art is a cropped screenshot and the page has no trailer. Where does the money go first?",
+    "answers": [
+     "To the cover art, since every later visitor will judge it",
+     "To ads, since the page cannot improve without visitors",
+     "To launch week ads, since that is when most sales happen"
+    ],
+    "why": "Ads would send people to a page that cannot hold them yet, so you pay for visits that leave. The cover also works on everybody who finds the game for free."
+   }
+  ]
+ },
+ "publisher-or-self-publish": {
+  "question": "Two publishers offer the same advance and may recover the same costs. One pays 60% after it has been repaid in full. The other pays 40% from the first sale and 50% once it is repaid. Your savings end the month the game launches. What matters most?",
+  "answers": [
+   "The second pays you from the first sale, which is when you need the money",
+   "The first pays the higher share, so it is better at every level of income",
+   "They come out equal, because both publishers recover the same total cost"
+  ],
+  "why": "The first pays nothing until the whole debt is repaid, and a modest game may never get there. The higher share only wins once the game earns far more. The same debt does not mean the same payments: how fast it is repaid decides when you are paid.",
+  "practice": [
+   {
+    "question": "Advance $200,000, a 15% markup on it, $50,000 of outside costs, and the publisher keeps everything until repaid. After the store's cut, how much must the game earn before you get a share?",
+    "answers": [
+     "$280,000, because the markup and the outside costs are repaid as well",
+     "$200,000, because only the advance itself has to be paid back to them",
+     "$250,000, because the markup is their profit and comes out of the split"
+    ],
+    "why": "$200,000 plus 15% is $230,000, and $50,000 of costs makes $280,000. Everything the contract lets them recover comes first, and a markup on the advance counts as recovered money."
+   },
+   {
+    "question": "A contract says the publisher owns half of the intellectual property, \"as partners\". You are in Canada. Why should a lawyer look at this first?",
+    "answers": [
+     "Each co-owner may be able to use the whole game without paying the other",
+     "Half of the ownership means that half of the development bill is yours too",
+     "Shared ownership prevents both sides from ever making a sequel to the game"
+    ],
+    "why": "Voyer, a lawyer who works on these deals, warns that in North America 50% can act like 100%: the co-owner could make other games from it. That is close to the opposite of a mutual lock, and it has nothing to do with sharing the bills."
+   },
+   {
+    "question": "Your game is finished except for translation and console versions, and you have savings. A publisher offers no advance and asks for 40%. What is the most useful next step?",
+    "answers": [
+     "Ask for its plan in writing, and price the same work from paid specialists",
+     "Accept it, since deals with no advance usually leave you the larger share",
+     "Refuse it, since a publisher that brings no money has nothing else to give"
+    ],
+    "why": "The share buys work, so compare it with what the work costs. A 60% share for you is below the 67.9% average for such deals in the 2026 sample, but a strong plan could still be worth it. Neither the average nor the missing advance answers that alone."
+   }
+  ]
  }
 }

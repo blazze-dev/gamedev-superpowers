@@ -138,5 +138,665 @@
    ],
    "source": "Ratings Process"
   }
+ },
+ "know-your-audience": {
+  "prompt": "Before writing store text, tags or outreach, fill in an audience card and save it where the project keeps its documents. Play the build or read its content first: list the verbs, session length, difficulty, camera, player count and mood that are true today. Propose 5 to 8 comparable games, at least half of them small and released in the last two years, and give one shared trait and one difference for each. Read public reviews of three of them and collect repeated phrases with links. Write one sentence naming the player by games and feeling, and one naming who it is not for. Draft up to 20 tags with the most specific first, and point to the feature in the build that justifies each. Mark every line as observed, sourced or guessed. Flag any mismatch between how the game looks and how it plays. The person chooses the audience and publishes the tags.",
+  "symptoms": [
+   "my game is for everyone",
+   "which steam tags should I use",
+   "the more like this section shows random games",
+   "people wishlist but say it is not what they expected",
+   "I do not know which games to compare mine with"
+  ],
+  "engines": {
+   "unity": "Log session length, deaths and quits per level in playtest builds with your own events or an analytics package, with consent, and compare them with what the page promises about difficulty.",
+   "unreal": "Record the same events in playtest builds through your analytics provider or a local CSV under the Saved folder, and tag each session with the comparable game the tester named.",
+   "godot": "Write session events to a file under user:// in playtest builds and ask testers to send it. A local log is enough for a small test."
+  },
+  "vr": "Add comfort level, play area and seated or standing play to the audience card. They rule people out before genre does.",
+  "avoid": "Do not invent personas, survey results or player quotes. Do not add a tag for a feature that is missing from the build. Do not name only blockbusters as comparables. Do not publish tags or store text.",
+  "verify": "Check each tag against the running build. Look up the comparables and count how many share at least five of the drafted top tags. Ask the person to show the page to five people who play a comparable and to record the first game each one names; report the matches out of five. After the tags are live, read the More Like This row and list the games that do not belong.",
+  "terms": [
+   "target audience",
+   "positioning",
+   "steam tags",
+   "comparable games",
+   "more like this",
+   "tag wizard",
+   "player expectations",
+   "genre fit"
+  ],
+  "levers": [
+   "comparable games: which expectations, price and creators you inherit",
+   "top five tags: how the store describes the game",
+   "rare tags: which close neighbors you are matched with",
+   "art style: who thinks the game is for them",
+   "difficulty and session length: who stays after buying",
+   "first screenshots and trailer: whether the promise matches play",
+   "the game itself: changing it can fit an audience better than changing the page"
+  ],
+  "bar": {
+   "shipped": "The top five tags alone paint a fairly clear picture of the game, sub-genre first, and all 20 describe something that is really in it.",
+   "tells": [
+    "Indie, Action or Singleplayer among the first five tags",
+    "The nearest games by tag come from unrelated genres",
+    "A tag that no feature in the build explains"
+   ],
+   "source": "Steam Tags (Steamworks Documentation)"
+  }
+ },
+ "one-line-hook": {
+  "prompt": "Play the build or read its content and list what the player does in the first ten minutes. Write ten candidate lines of at most 15 words that start from the player's action, use only things in the current build, and include the genre in words players use. Remove proper names, empty adjectives and second features. For each line name the one frame in the game that shows the same idea, and capture it without debug UI at the size of a feed post. Return the best three line and image pairs with the reason and the weakness of each. Prepare a two-second test sheet for the person to run on people who have not seen the game: show, hide, ask what you do and what you saw. Report the answers as counts. The person chooses the line and publishes it.",
+  "symptoms": [
+   "how do I describe my game in one sentence",
+   "nobody stops at my posts",
+   "people ask what kind of game it is",
+   "my pitch takes five minutes",
+   "my short description sounds generic"
+  ],
+  "engines": {
+   "unity": "Hide debug UI, pose the moment in the Game view at the target aspect, and save it with ScreenCapture.CaptureScreenshot, using superSize for a larger image.",
+   "unreal": "Pause and frame the moment with the debug camera, then use HighResShot. Hide HUD widgets with a capture flag, not by editing the shipped HUD.",
+   "godot": "Hide the UI CanvasLayer, wait for the frame to be drawn, then save get_viewport().get_texture().get_image() as PNG."
+  },
+  "vr": "A raw headset view looks shaky and cropped on a flat screen. Capture from a smoothed spectator camera and show the hands doing the action.",
+  "avoid": "Do not promise a feature that is not in the build. Do not open with lore, a studio name or a feature list. Do not write answers for testers or report a test nobody ran. Do not use a generated picture as if it were the game. Do not claim that a hook guarantees sales.",
+  "verify": "Check every claim in the line against the running build. Shrink the image to 320 px wide and confirm that the subject can still be named. Have the person run the two-second test with at least five new people per version, and report how many named the action and how many named the subject. Keep the image the same when comparing two lines.",
+  "terms": [
+   "game hook",
+   "elevator pitch",
+   "one sentence pitch",
+   "short description",
+   "unique selling point",
+   "anchor",
+   "key image",
+   "two second test"
+  ],
+  "levers": [
+   "verb: whether people know what they would do",
+   "twist: whether they remember it",
+   "anchor: whether they know what kind of game it is",
+   "image: whether they stop at all",
+   "match of line and image: whether one look is enough",
+   "length: how much is read before the thumb moves",
+   "the game idea: some ideas cannot be made clear by better words",
+   "place and people: whether the post reaches players who like this kind of game"
+  ],
+  "bar": {
+   "shipped": "The short description says quickly what sets this game apart, names the genre, and leaves the feature list and the story arc for further down the page.",
+   "tells": [
+    "The line opens with the history of the world",
+    "A list of features in place of one idea",
+    "The genre cannot be guessed from the line",
+    "Text about dates, such as Now Available"
+   ],
+   "source": "Store Page Written Description"
+  }
+ },
+ "capsule-art": {
+  "prompt": "Open the platform's current asset page and note the date before you use any size. For Steam, take the 462 x 174 small capsule first. Downscale the file to 184 x 69 and 120 x 45 with a good filter and build a contact sheet: those sizes at 100%, a grayscale copy, and a list with at least 9 capsules of similar games. Measure the title height in pixels at 120 x 45 and its contrast against the pixels around it. Check content: only artwork, the game's name and an official subtitle, with no scores, awards, discounts, dates or calls to action. Report each failure with the file and the measurement. Propose layout changes such as a wider title, one subject or a plain area behind the letters. Write a one-page brief when an artist is needed. For a before and after comparison, record click-through by traffic source for equal periods with no sale, festival or other page change. The person chooses the art, hires the artist and publishes.",
+  "symptoms": [
+   "nobody clicks on my game on Steam",
+   "lots of impressions but few visits",
+   "you can't read the title in the search list",
+   "what size is a Steam capsule",
+   "is my capsule good",
+   "Steam rejected my capsule image"
+  ],
+  "engines": {
+   "unity": "Render the main character at 4K on a transparent background with a dedicated camera and an alpha render texture, as reference or cut-out for the artist. Do not ship a raw screenshot as the capsule.",
+   "unreal": "Use Movie Render Queue or HighResShot with a custom depth mask to export the character without its background, as a layer for the illustration.",
+   "godot": "Render the character in a SubViewport with transparent_bg on, at several times the final size, and save it with Image.save_png()."
+  },
+  "vr": "Headset stores have their own sizes and rules, so read the current page of each one. Check the picture inside the headset too, at the distance and angle of the store panel.",
+  "avoid": "Do not upload or publish. Do not add text beyond the name and official subtitle to a base capsule. Do not use a time-limited asset override as an A/B test: it exists to announce new content. Do not claim a change worked from a few days or a few hundred impressions. Do not imitate another game's logo or character.",
+  "verify": "Confirm exact pixel sizes for each file. At 120 x 45 the title's letters are at least 8 px tall and somebody who does not know the game can type the name from the image. The grayscale copy keeps title and subject apart from the background. For a click test, compute the sample first: telling 1.0% from 1.3% needs about 20,000 impressions per version (80% power, 5% significance). Report impressions, visits and rate for each period and source, plus anything else that changed.",
+  "terms": [
+   "Steam capsule",
+   "small capsule",
+   "header capsule",
+   "key art",
+   "click-through rate",
+   "thumbnail legibility",
+   "artist brief",
+   "asset override"
+  ],
+  "levers": [
+   "title size: whether the name survives at 120 x 45",
+   "title contrast: whether letters separate from the art in gray",
+   "number of subjects: one shape reads small, a crowd becomes texture",
+   "separate small version: composed for its size, or shrunk",
+   "genre signals: props, palette and pose that similar games share",
+   "difference: what makes it stand out in a row of those games",
+   "finish: illustration and lettering that look cared for",
+   "tags: who is shown the capsule at all",
+   "the page after the click: screenshots, trailer and price decide the rest",
+   "test length: enough impressions to tell a change from noise"
+  ],
+  "bar": {
+   "shipped": "The small capsule has a readable logo even at the smallest generated size, 120 x 45, which in most cases means that the logo nearly fills it.",
+   "tells": [
+    "The title cannot be read in search results",
+    "The small capsule is the main illustration scaled down",
+    "Quotes or other text beyond the title"
+   ],
+   "source": "Store Graphical Assets (Steamworks Documentation)"
+  }
+ },
+ "game-trailers": {
+  "prompt": "Read Valve's current trailer page and note the date. Watch or sample the existing trailer and list every clip with start, length and kind: play, scenery, text, logo, title. Report the seconds before the first play and the seconds of play among the first ten. Propose a new order as a shot list in which each shot has a player verb. Build a repeatable capture setup: fixed resolution and frame rate, a clean build without debug text, seeds or saves that load each shot. Export at up to 1920x1080, 30 or 60 fps, 5,000 Kbps or more, H.264 with AAC. Draft the wishlist line and suggest the store category. The person approves the cut, uploads it and publishes.",
+  "symptoms": [
+   "nobody watches my trailer to the end",
+   "people ask what you actually do in the game",
+   "my trailer looks great but gets no wishlists",
+   "how long should a Steam trailer be",
+   "the trailer opens with our logo",
+   "I have hours of footage and no trailer"
+  ],
+  "engines": {
+   "unity": "Capture with the Unity Recorder package at a fixed frame rate and 1920x1080. Load each shot from a scene or save made for it, and turn off the development build watermark, console and debug overlays.",
+   "unreal": "Record play with Take Recorder and render through Movie Render Queue, or capture a Shipping build. Do not show a cinematic camera as gameplay: use the player camera for the shots that sell play.",
+   "godot": "Run with --write-movie and --fixed-fps 60 to write every frame without drops. Movie Maker mode is not real time, so drive the shot from recorded input or an AnimationPlayer."
+  },
+  "vr": "Raw headset video shakes and is cropped by the eye. Capture a smoothed spectator view that keeps the hands in frame, and mark mixed reality shots as such. Never smooth so much that the movement in the game looks different.",
+  "avoid": "Do not open on a logo, a black frame or a camera move without a player. Do not present cinematic or edited footage as gameplay, or show features that are not in the game. Do not use music, fonts or clips without a license on file. Do not promise that a cut will raise wishlists.",
+  "verify": "Extract a frame per second and label each one: report the first second of play, and how many of the first ten show play. Watch it muted at the size of a store player. Check that every shot can be reproduced in the current build. Confirm the file with ffprobe: size, frame rate, bitrate, codecs. After the change, compare wishlists per store visit for equal periods and list other events in those weeks.",
+  "terms": [
+   "game trailer",
+   "gameplay trailer",
+   "Steam trailer",
+   "cold open",
+   "shot list",
+   "HUD visible",
+   "microtrailer",
+   "trailer length"
+  ],
+  "levers": [
+   "first shot: whether a visitor knows the genre at once",
+   "seconds before play: how many skip or leave",
+   "interface on screen: how fast the genre is recognized",
+   "shot length: whether a stranger can read the action",
+   "variety: whether there seems to be more to do",
+   "sound: what is lost for people who watch muted",
+   "slot on the page: the first two trailers come before the screenshots",
+   "footage: whether the play itself is clear, which no edit repairs"
+  ],
+  "bar": {
+   "shipped": "The first trailer is mostly gameplay from the player's own view, understandable without sound, and makes its point inside the ten seconds a visitor may give it.",
+   "tells": [
+    "A logo or black screen in the first seconds",
+    "No interface and no visible player action",
+    "A story line that must be read before anything happens",
+    "The best moment sits in the last ten seconds"
+   ],
+   "source": "Trailers (Steamworks documentation)"
+  }
+ },
+ "demos-and-next-fest": {
+  "prompt": "Help build a public demo and plan its release. Read the store’s demo page and the festival’s page for the exact edition, confirm that the edition is still on, and note the date read. Make the demo a separate build target from the same project, with full-game content left out of the package. Limit it by content, and use a timer only if the person asks for one. Add a wishlist button in the main menu, pause menu and end screen, a feedback link, and a visible version. Record session length and the last checkpoint reached, with consent where the law requires it. Work back from the festival’s review deadline to a calendar with time for one failed review. The person registers, submits, releases and sends the notification.",
+  "symptoms": [
+   "when should I release my demo",
+   "how long should my demo be",
+   "we got almost no wishlists from Next Fest",
+   "people quit the demo after a few minutes",
+   "should the demo stay up after the festival"
+  ],
+  "engines": {
+   "unity": "Use a separate build profile with a DEMO scripting define, list only the demo scenes, and check the build report for assets from the full game.",
+   "unreal": "Make a second build target or packaging profile with its own Steam App ID, list the maps to cook, and confirm that no full-game maps are in the pak files.",
+   "godot": "Add an export preset with a custom feature such as demo, exclude full-game resources in its filters, and branch with OS.has_feature(\"demo\")."
+  },
+  "vr": "Put comfort settings before the first movement and keep the demo playable seated where the game allows it. Say on the page which headsets it was tested on. To stream a VR demo to Steam, Valve says to use an external tool such as OBS.",
+  "avoid": "Do not ship hidden full-game content inside the demo package. Do not quote a festival survey’s median as an expected result: respondents chose to answer. Do not use the festival as the first test on strangers. Do not register, release, notify players or take the demo down for the person.",
+  "verify": "Install the demo on a clean account and play to the end without help. Open every wishlist button and check that it lands on the full game’s page. Search the package for full-game maps and assets. Confirm that the base store page shows the demo button after republishing. Report median playtime, and the share of players reaching each checkpoint, before and after each fix.",
+  "terms": [
+   "steam demo",
+   "next fest",
+   "median playtime",
+   "demo length",
+   "demo store page",
+   "vertical slice",
+   "festival",
+   "wishlist button"
+  ],
+  "levers": [
+   "first minutes: how many people stay to see the idea",
+   "end point: content, time or a replayable loop",
+   "release date of the demo: time to fix it before the crowd",
+   "wishlists before the festival: the strongest link to the result in the February 2026 survey",
+   "which festival: a small one for your genre or the big one",
+   "creators: whether channels have played it before the fest",
+   "wishlist button: whether a happy player acts at once",
+   "how long it stays up: late players and late videos"
+  ],
+  "bar": {
+   "shipped": "The demo tells players on its home screen where to leave feedback and, if it will be taken down, when.",
+   "tells": [
+    "No way to send feedback from the menu",
+    "The demo disappears after the festival without notice",
+    "The store page does not show the demo clearly"
+   ],
+   "source": "Steam Next Fest Tips (Steamworks Documentation)"
+  }
+ },
+ "press-kits-and-outreach": {
+  "prompt": "Prepare outreach. Never send it. First collect the facts from the project: name, one-sentence description of play, platforms, price, date, languages, contact, store link. Mark every unknown and ask. Build a press kit as one static public page with a downloadable archive: full-size gameplay screenshots without text, a trailer link and file, short GIFs, logo and character PNGs with transparency, layered key art when it exists, and a line on whether videos may be monetized. Then build a contact sheet with one row per person: name, outlet, a link to a similar game they covered in the last 12 months, the public address and the page it came from. Drop any row without that link. Draft one email per person, under 120 words: why them, what the game is, GIF, key placeholder, store link, trailer, kit, embargo. For Steam builds before release, tell the person to request Release State Override keys, and leave time: a developer's first game must wait three weeks after the AppID is created. Log one key per address. The person reviews, sends and gives out the keys.",
+  "symptoms": [
+   "I emailed a hundred YouTubers and nobody answered",
+   "how do I get press to cover my game",
+   "what goes in a press kit",
+   "someone asked me for five Steam keys, is it real",
+   "write me an email to a journalist about my game",
+   "the key I sent does not work before launch"
+  ],
+  "engines": {
+   "unity": "Capture stills with ScreenCapture.CaptureScreenshot and its superSize argument, and clips with the Unity Recorder package, with debug overlays and the development build watermark off. Give press a non-development build.",
+   "unreal": "Use HighResShot for stills and Movie Render Queue for clean clips. Hide on-screen debug messages with DisableAllScreenMessages, and give press a Shipping build.",
+   "godot": "Save stills with get_viewport().get_texture().get_image().save_png(), and record clips with Movie Maker mode (--write-movie). Export with the release template."
+  },
+  "vr": "Give flat footage from one steady eye view with smoothing, and at least one shot of the player's hands or body in the room. State the headsets, whether the game is standalone or needs a PC, and the play space.",
+  "avoid": "Do not send email, post, or hand out keys. Do not invent quotes, awards, player numbers or a personal connection. Do not collect private addresses or buy lists: use the contact a person publishes for this. Do not answer unsolicited key requests with a key until the address matches the one on the channel or site.",
+  "verify": "Open the kit in a private window: every link works without an account and the archive downloads. Check that logo files have an alpha channel and screenshots are at least 1920 x 1080. Test one key of the batch on an account that does not own the game, before release. In the sheet, every row has a proof link from the last 12 months and a unique key. Each draft is under 120 words, names the similar game, and has a store link, a trailer and the kit. After sending, report counts: sent, replied, key activated, covered.",
+  "terms": [
+   "press kit",
+   "media kit",
+   "pitch email",
+   "review key",
+   "embargo",
+   "press release",
+   "Curator Connect",
+   "outreach list",
+   "Release State Override"
+  ],
+  "levers": [
+   "who: people who covered a similar game, or the largest names",
+   "why them: one true sentence that shows you know their work",
+   "length: how long until the reader knows what you do in the game",
+   "GIF: whether play is visible without a click",
+   "key: in the email, or one more message away",
+   "kit: whether a thumbnail or article can be made without asking you",
+   "timing: weeks before release for reviews, and a clear embargo",
+   "news: a demo, a date or an update gives a reason to write today",
+   "follow-up: one polite message after a few days, or silence",
+   "the game's hook: outreach cannot supply one that is missing"
+  ],
+  "bar": {
+   "shipped": "The first email carries a relevant trailer, a media kit and the assets, gets to the point, and gives clear dates: the three things journalists picked most often as what makes a pitch succeed.",
+   "tells": [
+    "No store link in the email",
+    "The reader has to ask for a key or for images",
+    "The same text sent to outlets that never cover the genre",
+    "Images with no transparent version for thumbnails"
+   ],
+   "source": "Passion Under Pressure: 2024 Game Journalist Survey"
+  }
+ },
+ "store-localization": {
+  "prompt": "Help choose languages and prepare text; the person hires translators and publishes. Read the current language share in Steam's hardware survey and note the month. Rank languages by share, likely comfort in English, and the project's own regional wishlists and sales when available. Count the words of the store page and of the game separately, excluding repeated and unused strings, and compute cost per language from a rate the person confirms. Move page text, names and in-game strings into one table with an id, context, speaker, character limit and a screenshot reference. Write a glossary of names and terms that must stay the same. If the person wants a machine draft, label it as a draft and require review by a fluent speaker before anything ships. Check that the languages listed on the store match what the build contains for interface, subtitles and audio. Do not publish translated text or change the store's language list yourself.",
+  "symptoms": [
+   "which languages should I translate my game into",
+   "is it worth translating only the store page",
+   "how much does it cost to localize a game",
+   "bad reviews from Chinese players about the translation",
+   "can I use machine translation for my Steam page",
+   "we get many visits from Brazil but no sales"
+  ],
+  "engines": {
+   "unity": "Export String Tables from the Localization package to CSV or XLIFF with comments for context, and count words from there. Test each locale with TextMesh Pro fallback fonts.",
+   "unreal": "Use the Localization Dashboard to gather text, export PO files and see word counts. Run a packaged build with -culture=zh-Hans to check fonts and overflow.",
+   "godot": "Generate a POT file from the Localization tab of Project Settings, or keep a CSV with a context column. Test with the --language argument and a font that covers the script."
+  },
+  "vr": "Check subtitles and hand-held text in the headset, since longer translations shrink or leave the comfortable reading area. Recheck safety and comfort prompts in every language.",
+  "avoid": "Do not ship machine-translated text that no fluent speaker has read. Do not tick a store language the build does not have. Do not rank languages by the population of a country or promise a sales increase. Do not send unreleased text to an outside translation service without the person's agreement.",
+  "verify": "Start the build in each listed language and capture the title, options, first dialogue and a long item description: no missing letters, cut lines or English leftovers. Compare the store's language table with those captures. Confirm that a named fluent speaker reviewed the page and the build. After release, read the reviews of each language and compare wishlists per region with the four weeks before the translated page went live.",
+  "terms": [
+   "store page localization",
+   "Simplified Chinese",
+   "cost per word",
+   "regional wishlists",
+   "machine translation",
+   "localization QA",
+   "language support",
+   "reviews by language"
+  ],
+  "levers": [
+   "order of languages: how many people each payment reaches",
+   "comfort in English: how many would have bought anyway",
+   "page or whole game: cost, and what players may expect",
+   "word count: the bill for every language",
+   "translator and context: whether jokes, tone and hints survive",
+   "second reader: mistakes found before players find them",
+   "local price: whether interest can become a sale",
+   "fonts and layout: whether the text can be read at all",
+   "timing: a translation at launch meets the most visitors",
+   "updates: whether the language stays complete"
+  ]
+ },
+ "after-launch-sales": {
+  "prompt": "Help plan the first two years after release. Read the store’s current discount, wishlist-email and visibility-round rules on its own pages and note the date read. From the person’s sales export, plot copies and revenue by week and mark every update, discount, video and festival. For each event, measure the extra copies over the average of the four weeks before it, and state what else happened at the same time. Compare money kept with the hours spent. Propose a calendar that respects cooldowns and pairs large updates with discounts. Write patch notes from the real changes, opening with what a newcomer gains. Draft a stopping rule. The person sets prices and discounts, starts rounds, creates bundles and publishes posts.",
+  "symptoms": [
+   "sales fell off a cliff after launch",
+   "should I keep updating my game or move on",
+   "when should I use my update visibility rounds",
+   "our update did not bring any sales",
+   "how much will my game sell in its second year"
+  ],
+  "engines": {
+   "unity": "Keep a release branch on the exact editor and package versions you shipped, so that a small fix two years later does not become an engine upgrade.",
+   "unreal": "Archive the engine version, plugins and symbols of each public build, and test new content against saves from the oldest version still in use.",
+   "godot": "Tag the project and store the matching export templates for every release, and load old user:// saves before shipping an update."
+  },
+  "vr": "Headset and runtime updates can break an old game, so schedule a short test on current devices even after content work stops.",
+  "avoid": "Do not credit an update with copies sold by a discount on the same day. Do not apply the median multiplier to a very small launch without saying the sample excluded those. Do not promise future content, start a discount or visibility round, or change a price without the person’s decision.",
+  "verify": "Check each planned discount against the release, price-increase and 30-day cooldowns. Confirm that each visibility round has a real update and an announcement less than 30 days old, and does not run into a seasonal sale. For each past event, show the baseline, the extra copies and the other events of that week. Load a save from the launch build in every update.",
+  "terms": [
+   "long tail",
+   "update visibility round",
+   "seasonal sale",
+   "steam bundle",
+   "post-launch support",
+   "live updates",
+   "sales decay",
+   "end of support"
+  ],
+  "levers": [
+   "week one: the size that everything later multiplies",
+   "sales calendar: how many times wishlisters are reminded",
+   "discount depth: more copies, less money each, fewer steps left",
+   "updates: reasons to return and new creator videos",
+   "timing: whether an update and a discount land together",
+   "bundles: other games’ owners meet yours",
+   "new platforms and languages: people who could not buy before",
+   "genre: co-op games keep selling longer in the 2026 estimates",
+   "stopping rule: when the hours go to the next game"
+  ],
+  "bar": {
+   "shipped": "Discounts deepen in steps over a year or more, and the large ones land with a content update, so each event gives owners and newcomers a reason to look.",
+   "tells": [
+    "A 50% or 75% discount weeks after launch",
+    "The base game and its extra content go on sale in different weeks"
+   ],
+   "source": "Discounting (Steamworks Documentation)"
+  }
+ },
+ "market-research": {
+  "prompt": "Build a dated table that somebody else could repeat. Define the set first: store, release window, a combination of tags, paid or free, minimum age of 12 months. Include every release that matches, with zero-review games, and state how many you could not check. Hand-check at least 20 rows for wrong tags and report the error rate. For each game store the app id, release date, list price, total reviews in all languages, and the date read. Take review totals from Steam's IUserReviewsService/GetAppReviews: the old /appreviews address is marked deprecated (read December 2026). Set the language and purchase type explicitly, because the defaults are English and Steam purchases only. Cache results, back off on HTTP 429, and follow the terms of each third-party site. Report count, quartiles, median and hit rate at a stated threshold. Show the average only beside the median. Convert reviews to copies as low, middle and high, and carry the range through price, discounts, refunds, tax and store cut. Name the source and seller of every third-party estimate. Finish with what the data cannot show. The person decides whether to make the game.",
+  "symptoms": [
+   "is this genre oversaturated",
+   "how many copies did this game sell",
+   "how much money will my game make",
+   "is there a market for my idea",
+   "which genre should I make",
+   "are steam sales estimates accurate"
+  ],
+  "engines": {
+   "unity": "Keep the CSV and the script that built it outside the Assets folder, so the project does not import them. The engine plays no other part.",
+   "unreal": "Store the CSV and script outside Content, so they are never cooked into a build. The engine plays no other part.",
+   "godot": "Keep the CSV outside the project folder or in a folder with a .gdignore file, because Godot imports CSV files as translations by default."
+  },
+  "vr": "Count VR-only games apart from games with optional VR, and research each headset store by itself. A multiplier measured on Steam does not carry over to another store.",
+  "avoid": "Do not present an estimate as sales. Do not drop games with few or no reviews without saying so. Do not mix medians from sources that count different sets of games. Do not forecast the revenue of the project from the top of a genre. Do not scrape a site that forbids it. Do not recommend a genre from the hit rate alone.",
+  "verify": "Recount one month of the set by hand and compare the totals. Test the multiplier on at least five games whose developers published copies and a date, using the review count from that date, and report the error of each. Recompute with 20, 35 and 60 and check whether the conclusion survives. Confirm that zero-review games are in the median. Give every number a date and a link.",
+  "terms": [
+   "market research",
+   "boxleiter method",
+   "sales per review",
+   "steamdb",
+   "vg insights",
+   "gamalytic",
+   "median revenue",
+   "survivorship bias",
+   "hit rate"
+  ],
+  "levers": [
+   "which games are in the set: the median and the hit rate",
+   "tags used as the fence: whether you compare like with like",
+   "time window: how long games had to collect reviews",
+   "sales per review: every copy and revenue figure",
+   "price, discounts and refunds: how much of the gross remains",
+   "threshold for a hit: how good the odds look",
+   "cost of the game: which result counts as enough",
+   "quality and appeal: where in the range one game lands"
+  ],
+  "bar": {
+   "shipped": "Every estimate comes with a low, middle and high value, the method, the games left out and a date, and is offered as more reliable for a group than for one game.",
+   "tells": [
+    "One exact sales number with no range",
+    "An average with no median",
+    "No count of the games that got few or no reviews",
+    "Income shown as copies times full price"
+   ],
+   "source": "The Steam Revenue Report"
+  }
+ },
+ "steam-visibility": {
+  "prompt": "Open Valve's pages on visibility, the Personal Calendar, wishlists and update rounds, and note the date you read them. Ask for the exported traffic report and wishlist report instead of guessing. Build one table with a row for each place in the store: impressions, visits, visits divided by impressions, change since the last period. For each row name the signal that feeds it and label the claim as Valve says, estimated by someone (who, when), or unknown. Compare the tags, supported languages and release date on the page with the current build. Propose at most three changes, each tied to one signal and one row of the table. Draft the update post and the round's short description. Never set a release date, start an update round, change a price or publish: the person decides.",
+  "symptoms": [
+   "how many wishlists do I need to launch",
+   "Steam is not showing my game to anyone",
+   "traffic died a week after release",
+   "should I delay until I have 7,000 wishlists",
+   "when should I use an update visibility round"
+  ],
+  "engines": {
+   "unity": "List the languages that are really complete in the build and compare them with the store page. In a demo, open the full game's page with Steamworks.NET SteamFriends.ActivateGameOverlayToStore.",
+   "unreal": "Compare the cultures packaged in Project Settings with the languages claimed on the page. In a demo, open the full game's page through SteamFriends()->ActivateGameOverlayToStore.",
+   "godot": "Compare the translations in Project Settings with the languages claimed on the page. In a demo, open the full game with OS.shell_open(\"steam://store/APP_ID\")."
+  },
+  "vr": "Say on the page whether the game needs a headset, and which headsets and controls work. A wrong VR setting puts the game in front of people who cannot run it.",
+  "avoid": "Do not state a wishlist threshold as a fact, promise placement, or suggest bought wishlists, traded reviews or tags that do not describe the game. Do not advise a late date change without saying it removes the game from the calendar. Do not use one developer's chart as a forecast.",
+  "verify": "Check that every claim in the plan has a source and a date, and that no estimate is written as a rule. Recalculate visits divided by impressions from the export. Confirm that the release date is public and exact, and that no update round overlaps a seasonal sale. Two weeks after a change, compare the same rows for the same number of days and report which moved. If several things changed at once, say the cause is unknown.",
+  "terms": [
+   "steam algorithm",
+   "visibility",
+   "popular upcoming",
+   "personal calendar",
+   "new and trending",
+   "discovery queue",
+   "update visibility round",
+   "wishlists",
+   "traffic breakdown"
+  ],
+  "levers": [
+   "sales and playtime: New & Trending, Top Sellers and the front page",
+   "wishlists: lists of upcoming games, the calendar and the emails",
+   "tags: which players the store tries the game on",
+   "languages: how many players it can be shown to",
+   "release date: exact and early, it opens the calendar; a late delay closes it",
+   "review score: below 40% it holds the game back",
+   "discount: 20% or more lets wishlisters be notified",
+   "update rounds: reach owners and wishlisters again",
+   "outside traffic: brings the first buyers, but adds no rank of its own"
+  ],
+  "bar": {
+   "shipped": "A public page with an exact release date at least 60 days ahead, organic wishlists, and a date that does not slip by more than 24 hours in the last two weeks.",
+   "tells": [
+    "The page says \"coming soon\" with no exact date a month before release",
+    "The plan depends on one wishlist number",
+    "Nobody has opened the traffic report"
+   ],
+   "source": "Steam Personal Calendar"
+  }
+ },
+ "pricing-and-discounts": {
+  "prompt": "Help prepare a price and a discount plan; the person decides both and enters them. Open the store's pricing and discount pages, note the date you read them, and use those rules instead of remembered ones. Build a table of 6 to 10 comparable games with current price, content length and review score, and mark which values you read and which you estimated. Propose two or three prices, each with its reason and what would show it is wrong. For other currencies, list each converted value and flag any that is missing or far from what comparable games charge there. Write the discount calendar as data (start, end, percent, kind) and check it with a small script: 30 days after release, after any price increase and after a non-seasonal discount; seasonal sales exempt only from the last; length and percent limits; no price change while a discount is active or scheduled. Mark which sales reach the wishlist email threshold. Compute the extra copies each discount needs to match full-price revenue. Never submit a price or a discount.",
+  "symptoms": [
+   "what should my game cost",
+   "how much should I discount my game at launch",
+   "Steam will not let me add a discount",
+   "can I join the summer sale if I just released",
+   "I raised the price and lost my launch discount",
+   "wishlists are not converting during sales"
+  ],
+  "engines": {
+   "unity": "Keep prices out of the build: link to the store page instead of showing a number. Editions and DLC are separate store packages, so check ownership through the platform SDK.",
+   "unreal": "Do not write a price or a percent in a UMG widget. A demo's end screen should open the store page through the Steam overlay, which shows the current local price.",
+   "godot": "In a demo, open the store page with the Steam overlay or OS.shell_open and let the store show the price. Never store a price in a scene or translation file."
+  },
+  "vr": "Compare with games on the same headset store, since its prices and sale rules can differ from Steam's. Check each store's own discount page.",
+  "avoid": "Do not invent sales figures, price elasticity or a revenue forecast from comparable games. Do not advise a high base price made only to be discounted. Do not assume that seasonal sales ignore the wait after a release or a price increase. Do not submit, schedule or change prices.",
+  "verify": "Run the calendar check and list every rule each sale passes or fails, with the date the rules were read. Confirm that every supported currency has a price above the store's minimum. Confirm that the launch discount is planned before release and that no price increase falls within 30 days before a planned sale. After a sale, compare revenue and units per day with the same number of days before it, and report both.",
+  "terms": [
+   "base price",
+   "regional pricing",
+   "launch discount",
+   "seasonal sale",
+   "discount cooldown",
+   "wishlist email",
+   "price increase",
+   "comparable games"
+  ],
+  "levers": [
+   "base price: who considers the game, and what they expect from it",
+   "regional prices: whether the game is affordable, or for sale at all, in a country",
+   "discount percent: units sold, money per copy and whether an email goes out at 20%",
+   "timing: which waits a sale starts and which it collides with",
+   "release date: whether the next seasonal sale is reachable",
+   "reason for the sale: an update or a festival gives people news as well as a price",
+   "store page and reviews: whether the price looks fair before any discount",
+   "bundles: a second discount that stacks on the first"
+  ],
+  "bar": {
+   "shipped": "The year of discounts is planned ahead: each date passes the store's waiting rules, the percent grows in steps over a year or more, and the bigger sales arrive together with an update.",
+   "tells": [
+    "The release date sits less than 30 days before a seasonal sale the team counts on",
+    "A price increase planned for the same week as a launch discount",
+    "50% off within weeks of launch",
+    "Editions and DLC go on sale in different weeks"
+   ],
+   "source": "Discounting (Steamworks Documentation)"
+  }
+ },
+ "launch-week": {
+  "prompt": "Help prepare a release week. Read the store’s current rules for review, release dates and launch discounts on its own pages and note the date read. Build a dated checklist backwards from the release date, with an owner for each line. Install the release build on a clean machine or account and run it as a buyer: start, play, save, quit, reload, uninstall. Calculate three forecasts from the person’s own wishlist count and label the ratio’s source. Prepare a daily sheet with copies, refunds, new wishlists, reviews, crash rate and top complaints. Draft posts, emails and support replies. Keep a rollback build ready and test that it loads saves made by the newer one. The person presses release, sets prices and discounts, and sends or posts every message.",
+  "symptoms": [
+   "how many copies will I sell from my wishlists",
+   "we launch next week and I do not know what is missing",
+   "launch day sales are much lower than expected",
+   "our refund rate looks high",
+   "a crash is all over the first reviews",
+   "sales dropped by half on day two"
+  ],
+  "engines": {
+   "unity": "Make the release build from a clean checkout with Development Build off, show Application.version in the menu, and keep the symbols so that IL2CPP crash reports can be read.",
+   "unreal": "Package the Shipping configuration, archive its debug symbols for every public build, and open the packaged build on a machine without the editor.",
+   "godot": "Export with the release template, not the debug one, put the version from project settings in the menu, and run the exported file on a computer without Godot."
+  },
+  "vr": "Test the release build on every headset the page lists, with a fresh account and default comfort settings. Discomfort in the first minutes is an easy reason for a refund.",
+  "avoid": "Do not present a ratio as a prediction, and never quote one without its source and spread. Do not add an in-game request for store reviews. Do not ship a large refactor during the week, and do not publish, discount, email or answer reviews on your own.",
+  "verify": "From a non-developer account, buy or redeem the game, install it, play the first hour, save and reload. Confirm that the version shown matches the uploaded build. Load a save from each earlier public build. Check that review approval, release date and launch discount are all in place before the two-week lock. Each day, compare actual copies with the three forecasts and write down the difference.",
+  "terms": [
+   "launch week",
+   "release checklist",
+   "first week sales",
+   "wishlist conversion",
+   "refund rate",
+   "launch discount",
+   "hotfix",
+   "day one patch"
+  ],
+  "levers": [
+   "wishlists: how many people are told at launch",
+   "fit of the wishlists: whether they want this game or only liked one clip",
+   "price and launch discount: conversion against income for each copy",
+   "release date: what else comes out that week",
+   "build quality: refunds, reviews and support load",
+   "first two hours: Steam refunds games played for less than that",
+   "creators and press: traffic that does not come from the store",
+   "speed of fixes: whether early complaints are still true on day three"
+  ]
+ },
+ "marketing-budget-and-paid-ads": {
+  "prompt": "Help plan and judge a marketing budget; the person approves every payment and runs every campaign. First check that the store page, cover art and trailer are finished, because ads only send people there. Compute the break-even cost per wishlist from price, average discount, the share left after store cut, tax and refunds, and a low, middle and high buying rate. Label each input as measured, taken from a source or assumed. Write a test plan with a fixed total, an end date, two or three audiences of closely related games, one UTM link per ad and stop rules decided in advance. Record the baseline of daily wishlists before the start and mark festivals, sales and streams in the same table. Report tracked wishlists, the estimate including untracked ones and the assumption behind that estimate as separate numbers. After release, compare how bought wishlists convert against the others if the store's cohort data allows it. Never create an ad account, launch or change a campaign, or spend money.",
+  "symptoms": [
+   "are paid ads worth it for my indie game",
+   "how much should I spend on marketing",
+   "Reddit ads get clicks but no wishlists",
+   "what is a good cost per wishlist",
+   "I spent money on ads and nothing sold",
+   "the ad dashboard and Steam show different numbers"
+  ],
+  "engines": {
+   "unity": "Capture ad pictures and short clips from a build with Unity Recorder at a fixed size, with debug UI off. Export 4:5 or square crops as well as 16:9.",
+   "unreal": "Render ad clips with Movie Render Queue, or take high-resolution screenshots, with on-screen debug messages disabled (DisableAllScreenMessages).",
+   "godot": "Record clean footage with Movie Maker mode (--write-movie) at a fixed resolution. Hide debug overlays with a command-line flag."
+  },
+  "vr": "Show the player's hands acting in the first second and use a smoothed capture. Name the headset in the ad, since a click from somebody without one is wasted.",
+  "avoid": "Do not predict sales from a bought audience or present one developer's cost as a benchmark. Do not suggest buying wishlists from sellers, bots, or keys and money in exchange for reviews. Do not add tracking code to the game for an ad campaign without the person's decision and a privacy check. Do not spend, publish or sign up for anything.",
+  "verify": "Recompute cost per wishlist from the platform's invoice and the store's UTM report, not from the ad dashboard. Open every UTM link and confirm that the store's link test accepts it. Compare daily wishlists with the baseline of the two weeks before, excluding festival and sale days. State the total spent, tracked wishlists, estimated wishlists, break-even cost, and whether a stop rule was reached.",
+  "terms": [
+   "cost per wishlist",
+   "break-even",
+   "marketing budget",
+   "paid ads",
+   "Reddit ads",
+   "UTM tracking",
+   "click-through rate",
+   "attribution"
+  ],
+  "levers": [
+   "price: how much each buyer can repay",
+   "store page: how many visits become wishlists",
+   "ad picture and line: who clicks, and whether they knew what they clicked",
+   "audience: how close the targeted communities are to the game",
+   "country: cost per click against local price and language",
+   "device: phones bring most visits and are harder to credit",
+   "daily budget and duration: whether the platform and you learn anything",
+   "season: holiday weeks are full of bigger advertisers",
+   "what else the money could buy: cover art, trailer, translation or a festival place"
+  ]
+ },
+ "publisher-or-self-publish": {
+  "prompt": "Help compare offers. Do not give legal advice, sign, reply to a publisher or share the contract with an outside service without the person's consent. From the contract text extract, with clause numbers: advance and payment schedule, markup, every deductible cost and its cap, share during and after recoup, statement and audit rights, milestone approval, platforms and territory, term and renewal, termination by each side, rights after termination or breach, intellectual property, sequels and derivative works, competing-games clause, price and discount control, store account ownership. Write \"not stated\" for anything missing. Then build a small model with inputs for advance, markup, costs and shares, and print what each side has received at 5 or more levels of income, plus the income where recoup ends. State whether income is before or after store cut, tax and refunds. Add a self-publishing row that includes the money the person must find. Use low, middle and high income cases the person supplies, and never a predicted number. End with a list of questions for the publisher and a list for a lawyer.",
+  "symptoms": [
+   "a publisher offered us a deal, is it good",
+   "what does recoup mean in a publishing contract",
+   "should I find a publisher or release it myself",
+   "the game sold well but we have not been paid",
+   "what percentage does an indie publisher take",
+   "how do I get the rights to my game back"
+  ],
+  "engines": {
+   "unity": "Before milestones, keep a one-step build from a tagged commit so a delivery can be repeated. List Asset Store and package licenses: many cannot be handed to another company with the source.",
+   "unreal": "Record the build target and engine version per milestone. The engine royalty is owed on gross revenue, so check in the current Unreal license and in the contract who pays it, and put it in the model.",
+   "godot": "The engine takes no royalty. Console versions need a third-party port, so write who pays for it and whether that cost is recovered before you are paid."
+  },
+  "vr": "Ask which headset stores the publisher has shipped on. Treat platform exclusivity money as separate income, and write down whether it goes through recoup.",
+  "avoid": "Do not call a clause standard, safe or illegal. Do not compare deals on the final percentage alone. Do not treat an advance as profit. Do not present averages from collected contracts as what the person will be offered.",
+  "verify": "Recompute the table by hand at the recoup point: publisher receipts must equal the amount owed there, and the two sides must add up to total income at every row. Check that a markup and each deductible cost change the recoup point. For every extracted term, quote the clause number and confirm it against the document. List each term marked \"not stated\".",
+  "terms": [
+   "publishing agreement",
+   "recoup",
+   "advance",
+   "revenue share",
+   "net revenue",
+   "milestone payment",
+   "audit right",
+   "self-publishing",
+   "right of first refusal"
+  ],
+  "levers": [
+   "recoup share: whether you are paid while the publisher is being repaid",
+   "amount owed: advance, markup and which costs count",
+   "later split: what you keep of a hit",
+   "definition of net revenue: what is taken out before the split",
+   "scope of rights: platforms, languages, merchandise and sequels",
+   "term and exit: how long, and what returns to you",
+   "milestones: how easily payment can stop",
+   "audit and statements: whether you can check the numbers",
+   "budget: a smaller game needs a smaller advance, or none",
+   "services: pay for one missing skill and keep the rights",
+   "lift: how much more the game earns because of this publisher"
+  ],
+  "bar": {
+   "shipped": "The deal is no worse than what other studios signed: in the 2026 sample of over 130 agreements the average one keeps ownership with the developer, grants an audit right, runs 6 to 7 years, lets the publisher negotiate for a sequel, and with an advance pays the developer 57.9%.",
+   "tells": [
+    "The publisher owns the intellectual property",
+    "No right to inspect the books",
+    "A term with no end",
+    "Deductible costs without a cap"
+   ],
+   "source": "2026 Publishing Agreement Market Report"
+  }
  }
 }

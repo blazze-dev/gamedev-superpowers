@@ -46,6 +46,7 @@ Guessing is cheap and often right. Measuring is for when a wrong guess costs a r
 | Slow only with many objects | Median frame time at 100, 200, 400, 800 objects | [performance](performance.md) |
 | Flicker, shimmer, z-fighting | Pixels that change between frames of a still camera | [visual](visual.md) |
 | Looks wrong after a rendering change | Before and after screenshot diff; overdraw, wireframe or normals view | [visual](visual.md) |
+| Looks flat, muddy, busy or cheap, or you are about to call a render done | Ordered look at one frame: small, gray, focus, color, crops; value spread, cut edges, text contrast | [visual](visual.md) |
 | Banding in a gradient | Longest flat run along a ramp | [visual](visual.md) |
 | Rubber banding, snapping, desync online | Position difference between server and client; snaps per minute; KB/s | [network](network.md) |
 | Different result every run, or at another frame rate | First frame where two state hashes differ | [determinism](determinism.md) |

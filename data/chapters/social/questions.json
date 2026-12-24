@@ -1,0 +1,279 @@
+{
+ "choosing-your-channels": {
+  "question": "You have four hours a week for social media. Your cozy farming game has accounts on six platforms, all quiet. What do you do first?",
+  "answers": [
+   "Keep the two where players of farming games comment, and leave a pinned post on the rest",
+   "Use a tool that sends the same post to all six at once, so that no account is ever quiet",
+   "Move everything to the platform with the most users, since the odds are best in a big crowd"
+  ],
+  "why": "Upkeep eats the hours before a post is made. A tool can send posts, but it does not answer people or fit the format. A large crowd is no use if few in it like farming games.",
+  "practice": [
+   {
+    "question": "Your posts on X get 300 likes each, nearly all from accounts that make games. Wishlists do not move. What is the most likely reason?",
+    "answers": [
+     "You are reaching other developers, so look for the place where players talk",
+     "You post too seldom, so the feed never shows your game to enough people",
+     "Your store page is weak, so fix its pictures before you change anything else"
+    ],
+    "why": "The likes show that the posts are seen and liked, by the wrong crowd. Posting more reaches more of the same people. The page may be weak too, but nobody has tested it with players yet."
+   },
+   {
+    "question": "You want a clip on X to bring people to your Steam page, from a free account. Given the 2025 data, how do you set it up?",
+    "answers": [
+     "Clip in the post with the game's name in it, and the store link in a reply",
+     "Link in the post, since every extra click loses some of the people",
+     "No link anywhere, since people who care will search for the game"
+    ],
+    "why": "Posts with links got the least engagement in Buffer's data, above all from free accounts. Without any link you lose people who were ready to act. The name in the clip helps those who only see a copy of it."
+   },
+   {
+    "question": "A friend's game took off on TikTok. Yours is a deep strategy game that takes an hour to understand. What should you conclude?",
+    "answers": [
+     "Their result says little about yours, so test a few clips and put more into a demo",
+     "TikTok is where wishlists come from now, so move all your hours there at once",
+     "Social media is useless for your game, so close every account you have today"
+    ],
+    "why": "What works depends on whether a stranger gets the game from a clip. One game's hit is one case. A small test is cheap, and a demo lets a deep game show itself."
+   }
+  ]
+ },
+ "posts-that-show-the-game": {
+  "question": "You added a grappling hook today. You have one clip for the evening. Which version should you post?",
+  "answers": [
+   "Six seconds of one swing across a gap, filmed close, landing where it started",
+   "Forty seconds of the level, with the hook used several times along the way",
+   "A capture of the editor, with the curve that controls the pull of the rope"
+  ],
+  "why": "A stranger must see one thing happen, large and at once. The long clip hides the hook among other things. The curve interests developers, and nobody can read it on a phone.",
+  "practice": [
+   {
+    "question": "A clip you like got 40 views. A friend says to delete it and move on. What is the better next step?",
+    "answers": [
+     "Cut the start, make it faster, and try the same moment again in a few weeks",
+     "Post it again unchanged each day, until the feed picks it up by itself",
+     "Drop the subject, because the views show that players do not want it"
+    ],
+    "why": "Laurent's second cut of nearly the same video went from thousands of views to millions, though that is one case. Repeating it unchanged tests nothing, and 40 views is too few to judge the idea."
+   },
+   {
+    "question": "Your clip has a line of text in the video that explains the joke. It is easy to read on your monitor. What do you check?",
+    "answers": [
+     "The text on a phone at arm's length, since the picture shrinks by more than half",
+     "The spelling and the font, since those are what people comment on the most",
+     "The length of the line, since a short text is always large enough to read"
+    ],
+    "why": "Text shrinks with the picture. A short line in small letters is still small. Spelling matters, but nobody can judge a line they cannot read."
+   },
+   {
+    "question": "Which alt text helps a blind follower most for a clip of a boss fight?",
+    "answers": [
+     "\"A knight rolls under a giant crab's claw and hits its soft belly.\"",
+     "\"Image of the boss fight from our upcoming game, wishlist now on Steam!\"",
+     "\"New boss reveal, the hardest fight in the game so far, what do you think?\""
+    ],
+    "why": "Alt text does the job of the picture, so it says who does what. The others repeat the post or advertise, and somebody who cannot see the clip still has no idea what is in it."
+   }
+  ]
+ },
+ "first-three-seconds": {
+  "question": "A clip keeps 80 percent of viewers past three seconds, then loses most of them by second seven. What should you look at first?",
+  "answers": [
+   "Whether the clip shows what its opening promised, and how soon it does",
+   "Whether the opening can be made louder, to lift the 80 percent further",
+   "Whether it was posted at an hour when fewer of the followers are online"
+  ],
+  "why": "The opening worked, so the trouble is what comes after it. A louder hook raises a number that is already high, and the hour of posting does not explain why people leave at the same second.",
+  "practice": [
+   {
+    "question": "A guide says a platform requires 70 percent retention at three seconds before it shows a video to more people. How should you treat that?",
+    "answers": [
+     "As a claim to check against the platform's own page before planning around it",
+     "As a target to reach, since many guides on this subject repeat the same number",
+     "As proof that only the opening counts, and the rest of the clip has no effect"
+    ],
+    "why": "The platform pages cited here describe signals and give no such limit. Repetition is not evidence, and the same pages also name watch time, finishing, likes and comments."
+   },
+   {
+    "question": "You have footage of a tower falling, after 20 seconds of building it. The clip will be 15 seconds long. How do you open it?",
+    "answers": [
+     "With the tower starting to fall, then a fast version of how it was built",
+     "With the first bricks being placed, so that the fall comes as a surprise",
+     "With the name of the game on black, so that people know whose clip it is"
+    ],
+    "why": "The fall is what the clip is about, so a glimpse of it gives people a reason to watch the building. Bricks alone promise nothing yet, and a name means little to someone who has not seen the game."
+   }
+  ]
+ },
+ "short-form-video": {
+  "question": "Clip A is a joke about office life: 400,000 views and about 20 extra wishlists. Clip B shows your grappling hook: 30,000 views and about 60 extra wishlists. What do you make next?",
+  "answers": [
+   "More clips like B, since its viewers were interested in the game itself",
+   "More clips like A, since a bigger audience will add wishlists over time",
+   "Clips that mix both, since views and wishlists are equally good signs"
+  ],
+  "why": "A needed 20,000 views for a wishlist and B needed 500. One pair of clips proves little, but B is the better direction to test. Views with no link to the game do not turn into players later by themselves.",
+  "practice": [
+   {
+    "question": "Your tagged links show 3 wishlists from a clip. Total wishlists rose by 70 above normal in those three days, and you know of no other cause. What do you conclude?",
+    "answers": [
+     "The clip probably brought far more than 3, as many people search for the game",
+     "The clip brought exactly 3, and the rest of the rise must be a coincidence",
+     "The clip brought all 70, so tagged links can be ignored from this point on"
+    ],
+    "why": "Steam only ties a wishlist to a link when it can follow a logged in visitor. Many people watch on a phone and search on their computer. The rise is still an estimate, because other causes can hide in it."
+   },
+   {
+    "question": "One clip reached 200,000 views, and the next two only 900 and 1,400. What is the most sensible next step?",
+    "answers": [
+     "Post several more and compare them as a group before you change the plan",
+     "Copy the big clip exactly, since it is the only formula that has worked",
+     "Open a new account, since the old one is being held back by the platform"
+    ],
+    "why": "Results for single clips swing wildly, so three tell you almost nothing. YouTube says one weak video does not penalize a channel, and copying one hit confuses luck with a method."
+   }
+  ]
+ },
+ "streamers-and-creators": {
+  "question": "You made a small farming game and have time to write five good emails. Whose channel do you start with?",
+  "answers": [
+   "Five channels where a farming game got as many views as usual last month",
+   "Five channels with the most followers, since a single yes would pay for all",
+   "Five channels that emailed you first, since they already want to play it"
+  ],
+  "why": "A normal number of views on a similar game shows that those viewers like the genre. The largest channels gather people around a person. Unasked key requests are often scams.",
+  "practice": [
+   {
+    "question": "A creator will play your game live for $500. Where does the viewer have to learn that it is paid?",
+    "answers": [
+     "On the stream itself, said or shown clearly and repeated as people join",
+     "In the text under the stream, where viewers can open it when they like",
+     "In the first minute, as people who join later can always watch it again"
+    ],
+    "why": "Text under a video is easy to miss, and a single mention at the start never reaches those who arrive later. The FTC asks for it in the video and repeated during a stream."
+   },
+   {
+    "question": "A large variety streamer plays your puzzle game for an hour. 30,000 people watch and 80 wishlist it. What is the likeliest reading?",
+    "answers": [
+     "Those viewers came for the streamer, and few of them play puzzle games",
+     "The store page is broken, as an audience that size should bring thousands",
+     "Streams do not work for puzzle games, so the other emails can be dropped"
+    ],
+    "why": "Low fit is the first thing to suspect. Check the page too, but one stream to the wrong crowd says little about a puzzle channel."
+   },
+   {
+    "question": "You sent 100 emails for a demo and got two videos and no other replies. What do you do next?",
+    "answers": [
+     "Read which two said yes, find more like them, and improve the first lines",
+     "Send the same email to the 98 again, since it must have gone to their spam",
+     "Pay some of the 98 now, since free coverage has clearly stopped working"
+    ],
+    "why": "Silence is the normal answer and mostly means \"not for me\". The two who played tell you what kind of channel fits. Paying people who passed on the game buys the weakest fit."
+   }
+  ]
+ },
+ "devlogs": {
+  "question": "Your devlogs get 10,000 views and about ten wishlists each. The comments are full of coding tips. What do you change first?",
+  "answers": [
+   "The subject and the title, so that people who play the genre want to click",
+   "The schedule, since more videos would add up to a useful number of wishlists",
+   "The link, since viewers who like the videos must be failing to find the page"
+  ],
+  "why": "The comments show who is watching. More videos for the same crowd bring more of the same, and a better link cannot make a developer want a game they do not play.",
+  "practice": [
+   {
+    "question": "You need 3,000 more wishlists in two months and have never made a video. What is the best use of the time?",
+    "answers": [
+     "Get a demo out and take it to creators and events that already have players",
+     "Start a weekly devlog now, as a channel needs an early start to pay back",
+     "Write a long post on how the game works, since text is quicker than video"
+    ],
+    "why": "A channel can pay back over years, and yours starts at zero viewers. Others already have the audience. A post on the internals mostly reaches developers."
+   },
+   {
+    "question": "You make a strategy game, and 4,000 players follow it on Steam. What will a written log every two weeks mostly do?",
+    "answers": [
+     "Keep those players interested, and show visitors that the game is alive",
+     "Bring in new players, since each post is shown to people who never saw it",
+     "Replace the trailer, as strategy players would sooner read about a game"
+    ],
+    "why": "A post mainly reaches people who already follow. It holds interest and proves that work goes on. New players come from places where they already are."
+   },
+   {
+    "question": "Your last game was horror, and 80,000 horror fans follow your channel. The new one is a cozy shop. What should you expect from a devlog?",
+    "answers": [
+     "Fewer wishlists per view, because the subscribers came for something else",
+     "About the same, because by now the subscribers follow you and your work",
+     "More of them, because a surprise change of genre gets people talking"
+    ],
+    "why": "Eisenbeisz saw a drop from about 20,000 wishlists a video to 2,000 or 3,000 after changing genre. It is one case, but plan for it."
+   }
+  ]
+ },
+ "posting-without-burning-out": {
+  "question": "You have ten free hours a week for your game and everything around it. Which plan is most likely to be alive in three months?",
+  "answers": [
+   "Two posts a week from one session every second week, with a week off each month",
+   "One post a day for the first month, then slow down once the account has grown",
+   "A post whenever you feel like it, so that it never turns into a duty for you"
+  ],
+  "why": "A plan has to survive your bad weeks. A daily start takes most of the ten hours, and it is easier to stop than to slow down. Waiting for the mood ends in silence as soon as work gets hard.",
+  "practice": [
+   {
+    "question": "A festival is three weeks away and the build is unstable. Something in your social media has to go. What do you drop first?",
+    "answers": [
+     "The second and third platform, and trends that only live for a day",
+     "Answers to players who write to you, because they take the most time",
+     "The playtest, because a festival needs as much attention as possible"
+    ],
+    "why": "Extra places and passing trends cost the most for the least. The few people who write to you are the ones who care, and an unstable build would waste any attention you win."
+   },
+   {
+    "question": "Buffer found that accounts active in 20 or more of 26 weeks got the most engagement per post. What may you conclude?",
+    "answers": [
+     "Turning up regularly goes along with better results, and a missed week costs little",
+     "Posting every week causes five times more engagement for anybody who does it",
+     "A break of one week resets your account, so the calendar must never have gaps"
+    ],
+    "why": "It compares groups, so lively accounts may simply be easier to keep up. Most of the difference was already there for people who posted in only 5 to 19 of the weeks."
+   },
+   {
+    "question": "You check views ten times a day and feel worse each time. Which change goes to the cause?",
+    "answers": [
+     "Look once a month on a fixed day, and judge a group of posts together",
+     "Post more often, so that one weak post matters less among the others",
+     "Look only at posts that did well, so that the numbers cheer you up"
+    ],
+    "why": "Single posts jump around too much to teach you anything in a day. More posts bring more numbers to check. Looking only at winners hides what you could improve."
+   }
+  ]
+ },
+ "measuring-social": {
+  "question": "A clip gets 80,000 views. UTM shows 4 wishlists, and the game gained 50 more than in a normal week. Nothing else happened. What is the fair reading?",
+  "answers": [
+   "The clip probably brought around 50, most by people the link could not follow",
+   "The clip brought 4, since only wishlists tied to its link can be trusted",
+   "The clip brought 54, since the link and the extra wishlists add together"
+  ],
+  "why": "UTM sees only signed-in visitors. The extra 50 already contain those 4, so adding them counts people twice. The 50 is itself an estimate with noise.",
+  "practice": [
+   {
+    "question": "You posted on Reddit during a festival week and wishlists tripled. What can you conclude about Reddit?",
+    "answers": [
+     "Little: the festival is in the same days, so look at UTM and test again",
+     "It works: the jump came in the week you posted, so repeat it every week",
+     "It failed: a festival explains any jump, so the post can be ignored"
+    ],
+    "why": "Two causes share one window. UTM gives a minimum for the post, and a quiet week later gives a cleaner test. Neither success nor failure is shown."
+   },
+   {
+    "question": "Normal weeks bring 70 wishlists. The week after caption A brought 82, and after caption B 88. Which caption wins?",
+    "answers": [
+     "Neither: a gap of 6 is far smaller than the ordinary weekly swing",
+     "Caption B: 88 is more than 82, and both beat the normal week",
+     "Caption B, once you repeat its week until the lead looks certain"
+    ],
+    "why": "A count near 85 swings by about 18 from chance alone. Repeating until the lead looks right is how false winners are made. Test a bigger change instead."
+   }
+  ]
+ }
+}
