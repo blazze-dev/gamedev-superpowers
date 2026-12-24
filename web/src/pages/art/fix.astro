@@ -1,0 +1,71 @@
+---
+import '../../styles/art-library.css';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import ArtTabs from '../../components/ArtTabs.astro';
+import Base from '../../layouts/Base.astro';
+import { getLesson } from '../../lib/handbook';
+import { lessonUrl } from '../../lib/site';
+
+interface Fix {
+  id: string;
+  name: string;
+  height: number;
+  steps: { title: string; text: string; lesson: string | null }[];
+}
+const fixes: Fix[] = JSON.parse(readFileSync(resolve('../data/art/fixes.json'), 'utf8'));
+// The pictures are laid out 360 wide and drawn larger, so that they stay sharp on any screen.
+const WIDTH = 360;
+const SCALE = 3;
+---
+
+<Base
+  title="Fix a weak picture, one decision at a time | GameDev Superpowers"
+  description="Take a clumsy interface card, landscape, character and poster and repair them step by step. Each step shows what changed, why it helps and the lesson behind it."
+>
+  <section class="container art-library" data-fix-page>
+    <header class="page-head">
+      <ArtTabs current="fix" />
+      <h1>Fix it</h1>
+      <p class="lead">Weak pictures become good ones, one decision at a time. Look before you press Next, and guess what you would change.</p>
+    </header>
+
+    <div class="view-switch art-pick" role="group" aria-label="Picture to repair">
+      {fixes.map((fix, i) => <button type="button" data-pick={fix.id} aria-pressed={String(i === 0) as 'true' | 'false'}>{fix.name}</button>)}
+    </div>
+
+    {
+      fixes.map((fix, i) => (
+        <article class="repair" id={fix.id} data-repair={fix.id} hidden={i > 0}>
+          <h2 class="visually-hidden">{fix.name}</h2>
+          <figure>
+            <canvas width={WIDTH * SCALE} height={fix.height * SCALE} data-scale={SCALE} role="img" aria-label={`${fix.name}, step by step`} data-canvas />
+            <figcaption>
+              <span data-caption>Step 1 of {fix.steps.length}</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-hold hidden>Hold to see the step before</button>
+            </figcaption>
+            <div class="art-row">
+              <button type="button" class="btn btn-secondary" data-back disabled>Back</button>
+              <button type="button" class="btn btn-primary" data-next>Next step</button>
+            </div>
+          </figure>
+          <ol class="repair-steps" aria-live="polite">
+            {fix.steps.map((step, n) => (
+                <li data-step={n} data-open={n === 0 ? '' : undefined}>
+                  <button type="button"><span class="step-number">{n + 1}</span><strong>{step.title}</strong></button>
+                  <div class="step-why">
+                    <p>{step.text}</p>
+                    {step.lesson && <a class="link-primary" href={lessonUrl(step.lesson)}>{getLesson(step.lesson).name}</a>}
+                  </div>
+                </li>
+              ))}
+          </ol>
+        </article>
+      ))
+    }
+  </section>
+</Base>
+
+<script>
+  import '../../scripts/art-library/fix';
+</script>

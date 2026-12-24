@@ -9,6 +9,7 @@ GameDev Superpowers is two products built from one body of lessons in `data/`: t
 | Path | What it is |
 | --- | --- |
 | `data/` | The source of everything: lessons, sources, case studies, people, build projects and the hand-written pages of the two skills |
+| `data/art/` | What the Art section of the site shows: topics, pictures to repair, flaws, paintings, processes and words. The picture pairs are in `web/public/handbook/demos/art-drills.js` |
 | `skills/` | The plugin's skills, `gamedev` and `game-verify`. Generated |
 | `hooks/` | The plugin's session hook, hand-written |
 | `assets/icon.png` | The icon plugin directories show, drawn from `design/logo/mark.svg` |
@@ -112,6 +113,7 @@ Run the checks for what you changed, once, at the end. Do not run a passing chec
 | A game in `data/cases.json` or `data/launches/` | Name its cover in `data/covers.json`, then `python tools/covers.py --only "<game>"`. A game without a cover gets a printed label |
 | A `clip` in `data/launches/` | `python tools/footage.py --only <slug>` cuts the silent loop from the trailer on Steam. Look at it, because the second in the data can fall on a fade. Then publish `media/cdn/`, as the top of `tools/footage.py` says |
 | A console in `data/consoles.json` | Name its Wikimedia Commons photo in `data/console-photos.json`, run `python tools/consoles.py --only <slug>` and look at the picture |
+| A painting in `data/art/paintings.json` | Name its Wikimedia Commons page in `source`, run `python tools/paintings.py` and look at the picture. It stops on a file that is not in the public domain |
 | A source | `python tools/check_refs.py --new` checks the sources `data/verification.json` does not hold yet. Without `--new` it fetches every source again and rewrites the file |
 | Ready for a pull request | `python tools/test.py`. It runs every demo and tries the plugin's search and hook |
 

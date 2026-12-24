@@ -1,0 +1,113 @@
+[
+ {
+  "id": "seeing",
+  "name": "Seeing",
+  "chapters": [
+   "seeing"
+  ]
+ },
+ {
+  "id": "value",
+  "name": "Light and dark",
+  "drills": "Value",
+  "chapters": [
+   "value"
+  ],
+  "lessons": [
+   "value-grouping"
+  ]
+ },
+ {
+  "id": "color",
+  "name": "Color",
+  "drills": "Color",
+  "chapters": [
+   "color"
+  ],
+  "lessons": [
+   "color-harmony-and-saturation-budgets",
+   "palette-ramps",
+   "more-than-one-cue"
+  ]
+ },
+ {
+  "id": "light",
+  "name": "Light",
+  "drills": "Light",
+  "chapters": [
+   "shading"
+  ],
+  "lessons": [
+   "subsurface-scattering"
+  ]
+ },
+ {
+  "id": "composition",
+  "name": "Composition",
+  "drills": "Composition",
+  "chapters": [
+   "composition"
+  ],
+  "lessons": [
+   "composition-and-focal-point",
+   "tangents-and-depth-clarity",
+   "areas-of-rest-and-detail-density"
+  ]
+ },
+ {
+  "id": "form",
+  "name": "Form and figure",
+  "drills": "Form and figure",
+  "chapters": [
+   "drawing",
+   "figures"
+  ],
+  "lessons": [
+   "silhouette-readability",
+   "shape-language"
+  ]
+ },
+ {
+  "id": "type",
+  "name": "Type and interface",
+  "drills": "Type and UI",
+  "chapters": [
+   "type"
+  ],
+  "lessons": [
+   "readable-text"
+  ]
+ },
+ {
+  "id": "motion",
+  "name": "Motion",
+  "drills": "Motion",
+  "chapters": [],
+  "lessons": [
+   "timing-and-spacing",
+   "squash-and-stretch",
+   "arcs-and-easing",
+   "anticipation-and-follow-through",
+   "staging"
+  ]
+ },
+ {
+  "id": "style",
+  "name": "Style and finish",
+  "chapters": [
+   "style"
+  ],
+  "lessons": [
+   "beveled-edges",
+   "ordered-dithering",
+   "weathering-masks"
+  ]
+ },
+ {
+  "id": "taste",
+  "name": "Judgment",
+  "chapters": [
+   "taste"
+  ]
+ }
+]

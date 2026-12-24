@@ -1,0 +1,185 @@
+[
+ {
+  "id": "card",
+  "name": "An interface card",
+  "height": 400,
+  "steps": [
+   {
+    "title": "The raw version",
+    "text": "All the content is there. Everything is the same size, close together and slightly crooked.",
+    "lesson": null
+   },
+   {
+    "title": "Line it up",
+    "text": "One left edge for all the text. The eye finds the start of each line without looking for it.",
+    "lesson": "grids-and-alignment"
+   },
+   {
+    "title": "Group with space",
+    "text": "The title sits near its subtitle, with more air before the paragraph and before the border. Distance says what belongs together, so no lines or boxes are needed.",
+    "lesson": "spacing-systems"
+   },
+   {
+    "title": "Give it an order",
+    "text": "The name is large and heavy, the details are small and quiet. Now there is one place to start.",
+    "lesson": "type-hierarchy"
+   },
+   {
+    "title": "Let the lines breathe",
+    "text": "More space between lines of text, so the eye does not slip into the wrong one on the way back.",
+    "lesson": "line-length-and-leading"
+   },
+   {
+    "title": "One accent",
+    "text": "The stickers go. The only strong color belongs to the button, so it points at the one thing to press.",
+    "lesson": "interface-color"
+   },
+   {
+    "title": "One voice",
+    "text": "A single family of letters in place of four. Size and weight already say what matters.",
+    "lesson": "pairing-type"
+   },
+   {
+    "title": "Readable text, soft shadow",
+    "text": "Darker text passes on a bad screen, and the shadow spreads and fades like the ones on a desk.",
+    "lesson": "depth-and-shadows"
+   }
+  ]
+ },
+ {
+  "id": "landscape",
+  "name": "A landscape",
+  "height": 260,
+  "steps": [
+   {
+    "title": "The raw version",
+    "text": "All the objects are there. Every color is loud and every value is similar, so nothing leads.",
+    "lesson": null
+   },
+   {
+    "title": "Calm the colors",
+    "text": "Most of the picture steps back toward gray. A color can only be special when the others are not.",
+    "lesson": "color-harmony-and-saturation-budgets"
+   },
+   {
+    "title": "Clear the clutter",
+    "text": "Everything that does not help goes. Each spot pulled the eye away from the house.",
+    "lesson": "areas-of-rest-and-detail-density"
+   },
+   {
+    "title": "Spread the values",
+    "text": "The scene moves to dusk: a light sky, dark trees and something in between. Squint and it still reads.",
+    "lesson": "value-grouping"
+   },
+   {
+    "title": "Add air",
+    "text": "The far hills move toward the color of the sky. That is how we judge distance outdoors.",
+    "lesson": "atmospheric-perspective"
+   },
+   {
+    "title": "Vary sizes",
+    "text": "One big group of trees, then smaller ones. Equal sizes at equal steps look like a fence.",
+    "lesson": "big-medium-small"
+   },
+   {
+    "title": "Move the subject off center",
+    "text": "The trees change sides and give the house room, with something heavy to answer it.",
+    "lesson": "balance"
+   },
+   {
+    "title": "Light one window",
+    "text": "The strongest warm contrast sits on the subject. Look where your eye goes first now.",
+    "lesson": "composition-and-focal-point"
+   },
+   {
+    "title": "Add a person",
+    "text": "One small figure gives the house a size and the picture a question: who is coming home?",
+    "lesson": "mood-and-story"
+   }
+  ]
+ },
+ {
+  "id": "character",
+  "name": "A character",
+  "height": 360,
+  "steps": [
+   {
+    "title": "The raw version",
+    "text": "Every part is attached in the right place, and nobody is at home.",
+    "lesson": null
+   },
+   {
+    "title": "Shift the weight",
+    "text": "One leg carries, so hips and shoulders tilt against each other. Real people rarely stand like a fork.",
+    "lesson": "weight-and-balance"
+   },
+   {
+    "title": "Add a line of action",
+    "text": "The body follows one curve from the back foot to the hand, so you see where the force goes.",
+    "lesson": "gesture"
+   },
+   {
+    "title": "Open the silhouette",
+    "text": "The hands leave the body. Fill the figure with black in your mind and the throw still reads.",
+    "lesson": "silhouette-readability"
+   },
+   {
+    "title": "Group the values",
+    "text": "Dark legs, a lighter chest, and the face clearest. The eye goes up to where the action is.",
+    "lesson": "value-grouping"
+   },
+   {
+    "title": "Limit the palette",
+    "text": "Two related colors and one accent. The accent goes to the ball, because the pose is about the ball.",
+    "lesson": "color-proportion"
+   },
+   {
+    "title": "Put it on the ground",
+    "text": "A contact shadow under the feet, and a cool background darker than the shirt. Now the figure stands somewhere and comes forward.",
+    "lesson": "cast-shadows"
+   }
+  ]
+ },
+ {
+  "id": "poster",
+  "name": "A poster",
+  "height": 440,
+  "steps": [
+   {
+    "title": "The raw version",
+    "text": "Five lines of text and a circle. Nothing tells you where to start.",
+    "lesson": null
+   },
+   {
+    "title": "One edge",
+    "text": "All lines start together, on one edge you can feel but not see.",
+    "lesson": "grids-and-alignment"
+   },
+   {
+    "title": "A loud first read",
+    "text": "The name grows until it is the first thing you read from across the street.",
+    "lesson": "visual-hierarchy"
+   },
+   {
+    "title": "One typeface",
+    "text": "Weight and size make enough contrast. Four families were four people talking at once.",
+    "lesson": "pairing-type"
+   },
+   {
+    "title": "Tighten the big letters",
+    "text": "Large type wants less space between letters and lines. The name becomes one shape.",
+    "lesson": "kerning-and-tracking"
+   },
+   {
+    "title": "Margins",
+    "text": "Space around the text makes it look intended, and keeps it safe when the sheet is trimmed.",
+    "lesson": "negative-space"
+   },
+   {
+    "title": "Contrast and grouping",
+    "text": "Darker ink, and the details stand together as one block: who, when and how much.",
+    "lesson": "gestalt-grouping"
+   }
+  ]
+ }
+]

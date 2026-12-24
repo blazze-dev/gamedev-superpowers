@@ -1,0 +1,421 @@
+[
+ {
+  "id": "look",
+  "name": "Look at a picture properly",
+  "text": "Ten minutes with one image teaches more than an hour of scrolling.",
+  "time": "10 min",
+  "steps": [
+   {
+    "title": "Look for one minute and say nothing",
+    "text": "Set a timer. It feels long.",
+    "lesson": "describe-before-you-judge"
+   },
+   {
+    "title": "Describe only what is there",
+    "text": "Sizes, places, colors. No opinions yet.",
+    "lesson": "describe-before-you-judge"
+   },
+   {
+    "title": "Squint",
+    "text": "Which three or four masses remain?",
+    "lesson": "squint-test"
+   },
+   {
+    "title": "Find the order",
+    "text": "Where did you look first, second, third? What made you?",
+    "lesson": "visual-hierarchy"
+   },
+   {
+    "title": "Name the light",
+    "text": "Where is it, how big, how warm?",
+    "lesson": "light-direction"
+   },
+   {
+    "title": "Name the palette",
+    "text": "Which hue leads, and where is the accent?",
+    "lesson": "color-proportion"
+   },
+   {
+    "title": "Remove one thing in your mind",
+    "text": "Does it get better or worse? That tells you its job.",
+    "lesson": "areas-of-rest-and-detail-density"
+   },
+   {
+    "title": "Say the feeling, then the cause",
+    "text": "\"It feels lonely because the figure is small and near the edge.\"",
+    "lesson": "mood-and-story"
+   }
+  ]
+ },
+ {
+  "id": "picture",
+  "name": "Make a picture, from idea to finish",
+  "text": "The usual order of an illustrator. Big decisions first, because they are cheap to change early.",
+  "time": "Hours to days",
+  "steps": [
+   {
+    "title": "Write one sentence",
+    "text": "Who, where, what feeling. If you can't, stop here.",
+    "lesson": "mood-and-story"
+   },
+   {
+    "title": "Collect references",
+    "text": "Three to seven: some for light, some for shape, some for color.",
+    "lesson": "studying-references"
+   },
+   {
+    "title": "Make twelve thumbnails",
+    "text": "Two minutes each, stamp-sized, three grays.",
+    "lesson": "thumbnails-and-iteration"
+   },
+   {
+    "title": "Pick one against the sentence",
+    "text": "Not the prettiest. The one that says it.",
+    "lesson": "curating"
+   },
+   {
+    "title": "Fix the values",
+    "text": "Work in gray until it reads at stamp size.",
+    "lesson": "value-grouping"
+   },
+   {
+    "title": "Make three color versions",
+    "text": "Tiny. Same values, different palettes.",
+    "lesson": "palette-building"
+   },
+   {
+    "title": "Draw or model the big forms",
+    "text": "Boxes, cylinders and perspective before detail.",
+    "lesson": "build-from-primitives"
+   },
+   {
+    "title": "Light it",
+    "text": "One key light with a reason. Then bounce, then contact shadows.",
+    "lesson": "anatomy-of-shading"
+   },
+   {
+    "title": "Spend the detail near the subject",
+    "text": "Leave the rest quiet.",
+    "lesson": "areas-of-rest-and-detail-density"
+   },
+   {
+    "title": "Flip it and wait a day",
+    "text": "New eyes find the mistakes in seconds.",
+    "lesson": "giving-critique"
+   },
+   {
+    "title": "Final pass: edges and accent",
+    "text": "Soften what does not matter. Sharpen one place.",
+    "lesson": "edges"
+   }
+  ]
+ },
+ {
+  "id": "screen",
+  "name": "Design a screen",
+  "text": "For apps, menus and web pages.",
+  "time": "1 to 3 hours",
+  "steps": [
+   {
+    "title": "Write the content first",
+    "text": "Real words, real numbers. No filler text.",
+    "lesson": "visual-hierarchy"
+   },
+   {
+    "title": "Rank it",
+    "text": "What must be seen first, second, third?",
+    "lesson": "visual-hierarchy"
+   },
+   {
+    "title": "Place it in gray boxes",
+    "text": "Only size and position. No color, no style.",
+    "lesson": "grids-and-alignment"
+   },
+   {
+    "title": "Set the spacing",
+    "text": "One scale, such as 4, 8, 16, 24, 32, 48.",
+    "lesson": "spacing-systems"
+   },
+   {
+    "title": "Set the type",
+    "text": "One or two faces, three or four sizes.",
+    "lesson": "type-hierarchy"
+   },
+   {
+    "title": "Check it in gray",
+    "text": "If the order is unclear now, color won't save it.",
+    "lesson": "squint-test"
+   },
+   {
+    "title": "Add neutrals and one accent",
+    "text": "Tinted grays, and an accent for actions only.",
+    "lesson": "interface-color"
+   },
+   {
+    "title": "Measure contrast",
+    "text": "4.5 to 1 for text, 3 to 1 for icons and borders that matter.",
+    "lesson": "readable-text"
+   },
+   {
+    "title": "Add depth where something floats",
+    "text": "Soft and layered, and only there.",
+    "lesson": "depth-and-shadows"
+   },
+   {
+    "title": "Test at arm's length and on a phone",
+    "text": "Then ask someone what they would press.",
+    "lesson": "giving-critique"
+   }
+  ]
+ },
+ {
+  "id": "character",
+  "name": "Design a character",
+  "text": "Works for games, comics and mascots.",
+  "time": "Half a day to several days",
+  "steps": [
+   {
+    "title": "Write three facts and one contradiction",
+    "text": "A huge guard who is afraid of birds.",
+    "lesson": "character-design"
+   },
+   {
+    "title": "Pick a shape family",
+    "text": "Round, square or pointed, and one exception.",
+    "lesson": "shape-language"
+   },
+   {
+    "title": "Draw twenty silhouettes",
+    "text": "Black only. Pick three.",
+    "lesson": "silhouette-readability"
+   },
+   {
+    "title": "Push the proportions",
+    "text": "Heads tall, big against small.",
+    "lesson": "figure-proportions"
+   },
+   {
+    "title": "Give the pose a line of action",
+    "text": "How do they stand when nobody looks?",
+    "lesson": "gesture"
+   },
+   {
+    "title": "Group the values",
+    "text": "One light area near the face.",
+    "lesson": "value-grouping"
+   },
+   {
+    "title": "Three colors and an accent",
+    "text": "Try them on the silhouette.",
+    "lesson": "color-proportion"
+   },
+   {
+    "title": "Test six expressions",
+    "text": "Brows first, mouth last.",
+    "lesson": "facial-expression"
+   },
+   {
+    "title": "Shrink it to final size",
+    "text": "Can you still tell who it is?",
+    "lesson": "simplification"
+   }
+  ]
+ },
+ {
+  "id": "palette",
+  "name": "Build a palette",
+  "text": "Start from a feeling and end with a set you can hand to someone.",
+  "time": "20 to 40 min",
+  "steps": [
+   {
+    "title": "Say the mood in three words",
+    "text": "Cold, hopeful, quiet.",
+    "lesson": "color-and-emotion"
+   },
+   {
+    "title": "Choose the leading hue",
+    "text": "It will cover more than half the area.",
+    "lesson": "color-proportion"
+   },
+   {
+    "title": "Make a ramp of five to seven steps",
+    "text": "Even steps in lightness.",
+    "lesson": "hue-value-chroma"
+   },
+   {
+    "title": "Shift the hues along the ramp",
+    "text": "Darks to blue or violet, lights to yellow.",
+    "lesson": "palette-ramps"
+   },
+   {
+    "title": "Mask the gamut",
+    "text": "Which colors are not allowed?",
+    "lesson": "gamut-masking"
+   },
+   {
+    "title": "Add one accent",
+    "text": "Far away on the wheel, tiny in area.",
+    "lesson": "color-harmony-and-saturation-budgets"
+   },
+   {
+    "title": "Try it on a real scene",
+    "text": "Swatches lie. Use the Color lab.",
+    "lesson": "palette-building"
+   },
+   {
+    "title": "Check in gray and for color blindness",
+    "text": "Differences must survive without hue.",
+    "lesson": "more-than-one-cue"
+   }
+  ]
+ },
+ {
+  "id": "light",
+  "name": "Light a scene",
+  "text": "For 3D, photography and painting.",
+  "time": "30 min to 2 hours",
+  "steps": [
+   {
+    "title": "Turn everything off",
+    "text": "Begin in the dark.",
+    "lesson": "key-to-fill-ratio"
+   },
+   {
+    "title": "Decide the reason of the key light",
+    "text": "Sun, window, screen, fire. Then its direction.",
+    "lesson": "light-direction"
+   },
+   {
+    "title": "Choose its size",
+    "text": "Small and hard, or large and soft.",
+    "lesson": "hard-and-soft-light"
+   },
+   {
+    "title": "Set the fill",
+    "text": "Low for drama, high for comfort.",
+    "lesson": "key-to-fill-ratio"
+   },
+   {
+    "title": "Separate light and shadow in temperature",
+    "text": "One warmer, one cooler.",
+    "lesson": "warm-light-cool-shadow"
+   },
+   {
+    "title": "Add bounce and contact",
+    "text": "This is what makes things sit.",
+    "lesson": "cast-shadows"
+   },
+   {
+    "title": "Add a rim if the subject sinks",
+    "text": "Only then.",
+    "lesson": "key-to-fill-ratio"
+   },
+   {
+    "title": "Check in gray",
+    "text": "Is the subject the clearest contrast?",
+    "lesson": "composition-and-focal-point"
+   },
+   {
+    "title": "Grade gently",
+    "text": "A small shift for the whole picture, at the end.",
+    "lesson": "color-script"
+   }
+  ]
+ },
+ {
+  "id": "ai",
+  "name": "Direct an image generator",
+  "text": "You bring the decisions, it brings the pixels.",
+  "time": "30 min to 2 hours",
+  "steps": [
+   {
+    "title": "Do the thinking first",
+    "text": "One sentence, one feeling, one reason to exist.",
+    "lesson": "mood-and-story"
+   },
+   {
+    "title": "Draw a thumbnail yourself",
+    "text": "Even with boxes. Use it as an input when the tool allows it.",
+    "lesson": "thumbnails-and-iteration"
+   },
+   {
+    "title": "Write a brief of decisions",
+    "text": "Subject, framing, light, palette, edges, and what is forbidden.",
+    "lesson": "directing-with-words"
+   },
+   {
+    "title": "Remove empty praise",
+    "text": "Beautiful, epic and masterpiece decide nothing.",
+    "lesson": "directing-with-words"
+   },
+   {
+    "title": "Make many, reject most",
+    "text": "Write down why each one is out.",
+    "lesson": "curating"
+   },
+   {
+    "title": "Look for the defaults",
+    "text": "Centered, glowing, sharp everywhere, teal and orange.",
+    "lesson": "ai-default-look"
+   },
+   {
+    "title": "Check the logic",
+    "text": "Light direction, hands, text, perspective, objects without a purpose.",
+    "lesson": "cast-shadows"
+   },
+   {
+    "title": "Finish by hand",
+    "text": "Crop, simplify, regrade, repaint the focal point.",
+    "lesson": "edges"
+   },
+   {
+    "title": "Compare it with your sentence",
+    "text": "If it is only pretty, go back.",
+    "lesson": "curating"
+   }
+  ]
+ },
+ {
+  "id": "copy",
+  "name": "Study a master",
+  "text": "Copying to learn. Say whose picture it is and don't sell it.",
+  "time": "1 to 2 hours",
+  "steps": [
+   {
+    "title": "Choose a picture you envy",
+    "text": "And write down why.",
+    "lesson": "taste-is-trainable"
+   },
+   {
+    "title": "Copy it in two values",
+    "text": "Ten minutes, very small.",
+    "lesson": "notan"
+   },
+   {
+    "title": "Copy the palette",
+    "text": "Guess each color first, then pick it and compare.",
+    "lesson": "color-is-relative"
+   },
+   {
+    "title": "Copy only the edges",
+    "text": "Mark hard, soft and lost.",
+    "lesson": "edges"
+   },
+   {
+    "title": "Change one decision",
+    "text": "Move the light, flip the key, swap the accent.",
+    "lesson": "studying-references"
+   },
+   {
+    "title": "Make your own scene with its rules",
+    "text": "Its values, your subject.",
+    "lesson": "studying-references"
+   },
+   {
+    "title": "Write three sentences",
+    "text": "What did it do that you would not have done?",
+    "lesson": "giving-critique"
+   }
+  ]
+ }
+]

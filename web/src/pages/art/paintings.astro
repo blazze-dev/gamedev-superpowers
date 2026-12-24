@@ -1,0 +1,125 @@
+---
+import '../../styles/art-library.css';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import ArtTabs from '../../components/ArtTabs.astro';
+import Base from '../../layouts/Base.astro';
+import { getLesson } from '../../lib/handbook';
+import { lessonUrl, url } from '../../lib/site';
+
+const VIEWS = {
+  gray: { label: 'Gray', hint: 'See it in gray' },
+  values: { label: 'Three values', hint: 'See it in three values' },
+  blur: { label: 'Blur', hint: 'See it blurred' },
+  edges: { label: 'Edges', hint: 'See its edges' },
+  mirror: { label: 'Mirror', hint: 'See it mirrored' },
+  grid: { label: 'Thirds', hint: 'See it with a grid' },
+} as const;
+
+interface Painting {
+  id: string;
+  title: string;
+  artist: string;
+  year: string;
+  ask: string;
+  text: string;
+  steal: string;
+  view: keyof typeof VIEWS;
+  lessons: string[];
+  width: number;
+  height: number;
+  source: string;
+  license: string;
+}
+const paintings: Painting[] = JSON.parse(readFileSync(resolve('../data/art/paintings.json'), 'utf8'));
+---
+
+<Base
+  title="Famous paintings and what games can steal from them | GameDev Superpowers"
+  description="Study famous paintings the way a game artist does: turn them gray, blur them, find the edges, and take one idea from each into your own scenes."
+>
+  <section class="container art-library">
+    <header class="page-head">
+      <ArtTabs current="paintings" />
+      <h1>Steal from painters</h1>
+      <p class="lead">Each picture is worth ten minutes. Answer the question first, then change the view, then read what is going on.</p>
+    </header>
+
+    <ul class="painting-index" aria-label="All paintings">
+      {
+        paintings.map((painting) => (
+          <li><a href={`#${painting.id}`} title={`${painting.title}, ${painting.artist}`}>
+            <img src={url(`art/paintings/${painting.id}.webp`)} width={painting.width} height={painting.height} alt={painting.title} loading="lazy" decoding="async" />
+          </a></li>
+        ))
+      }
+    </ul>
+
+    {/* Filters for the views. Three values: gray first, then steps. Edges: gray, then differences between neighbors. */}
+    <svg class="visually-hidden" aria-hidden="true">
+      <filter id="art-values" color-interpolation-filters="sRGB">
+        <feColorMatrix type="saturate" values="0" />
+        <feGaussianBlur stdDeviation="2.5" />
+        <feComponentTransfer>
+          <feFuncR type="discrete" tableValues="0.08 0.08 0.48 0.48 0.93 0.93" />
+          <feFuncG type="discrete" tableValues="0.08 0.08 0.48 0.48 0.93 0.93" />
+          <feFuncB type="discrete" tableValues="0.08 0.08 0.48 0.48 0.93 0.93" />
+        </feComponentTransfer>
+      </filter>
+      <filter id="art-edges" color-interpolation-filters="sRGB">
+        <feColorMatrix type="saturate" values="0" />
+        <feGaussianBlur stdDeviation="1" />
+        <feConvolveMatrix order="3" kernelMatrix="-1 -1 -1 -1 8 -1 -1 -1 -1" divisor="0.35" preserveAlpha="true" />
+      </filter>
+    </svg>
+
+    <ol class="paintings">
+      {
+        paintings.map((painting) => (
+          <li class="painting" id={painting.id} data-painting>
+            <figure>
+              <div class="painting-frame" data-view="plain">
+                <img src={url(`art/paintings/${painting.id}.webp`)} width={painting.width} height={painting.height} alt={`${painting.title} by ${painting.artist}`} loading="lazy" decoding="async" />
+              </div>
+              <figcaption>
+                <div class="view-switch" role="group" aria-label={`Ways to look at ${painting.title}`}>
+                  {Object.entries(VIEWS).map(([id, view]) => <button type="button" data-set={id} aria-pressed="false">{view.label}</button>)}
+                </div>
+                <a class="link-quiet" href={painting.source}>{painting.license}, from Wikimedia Commons</a>
+              </figcaption>
+            </figure>
+            <div class="painting-text">
+              <h2>{painting.title}</h2>
+              <p class="muted">{painting.artist}, {painting.year}</p>
+              <p class="painting-ask">{painting.ask}</p>
+              <button type="button" class="btn btn-secondary btn-sm" data-try={painting.view}>{VIEWS[painting.view].hint}</button>
+              <details>
+                <summary>I looked. Tell me</summary>
+                <p>{painting.text}</p>
+                <p><b>Steal this.</b> {painting.steal}</p>
+              </details>
+              <ul class="lesson-links" aria-label="Lessons">
+                {painting.lessons.map((slug) => <li><a class="link-primary" href={lessonUrl(slug)}>{getLesson(slug).name}</a></li>)}
+              </ul>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-painting]').forEach((item) => {
+    const frame = item.querySelector<HTMLElement>('.painting-frame')!;
+    const buttons = [...item.querySelectorAll<HTMLButtonElement>('[data-set]')];
+    const set = (view: string) => {
+      const next = frame.dataset.view === view ? 'plain' : view;
+      frame.dataset.view = next;
+      buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.set === next)));
+    };
+    buttons.forEach((button) => button.addEventListener('click', () => set(button.dataset.set!)));
+    const hint = item.querySelector<HTMLButtonElement>('[data-try]')!;
+    hint.addEventListener('click', () => set(hint.dataset.try!));
+  });
+</script>

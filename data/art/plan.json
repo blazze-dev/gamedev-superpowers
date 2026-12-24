@@ -1,0 +1,134 @@
+[
+ {
+  "week": 1,
+  "name": "See",
+  "lessons": [
+   "describe-before-you-judge",
+   "squint-test",
+   "taste-is-trainable"
+  ],
+  "exercise": "Pick one painting a day. Describe it in five sentences without using \"nice\" or \"good\".",
+  "check": "Can you say where your eye went first, and why?"
+ },
+ {
+  "week": 2,
+  "name": "Value",
+  "lessons": [
+   "value-grouping",
+   "notan",
+   "value-key"
+  ],
+  "exercise": "Reduce ten photos or screenshots to two values, by hand, no larger than a stamp.",
+  "check": "Do your stamps still read from across the room?"
+ },
+ {
+  "week": 3,
+  "name": "Composition 1",
+  "lessons": [
+   "composition-and-focal-point",
+   "balance",
+   "big-medium-small"
+  ],
+  "exercise": "Cut three shapes out of paper. Make thirty arrangements and photograph the best three.",
+  "check": "Can you say why the other twenty-seven lost?"
+ },
+ {
+  "week": 4,
+  "name": "Light",
+  "lessons": [
+   "anatomy-of-shading",
+   "cast-shadows",
+   "hard-and-soft-light"
+  ],
+  "exercise": "Take an egg and a desk lamp. Draw or photograph six light positions.",
+  "check": "Can you find the core shadow on any object in the room?"
+ },
+ {
+  "week": 5,
+  "name": "Color 1",
+  "lessons": [
+   "hue-value-chroma",
+   "color-is-relative",
+   "color-temperature"
+  ],
+  "exercise": "Match ten colors from your room by eye, then check them with a color picker.",
+  "check": "Is your average miss getting smaller?"
+ },
+ {
+  "week": 6,
+  "name": "Color 2",
+  "lessons": [
+   "color-proportion",
+   "color-harmony-and-saturation-budgets",
+   "gamut-masking"
+  ],
+  "exercise": "Take one scene and make six palettes for it by hand: three moods, two versions each.",
+  "check": "Can a friend name the moods?"
+ },
+ {
+  "week": 7,
+  "name": "Form",
+  "lessons": [
+   "build-from-primitives",
+   "linear-perspective",
+   "ellipses"
+  ],
+  "exercise": "Draw ten objects from your kitchen as boxes and cylinders. Then turn each in your mind and draw it again.",
+  "check": "Do the cups stand on the table?"
+ },
+ {
+  "week": 8,
+  "name": "Type and layout",
+  "lessons": [
+   "type-hierarchy",
+   "spacing-systems",
+   "grids-and-alignment"
+  ],
+  "exercise": "Rebuild a page you admire, exactly. Then redo one of your own pages with its rules.",
+  "check": "Can you name its sizes and gaps from memory?"
+ },
+ {
+  "week": 9,
+  "name": "Shape and figure",
+  "lessons": [
+   "silhouette-readability",
+   "gesture",
+   "shape-language"
+  ],
+  "exercise": "Thirty poses of 30 seconds each, on three days. Only the line of action and the mass.",
+  "check": "Do the last ten move more than the first ten?"
+ },
+ {
+  "week": 10,
+  "name": "Style",
+  "lessons": [
+   "what-is-style",
+   "constraints",
+   "studying-references"
+  ],
+  "exercise": "Study one artist for the whole week. Copy two pieces small, then make your own scene with those rules.",
+  "check": "Can you write the rules in five lines?"
+ },
+ {
+  "week": 11,
+  "name": "Direction",
+  "lessons": [
+   "directing-with-words",
+   "curating",
+   "ai-default-look"
+  ],
+  "exercise": "Write a brief. Make or generate thirty options. Keep one, and write a reason for each rejection.",
+  "check": "Does the last one answer the brief better than the first?"
+ },
+ {
+  "week": 12,
+  "name": "Your own piece",
+  "lessons": [
+   "mood-and-story",
+   "thumbnails-and-iteration",
+   "giving-critique"
+  ],
+  "exercise": "One finished picture, screen or scene. Use one of the step lists on this page from start to end.",
+  "check": "Show it to someone. Ask what they see first and what it makes them feel."
+ }
+]

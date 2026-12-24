@@ -1,0 +1,482 @@
+[
+ {
+  "name": "It looks flat",
+  "area": "Any picture",
+  "causes": [
+   {
+    "cause": "The values are too close together",
+    "check": "Turn it gray. Do near and far have different lightness?",
+    "fix": "Give each layer its own value: far light, middle medium, near dark, or the other way round.",
+    "lesson": "value-grouping"
+   },
+   {
+    "cause": "The light comes from the camera",
+    "check": "Can you see shadows on the forms at all?",
+    "fix": "Move the key light to one side and up, about 45 degrees from the view.",
+    "lesson": "light-direction"
+   },
+   {
+    "cause": "No layers overlap",
+    "check": "Does anything in front cover something behind?",
+    "fix": "Let a near shape cut across a far one, at least once on each side.",
+    "lesson": "depth-layers"
+   },
+   {
+    "cause": "The far things are as strong as the near ones",
+    "check": "Compare the darkest dark in the distance with the one in front.",
+    "fix": "Fade the far things toward the color of the sky, and keep the strongest dark up close.",
+    "lesson": "atmospheric-perspective"
+   }
+  ]
+ },
+ {
+  "name": "It looks muddy",
+  "area": "Color",
+  "causes": [
+   {
+    "cause": "Middle values everywhere",
+    "check": "Is there a clear light and a clear dark?",
+    "fix": "Push most of the picture to one side of gray, then keep a small part for the other side.",
+    "lesson": "value-grouping"
+   },
+   {
+    "cause": "Shadows were made with black or gray",
+    "check": "Pick a shadow color. Does it have a hue?",
+    "fix": "Repaint the shadows with a cooler, darker hue instead of black.",
+    "lesson": "warm-light-cool-shadow"
+   },
+   {
+    "cause": "Everything has the same low chroma",
+    "check": "Is one place allowed to be vivid?",
+    "fix": "Raise the chroma in the one place that matters and leave the rest quiet.",
+    "lesson": "color-harmony-and-saturation-budgets"
+   },
+   {
+    "cause": "No difference of temperature",
+    "check": "Are light and shadow both warm, or both cool?",
+    "fix": "Warm the light and cool the shadow, or the other way round.",
+    "lesson": "color-temperature"
+   }
+  ]
+ },
+ {
+  "name": "It looks garish, or hurts",
+  "area": "Color",
+  "causes": [
+   {
+    "cause": "Everything is saturated",
+    "check": "Count the vivid areas. More than one or two?",
+    "fix": "Take the saturation of everything down by half, then give it back to one thing.",
+    "lesson": "color-harmony-and-saturation-budgets"
+   },
+   {
+    "cause": "Colors share the area equally",
+    "check": "Which one leads?",
+    "fix": "Give one color most of the area, a second about a third, and the accent a few percent.",
+    "lesson": "color-proportion"
+   },
+   {
+    "cause": "Too many hue families",
+    "check": "Name the hues. Can you do with three?",
+    "fix": "Shift every color toward one of three hues, and delete what will not go.",
+    "lesson": "color-schemes"
+   },
+   {
+    "cause": "Vivid opposites with equal lightness touch",
+    "check": "Turn it gray. Does the border vanish?",
+    "fix": "Make one of the two lighter, or put a neutral line between them.",
+    "lesson": "color-is-relative"
+   }
+  ]
+ },
+ {
+  "name": "It looks amateur, and I can't say why",
+  "area": "Layout and interface",
+  "causes": [
+   {
+    "cause": "Edges almost line up",
+    "check": "Draw lines down the left edges. How many do you get?",
+    "fix": "Snap everything to one or two shared lines, and move the rest off by a clear distance.",
+    "lesson": "grids-and-alignment"
+   },
+   {
+    "cause": "The spacing is random",
+    "check": "Measure five gaps. Are they from one set?",
+    "fix": "Pick a short set, such as 4, 8, 16, 32, and round each gap to one of its values.",
+    "lesson": "spacing-systems"
+   },
+   {
+    "cause": "Too many typefaces or sizes",
+    "check": "Count them. More than two faces or four sizes?",
+    "fix": "Keep one family and use weight and size. Go down to three or four sizes.",
+    "lesson": "pairing-type"
+   },
+   {
+    "cause": "No clear order",
+    "check": "Blur it. What is left first?",
+    "fix": "Decide what is read first, second and third, then make each step clearly bigger or darker than the next.",
+    "lesson": "visual-hierarchy"
+   }
+  ]
+ },
+ {
+  "name": "It looks busy",
+  "area": "Any picture",
+  "causes": [
+   {
+    "cause": "Detail is spread evenly",
+    "check": "Where can the eye rest?",
+    "fix": "Choose one area for detail and flatten the texture everywhere else.",
+    "lesson": "areas-of-rest-and-detail-density"
+   },
+   {
+    "cause": "Everything has high contrast",
+    "check": "Squint. Do the small things still shout?",
+    "fix": "Bring the values of the small things close to what surrounds them.",
+    "lesson": "contrast-and-affinity"
+   },
+   {
+    "cause": "No big simple shape underneath",
+    "check": "Reduce it to two values. Is there a pattern or confetti?",
+    "fix": "Start again from two values on a thumbnail, and add detail only inside its shapes.",
+    "lesson": "notan"
+   },
+   {
+    "cause": "Not enough empty space",
+    "check": "Remove a third. Does anyone miss it?",
+    "fix": "Delete a third of the objects, and leave the space open beside the subject.",
+    "lesson": "negative-space"
+   }
+  ]
+ },
+ {
+  "name": "It looks empty or boring",
+  "area": "Any picture",
+  "causes": [
+   {
+    "cause": "Everything has the same size",
+    "check": "Is there one big, one medium and one small thing?",
+    "fix": "Double the biggest thing and halve the smallest.",
+    "lesson": "big-medium-small"
+   },
+   {
+    "cause": "Spacing and heights repeat exactly",
+    "check": "Would the gaps make a melody or a metronome?",
+    "fix": "Change every second gap, and break the repeat once where you want attention.",
+    "lesson": "rhythm-and-variation"
+   },
+   {
+    "cause": "The subject is not marked",
+    "check": "Does anything differ from its surroundings?",
+    "fix": "Give the subject the only strong contrast of value, color or edge.",
+    "lesson": "composition-and-focal-point"
+   },
+   {
+    "cause": "It was the first idea",
+    "check": "How many thumbnails did you make?",
+    "fix": "Draw ten more, each in a minute, and choose between them.",
+    "lesson": "thumbnails-and-iteration"
+   }
+  ]
+ },
+ {
+  "name": "My eye doesn't know where to go",
+  "area": "Any picture",
+  "causes": [
+   {
+    "cause": "There are several focal points",
+    "check": "Rank the strongest contrasts. Is number one far ahead?",
+    "fix": "Keep one and lower the contrast of the others by half.",
+    "lesson": "composition-and-focal-point"
+   },
+   {
+    "cause": "Lines lead out of the picture",
+    "check": "Follow the longest line. Where do you end?",
+    "fix": "Turn or cover the line so that it ends at the subject.",
+    "lesson": "leading-lines"
+   },
+   {
+    "cause": "Sharp edges everywhere",
+    "check": "Could the unimportant ones be softer?",
+    "fix": "Soften the edges far from the subject, and keep the sharpest one at the focal point.",
+    "lesson": "edges"
+   },
+   {
+    "cause": "Two edges just touch",
+    "check": "Look for kisses, above all near the subject.",
+    "fix": "Overlap the two shapes clearly, or pull them clearly apart.",
+    "lesson": "tangents-and-depth-clarity"
+   }
+  ]
+ },
+ {
+  "name": "Things seem to float",
+  "area": "Light and 3D",
+  "causes": [
+   {
+    "cause": "No contact shadow",
+    "check": "Look at the line where it touches the ground.",
+    "fix": "Paint a thin, dark, almost sharp shadow exactly where they touch.",
+    "lesson": "cast-shadows"
+   },
+   {
+    "cause": "The shadow points the wrong way",
+    "check": "Draw a line from the lamp through the object.",
+    "fix": "Mark the lamp first, then draw the shadow along the line from it.",
+    "lesson": "cast-shadows"
+   },
+   {
+    "cause": "No light bounced from the ground",
+    "check": "Does the underside carry any color of the floor?",
+    "fix": "Add a little of the ground color to the underside, darker than the lit side.",
+    "lesson": "bounce-light"
+   },
+   {
+    "cause": "Eye level differs between objects",
+    "check": "Do all of them share one horizon?",
+    "fix": "Draw the horizon once and line up every object with it.",
+    "lesson": "linear-perspective"
+   }
+  ]
+ },
+ {
+  "name": "It looks like plastic",
+  "area": "Light and 3D",
+  "causes": [
+   {
+    "cause": "Every surface has the same highlight",
+    "check": "Compare the shine of metal, skin and cloth.",
+    "fix": "Give each material its own size and sharpness of highlight, set by its roughness.",
+    "lesson": "reading-materials"
+   },
+   {
+    "cause": "Edges are perfectly sharp",
+    "check": "Is there a thin line of light along them?",
+    "fix": "Bevel the edges so that they catch a thin line of light.",
+    "lesson": "beveled-edges"
+   },
+   {
+    "cause": "There is no variation in the surface",
+    "check": "Look from far away. Is it one even color?",
+    "fix": "Vary the lightness a little over large areas before you add any small detail.",
+    "lesson": "texture-and-detail"
+   },
+   {
+    "cause": "Skin or leaves let no light through",
+    "check": "Is the border of the shadow a little warm?",
+    "fix": "Warm and brighten the edge of the shadow on skin, wax and leaves.",
+    "lesson": "subsurface-scattering"
+   }
+  ]
+ },
+ {
+  "name": "The pose is stiff",
+  "area": "Characters",
+  "causes": [
+   {
+    "cause": "Shoulders and hips are level",
+    "check": "Draw both lines. Are they parallel?",
+    "fix": "Put the weight on one leg, drop the hip on the free side and tilt the shoulders the other way.",
+    "lesson": "weight-and-balance"
+   },
+   {
+    "cause": "There is no line of action",
+    "check": "Can one curve sum it up?",
+    "fix": "Draw one curve first and hang the body on it.",
+    "lesson": "gesture"
+   },
+   {
+    "cause": "Both sides of each limb bulge equally",
+    "check": "Is one side straight where the other curves?",
+    "fix": "Straighten one side of each limb and let the other one curve.",
+    "lesson": "straights-against-curves"
+   },
+   {
+    "cause": "The action hides inside the body",
+    "check": "Fill it black. Can you still tell?",
+    "fix": "Move the hands outside the outline of the body, or turn the camera.",
+    "lesson": "silhouette-readability"
+   }
+  ]
+ },
+ {
+  "name": "The face looks wrong",
+  "area": "Characters",
+  "causes": [
+   {
+    "cause": "The eyes are too high",
+    "check": "Measure: are they halfway down the head?",
+    "fix": "Lower the eyes to the middle of the skull, hair included.",
+    "lesson": "head-construction"
+   },
+   {
+    "cause": "Only the mouth shows the feeling",
+    "check": "What do the brows and lids say?",
+    "fix": "Move the brows and lids first, then the mouth.",
+    "lesson": "facial-expression"
+   },
+   {
+    "cause": "A wide lens from very near",
+    "check": "Is the nose too large and are the ears gone?",
+    "fix": "Step back and zoom in: a longer lens at a greater distance.",
+    "lesson": "lens-and-field-of-view"
+   },
+   {
+    "cause": "It is drawn from memory of a symbol",
+    "check": "Turn it upside down and compare it with a photo.",
+    "fix": "Work from a photo turned upside down, and copy angles and gaps, not eyes and noses.",
+    "lesson": "seeing-vs-naming"
+   }
+  ]
+ },
+ {
+  "name": "The movement feels weightless",
+  "area": "Motion",
+  "causes": [
+   {
+    "cause": "Constant speed",
+    "check": "Look at the gaps between frames. Are they equal?",
+    "fix": "Ease in and out: small steps near the ends and large ones in the middle.",
+    "lesson": "timing-and-spacing"
+   },
+   {
+    "cause": "No wind-up",
+    "check": "Does it move the other way first?",
+    "fix": "Add a short move the other way before the action.",
+    "lesson": "anticipation-and-follow-through"
+   },
+   {
+    "cause": "Straight paths",
+    "check": "Trace the hand. Is it an arc?",
+    "fix": "Move the key in the middle off the straight line, so the path bends.",
+    "lesson": "arcs-and-easing"
+   },
+   {
+    "cause": "It stops dead",
+    "check": "Do loose parts arrive later?",
+    "fix": "Let hair, cloth or a bag arrive two or three frames after the body.",
+    "lesson": "anticipation-and-follow-through"
+   }
+  ]
+ },
+ {
+  "name": "The text is tiring to read",
+  "area": "Layout and interface",
+  "causes": [
+   {
+    "cause": "Lines are too long",
+    "check": "Count characters. More than 75?",
+    "fix": "Set the width of the text to 45 to 75 characters.",
+    "lesson": "line-length-and-leading"
+   },
+   {
+    "cause": "Lines are too tight",
+    "check": "Is the spacing below about 1.4 for body text?",
+    "fix": "Set the line spacing to 1.4 to 1.6 for body text.",
+    "lesson": "line-length-and-leading"
+   },
+   {
+    "cause": "Text is too pale",
+    "check": "Measure it. Under 4.5 to 1?",
+    "fix": "Darken the text until it reaches 4.5 to 1.",
+    "lesson": "readable-text"
+   },
+   {
+    "cause": "The typeface has a strong character",
+    "check": "Would you read a book in it?",
+    "fix": "Keep the odd typeface for the title, and set the text in a plain one.",
+    "lesson": "choosing-type"
+   }
+  ]
+ },
+ {
+  "name": "The assets don't belong together",
+  "area": "Projects",
+  "causes": [
+   {
+    "cause": "No written rules",
+    "check": "Can you state the edge, value and shape rule in three lines?",
+    "fix": "Write the three rules on one page and put it next to the work.",
+    "lesson": "art-direction"
+   },
+   {
+    "cause": "Different light directions",
+    "check": "Compare where the highlights are.",
+    "fix": "Choose one light direction for every asset and repaint the ones that differ.",
+    "lesson": "light-direction"
+   },
+   {
+    "cause": "Different amounts of detail",
+    "check": "Put them side by side at final size.",
+    "fix": "Agree on the smallest detail allowed at final size and remove what is below it.",
+    "lesson": "areas-of-rest-and-detail-density"
+   },
+   {
+    "cause": "Every asset brought its own palette",
+    "check": "Would one shared palette do?",
+    "fix": "Build one palette and move every asset toward it.",
+    "lesson": "gamut-masking"
+   }
+  ]
+ },
+ {
+  "name": "It looks AI-made",
+  "area": "Projects",
+  "causes": [
+   {
+    "cause": "All the defaults at once",
+    "check": "Centered, glowing, sharp everywhere, teal and orange?",
+    "fix": "Break one default on purpose: an odd crop, a dull color, an edge left soft.",
+    "lesson": "ai-default-look"
+   },
+   {
+    "cause": "No detail means anything",
+    "check": "Point at an object. Why is it there?",
+    "fix": "Replace each object without a job by one that tells something about who lives there.",
+    "lesson": "mood-and-story"
+   },
+   {
+    "cause": "Nobody chose it",
+    "check": "How many did you reject, and for what reason?",
+    "fix": "Make twenty, keep two, and write down why the others lost.",
+    "lesson": "curating"
+   },
+   {
+    "cause": "The style has no limits",
+    "check": "What is forbidden in this picture?",
+    "fix": "Write three things this picture may not use, then remove them.",
+    "lesson": "constraints"
+   }
+  ]
+ },
+ {
+  "name": "It is correct but has no feeling",
+  "area": "Projects",
+  "causes": [
+   {
+    "cause": "The mood was never decided",
+    "check": "Say the feeling in one word. Does the value key agree?",
+    "fix": "Choose dark, middle or light before anything else, and rebuild the picture around it.",
+    "lesson": "value-key"
+   },
+   {
+    "cause": "Color is realistic and not chosen",
+    "check": "What would change if it were a sad scene?",
+    "fix": "Shift the whole palette toward the mood, and keep one color out of it.",
+    "lesson": "color-and-emotion"
+   },
+   {
+    "cause": "Everything is described, nothing is hinted",
+    "check": "What could you leave out?",
+    "fix": "Hide a part of the subject in shadow or outside the frame.",
+    "lesson": "simplification"
+   },
+   {
+    "cause": "The framing is neutral",
+    "check": "Go closer, lower, or much further away.",
+    "fix": "Try three crops: closer, lower and much further away.",
+    "lesson": "framing-and-crop"
+   }
+  ]
+ }
+]

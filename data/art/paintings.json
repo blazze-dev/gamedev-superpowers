@@ -1,0 +1,458 @@
+[
+ {
+  "id": "girl-pearl",
+  "title": "Girl with a Pearl Earring",
+  "artist": "Johannes Vermeer",
+  "year": "about 1665",
+  "ask": "What do you see around her?",
+  "text": "Almost nothing, and that is the point. A dark ground takes away every competitor. The blue and yellow of the headscarf are near opposites, so each makes the other stronger. Look for the outline of the nose against the cheek: there is hardly any. The pearl is a few strokes of light, and your mind builds the rest.",
+  "steal": "For a portrait or an item screen, empty the background before you polish the subject.",
+  "view": "edges",
+  "lessons": [
+   "composition-and-focal-point",
+   "edges",
+   "color-schemes"
+  ],
+  "width": 844,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "wanderer",
+  "title": "Wanderer above the Sea of Fog",
+  "artist": "Caspar David Friedrich",
+  "year": "about 1818",
+  "ask": "Where do the lines of the hills lead?",
+  "text": "The slopes on both sides run toward the chest of the man. He is the darkest shape in front of the palest area, so he reads at any size. Each layer of rock behind him is lighter than the one before. We see his back, so we look with him and not at him.",
+  "steal": "Behind the player, put the lightest layer of the scene. A dark character on it reads at any size.",
+  "view": "values",
+  "lessons": [
+   "leading-lines",
+   "atmospheric-perspective",
+   "silhouette-readability"
+  ],
+  "width": 780,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+  "license": "Public domain"
+ },
+ {
+  "id": "impression",
+  "title": "Impression, Sunrise",
+  "artist": "Claude Monet",
+  "year": "1872",
+  "ask": "How bright is the sun compared with the sky?",
+  "text": "Turn it gray and the sun nearly disappears. It has about the same lightness as the clouds around it. All its power is hue: orange inside blue-gray. This is the clearest demonstration of the difference between value and color that any museum owns.",
+  "steal": "A pickup can stand out by hue alone, but then players with color blindness may miss it. Check your scene in gray.",
+  "view": "gray",
+  "lessons": [
+   "color-temperature",
+   "hue-value-chroma",
+   "color-schemes"
+  ],
+  "width": 1000,
+  "height": 778,
+  "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "calling",
+  "title": "The Calling of Saint Matthew",
+  "artist": "Caravaggio",
+  "year": "1599 to 1600",
+  "ask": "Which way does the light travel?",
+  "text": "The beam comes from the upper right, over the head of Christ, and falls where his hand points. Light and gesture say the same thing. Everything that does not matter is left in brown darkness. The room is almost empty above the figures, and that emptiness makes the beam visible.",
+  "steal": "Aim the light and the gestures of a cutscene at the same person, and nobody needs an arrow.",
+  "view": "values",
+  "lessons": [
+   "staging",
+   "value-key",
+   "leading-lines"
+  ],
+  "width": 1000,
+  "height": 944,
+  "source": "https://commons.wikimedia.org/wiki/File:Calling-of-st-matthew.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "milkmaid",
+  "title": "The Milkmaid",
+  "artist": "Johannes Vermeer",
+  "year": "about 1660",
+  "ask": "Where is the brightest wall, and where the darkest?",
+  "text": "Against the bright right side of the wall she is dark, and against the darker left side she is light. Painters call this counterchange. Yellow, blue and a little red do all the work. The stream of milk is the only thing that moves, and it sits where the lines of her arms meet.",
+  "steal": "Change the wall instead of the character: light behind the dark side, dark behind the light side.",
+  "view": "gray",
+  "lessons": [
+   "value-grouping",
+   "color-proportion",
+   "light-direction"
+  ],
+  "width": 892,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "night-watch",
+  "title": "The Night Watch",
+  "artist": "Rembrandt",
+  "year": "1642",
+  "ask": "How many people can you count? Which three do you remember?",
+  "text": "There are more than thirty figures and a clear order among them. The captain in black, the lieutenant in pale yellow and a small girl in gold light get the contrast. Faces at the back are grouped in half shadow. Lances and arms make a rhythm of diagonals.",
+  "steal": "A crowd can be large if three figures get the light and the others share one value.",
+  "view": "values",
+  "lessons": [
+   "visual-hierarchy",
+   "areas-of-rest-and-detail-density",
+   "value-grouping"
+  ],
+  "width": 1000,
+  "height": 836,
+  "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "self-portrait",
+  "title": "Self-Portrait",
+  "artist": "Rembrandt",
+  "year": "1659",
+  "ask": "How much of the body is really painted?",
+  "text": "Paint and detail are spent on the face. The coat is a dark suggestion with lost edges on both sides. Thick strokes catch real light on the forehead. If you ever fear leaving things out, return to this one.",
+  "steal": "Spend texture and polygons on the face. Players forgive a vague coat.",
+  "view": "edges",
+  "lessons": [
+   "edges",
+   "areas-of-rest-and-detail-density",
+   "key-to-fill-ratio"
+  ],
+  "width": 772,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "meninas",
+  "title": "Las Meninas",
+  "artist": "Diego Velázquez",
+  "year": "1656",
+  "ask": "Who is the picture about?",
+  "text": "The princess has the light, but the painter looks at you, and a mirror at the back shows the king and queen. The upper half is almost empty, which gives the scene its air. The bright doorway in the distance is a second focal point, kept small so it does not win.",
+  "steal": "Leave the upper half of a room calm, and place what matters where the light enters.",
+  "view": "grid",
+  "lessons": [
+   "negative-space",
+   "composition-and-focal-point",
+   "depth-layers"
+  ],
+  "width": 869,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "raft",
+  "title": "The Raft of the Medusa",
+  "artist": "Théodore Géricault",
+  "year": "1818 to 1819",
+  "ask": "Follow the bodies from the lower left. Where do you arrive?",
+  "text": "The figures pile up into a pyramid, and its tip is a man waving at a ship that is almost too small to see. A second pyramid of mast and ropes leans the other way, back toward the wave. Hope goes one way and the wind goes the other.",
+  "steal": "Arrange a group so that its bodies climb toward the thing you want the player to notice.",
+  "view": "mirror",
+  "lessons": [
+   "leading-lines",
+   "staging",
+   "balance"
+  ],
+  "width": 1000,
+  "height": 683,
+  "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "liberty",
+  "title": "Liberty Leading the People",
+  "artist": "Eugène Delacroix",
+  "year": "1830",
+  "ask": "Where does red appear?",
+  "text": "The flag gives blue, white and red at the top, and the same three return in the clothes of the kneeling man. Smoke behind her makes a pale area, so her silhouette stays clear. The crowd forms a triangle on top of the fallen.",
+  "steal": "Repeat the colors of the goal in small amounts on the way to it.",
+  "view": "values",
+  "lessons": [
+   "staging",
+   "silhouette-readability",
+   "color-harmony-and-saturation-budgets"
+  ],
+  "width": 1000,
+  "height": 791,
+  "source": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "temeraire",
+  "title": "The Fighting Temeraire",
+  "artist": "J. M. W. Turner",
+  "year": "1839",
+  "ask": "Which ship is more real?",
+  "text": "The old warship is pale and ghostly, the small tug dark and solid. Value and warmth tell the story without words. The sun sets on the far right and answers the ships on the left, so an almost empty side still holds its weight.",
+  "steal": "Show what is old or lost as pale, and what is real now as dark and solid.",
+  "view": "gray",
+  "lessons": [
+   "balance",
+   "mood-and-story",
+   "atmospheric-perspective"
+  ],
+  "width": 1000,
+  "height": 743,
+  "source": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "great-wave",
+  "title": "The Great Wave off Kanagawa",
+  "artist": "Katsushika Hokusai",
+  "year": "about 1831",
+  "ask": "Where is the mountain?",
+  "text": "Mount Fuji is tiny and sits in the hollow of the wave, exactly where all the curves lead. It even looks like one more wave. Flat areas, one family of blues and a clean outline were limits of the printing method, and they became the style.",
+  "steal": "Let every curve of a landscape end at the landmark the player should walk to.",
+  "view": "values",
+  "lessons": [
+   "leading-lines",
+   "constraints",
+   "big-medium-small"
+  ],
+  "width": 1000,
+  "height": 672,
+  "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "atake",
+  "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+  "artist": "Utagawa Hiroshige",
+  "year": "1857",
+  "ask": "What draws the rain?",
+  "text": "Hundreds of thin dark lines in slightly different angles, and nothing more. The bridge cuts the sheet with one diagonal. The far shore is a gray silhouette with no detail. Van Gogh copied this print in oil to understand it.",
+  "steal": "Rain needs few things: thin lines at slightly different angles, and a far layer turned to gray.",
+  "view": "edges",
+  "lessons": [
+   "simplification",
+   "depth-layers",
+   "line-quality"
+  ],
+  "width": 646,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "nocturne",
+  "title": "Nocturne in Black and Gold: The Falling Rocket",
+  "artist": "James McNeill Whistler",
+  "year": "about 1875",
+  "ask": "What can you name in it?",
+  "text": "Very little, and it still feels exactly like fireworks over a river. Nearly the full picture is one dark value, and the sparks are its accent. A famous critic said it was a pot of paint thrown in the public's face. Whistler took him to court.",
+  "steal": "A night level can be one dark value, if the few lights are where the player has to go.",
+  "view": "values",
+  "lessons": [
+   "value-key",
+   "simplification",
+   "color-harmony-and-saturation-budgets"
+  ],
+  "width": 752,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Whistler-Nocturne_in_black_and_gold.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "mother",
+  "title": "Arrangement in Grey and Black No. 1",
+  "artist": "James McNeill Whistler",
+  "year": "1871",
+  "ask": "Forget that it is a person. Which rectangles do you see?",
+  "text": "The picture on the wall, the curtain, the dark strip of floor: a grid. The figure is one large black shape set against it. Whistler called it an arrangement because that was what he cared about.",
+  "steal": "Judge a level or a menu as plain rectangles first, before the art goes in.",
+  "view": "values",
+  "lessons": [
+   "notan",
+   "grids-and-alignment",
+   "balance"
+  ],
+  "width": 1000,
+  "height": 890,
+  "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "ballet",
+  "title": "The Ballet Class",
+  "artist": "Edgar Degas",
+  "year": "about 1874",
+  "ask": "What is in the middle?",
+  "text": "Mostly floor. The dancers are pushed to the sides and cut by the frame, as if someone had taken a photograph at a careless moment. It took a lot of planning to look that casual. The floorboards pull you back toward the teacher.",
+  "steal": "Leave the middle of an arena empty and push the props to the edges, cut by the frame.",
+  "view": "grid",
+  "lessons": [
+   "framing-and-crop",
+   "negative-space",
+   "gesture"
+  ],
+  "width": 871,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "parasol",
+  "title": "Woman with a Parasol",
+  "artist": "Claude Monet",
+  "year": "1875",
+  "ask": "What color is the shadow on the white dress?",
+  "text": "Blue and violet from the sky, with a hint of green and yellow from the grass below. The dress is white only in your mind. We look up from below, which puts her against the sky and gives her a clear outline.",
+  "steal": "White is never white. Tint it with the sky above and the ground below, and the object belongs to the place.",
+  "view": "blur",
+  "lessons": [
+   "local-value",
+   "warm-light-cool-shadow",
+   "bounce-light"
+  ],
+  "width": 805,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "grande-jatte",
+  "title": "A Sunday on La Grande Jatte",
+  "artist": "Georges Seurat",
+  "year": "1884 to 1886",
+  "ask": "What is it made of?",
+  "text": "Small separate dots and dashes that mix in your eye. The figures stand like chess pieces, mostly in profile, and the verticals of people, trunks and parasols make a slow rhythm. Stand far away, then near, and you get two different pictures.",
+  "steal": "With few colors, dither: two dots side by side make a third color from a distance.",
+  "view": "blur",
+  "lessons": [
+   "mixing-color",
+   "ordered-dithering",
+   "rhythm-and-variation"
+  ],
+  "width": 1000,
+  "height": 666,
+  "source": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "starry",
+  "title": "The Starry Night",
+  "artist": "Vincent van Gogh",
+  "year": "1889",
+  "ask": "What stands still?",
+  "text": "The village does. Its strokes are short and straight, while the sky turns. The dark cypress connects earth and sky and keeps the left side heavy. Yellow lights in blue: complementary colors, spent in small spots.",
+  "steal": "Move one part of the scene and keep another completely still. Each makes the other clearer.",
+  "view": "edges",
+  "lessons": [
+   "line-quality",
+   "color-schemes",
+   "contrast-and-affinity"
+  ],
+  "width": 1000,
+  "height": 792,
+  "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "nighthawks",
+  "title": "Nighthawks",
+  "artist": "Edward Hopper",
+  "year": "1942",
+  "ask": "How would you get in?",
+  "text": "There is no door to the street. The bright wedge of the diner stands in a dark, empty street and nobody looks at anybody. The large empty left side is not wasted. It is what loneliness looks like as a composition.",
+  "steal": "One lit window in a dark street is enough to say where the story is.",
+  "view": "values",
+  "lessons": [
+   "mood-and-story",
+   "negative-space",
+   "value-key"
+  ],
+  "width": 1000,
+  "height": 545,
+  "source": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "carnation",
+  "title": "Carnation, Lily, Lily, Rose",
+  "artist": "John Singer Sargent",
+  "year": "1885 to 1886",
+  "ask": "How many light sources are there?",
+  "text": "Two. The cool last light of the day and the warm lanterns. Sargent painted outside for only a few minutes each evening, when both had the same strength. The flowers stay loose while the faces are precise.",
+  "steal": "Two lamps with different temperatures give form without a single black shadow.",
+  "view": "blur",
+  "lessons": [
+   "color-temperature",
+   "warm-light-cool-shadow",
+   "areas-of-rest-and-detail-density"
+  ],
+  "width": 885,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation,_Lily,_Lily,_Rose_-_Google_Art_Project.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "gulf-stream",
+  "title": "The Gulf Stream",
+  "artist": "Winslow Homer",
+  "year": "1899",
+  "ask": "What comes next?",
+  "text": "Sharks in front, a waterspout on the right, a ship far off at the left that he does not see. Every element is a fact, and together they make a story without an end. The boat's diagonal keeps it unstable.",
+  "steal": "Tell a story with what stands around: a danger near, a danger coming, and help too far away.",
+  "view": "grid",
+  "lessons": [
+   "mood-and-story",
+   "staging",
+   "balance"
+  ],
+  "width": 1000,
+  "height": 602,
+  "source": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "kandinsky",
+  "title": "Composition 8",
+  "artist": "Wassily Kandinsky",
+  "year": "1923",
+  "ask": "What is heavy, and what is light?",
+  "text": "Nothing here is a thing, so only the relations are left. The dark circle at the upper left holds the whole field of thin lines. Move it in your mind to the center and the picture dies.",
+  "steal": "Balance a screen by weight. One dark icon in a corner can hold a whole field of thin lines.",
+  "view": "blur",
+  "lessons": [
+   "balance",
+   "big-medium-small",
+   "contrast-and-affinity"
+  ],
+  "width": 1000,
+  "height": 693,
+  "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
+  "license": "Public domain"
+ },
+ {
+  "id": "mondrian",
+  "title": "Composition II in Red, Blue, and Yellow",
+  "artist": "Piet Mondrian",
+  "year": "1930",
+  "ask": "Why doesn't the big red square win everything?",
+  "text": "A small blue at the opposite corner and a tiny yellow hold it. The black lines have different widths, which you may only notice when you look for it. Try to make one yourself. It is much harder than it looks.",
+  "steal": "Balance a large plain panel with a small strong color at the opposite corner.",
+  "view": "grid",
+  "lessons": [
+   "balance",
+   "color-proportion",
+   "constraints"
+  ],
+  "width": 986,
+  "height": 1000,
+  "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+  "license": "Public domain"
+ }
+]

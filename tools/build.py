@@ -258,6 +258,24 @@ for path in sorted((D / "launches").glob("*.json")):
         source["check"] = status(source["url"])
     launches.append(launch)
 
+# The Art page reads data/art/ itself. Every lesson it sends people to has to exist
+def art_lessons(node):
+    """Yield every lesson slug named under a "lesson" or "lessons" key."""
+    if isinstance(node, list):
+        for item in node:
+            yield from art_lessons(item)
+    elif isinstance(node, dict):
+        for key, value in node.items():
+            if key in ("lesson", "lessons"):
+                yield from value if isinstance(value, list) else [value]
+            else:
+                yield from art_lessons(value)
+
+
+for path in sorted((D / "art").glob("*.json")):
+    unknown = {slug for slug in art_lessons(load(path)) if slug} - slugs
+    assert not unknown, f"data/art/{path.name}: unknown lessons {sorted(unknown)}"
+
 # Consoles, each with the credit its photo has to show
 consoles = load(D / "consoles.json")
 photos = load(D / "console-photos.json")

@@ -1,0 +1,66 @@
+---
+import '../../styles/art-library.css';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import ArtTabs from '../../components/ArtTabs.astro';
+import Base from '../../layouts/Base.astro';
+import { getLesson } from '../../lib/handbook';
+import { lessonUrl } from '../../lib/site';
+
+interface Flaw {
+  name: string;
+  area: string;
+  causes: { cause: string; check: string; fix: string; lesson: string }[];
+}
+const flaws: Flaw[] = JSON.parse(readFileSync(resolve('../data/art/flaws.json'), 'utf8'));
+const areas = [...new Set(flaws.map((flaw) => flaw.area))];
+const id = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+
+<Base
+  title="What looks wrong with your game art, and how to fix it | GameDev Superpowers"
+  description="It looks flat, muddy, stiff or cheap. Pick the sentence closest to your feeling, check the likely causes in order, and get a fix and a lesson for each."
+>
+  <section class="container art-library">
+    <header class="page-head">
+      <ArtTabs current="flaws" />
+      <h1>Something is off. But what?</h1>
+      <p class="lead">Pick the sentence closest to your feeling. The causes come in the order worth checking, each with a test you can do now and a fix to try.</p>
+    </header>
+
+    {
+      areas.map((area) => (
+        <section class="flaw-area" aria-labelledby={id(area)}>
+          <h2 id={id(area)}>{area}</h2>
+          <div>
+            {flaws.filter((flaw) => flaw.area === area).map((flaw) => (
+              <details class="flaw" id={id(flaw.name)}>
+                <summary>{flaw.name}</summary>
+                <ol>
+                  {flaw.causes.map((cause) => (
+                    <li>
+                      <h3>{cause.cause}</h3>
+                      <p><b>Check.</b> {cause.check}</p>
+                      <p><b>Fix.</b> {cause.fix}</p>
+                      <a class="link-primary" href={lessonUrl(cause.lesson)}>{getLesson(cause.lesson).name}</a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </section>
+</Base>
+
+<script>
+  // A link to one symptom opens it.
+  const open = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  };
+  open();
+  addEventListener('hashchange', open);
+</script>
