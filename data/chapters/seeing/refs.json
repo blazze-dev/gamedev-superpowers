@@ -1,0 +1,126 @@
+{
+ "seeing-vs-naming": [
+  {
+   "book": "right-side-of-the-brain",
+   "why": "The classic course on drawing perceived shapes; the upside-down exercise comes from here.",
+   "first": true
+  },
+  {
+   "book": "art-and-illusion",
+   "why": "Why artists start from schemas and correct them against the world."
+  },
+  {
+   "source": "drawabox-lesson-1-lines-ellipses-and-boxes",
+   "why": "Structured first exercises for the hand."
+  }
+ ],
+ "taste-is-trainable": [
+  {
+   "kind": "paper",
+   "title": "Experiencing Art: The Influence of Expertise and Painting Abstraction Level",
+   "by": "Pihko et al.",
+   "year": 2011,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3170917",
+   "why": "What changed between experts and laypeople, and what did not.",
+   "first": true
+  },
+  {
+   "kind": "paper",
+   "title": "The Influence of Art Expertise and Training on Emotion and Preference Ratings",
+   "by": "van Paasschen et al.",
+   "year": 2015,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526639",
+   "why": "A short art lesson moved novices only slightly."
+  },
+  {
+   "source": "learning-concepts-and-categories-is-spacing-the-enemy-of",
+   "why": "Mixing painters while studying helped people recognize their styles later. The drills on the Art page mix topics for this reason."
+  }
+ ],
+ "squint-test": [
+  {
+   "book": "science-of-drawing",
+   "why": "Harold Speed on seeing masses instead of outlines.",
+   "first": true
+  },
+  {
+   "book": "vision-and-art",
+   "why": "How the visual system separates coarse structure from fine detail."
+  }
+ ],
+ "describe-before-you-judge": [
+  {
+   "source": "understanding-formal-analysis",
+   "why": "The museum's own guide to analyzing line, shape, color and space.",
+   "first": true
+  },
+  {
+   "source": "art-terms",
+   "why": "A dictionary for when you need the word."
+  },
+  {
+   "kind": "article",
+   "title": "Aesthetic Judgment",
+   "by": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+   "why": "The long argument about whether taste can be right or wrong."
+  }
+ ],
+ "first-read": [
+  {
+   "kind": "article",
+   "title": "Web users judge sites in the blink of an eye",
+   "by": "Nature News on Lindgaard et al.",
+   "year": 2006,
+   "url": "https://www.nature.com/news/2006/060109/full/news060109-13.html",
+   "why": "The 50 ms finding, reported when it came out.",
+   "first": true
+  },
+  {
+   "source": "team-fortress-2-illustrative-rendering",
+   "why": "Valve designed characters by read: team, class, then weapon and detail."
+  },
+  {
+   "book": "framed-ink",
+   "why": "How to plan what a frame says first."
+  }
+ ],
+ "contrast-and-affinity": [
+  {
+   "book": "visual-story",
+   "why": "Chapter 2 is this idea, applied to space, line, shape, tone, color, movement and rhythm.",
+   "first": true
+  },
+  {
+   "book": "picture-this",
+   "why": "The same idea told with cut paper, in an hour's read."
+  }
+ ],
+ "why-we-like-it": [
+  {
+   "kind": "paper",
+   "title": "Processing Fluency and Aesthetic Pleasure",
+   "by": "Reber, Schwarz and Winkielman",
+   "year": 2004,
+   "url": "https://pages.ucsd.edu/~pwinkielman/reber-schwarz-winkielman-beauty-PSPR-2004.pdf",
+   "why": "The case that ease of processing is what beauty feels like.",
+   "first": true
+  },
+  {
+   "kind": "paper",
+   "title": "Berlyne Revisited",
+   "by": "Marin et al.",
+   "year": 2016,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095118",
+   "why": "A careful test of the \"medium complexity is best\" idea, with mixed results."
+  },
+  {
+   "kind": "paper",
+   "title": "The role of visual complexity and prototypicality regarding first impression of websites",
+   "by": "Tuch et al.",
+   "year": 2012,
+   "url": "https://research.google.com/pubs/archive/38315.pdf",
+   "why": "Low complexity and familiar layouts won the first glance on websites."
+  }
+ ]
+}

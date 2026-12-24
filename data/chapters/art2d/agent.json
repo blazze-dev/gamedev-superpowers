@@ -136,7 +136,9 @@
    "shadows look gray and muddy",
    "sprites look flat",
    "palette keeps growing",
-   "objects look lit by different lights"
+   "objects look lit by different lights",
+   "colors look flat",
+   "grass looks like plastic"
   ],
   "engines": {
    "unity": "Import sprites with Filter Mode Point and Compression None so ramp colors stay exact; keep the master palette as a small texture and check it with a validation script in an AssetPostprocessor.",
@@ -151,7 +153,8 @@
    "hue shifting",
    "palette",
    "pixel art shading",
-   "chroma"
+   "chroma",
+   "straight ramp"
   ]
  },
  "subpixel-animation": {

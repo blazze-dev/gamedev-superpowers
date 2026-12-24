@@ -1,0 +1,211 @@
+{
+ "line-quality": {
+  "prompt": "Render contours as few long strokes with smooth curvature. Modulate width 1x to 3x: heavier at overlaps, undersides and weight-bearing points; lighter toward the key light.",
+  "symptoms": [
+   "shaky lines",
+   "drawing looks amateur",
+   "lineart looks flat"
+  ],
+  "engines": {
+   "unity": "For outlined 3D, drive the hull thickness by vertex color, so that artists can thin the line near light and thicken it at overlaps.",
+   "unreal": "For outlined 3D, drive the hull or overlay thickness by vertex color, so that artists can thin the line near light and thicken it at overlaps.",
+   "godot": "Use Line2D with a width curve in 2D. In 3D, drive the grow amount of the outline pass by vertex color."
+  },
+  "vr": "Thin lines flicker in a headset. Keep outlines at least two pixels wide on the device, or let them fade with distance.",
+  "avoid": "Technical diagrams and icons use constant width.",
+  "verify": "Stroke count per contour is low; width changes are continuous.",
+  "terms": [
+   "line weight",
+   "ghosting",
+   "contour",
+   "lineart"
+  ]
+ },
+ "build-from-primitives": {
+  "prompt": "Block out with at most 5 primitives; validate proportion and pose before adding secondary forms. Details must follow the parent surface curvature.",
+  "symptoms": [
+   "cannot draw from imagination",
+   "drawing looks flat"
+  ],
+  "engines": {
+   "unity": "Block out with ProBuilder or primitive meshes at real size, agree on the proportions in the game camera, then replace them.",
+   "unreal": "Block out with the Modeling Mode primitives or the CubeGrid tool at real size, agree on the proportions in the game camera, then replace them.",
+   "godot": "Block out with CSG nodes or primitive meshes at real size, agree on the proportions in the game camera, then replace them."
+  },
+  "vr": "Stand next to the blockout in the headset. Wrong proportions that hide on a monitor are plain at real scale.",
+  "avoid": "Flat graphic styles may skip volume entirely.",
+  "verify": "Primitive blockout is recognisable and matches final proportions within 5%.",
+  "terms": [
+   "construction",
+   "blockout",
+   "primitives",
+   "form"
+  ]
+ },
+ "simplification": {
+  "prompt": "List 2-3 identifying features. Remove shapes until recognition drops, then restore the last. Scale identifying proportions by 1.2-1.6x. Keep one detail level across the scene.",
+  "symptoms": [
+   "style is inconsistent",
+   "stylized character is not recognisable"
+  ],
+  "engines": {
+   "unity": "Set a triangle and texture budget per asset class and one texel density, so that the level of simplification stays the same across a scene.",
+   "unreal": "Set a triangle and texture budget per asset class and one texel density. Nanite removes the limit on triangles, not the need for one level of detail.",
+   "godot": "Set a triangle and texture budget per asset class and one texel density, so that the level of simplification stays the same across a scene."
+  },
+  "vr": "Simple forms with clean normals hold up well up close and render fast, which makes a simplified style a good fit for standalone headsets.",
+  "avoid": "Scientific and medical illustration needs accuracy.",
+  "verify": "Testers name the subject from the simplified version; detail density is even across assets.",
+  "terms": [
+   "stylization",
+   "abstraction",
+   "caricature",
+   "exaggeration"
+  ]
+ },
+ "gesture": {
+  "prompt": "Define a single line of action (C or S curve) per pose before joints. Exaggerate its curvature 10-30% over reference. Avoid mirrored limbs (twinning).",
+  "symptoms": [
+   "pose is stiff",
+   "character looks like a mannequin"
+  ],
+  "engines": {
+   "unity": "Draw the line of action over the Scene view with Gizmos through head, chest, hip and foot, and check each key pose against it.",
+   "unreal": "Pose from the hips and chest in Control Rig first, and check the line of action with debug lines through head, chest, hip and foot.",
+   "godot": "Pose from the hips and chest first, and draw the line of action through head, chest, hip and foot with an ImmediateMesh in the editor."
+  },
+  "vr": "An avatar’s pose comes from the player. Save strong lines of action for other characters, and check them from a low and a high eye level.",
+  "avoid": "Soldiers at attention or robots may be stiff on purpose.",
+  "verify": "Spine curve is not straight; left and right limb angles differ.",
+  "terms": [
+   "gesture",
+   "line of action",
+   "twinning",
+   "pushing the pose"
+  ]
+ },
+ "straights-against-curves": {
+  "prompt": "For each limb or form, make one contour nearly straight (low curvature) and the opposite curved, with curvature maxima offset along the axis by 10-25% of the length.",
+  "symptoms": [
+   "limbs look like sausages",
+   "shapes look limp"
+  ],
+  "engines": {
+   "unity": "Check the model as a black silhouette with an Unlit material from the game camera, and move the high points of both sides apart.",
+   "unreal": "Check the model as a black silhouette with an Unlit material from the game camera, and move the high points of both sides apart.",
+   "godot": "Check the model as a black silhouette with an unshaded material from the game camera, and move the high points of both sides apart."
+  },
+  "vr": "The player sees both sides, so design the curve around the form and not only for the front view.",
+  "avoid": "Mechanical parts are often symmetrical by nature.",
+  "verify": "Peaks of left and right contour curvature do not coincide.",
+  "terms": [
+   "straights against curves",
+   "asymmetry",
+   "contour rhythm"
+  ]
+ },
+ "linear-perspective": {
+  "prompt": "Fix one camera (position, pitch, focal length) and project everything through it. All level parallels share vanishing points on one horizon.",
+  "symptoms": [
+   "perspective looks wrong",
+   "character does not stand in the scene"
+  ],
+  "engines": {
+   "unity": "Match a painted background to the scene by giving the Camera the same height, pitch and field of view, and check the horizon line against a plane.",
+   "unreal": "Match a painted background with a CineCamera at the same height, pitch and focal length, and check the horizon against a large plane.",
+   "godot": "Match a painted background by giving the Camera3D the same height, pitch and fov, and check the horizon against a large plane."
+  },
+  "vr": "A painted perspective is right from one point only. Use real geometry for anything nearer than the far background.",
+  "avoid": "Isometric and naive styles use parallel projection by choice.",
+  "verify": "Extended edges of parallel sets intersect within a small tolerance; horizon is consistent.",
+  "terms": [
+   "vanishing point",
+   "horizon line",
+   "one-point",
+   "two-point",
+   "three-point"
+  ]
+ },
+ "ellipses": {
+  "prompt": "Project circles exactly; the minor axis of the ellipse must align with the projected surface normal. Openness increases with angular distance from eye level.",
+  "symptoms": [
+   "cup looks wrong",
+   "wheels look wrong"
+  ],
+  "engines": {
+   "unity": "Take the shape from a real cylinder: render one from the game camera and paint over it, instead of scaling a circle by eye.",
+   "unreal": "Take the shape from a real cylinder: place one in the level, capture it from the game camera and paint over it.",
+   "godot": "Take the shape from a real cylinder: place a CylinderMesh, capture it from the game camera and paint over it."
+  },
+  "vr": "Use real geometry for round things, with enough sides: a wheel of 12 sides shows its corners at arm’s length.",
+  "avoid": "Naive styles may flatten bases deliberately.",
+  "verify": "Angle between ellipse minor axis and projected axis is under 2 degrees.",
+  "terms": [
+   "ellipse",
+   "minor axis",
+   "cylinder"
+  ]
+ },
+ "cross-contours": {
+  "prompt": "Any surface marking (stripe, seam, hatching) must follow surface parametrization. Bend bands as ellipse arcs consistent with the axis tilt.",
+  "symptoms": [
+   "clothes look flat",
+   "texture does not follow the shape"
+  ],
+  "engines": {
+   "unity": "Lay UVs so that bands run around limbs, and check with a checker or stripe texture before you paint anything.",
+   "unreal": "Lay UVs so that bands run around limbs, and check with a checker or stripe material before you paint anything.",
+   "godot": "Lay UVs so that bands run around limbs, and check with a checker or stripe texture before you paint anything."
+  },
+  "vr": "Bands on gloves and sleeves help the player read how their hands are turned. Keep them wide enough not to shimmer.",
+  "avoid": "Deliberately flat pattern styles (e.g. Klimt) ignore form.",
+  "verify": "Bands on a cylinder match the ellipse openness at that height.",
+  "terms": [
+   "cross-contour",
+   "wrapping lines",
+   "hatching"
+  ]
+ },
+ "foreshortening": {
+  "prompt": "For segments within 30 degrees of the view axis, scale near end by perspective, layer near over far, and end hidden contours at T-junctions.",
+  "symptoms": [
+   "arm looks too short",
+   "pose looks flat"
+  ],
+  "engines": {
+   "unity": "Give first-person arms their own camera with a lower field of view, and bring the near hand forward until it covers the forearm.",
+   "unreal": "Give first-person arms their own field of view with the First Person rendering settings, and let the near hand cover the forearm.",
+   "godot": "Give first-person arms their own field of view in the shader or in a SubViewport, and let the near hand cover the forearm."
+  },
+  "vr": "Real depth does the work. Do not change the size of hands or weapons to fake it, because the player knows how long their arms are.",
+  "avoid": "Orthographic and side-view games avoid it for readability.",
+  "verify": "Each segment boundary shows an occluding contour; near/far radius ratio exceeds 1.3.",
+  "terms": [
+   "foreshortening",
+   "overlap",
+   "T-junction"
+  ]
+ },
+ "lens-and-field-of-view": {
+  "prompt": "For portraits place camera at 1.5-3 m with vertical FOV 15-30 degrees. For immersion use FOV 80-100. Match drawn perspective of all elements to one lens.",
+  "symptoms": [
+   "face looks distorted",
+   "render looks like a toy"
+  ],
+  "engines": {
+   "unity": "Use a Physical Camera to set focal length and sensor size. For portraits, move back and narrow the view. Offer an FOV slider in first person.",
+   "unreal": "Use a CineCameraActor with 50 to 85 mm for portraits, and move it back to keep the size. Offer an FOV slider in first person.",
+   "godot": "Lower fov on Camera3D and move back for portraits. Check whether keep_aspect holds the width or the height. Offer an FOV slider in first person."
+  },
+  "vr": "The field of view belongs to the headset. Never change it: a zoom makes people ill. Show a scope on a screen inside the world.",
+  "avoid": "Extreme wide shots for comedy or dread are valid.",
+  "verify": "Ratio of near to far feature scale matches a single camera distance.",
+  "terms": [
+   "focal length",
+   "FOV",
+   "perspective distortion",
+   "dolly zoom",
+   "compression"
+  ]
+ }
+}

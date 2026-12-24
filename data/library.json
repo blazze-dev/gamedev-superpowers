@@ -373,5 +373,250 @@
   "isbn": "9781498746731",
   "url": "https://www.routledge.com/Game-Audio-Programming-Principles-and-Practices/Somberg/p/book/9781498746731",
   "blurb": "Engine-level essays on audio engines, voice limiting, occlusion, attenuation curves and adaptive music systems."
+ },
+ "creative-illustration": {
+  "title": "Creative Illustration",
+  "by": "Andrew Loomis",
+  "year": 1947,
+  "publisher": "Viking",
+  "url": "https://openlibrary.org/works/OL11359038W"
+ },
+ "figure-drawing-loomis": {
+  "title": "Figure Drawing for All It's Worth",
+  "by": "Andrew Loomis",
+  "year": 1943,
+  "publisher": "Viking",
+  "url": "https://openlibrary.org/works/OL181332W"
+ },
+ "head-and-hands": {
+  "title": "Drawing the Head and Hands",
+  "by": "Andrew Loomis",
+  "year": 1956,
+  "publisher": "Viking",
+  "url": "https://openlibrary.org/works/OL11359032W"
+ },
+ "imaginative-realism": {
+  "title": "Imaginative Realism",
+  "by": "James Gurney",
+  "year": 2009,
+  "publisher": "Andrews McMeel",
+  "url": "https://openlibrary.org/works/OL14935263W"
+ },
+ "visual-story": {
+  "title": "The Visual Story",
+  "by": "Bruce Block",
+  "year": 2020,
+  "publisher": "Routledge",
+  "url": "https://www.routledge.com/The-Visual-Story-Creating-the-Visual-Structure-of-Film-TV-and-Digital/Block/p/book/9781138014152"
+ },
+ "interaction-of-color": {
+  "title": "Interaction of Color",
+  "by": "Josef Albers",
+  "year": 1963,
+  "publisher": "Yale University Press",
+  "url": "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/"
+ },
+ "right-side-of-the-brain": {
+  "title": "Drawing on the Right Side of the Brain",
+  "by": "Betty Edwards",
+  "year": 1979,
+  "publisher": "Tarcher",
+  "url": "https://openlibrary.org/works/OL12164892W"
+ },
+ "dow-composition": {
+  "title": "Composition",
+  "by": "Arthur Wesley Dow",
+  "year": 1899,
+  "publisher": "Project Gutenberg edition",
+  "url": "https://www.gutenberg.org/ebooks/45410"
+ },
+ "science-of-drawing": {
+  "title": "The Practice and Science of Drawing",
+  "by": "Harold Speed",
+  "year": 1913,
+  "publisher": "Project Gutenberg edition",
+  "url": "https://www.gutenberg.org/ebooks/14264"
+ },
+ "pictorial-composition": {
+  "title": "Pictorial Composition and the Critical Judgment of Pictures",
+  "by": "Henry Rankin Poore",
+  "year": 1903,
+  "publisher": "Project Gutenberg edition",
+  "url": "https://www.gutenberg.org/ebooks/26638"
+ },
+ "art-and-visual-perception": {
+  "title": "Art and Visual Perception",
+  "by": "Rudolf Arnheim",
+  "year": 1954,
+  "publisher": "University of California Press",
+  "url": "https://openlibrary.org/works/OL980214W"
+ },
+ "picture-this": {
+  "title": "Picture This: How Pictures Work",
+  "by": "Molly Bang",
+  "year": 1991,
+  "publisher": "Chronicle",
+  "url": "https://openlibrary.org/works/OL2732683W"
+ },
+ "typographic-style": {
+  "title": "The Elements of Typographic Style",
+  "by": "Robert Bringhurst",
+  "year": 1992,
+  "publisher": "Hartley & Marks",
+  "url": "https://openlibrary.org/works/OL854086W"
+ },
+ "grid-systems": {
+  "title": "Grid Systems in Graphic Design",
+  "by": "Josef Müller-Brockmann",
+  "year": 1981,
+  "publisher": "Niggli",
+  "url": "https://openlibrary.org/works/OL3106695W"
+ },
+ "thinking-with-type": {
+  "title": "Thinking with Type",
+  "by": "Ellen Lupton",
+  "year": 2004,
+  "publisher": "Princeton Architectural Press",
+  "url": "https://openlibrary.org/works/OL2969855W"
+ },
+ "how-to-draw": {
+  "title": "How to Draw",
+  "by": "Scott Robertson and Thomas Bertling",
+  "year": 2013,
+  "publisher": "Design Studio Press",
+  "url": "https://designstudiopress.com/products/how-to-draw"
+ },
+ "how-to-render": {
+  "title": "How to Render",
+  "by": "Scott Robertson and Thomas Bertling",
+  "year": 2014,
+  "publisher": "Design Studio Press",
+  "url": "https://openlibrary.org/works/OL24341734W"
+ },
+ "figure-drawing-hampton": {
+  "title": "Figure Drawing: Design and Invention",
+  "by": "Michael Hampton",
+  "year": 2009,
+  "publisher": "Self-published",
+  "url": "https://openlibrary.org/works/OL16945002W"
+ },
+ "force": {
+  "title": "Force: Dynamic Life Drawing",
+  "by": "Mike Mattesi",
+  "year": 2006,
+  "publisher": "Focal Press",
+  "url": "https://openlibrary.org/works/OL8152795W"
+ },
+ "facial-expression": {
+  "title": "The Artist's Complete Guide to Facial Expression",
+  "by": "Gary Faigin",
+  "year": 1990,
+  "publisher": "Watson-Guptill",
+  "url": "https://openlibrary.org/works/OL4480183W"
+ },
+ "story-of-art": {
+  "title": "The Story of Art",
+  "by": "E. H. Gombrich",
+  "year": 1950,
+  "publisher": "Phaidon",
+  "url": "https://openlibrary.org/works/OL686193W"
+ },
+ "art-and-illusion": {
+  "title": "Art and Illusion",
+  "by": "E. H. Gombrich",
+  "year": 1960,
+  "publisher": "Phaidon",
+  "url": "https://openlibrary.org/works/OL686192W"
+ },
+ "ways-of-seeing": {
+  "title": "Ways of Seeing",
+  "by": "John Berger",
+  "year": 1972,
+  "publisher": "Penguin",
+  "url": "https://openlibrary.org/works/OL1980231W"
+ },
+ "art-spirit": {
+  "title": "The Art Spirit",
+  "by": "Robert Henri",
+  "year": 1923,
+  "publisher": "Lippincott",
+  "url": "https://openlibrary.org/works/OL4496831W"
+ },
+ "steal-like-an-artist": {
+  "title": "Steal Like an Artist",
+  "by": "Austin Kleon",
+  "year": 2012,
+  "publisher": "Workman",
+  "url": "https://openlibrary.org/works/OL16489931W"
+ },
+ "art-and-fear": {
+  "title": "Art & Fear",
+  "by": "David Bayles and Ted Orland",
+  "year": 1993,
+  "publisher": "Capra Press",
+  "url": "https://openlibrary.org/works/OL3936078W"
+ },
+ "framed-ink": {
+  "title": "Framed Ink",
+  "by": "Marcos Mateu-Mestre",
+  "year": 2010,
+  "publisher": "Design Studio Press",
+  "url": "https://designstudiopress.com/products/framed-ink"
+ },
+ "vision-and-art": {
+  "title": "Vision and Art: The Biology of Seeing",
+  "by": "Margaret Livingstone",
+  "year": 2002,
+  "publisher": "Abrams",
+  "url": "https://openlibrary.org/works/OL8481890W"
+ },
+ "visual-display": {
+  "title": "The Visual Display of Quantitative Information",
+  "by": "Edward Tufte",
+  "year": 1983,
+  "publisher": "Graphics Press",
+  "url": "https://openlibrary.org/works/OL2824012W"
+ },
+ "understanding-comics": {
+  "title": "Understanding Comics",
+  "by": "Scott McCloud",
+  "year": 1993,
+  "publisher": "Kitchen Sink",
+  "url": "https://openlibrary.org/works/OL276032W"
+ },
+ "refactoring-ui": {
+  "title": "Refactoring UI",
+  "by": "Adam Wathan and Steve Schoger",
+  "year": 2018,
+  "publisher": "Self-published",
+  "url": "https://www.refactoringui.com/"
+ },
+ "painting-with-light": {
+  "title": "Painting with Light",
+  "by": "John Alton",
+  "year": 1949,
+  "publisher": "Macmillan",
+  "url": "https://openlibrary.org/works/OL3522297W"
+ },
+ "photographers-eye": {
+  "title": "The Photographer's Eye",
+  "by": "Michael Freeman",
+  "year": 2007,
+  "publisher": "Focal Press",
+  "url": "https://openlibrary.org/works/OL15178362W"
+ },
+ "data-visualization": {
+  "title": "Fundamentals of Data Visualization",
+  "by": "Claus O. Wilke",
+  "year": 2019,
+  "publisher": "O'Reilly",
+  "url": "https://clauswilke.com/dataviz/"
+ },
+ "pixel-logic": {
+  "title": "Pixel Logic",
+  "by": "Michael Azzi",
+  "year": 2018,
+  "publisher": "Self-published",
+  "url": "https://michafrar.gumroad.com/l/pixel-logic"
  }
 }

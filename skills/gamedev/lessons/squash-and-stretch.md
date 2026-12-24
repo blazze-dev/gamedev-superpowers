@@ -1,6 +1,6 @@
 # Squash and stretch
 
-Also called: stretch animation, 12 principles of animation, jump squash, elasticity, cartoon animation, volume preservation, jelly scale, bouncy animation, impact deformation, animation principles, morph target squash.
+Also called: stretch animation, 12 principles of animation, jump squash, elasticity, cartoon animation, volume preservation, jelly scale, bouncy animation, impact deformation, animation principles, morph target squash, squash, stretch.
 
 Change the shape to show speed and impact. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/squash-and-stretch/
 
@@ -9,6 +9,8 @@ Change the shape to show speed and impact. Background for people (explanation an
 - landings feel stiff
 - fast objects look static
 - characters feel rigid
+- ball looks stiff
+- landing has no impact
 
 ## Use it when
 
@@ -44,7 +46,7 @@ Scale the artwork, never the collider. Stretch along the direction of travel up 
 
 ## Traps
 
-Scaling the object that holds the collider, so the character falls through the floor or gets stuck in it. Leaving the pivot in the center, which lifts the feet off the ground on every squash. Starting the squash a few frames after contact, when the eye expects it at once. Stretching the face and the text along with the body.
+Scaling the object that holds the collider, so the character falls through the floor or gets stuck in it. Leaving the pivot in the center, which lifts the feet off the ground on every squash. Starting the squash a few frames after contact, when the eye expects it at once. Stretching the face and the text along with the body. Scaling only one axis. Squash that lasts too long after contact.
 
 ## In VR
 
@@ -58,3 +60,4 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Principles of traditional animation applied to 3D computer animation](https://doi.org/10.1145/37402.37407) (John Lasseter, 1987). Shows how the 12 principles carry over to computer animation, with Luxo Jr. examples.
 - [Juice It or Lose It](https://www.youtube.com/watch?v=Fy0aCDmgnxg) (Martin Jonasson, Petri Purho, 2012). Squash and stretch applied procedurally to game objects with tweens.
 - [The Animator's Survival Kit](https://en.wikipedia.org/wiki/The_Animator%27s_Survival_Kit) (Richard Williams, 2001, Timing, spacing and squash and stretch). Practical timing and spacing for bounces and impacts.
+- [Twelve basic principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation) (Wikipedia). All twelve in brief.

@@ -75,7 +75,8 @@
   "prompt": "Keep a timer that resets while the player is grounded and counts up in the air. Accept a jump press while it reads less than 0.12 s. Expire the timer the moment a jump starts, and ignore the ground check while it is still rising from the jump, so one ledge never grants two jumps.",
   "symptoms": [
    "players say 'I pressed jump!' at ledges",
-   "jumps at the end of platforms get eaten"
+   "jumps at the end of platforms get eaten",
+   "jumping off the edge of a platform is unfair or unreliable"
   ],
   "engines": {
    "unity": "Track `lastGroundedTime` from CharacterController.isGrounded (or your ground probe). Note isGrounded only updates after Move().",

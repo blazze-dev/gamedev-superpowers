@@ -103,7 +103,9 @@
    "want a 1-bit or limited-palette look in a 3D game",
    "dither pattern swims or shimmers when the camera moves",
    "alpha transparency needs sorting and looks wrong",
-   "LOD switch pops and needs a cross-fade without blending"
+   "LOD switch pops and needs a cross-fade without blending",
+   "banding in gradient",
+   "limited palette looks rough"
   ],
   "engines": {
    "unity": "Shader Graph has a Dither node (screen-space Bayer) for alpha clip and screen-door fades. In Unity 6 URP, the camera Dithering option adds noise before the 8-bit output to reduce banding, and the URP asset Quality section has LOD Cross Fade with a Bayer or Blue Noise dithering type. Dithered looks need Point filtering and a pixel-perfect render scale or the pattern blurs.",
@@ -125,7 +127,8 @@
    "alpha hash",
    "color banding",
    "debanding",
-   "Return of the Obra Dinn"
+   "Return of the Obra Dinn",
+   "banding"
   ],
   "levers": [
    "Where the pattern lives: screen, texture, or a surface around the camera",

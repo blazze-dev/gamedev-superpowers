@@ -1,6 +1,6 @@
 # Beveled edges
 
-Also called: bevel, chamfer, edge highlights, weighted normals, hard surface bevel, beveled corners, rounded edges, bevel modifier, edge catching light, bevel width and segments, CG sharp edges look.
+Also called: bevel, chamfer, edge highlights, weighted normals, hard surface bevel, beveled corners, rounded edges, bevel modifier, edge catching light, bevel width and segments, CG sharp edges look, edge highlight, rim.
 
 Give a hard corner a strip of surface that can catch light. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/beveled-edges/
 
@@ -8,6 +8,8 @@ Give a hard corner a strip of surface that can catch light. Background for peopl
 
 - Hard edges look razor sharp
 - Prop corners never catch highlights
+- 3D model looks fake
+- model looks low quality
 
 ## Use it when
 
@@ -33,7 +35,7 @@ Give every hard edge near the camera a bevel that covers at least 2 px at the us
 
 ## Traps
 
-Adding segments when the bevel is too narrow to cover a pixel.
+Adding segments when the bevel is too narrow to cover a pixel. White edge lines all around, even away from the light. Uniform edge wear made by one generator.
 
 ## In VR
 
@@ -47,3 +49,6 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Real-Time Rendering, 4th ed.](https://www.realtimerendering.com/) (Akenine-Möller, Haines, Hoffman, Pesce, Iwanicki, Hillaire, 2018, Chapter 9, Physically Based Shading). Explains how roughness and the direction of a surface decide how wide and how bright its highlight is.
 - [Editing Normals](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/normals.html) (Blender Foundation, Custom split & weighted normals). Shows how a 1-segment bevel plus face-weighted normals gives clean rounded edges without baking a normal map.
 - [The Ultimate Trim: Texturing Techniques of Sunset Overdrive](https://gdcvault.com/play/1022323/The-Ultimate-Trim-Texturing-Techniques) (Morten Olsen (Insomniac Games), 2015). Beveled edges faked in normal maps across a whole city.
+- [How to Render](https://openlibrary.org/works/OL24341734W) (Scott Robertson and Thomas Bertling, 2014). How edges and fillets catch light.
+- [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.md.html) (Romain Guy, Mathias Agopian (Google), 2018). How highlights respond to surface normals.
+- [Imaginative Realism](https://openlibrary.org/works/OL14935263W) (James Gurney, 2009). Making imaginary objects feel physically present.

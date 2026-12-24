@@ -115,6 +115,14 @@
    "by": "Game Accessibility Guidelines",
    "url": "https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/",
    "why": "Players on small text, and the 28 px at 1080p that TV interface guidelines ask for as a minimum."
+  },
+  {
+   "source": "understanding-non-text-contrast",
+   "why": "The same for icons, borders and controls."
+  },
+  {
+   "book": "refactoring-ui",
+   "why": "\"Don't use gray text on colored backgrounds\"."
   }
  ],
  "subtitles-and-captions": [
@@ -187,17 +195,11 @@
    "why": "The rule of a second channel for color, sight and sound, shown on shipped games."
   },
   {
-   "kind": "docs",
-   "title": "Understanding Success Criterion 1.4.1: Use of Color",
-   "by": "W3C",
-   "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+   "source": "understanding-success-criterion-1-4-1-use-of-color",
    "why": "When a difference in lightness is enough and when color needs a real partner."
   },
   {
-   "kind": "docs",
-   "title": "Understanding Success Criterion 1.4.11: Non-text Contrast",
-   "by": "W3C",
-   "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+   "source": "understanding-non-text-contrast",
    "why": "The contrast icons, control states and other graphics need to be seen at all."
   },
   {
@@ -252,6 +254,14 @@
   {
    "source": "gag-no-information-by-sound-alone",
    "why": "The same rule for sound, with the mute test."
+  },
+  {
+   "source": "colorbrewer",
+   "why": "Map palettes with a color-blind safe filter."
+  },
+  {
+   "book": "data-visualization",
+   "why": "A practical chapter on color pitfalls in charts."
   }
  ],
  "remappable-controls": [

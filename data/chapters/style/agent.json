@@ -1,0 +1,198 @@
+{
+ "what-is-style": {
+  "prompt": "Describe style as parameters: edge hardness, value steps, outline, chroma range, hue bias, detail density, texture, shape family, lighting. Lint every asset against them.",
+  "symptoms": [
+   "assets do not match",
+   "inconsistent style"
+  ],
+  "engines": {
+   "unity": "Turn the rules into code: an AssetPostprocessor can check texture size, palette and shader on import, and refuse what does not fit.",
+   "unreal": "Turn the rules into code: Data Validation or an editor utility can check texture size, master material and triangle count before a save.",
+   "godot": "Turn the rules into code: an EditorImportPlugin or a tool script can check texture size, palette and shader on import."
+  },
+  "vr": "Choose parameters the headset can hold at full frame rate: few materials, clean shapes and baked light make a good style there.",
+  "avoid": "Do not mix parameter values inside one scene without a reason.",
+  "verify": "Two independent assets made from the spec look like one set to testers.",
+  "terms": [
+   "style",
+   "art style",
+   "stylization",
+   "visual identity"
+  ]
+ },
+ "constraints": {
+  "prompt": "Propose 3-5 hard limits matched to team skill (palette size, shape set, outline rule, resolution). Encode as lint rules or import settings.",
+  "symptoms": [
+   "I cannot draw but need game art",
+   "art looks inconsistent"
+  ],
+  "engines": {
+   "unity": "Enforce the limit in the project: one palette texture for all materials, a fixed RenderTexture resolution, or one shader for everything.",
+   "unreal": "Enforce the limit in the project: one palette texture and one master material, or a fixed screen percentage with nearest upscaling.",
+   "godot": "Enforce the limit in the project: one palette texture for all materials, or a small viewport size with integer scaling."
+  },
+  "vr": "Limits on triangles, materials and real-time lights are given on standalone headsets. Choose a look that wants them.",
+  "avoid": "Drop a limit that blocks readability or accessibility.",
+  "verify": "Every asset passes the limits; no exceptions in the first milestone.",
+  "terms": [
+   "limited palette",
+   "constraints",
+   "low poly",
+   "1-bit"
+  ]
+ },
+ "studying-references": {
+  "prompt": "Collect 3+ sources per aspect (form, light, color, mood), with at least one outside the genre. State what is taken from each. Never reproduce a single source closely.",
+  "symptoms": [
+   "design looks generic",
+   "how do I use references"
+  ],
+  "engines": {
+   "unity": "Keep the board outside Assets, so that references with other people’s rights are never imported or shipped with the build.",
+   "unreal": "Keep the board outside Content, so that references with other people’s rights are never cooked into the build.",
+   "godot": "Keep the board in a folder with a .gdignore file, so that references with other people’s rights are never exported."
+  },
+  "vr": "Collect sizes as well as pictures. Measure real chairs, doors and handles, because the player will compare them with their body.",
+  "avoid": "Do not use living artists' work as a direct template for publication.",
+  "verify": "Reference board labels each image with its purpose; output differs from each source in at least two of value, color, shape.",
+  "terms": [
+   "reference",
+   "study",
+   "master copy",
+   "mood board"
+  ]
+ },
+ "style-map": {
+  "prompt": "When a user names a period, expand it to parameters: palette, edge, shape, layout, type, ornament. Confirm the decade for \"retro\".",
+  "symptoms": [
+   "make it retro",
+   "which art style is this"
+  ],
+  "engines": {
+   "unity": "Turn a period into settings: a Volume profile, a shader and a font set. Compare the same small scene in each one.",
+   "unreal": "Turn a period into settings: a Post Process Volume, a master material and a font set. Compare the same small scene in each one.",
+   "godot": "Turn a period into settings: an Environment, a shader and a Theme. Compare the same small scene in each one."
+  },
+  "vr": "Flat print styles lose their charm as geometry. Try them on real forms with flat color, and check that depth still reads.",
+  "avoid": "Pastiche of living artists should be avoided; name principles instead.",
+  "verify": "Output matches at least five documented traits and contains no traits from another period.",
+  "terms": [
+   "chiaroscuro",
+   "impressionism",
+   "ukiyo-e",
+   "art nouveau",
+   "Bauhaus",
+   "Swiss style",
+   "Memphis"
+  ]
+ },
+ "mood-and-story": {
+  "prompt": "State one emotion and one story beat (before or after the peak). Align camera, light, color, shape and scale to it. Add one incongruent detail.",
+  "symptoms": [
+   "image has no story",
+   "scene lacks emotion"
+  ],
+  "engines": {
+   "unity": "Save camera, light and Volume as one prefab per shot, so that every decision can be tested against the one feeling.",
+   "unreal": "Save camera, light and post process as one Level Sequence or Level Instance per shot, so that every decision can be tested against the one feeling.",
+   "godot": "Save camera, light and Environment as one scene per shot, so that every decision can be tested against the one feeling."
+  },
+  "vr": "The player stands inside the picture. Let the story sit in objects they can pick up and turn, not in one framed view.",
+  "avoid": "Product and UI images need clarity over narrative.",
+  "verify": "Testers answer \"what just happened?\" consistently.",
+  "terms": [
+   "visual storytelling",
+   "mood",
+   "narrative",
+   "tension"
+  ]
+ },
+ "pixel-clusters": {
+  "prompt": "Work at 1x. Keep clusters of 3+ pixels, eliminate orphans, ensure step lengths along curves change monotonically. Shade by light direction with 3-5 ramp steps. Scale by integers with nearest neighbor.",
+  "symptoms": [
+   "pixel art looks messy",
+   "sprite looks puffy",
+   "jagged lines"
+  ],
+  "engines": {
+   "unity": "Import with Point filter, no compression and one Pixels Per Unit value for all sprites, and use the Pixel Perfect Camera.",
+   "unreal": "Apply Paper2D texture settings on import, which set nearest filtering and no mipmaps, and use one Pixels Per Unit value for all sprites.",
+   "godot": "Set the default texture filter to Nearest, turn off mipmaps, and use integer scaling in the stretch settings."
+  },
+  "vr": "Pixel art on a flat panel swims as the head moves. Give each art pixel several screen pixels, and filter the edges smoothly.",
+  "avoid": "Dither patterns and sparkles intentionally use single pixels.",
+  "verify": "Count isolated pixels (should be near 0) and check run-length sequences on contours.",
+  "terms": [
+   "jaggies",
+   "pillow shading",
+   "banding",
+   "cluster",
+   "orphan pixel"
+  ]
+ },
+ "texture-and-detail": {
+  "prompt": "Layer three frequencies: macro (1-3 patches per surface, 5-10% L), meso, micro. Keep background texture L spread under 0.15. Break tiling with a macro mask.",
+  "symptoms": [
+   "texture is too noisy",
+   "wall looks repetitive",
+   "too clean digital look"
+  ],
+  "engines": {
+   "unity": "Multiply a large, soft mask over the tiling texture in Shader Graph with world position, and use the Lit shader’s detail map for close views.",
+   "unreal": "Multiply a macro variation texture over the tiling one with absolute world position, and fade a detail normal in by distance.",
+   "godot": "Multiply a large noise over the tiling texture with world position in a shader, and use the detail maps of StandardMaterial3D for close views."
+  },
+  "vr": "Fine grain shimmers in a headset. Keep the large variation, use mipmaps, and add grain only within arm’s reach.",
+  "avoid": "Flat, clean styles use only the macro level.",
+  "verify": "At 1/8 scale the surface still shows variation; characters keep 0.2 L separation.",
+  "terms": [
+   "texture frequency",
+   "macro variation",
+   "noise",
+   "grain"
+  ]
+ },
+ "photographic-exposure": {
+  "prompt": "Set aperture by subject scale: portraits f/2-2.8, groups f/5.6, landscapes f/8+. Motion blur at 180-degree shutter for film look. Keep clipped highlights under 1% of pixels outside light sources.",
+  "symptoms": [
+   "render looks like a miniature",
+   "photo is too dark or blurry"
+  ],
+  "engines": {
+   "unity": "In HDRP use Physical Camera values and set the Exposure override to Use Physical Camera. In URP, copy the relations by hand with Depth of Field in Bokeh mode.",
+   "unreal": "Use a CineCameraActor for aperture and focus distance, and set Metering Mode to Manual with physical camera exposure for shutter and ISO.",
+   "godot": "Use CameraAttributesPhysical for aperture, shutter speed and sensitivity, with physical light units turned on in the project settings."
+  },
+  "vr": "Turn off depth of field and motion blur. The eyes focus on their own, and blur that ignores them causes discomfort.",
+  "avoid": "Tilt-shift miniature looks use strong blur on purpose.",
+  "verify": "Blur radius at background matches a physical lens at that distance; histogram shows no broad clipping.",
+  "terms": [
+   "aperture",
+   "shutter speed",
+   "ISO",
+   "depth of field",
+   "bokeh"
+  ]
+ },
+ "art-direction": {
+  "prompt": "Write: 3 pillars, 1 key image, rules per parameter with numeric ranges, 3+ negative examples. Review assets on a contact sheet at final size and lighting.",
+  "symptoms": [
+   "how do I keep art consistent",
+   "directing artists"
+  ],
+  "engines": {
+   "unity": "Build one review scene with the final light and camera that shows all assets side by side, and look at every new one there.",
+   "unreal": "Build one review level with the final light and camera that shows all assets side by side, and look at every new one there.",
+   "godot": "Build one review scene with the final Environment and camera that shows all assets side by side, and look at every new one there."
+  },
+  "vr": "Hold the review in the headset. A lineup that matches on a monitor can fall apart in scale and texture sharpness.",
+  "avoid": "Do not add rules that no asset has violated.",
+  "verify": "Every rejection cites a rule; contact sheet shows no outlier in value, chroma, edge or detail.",
+  "terms": [
+   "art direction",
+   "style guide",
+   "pillars",
+   "key art"
+  ]
+ }
+}

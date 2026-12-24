@@ -1,0 +1,83 @@
+{
+ "what-is-style": {
+  "question": "You buy good-looking assets from several stores and the game looks bad. Why?",
+  "answers": [
+   "Their choices about edges, values, color and detail do not match",
+   "Their polygon counts and texture sizes differ, so the engine renders them unevenly",
+   "There are too few assets"
+  ],
+  "why": "Consistency across many small decisions makes a style. Good pieces with different answers don't add up."
+ },
+ "constraints": {
+  "question": "You are a solo developer with weak drawing skills. What is the most promising art direction?",
+  "answers": [
+   "A strict, simple rule set, such as two values and geometric shapes",
+   "A realistic style, assembled from many different high-quality asset packs",
+   "A detailed hand-painted style"
+  ],
+  "why": "Strict limits play to your strengths and guarantee consistency. Realism and detail show every weak spot."
+ },
+ "studying-references": {
+  "question": "Your fantasy creature looks like every other fantasy creature. What helps most?",
+  "answers": [
+   "References from real animals and unusual fields",
+   "More fantasy references from the best artists in the field",
+   "Drawing without any reference"
+  ],
+  "why": "Copying copies leads to the average. Real, unexpected sources bring in details that nobody else has."
+ },
+ "style-map": {
+  "question": "A client wants a \"Bauhaus\" poster. Which set of choices fits?",
+  "answers": [
+   "Basic shapes, primary colors, sans serif, asymmetrical grid",
+   "Plant-like curves, ornament and gold",
+   "Loose brush strokes, colored shadows and scenes of outdoor leisure"
+  ],
+  "why": "Bauhaus reduced forms to basic geometry and primaries. The others describe Art Nouveau and Impressionism."
+ },
+ "mood-and-story": {
+  "question": "Your battle painting shows two armies clashing and feels empty. What might make it more gripping?",
+  "answers": [
+   "Show the moment just before the clash, through one person's eyes",
+   "Add more soldiers, more weapons and more banners until the picture feels huge",
+   "Increase the saturation"
+  ],
+  "why": "Anticipation makes viewers imagine what comes next, and one person gives them someone to care about. More bodies add scale and no story."
+ },
+ "pixel-clusters": {
+  "question": "Your sprite looks soft and puffy whatever the light. What is the name of the mistake?",
+  "answers": [
+   "Pillow shading",
+   "Broken dithering",
+   "Hue shifting"
+  ],
+  "why": "Shading that follows the outline from dark to light ignores the light direction. Pick a direction and shade the planes."
+ },
+ "texture-and-detail": {
+  "question": "Your stone wall looks good up close and like flat gray from afar. What is missing?",
+  "answers": [
+   "Large, low-contrast variation in tone and hue",
+   "A higher resolution texture and a stronger normal map",
+   "A sharper normal map"
+  ],
+  "why": "Fine detail averages out with distance. Only large patches survive at that scale."
+ },
+ "photographic-exposure": {
+  "question": "Your giant robot in a city looks like a toy. The render has strong background blur. What do you do?",
+  "answers": [
+   "Reduce the depth of field so most of the scene is sharp",
+   "Add even more blur behind it so that the robot separates from the city",
+   "Make the robot larger"
+  ],
+  "why": "Shallow focus is a sign of small distances. For large scale, everything beyond a few meters should be almost sharp."
+ },
+ "art-direction": {
+  "question": "An artist delivers a beautiful prop in a slightly different style. What do you do as art director?",
+  "answers": [
+   "Ask for a change so it fits the rules",
+   "Accept it, because quality is what counts",
+   "Change the rules to match the prop"
+  ],
+  "why": "Unity is worth more than one strong piece. If the prop reveals a better direction, that is a decision for the whole project, not an exception."
+ }
+}

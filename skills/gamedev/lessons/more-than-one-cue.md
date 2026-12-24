@@ -1,6 +1,6 @@
 # More than color, more than sound
 
-Also called: color blindness, color vision deficiency, redundant coding, colorblind mode, visual sound cue, damage indicator, color alone.
+Also called: color blindness, color vision deficiency, redundant coding, colorblind mode, visual sound cue, damage indicator, color alone, deuteranopia, protanopia, CVD, accessibility.
 
 Give every important message a second way in. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/more-than-one-cue/
 
@@ -11,6 +11,7 @@ Give every important message a second way in. Background for people (explanation
 - players with sound off miss the cue
 - a red and green puzzle is impossible for some players
 - the colorblind mode doesn't help
+- color-blind players cannot tell teams apart
 
 ## Use it when
 
@@ -60,7 +61,7 @@ List every signal the game relies on (teams, states, rarity, warnings, cooldowns
 
 ## Traps
 
-A second cue so small or so alike that it disappears at play distance. Two hues of the same lightness, which merge for more people than a light and a dark one. A grayed-out button with nothing else to say it is off. Stereo sound as the only hint of where a threat is. Judging from a color blindness simulator and never asking a colorblind player. Swapping red and green for red and orange and calling it done.
+A second cue so small or so alike that it disappears at play distance. Two hues of the same lightness, which merge for more people than a light and a dark one. A grayed-out button with nothing else to say it is off. Stereo sound as the only hint of where a threat is. Judging from a color blindness simulator and never asking a colorblind player. Swapping red and green for red and orange and calling it done. A color-blind mode hidden in a menu, while the default is unreadable.
 
 ## In VR
 
@@ -72,7 +73,7 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 
 - [XBOX Accessibility Guideline 103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Microsoft). The rule of a second channel for color, sight and sound, shown on shipped games.
 - [Understanding Success Criterion 1.4.1: Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) (W3C). When a difference in lightness is enough and when color needs a real partner.
-- [Understanding Success Criterion 1.4.11: Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) (W3C). The contrast icons, control states and other graphics need to be seen at all.
+- [Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) (W3C). The contrast icons, control states and other graphics need to be seen at all.
 - [Color Universal Design](https://jfly.uni-koeln.de/color/) (Masataka Okabe and Kei Ito). How colors look with each deficiency, a palette that survives them and why shapes and patterns should carry the same message.
 - [A Physiologically-based Model for Simulation of Color Vision Deficiency](https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html) (Gustavo Machado, Manuel Oliveira and Leandro Fernandes, 2009). Ready-made matrices by type and severity, to test screenshots in a script.
 - [Color Blindness](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness) (National Eye Institute). What the deficiencies are and how common they are.
@@ -81,3 +82,5 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Set Color Vision Deficiency Type](https://docs.unrealengine.com/4.26/BlueprintAPI/Widget/Accessibility/SetColorVisionDeficiencyType/) (Epic Games). The engine node for simulating and correcting color vision deficiencies.
 - [Ensure no essential information is conveyed by a fixed colour alone](https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/) (Game Accessibility Guidelines). How common red and green confusion is, why free color choice beats presets, and why whole-screen filters are a blunt tool.
 - [Ensure no essential information is conveyed by sounds alone](https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-sounds-alone/) (Game Accessibility Guidelines). The same rule for sound, with the mute test.
+- [ColorBrewer](https://colorbrewer2.org/) (Cynthia Brewer and Mark Harrower). Map palettes with a color-blind safe filter.
+- [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (Claus O. Wilke, 2019). A practical chapter on color pitfalls in charts.

@@ -1,0 +1,261 @@
+[
+ {
+  "slug": "seeing-vs-naming",
+  "num": "541",
+  "name": "Seeing against naming",
+  "title": "Draw what you see, not what you know",
+  "level": "intro",
+  "tagline": "Your brain hands you a symbol; drawing asks for the shape that is really there",
+  "text": "Ask someone to draw an eye and you get an almond with a circle in it. Ask them to copy an upside-down photo of an eye, and the result is often far closer. Upside down, the brain stops saying \"eye\" and starts reporting ==shapes and angles==.\n\nThis is the first wall every beginner hits. You draw what you know (a table has four equal legs, a face has eyes near the top) in place of what you see (two legs are shorter, and the eyes sit halfway down the head). Artists call the shortcut a ==symbol==. Symbols are great for icons and terrible for observation.\n\nThe way out is to replace nouns with measurements. How far across is that corner, compared to the height? What angle is that edge, against a vertical pencil? What shape is the gap between the arm and the body? Programmers tend to enjoy this part: it is measurement with a very forgiving tolerance.",
+  "sections": [
+   [
+    "When to use it",
+    "When you draw or model from reference and the result looks childish or generic. Skip it for icons and signs, where a symbol is what you want."
+   ],
+   [
+    "Practice",
+    "Print or open any portrait, turn it upside down and copy it for 20 minutes. Don't name anything while you draw. Turn both right way up at the end.\n\nSay it out loud: \"The space between the handle and the cup is a narrow D, about a third of the cup's width.\""
+   ],
+   [
+    "Common mistakes",
+    "Drawing the outline of a thing from memory while the thing sits in front of you. Correcting details when the big proportions are off. Drawing eyelashes one by one, because \"eyes have lashes\"."
+   ]
+  ],
+  "related": [
+   [
+    "build-from-primitives",
+    "Build from simple solids"
+   ],
+   [
+    "head-construction",
+    "Constructing a head"
+   ],
+   [
+    "foreshortening",
+    "Foreshortening and overlap"
+   ]
+  ]
+ },
+ {
+  "slug": "taste-is-trainable",
+  "num": "542",
+  "name": "Taste is trainable",
+  "title": "Can you train taste? How to learn to see art",
+  "level": "intro",
+  "tagline": "You already react to good pictures; the missing part is knowing what you reacted to",
+  "text": "You know when code smells before you can say why. That sense came from reading a lot of code and being told, often, what was wrong with it. Visual taste grows the same way: many examples, a judgment each time, and quick feedback.\n\nWhat experts gain is mostly ==discrimination==. They notice differences a beginner's eye slides over, and they have words for them. In one study, art historians judged abstract and representational paintings evenly while laypeople's ratings swung with how recognisable the subject was. Experts were reading the picture itself; laypeople were reading the thing in it.\n\nThe honest limit: most of this research compares people who already differ, so it can't prove training alone did it. One study that gave novices a short lesson found only a small shift in what they liked. One lesson is not enough. What seems to work is ==many comparisons with feedback==, which is how the drills on the Art page are built.",
+  "sections": [
+   [
+    "When to use it",
+    "When you can tell that a screen looks wrong but not why, and before you hire or brief an artist. Use it as a habit through a project, a few minutes a day, not as a fix the night before a deadline."
+   ],
+   [
+    "Practice",
+    "Do ten rounds in the Eye gym today. Say the reason out loud before you read the explanation. Ten a day beats a hundred on Sunday.\n\nSay it out loud: \"My eye goes to ___ first, because it has the most ___ in the picture.\""
+   ],
+   [
+    "Common mistakes",
+    "Waiting to feel talented before starting. Consuming thousands of images without ever stopping on one. Treating \"it's subjective\" as the end of the discussion: preferences vary, yet a muddy value range or a misaligned column is visible to anyone who has learned to look."
+   ]
+  ],
+  "related": [
+   [
+    "describe-before-you-judge",
+    "Describe before you judge"
+   ],
+   [
+    "squint-test",
+    "The squint test"
+   ],
+   [
+    "mda-framework",
+    "The MDA framework"
+   ]
+  ]
+ },
+ {
+  "slug": "squint-test",
+  "num": "543",
+  "name": "The squint test",
+  "title": "The squint test: check if a picture reads",
+  "level": "intro",
+  "tagline": "Blur the picture and only the important decisions survive",
+  "text": "Half close your eyes until the picture goes soft. Text turns to gray bars, leaves become one mass, and whatever still stands out is what the picture is really made of. It costs nothing and it is the most used check in every art studio.\n\nSquinting works as a ==low-pass filter==. Detail lives in the high frequencies and structure lives in the low ones, and viewers get the low ones first. If the squinted picture has a clear light-dark pattern with one obvious place to look, the finished one will hold up. If it turns into even gray porridge, no amount of detail will fix it.\n\nYou can run it in software too: shrink the image to 64 pixels wide, or blur it by about 3% of its width. Shrinking is what a store page, a phone and a distant wall do to your picture anyway. This is the closest thing art has to a ==smoke test==.",
+  "sections": [
+   [
+    "When to use it",
+    "Before every review of a screenshot, a capsule, a character or an interface, and whenever something looks busy. It does not replace a reading test for screens full of text."
+   ],
+   [
+    "Practice",
+    "Take five screenshots of apps or games you like and five you dislike. Shrink each to 64 px wide. Write one line about what survives in each.\n\nSay it out loud: \"When I squint, the figure disappears into the background. The values are too close.\""
+   ],
+   [
+    "Common mistakes",
+    "Judging only at 100% zoom with your nose on the canvas. Squinting at your own work after three hours, when you already know where everything is; flip it horizontally first so it looks new."
+   ]
+  ],
+  "related": [
+   [
+    "value-grouping",
+    "Value grouping"
+   ],
+   [
+    "silhouette-readability",
+    "Silhouette readability"
+   ],
+   [
+    "first-read",
+    "First read, second read"
+   ]
+  ]
+ },
+ {
+  "slug": "describe-before-you-judge",
+  "num": "544",
+  "name": "Describe before you judge",
+  "title": "How to critique art: describe, then judge",
+  "level": "intro",
+  "tagline": "Four steps that turn \"I don't like it\" into something you can fix",
+  "text": "\"It looks off\" is a stack trace with no line number. Art teachers fix this with a fixed order, often credited to Edmund Feldman: ==describe, analyze, interpret, judge==.\n\nDescribe: list what is there, with no opinion. A dark figure, a bright window, lots of blue. Analyze: how are those parts arranged? The brightest shape is at the edge; every line is horizontal. Interpret: what does that do to you? It feels lonely, or slow. Judge comes last: does that effect serve what the picture is for?\n\nThe order matters because judgment shuts down looking. Once you say \"ugly\", you stop collecting evidence. When you go through the steps, the fix usually falls out by itself: \"It should feel tense (goal), but every shape is round and evenly spaced (description), so it feels calm (effect)\". Now you know what to change.",
+  "sections": [
+   [
+    "When to use it",
+    "Whenever feedback starts with “it looks off”, in art reviews and playtest notes, and when you review generated images. A quick bug report about a missing texture does not need four steps."
+   ],
+   [
+    "Practice",
+    "Open the X-ray lab, choose a painting and write the four sentences. Do one a day for a week, with a different picture each time.\n\nSay it out loud: \"I see ___. It is arranged so that ___. That makes me feel ___. For a ___, that works / doesn't work.\""
+   ],
+   [
+    "Common mistakes",
+    "Starting with a verdict and then hunting for reasons. Describing your feelings in the first step. Skipping the goal: a horror poster that makes you uneasy is doing its job."
+   ]
+  ],
+  "related": [
+   [
+    "giving-critique",
+    "Giving and taking critique"
+   ],
+   [
+    "running-a-playtest",
+    "Running a playtest"
+   ],
+   [
+    "playtesting-and-kill-your-darlings",
+    "Playtesting & killing your darlings"
+   ]
+  ]
+ },
+ {
+  "slug": "first-read",
+  "num": "545",
+  "name": "First read, second read",
+  "title": "First read, second read: ordering a picture",
+  "level": "core",
+  "tagline": "A picture is a sequence: decide what comes first, second and third",
+  "text": "People decide whether they like a web page within about 50 milliseconds. In one well-known study, those snap ratings matched ratings given with much more time. The first glance sets the mood for everything after it.\n\nArtists plan for this with ==reads==. The first read is what you get from across the room: a red shape on gray. The second comes when you step closer: it is a woman in a coat, and she is running. The third is for people who stay: there is a letter in her hand. Each read gets less contrast and less size than the one before.\n\nThink of it as progressive loading for humans. If the third read is as loud as the first, everything arrives at once and the viewer has to sort it alone. If there is no third read, there is no reason to stay. When a picture feels confusing, ask which read is broken.",
+  "sections": [
+   [
+    "When to use it",
+    "For capsules, key art, boss introductions, menus and any view the player sees for a moment. Reference sheets, inventories and tables have no single first read."
+   ],
+   [
+    "Practice",
+    "Write the three reads for your next picture or screen before you open any tool. One line each.\n\nSay it out loud: \"First read: lighthouse. Second: storm coming. Third: someone in the window.\""
+   ],
+   [
+    "Common mistakes",
+    "Making the logo, the title and the hero equally big because all three are important. Hiding a story point in the third read when the viewer needs it in the first."
+   ]
+  ],
+  "related": [
+   [
+    "composition-and-focal-point",
+    "Composition and focal points"
+   ],
+   [
+    "store-page-and-wishlists",
+    "Store pages, wishlists and demos"
+   ],
+   [
+    "visual-hierarchy",
+    "Visual hierarchy"
+   ]
+  ]
+ },
+ {
+  "slug": "contrast-and-affinity",
+  "num": "546",
+  "name": "Contrast and affinity",
+  "title": "Contrast and affinity in art and games",
+  "level": "core",
+  "tagline": "One dial sits behind almost every rule in art: how different are the parts?",
+  "text": "If you keep one idea from this whole site, keep this one. ==Contrast== is difference. ==Affinity== is similarity. More contrast makes a picture more intense; more affinity makes it calmer. Bruce Block builds an entire course for film makers on that single dial.\n\nIt applies to every property you can name. Value: black beside white is loud, two grays are quiet. Color: orange on blue shouts, orange on red hums. Shape, size, direction, texture, spacing, speed: same dial. A \"focal point\" is just the place where you spent the contrast. \"Harmony\" is affinity in most properties with contrast in one or two.\n\nSo most fixes come down to two moves. Boring picture: raise the contrast in one property. Chaotic picture: pick the property that matters and calm the others. Beginners tend to turn up everything at once, and then nothing is loud, because loud needs quiet next to it.",
+  "sections": [
+   [
+    "When to use it",
+    "When a scene is boring or chaotic and nobody can say which part to change, and when you plan calm and tense areas of a level. Use the narrower lesson once you know that value, color or size is the cause."
+   ],
+   [
+    "Practice",
+    "Take one picture you love. For value, hue, saturation, size, shape and texture, write high or low. Most great pictures are high in one or two and low in the rest.\n\nSay it out loud: \"There's contrast in hue, size and texture all over, so nothing leads. I'd keep the size contrast and calm the rest.\""
+   ],
+   [
+    "Common mistakes",
+    "Adding contrast everywhere to make it \"pop\". Removing all contrast to make it \"elegant\". Contrast in many properties at the same spot when that spot is not the subject."
+   ]
+  ],
+  "related": [
+   [
+    "value-key",
+    "High key, low key"
+   ],
+   [
+    "composition-and-focal-point",
+    "Composition and focal points"
+   ],
+   [
+    "narrative-pacing-and-framing",
+    "Narrative pacing and framing"
+   ]
+  ]
+ },
+ {
+  "slug": "why-we-like-it",
+  "num": "547",
+  "name": "Why we like what we like",
+  "title": "Why do we like some pictures? Fluency and interest",
+  "level": "core",
+  "tagline": "Easy to read, with something left to find",
+  "text": "Two forces pull on every picture. The first is ==fluency==: the easier something is to take in, the better it feels. Symmetry, clear figure and ground, familiar forms and clean contrast all help, and one influential theory argues that this ease is itself what we experience as beauty.\n\nThe second is ==interest==. A blank page is perfectly easy and nobody hangs it on a wall. We want something to discover. The old textbook picture is an upside-down U: too simple is boring, too complex is stressful, the middle is best. Newer studies find that curve in some cases and not in others, so treat it as a rule of thumb.\n\nTogether they give a recipe that shows up everywhere: a structure you get in a second, with detail that rewards a minute. A strong silhouette with rich texture. A steady grid with one broken cell. A three-chord song with a strange bridge.",
+  "sections": [
+   [
+    "When to use it",
+    "When something is clean and forgettable, or rich and tiring: key art, menus, skyboxes and places where players spend a long time. Warnings and signs only need to be easy."
+   ],
+   [
+    "Practice",
+    "Find one image that hooks you for more than a minute. Write what you understood in the first second, and what you found after thirty.\n\nSay it out loud: \"It reads instantly, and then I keep finding things.\""
+   ],
+   [
+    "Common mistakes",
+    "Confusing \"simple\" with \"empty\". Adding detail to a picture whose big structure is unclear. Chasing novelty in every part at once, so there is nothing familiar to stand on."
+   ]
+  ],
+  "related": [
+   [
+    "first-read",
+    "First read, second read"
+   ],
+   [
+    "big-medium-small",
+    "Big, medium, small"
+   ],
+   [
+    "flow-and-difficulty",
+    "Flow and difficulty curves"
+   ]
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 # Areas of rest and detail density
 
-Also called: areas of rest, detail density, visual noise, clutter, clustering, 70/30 rule, readability.
+Also called: areas of rest, detail density, visual noise, clutter, clustering, 70/30 rule, readability, rest area.
 
 Detail stands out only when something next to it stays quiet. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/areas-of-rest-and-detail-density/
 
@@ -11,6 +11,9 @@ Detail stands out only when something next to it stays quiet. Background for peo
 - art pass made the level harder to read
 - everything looks equally important
 - player loses their own character
+- too much detail
+- noisy texture
+- overwhelming
 
 ## Use it when
 
@@ -48,7 +51,7 @@ Before adding decoration, list the large surfaces and mark each as rest or detai
 
 ## Traps
 
-Adding detail evenly because each surface looks empty up close in the editor. Calming the color while normal maps and shadow patterns still sparkle. Clearing so much that no landmark or material is left. Putting the busiest decal or bush behind a doorway, a pickup or the line of fire.
+Adding detail evenly because each surface looks empty up close in the editor. Calming the color while normal maps and shadow patterns still sparkle. Clearing so much that no landmark or material is left. Putting the busiest decal or bush behind a doorway, a pickup or the line of fire. Finishing every area to the same degree. Hiding a weak design under texture.
 
 ## In VR
 
@@ -64,3 +67,6 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Environment Done Right: Geometry, Space, Light!](https://80.lv/articles/environment-done-right-geometry-space-light/) (Jihoon Kim, 80 Level, interview). Broad clean spaces around the characters, value ratios and checking a scene with a squint.
 - [VALORANT Shaders and Gameplay Clarity](https://technology.riotgames.com/news/valorant-shaders-and-gameplay-clarity) (Brandon Wang, Riot Games). A competitive game that keeps environment shading simple and gives the extra treatment to characters.
 - [Measuring visual clutter](https://doi.org/10.1167/7.2.17) (Ruth Rosenholtz, Yuanzhen Li, Lisa Nakano, 2007). Ways to put a number on clutter, checked against how fast people find things.
+- [Dota 2 Workshop — Character Art Guide](https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935) (Valve). "Areas of rest" in Valve's own words.
+- [League of Legends VFX Style Guide](https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf) (Riot Games, 2017). Keeping effects readable by limiting noise.
+- [How to Reduce Visual Confusion in Your Game](https://gamedeveloper.com/design/how-to-reduce-visual-confusion-in-your-game) (Game Developer). What clutter does to players.

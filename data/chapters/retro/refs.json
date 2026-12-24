@@ -198,6 +198,21 @@
    "venue": "Godot docs",
    "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html#transparency",
    "why": "Godot's dithered transparency mode, which is all-or-nothing per pixel but needs no sorting and still casts shadows."
+  },
+  {
+   "kind": "article",
+   "title": "Ordered dithering",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ordered_dithering",
+   "why": "How the ordered matrix works."
+  },
+  {
+   "source": "the-pixel-art-tutorial",
+   "why": "When dithering helps and when it hurts."
+  },
+  {
+   "source": "pixel-art-tutorials",
+   "why": "More techniques and examples."
   }
  ],
  "tile-reuse": [

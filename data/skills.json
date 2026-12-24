@@ -120,5 +120,45 @@
       "visual",
       "performance"
     ]
+  },
+  "value": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "color": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "shading": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "composition": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "drawing": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "figures": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "style": {
+    "verify": [
+      "visual"
+    ]
+  },
+  "type": {
+    "verify": [
+      "visual"
+    ]
   }
 }

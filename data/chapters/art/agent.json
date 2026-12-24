@@ -4,7 +4,9 @@
   "symptoms": [
    "players attack the friendly NPC",
    "enemies look interchangeable",
-   "faction reads only by color"
+   "faction reads only by color",
+   "character personality is not clear",
+   "enemies look friendly"
   ],
   "engines": {
    "unity": "Preview silhouettes with an unlit black override material or a Shader Graph that outputs solid black, rendered at the camera distance used in play.",
@@ -18,14 +20,17 @@
    "shape language",
    "character silhouette",
    "circle square triangle",
-   "design readability"
+   "design readability",
+   "bouba kiki"
   ]
  },
  "silhouette-readability": {
   "prompt": "Pick the key frame of each action, fill the character with one flat color and render it through every gameplay camera at the size players see, then at 64 px and 32 px tall. Keep at least 2 px of background between hand, weapon and torso at the smallest size. If the gap closes, change the pose first (lift the elbow, turn the body toward three-quarter view, hold the weapon away from the torso), and only then the outline of the costume. The shape must also show which way the character faces.",
   "symptoms": [
    "Character pose is hard to read",
-   "Arms disappear against the body"
+   "Arms disappear against the body",
+   "pose is unclear",
+   "characters look alike"
   ],
   "engines": {
    "unity": "Preview a solid SpriteRenderer silhouette with an unlit replacement material.",
@@ -45,7 +50,10 @@
    "black fill test",
    "pose clarity",
    "visual readability",
-   "negative space pose"
+   "negative space pose",
+   "silhouette",
+   "readability",
+   "staging"
   ],
   "levers": [
    "Pose: gaps between limbs, weapon and torso decide whether the action reads at all.",
@@ -61,7 +69,9 @@
   "symptoms": [
    "landings feel stiff",
    "fast objects look static",
-   "characters feel rigid"
+   "characters feel rigid",
+   "ball looks stiff",
+   "landing has no impact"
   ],
   "engines": {
    "unity": "Scale a child visual (pivot at the feet), never the collider root. Keep x·y·z ≈ 1 to preserve volume.",
@@ -82,7 +92,9 @@
    "bouncy animation",
    "impact deformation",
    "animation principles",
-   "morph target squash"
+   "morph target squash",
+   "squash",
+   "stretch"
   ],
   "levers": [
    "Squash on the first frame of contact: shows weight and softness.",
@@ -96,7 +108,10 @@
   "prompt": "Sort the scene into three groups of lightness: dark, middle and light. Start with the background inside a range of 20 to 30 L* and the landmark or exit at least 25 L* away from what surrounds it; no decoration may reach that contrast. Get there with light placement and material brightness first, and frame the target (a dark arch around a bright opening). Check a grayscale capture at gameplay exposure, after fog, bloom and grading.",
   "symptoms": [
    "Exit blends into scenery",
-   "Players miss the objective"
+   "Players miss the objective",
+   "looks flat",
+   "looks muddy",
+   "character blends into the background"
   ],
   "engines": {
    "unity": "Preview with saturation reduced in a temporary Volume.",
@@ -117,7 +132,11 @@
    "value study",
    "notan",
    "luminance contrast",
-   "desaturate to check contrast"
+   "desaturate to check contrast",
+   "value",
+   "tone",
+   "lightness",
+   "grayscale check"
   ],
   "levers": [
    "Lightness contrast at the target against its surroundings: what this lesson changes.",
@@ -135,7 +154,10 @@
    "colors clash",
    "assets from different packs do not match",
    "everything on screen is competing for attention",
-   "I cannot find a color palette for my game"
+   "I cannot find a color palette for my game",
+   "garish",
+   "oversaturated",
+   "pickup is not visible"
   ],
   "engines": {
    "unity": "Set hue and chroma limits in the materials or textures of each layer. The URP Color Adjustments override has Saturation and Hue Shift, but it changes the whole image a Volume affects, signals included. Use it for the mood of an area, after the per-layer palette works.",
@@ -159,7 +181,10 @@
    "OKLCh",
    "gamut mask",
    "art style",
-   "visual style"
+   "visual style",
+   "saturation budget",
+   "accent color",
+   "muted palette"
   ]
  },
  "timing-and-spacing": {
@@ -168,7 +193,9 @@
    "animation looks robotic",
    "movement feels floaty",
    "attacks feel sluggish",
-   "UI tween looks cheap"
+   "UI tween looks cheap",
+   "animation feels robotic",
+   "movement has no weight"
   ],
   "engines": {
    "unity": "Set key tangents to Auto or Clamped Auto in the Animation window Curves view; for code tweens use `Mathf.SmoothStep` or an AnimationCurve evaluated on normalized time.",
@@ -184,7 +211,8 @@
    "slow in slow out",
    "ease in ease out",
    "twelve principles of animation",
-   "onion skin"
+   "onion skin",
+   "easing"
   ],
   "levers": [
    "Spacing: where the frames sit along the path; even gaps look mechanical.",
@@ -235,7 +263,9 @@
    "players walk past the objective",
    "players go the wrong way at a fork",
    "every corner of the scene competes for attention",
-   "the level needs an arrow to be understood"
+   "the level needs an arrow to be understood",
+   "nothing stands out",
+   "eye wanders"
   ],
   "engines": {
    "unity": "Judge from a Camera set to the gameplay Field of view. Light the target with a Spot or Point Light, and review values with a Volume whose Color Adjustments saturation is at -100. Block competing views with geometry before adding UI.",
@@ -252,7 +282,9 @@
    "framing",
    "contrast",
    "squint test",
-   "wayfinding"
+   "wayfinding",
+   "center of interest",
+   "saliency"
   ],
   "levers": [
    "Contrast on the target: value first, then warm against cool.",
@@ -271,7 +303,10 @@
    "players cannot see enemies against the walls",
    "art pass made the level harder to read",
    "everything looks equally important",
-   "player loses their own character"
+   "player loses their own character",
+   "too much detail",
+   "noisy texture",
+   "overwhelming"
   ],
   "engines": {
    "unity": "Give rest surfaces their own materials with less Base Map contrast, weaker normal maps and steadier smoothness. Review values with a Volume whose Color Adjustments saturation is at -100.",
@@ -288,7 +323,8 @@
    "clutter",
    "clustering",
    "70/30 rule",
-   "readability"
+   "readability",
+   "rest area"
   ],
   "levers": [
    "Texture contrast: the loudest source of noise on large surfaces.",
@@ -307,7 +343,9 @@
    "the scene looks flat",
    "a pole seems to grow out of a character's head",
    "platforms blend into the background",
-   "objects look stuck together"
+   "objects look stuck together",
+   "something feels stuck",
+   "flat depth"
   ],
   "engines": {
    "unity": "Use the Fog settings in the Lighting window for haze (the built-in fog is not available with the Deferred path), and give characters their own Rendering Layer so a rim or back light can reach them and skip the set.",
@@ -324,7 +362,8 @@
    "border ownership",
    "aerial perspective",
    "depth cues",
-   "rim light"
+   "rim light",
+   "kissing edges"
   ],
   "levers": [
    "Placement: move, rotate or resize one object until outlines clearly gap or overlap.",

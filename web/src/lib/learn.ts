@@ -71,6 +71,16 @@ const CHAPTER_PLACES: Record<string, string> = {
   qa: 'lab',
   access: 'city',
   story: 'night',
+  seeing: 'dawn',
+  value: 'snow',
+  color: 'desert',
+  shading: 'night',
+  composition: 'castle',
+  drawing: 'lab',
+  figures: 'city',
+  style: 'space',
+  taste: 'cavern',
+  type: 'dawn',
 };
 
 export const areas = stages.map((stage, index) => ({

@@ -1,0 +1,110 @@
+{
+ "hue-value-chroma": {
+  "question": "A distant mountain is the right blue and the right lightness, yet jumps forward. Which dimension is likely off?",
+  "answers": [
+   "Chroma: it is too saturated",
+   "Hue: blue always comes forward",
+   "Value: it should be black"
+  ],
+  "why": "Air washes color out with distance. Correct hue and value with too much chroma still reads as near."
+ },
+ "color-schemes": {
+  "question": "A complementary red and green scheme looks harsh. What is the best first fix?",
+  "answers": [
+   "Let one dominate and mute the other",
+   "Switch to a triadic scheme",
+   "Give them equal area so they balance"
+  ],
+  "why": "Two strong opposites in equal amounts fight. Unequal area and unequal chroma turn the same pair into an accent on a calm base."
+ },
+ "color-proportion": {
+  "question": "A site uses its orange accent for buttons, headings, icons and borders. Buttons get few clicks. Why might that be?",
+  "answers": [
+   "The accent covers so much that it no longer marks anything",
+   "Orange is a poor color for buttons",
+   "The buttons need a second accent color that is stronger than the orange"
+  ],
+  "why": "An accent works by being rare. Reserve it for actions and give the other elements neutral colors."
+ },
+ "color-is-relative": {
+  "question": "You want a shadow to feel cool in a very warm scene without looking artificial. Start with:",
+  "answers": [
+   "A near-neutral gray, and let the warm surroundings tint it",
+   "A clearly saturated blue at low opacity, laid over the warm ground",
+   "Black at 50% opacity"
+  ],
+  "why": "Against strong orange, neutral already looks cool. Adding real blue often overshoots; add a little only if the gray is not enough."
+ },
+ "color-temperature": {
+  "question": "Two gray panels share the same lightness and you need a soft separation. What is the lightest touch?",
+  "answers": [
+   "Lean one slightly warm and the other slightly cool",
+   "Add a thin dark border along the line where they meet",
+   "Make one much more saturated"
+  ],
+  "why": "A small temperature shift separates planes without adding a line or changing value. It is a favorite trick in both painting and interface design."
+ },
+ "mixing-color": {
+  "question": "A blurred red shape on green shows a dark dirty seam. What caused it?",
+  "answers": [
+   "The blur averaged gamma-encoded values",
+   "Red and green are complementary, so it is unavoidable",
+   "The blur radius is too large"
+  ],
+  "why": "Averaging sRGB numbers underestimates light. Convert to linear, blur, convert back, and the seam goes away."
+ },
+ "color-and-emotion": {
+  "question": "You must make a scene feel melancholic, and the art director insists on yellow. Which move helps most?",
+  "answers": [
+   "Lower the chroma and value of the yellow",
+   "Surround the yellow with a strong, clean blue",
+   "Use a purer yellow"
+  ],
+  "why": "Dull, darkened yellow reads as old, sick or autumnal. Value and chroma carry mood at least as much as hue does."
+ },
+ "palette-building": {
+  "question": "Your palette has eight lovely hues, and scenes made with it look flat. What is probably missing?",
+  "answers": [
+   "A range of values, from near-dark to near-light",
+   "More hues, so that every object can have its own color",
+   "A second accent"
+  ],
+  "why": "Eight hues at a similar lightness give no way to build depth. A ramp of values in a few hues does more than extra hues."
+ },
+ "beautiful-gradients": {
+  "question": "A blue-to-orange gradient has a dull gray center. What is the most natural-looking fix?",
+  "answers": [
+   "Add a pink or magenta stop in the middle",
+   "Increase the saturation of the blue and the orange",
+   "Blur the gradient"
+  ],
+  "why": "Stronger ends still cross the neutral center. Bending the path through another hue keeps chroma up, as real sunsets do."
+ },
+ "perceptual-color-spaces": {
+  "question": "You need eight category colors with equal visual weight. What is the simplest solid approach?",
+  "answers": [
+   "Fix L and C in OKLCH and spread the hue",
+   "Fix S and L in HSL and spread the hue evenly",
+   "Pick eight pure RGB combinations"
+  ],
+  "why": "OKLCH lightness tracks what we see, so equal L gives equal weight. HSL at one lightness gives a glaring yellow and a heavy blue."
+ },
+ "gamut-masking": {
+  "question": "A scene uses a warm, narrow gamut and the grass looks too green. What fits the mask?",
+  "answers": [
+   "A dull olive that reads as green next to the oranges",
+   "The purest green available, used only in very small patches",
+   "Remove the grass"
+  ],
+  "why": "Inside a warm gamut, a yellow-gray olive is the greenest color available and the eye accepts it as green. Pure green sits outside and breaks the unity."
+ },
+ "color-script": {
+  "question": "The climax of your game should feel overwhelming in color. Where do you spend effort first?",
+  "answers": [
+   "Restrain the color in the scenes before it",
+   "Push every color in the climax to maximum saturation",
+   "Add a color filter to the whole game"
+  ],
+  "why": "Intensity comes from the change. If earlier scenes are already loud, there is no room left for the climax to grow."
+ }
+}

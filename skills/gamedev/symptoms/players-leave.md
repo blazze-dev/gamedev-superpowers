@@ -66,6 +66,14 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - players miss the in-world indicator: [Diegetic and non-diegetic cues](../lessons/diegetic-and-non-diegetic.md)
 - players skip all the dialogue: [Narrative pacing and framing](../lessons/narrative-pacing-and-framing.md)
 
+## Light and dark
+
+- highlight looks dull: [Value is relative](../lessons/relative-value.md)
+
+## Figures that act
+
+- players miss important events: [Staging](../lessons/staging.md)
+
 ## Visual foundations
 
 - Players miss the objective: [Value grouping](../lessons/value-grouping.md)

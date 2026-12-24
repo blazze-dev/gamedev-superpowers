@@ -1,6 +1,6 @@
 # Composition and focal points
 
-Also called: composition, focal point, leading lines, framing, contrast, squint test, wayfinding.
+Also called: composition, focal point, leading lines, framing, contrast, squint test, wayfinding, center of interest, saliency.
 
 Make the goal the first thing the eye finds, before you reach for an arrow. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/composition-and-focal-point/
 
@@ -10,6 +10,8 @@ Make the goal the first thing the eye finds, before you reach for an arrow. Back
 - players go the wrong way at a fork
 - every corner of the scene competes for attention
 - the level needs an arrow to be understood
+- nothing stands out
+- eye wanders
 
 ## Use it when
 
@@ -47,7 +49,7 @@ For each entrance, lookout and fork, state in one line what the player should no
 
 ## Traps
 
-Lighting everything that matters, so nothing stands out. Composing one screenshot and never walking the route. Leading lines that end at a wall. Putting the brightest, busiest prop next to the objective. Relying on color alone. Dismissing the tester who walked the wrong way as careless.
+Lighting everything that matters, so nothing stands out. Composing one screenshot and never walking the route. Leading lines that end at a wall. Putting the brightest, busiest prop next to the objective. Relying on color alone. Dismissing the tester who walked the wrong way as careless. Putting the subject in the center and assuming that is enough. Decorating the edges with bright details.
 
 ## In VR
 
@@ -63,3 +65,5 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Composition in Level Design](https://www.gamedeveloper.com/design/composition-in-level-design) (Mateusz Piaskiewicz, blog post). Painting ideas carried into levels: foreground and background layers, a dominant element, balance and leading lines.
 - [Framed Ink](https://designstudiopress.com/products/framed-ink) (Marcos Mateu-Mestre, 2010). Drawn examples of composing single images that tell a story, from a layout artist.
 - [Eye guidance in natural vision: Reinterpreting salience](https://doi.org/10.1167/11.5.5) (Benjamin W. Tatler, Mary M. Hayhoe, Michael F. Land, Dana H. Ballard, 2011). The limit of composition: once someone has a task, the task steers the eye more than the picture does.
+- [Art and Visual Perception](https://openlibrary.org/works/OL980214W) (Rudolf Arnheim, 1954). Visual weight and forces in a frame.
+- [Visual Hierarchy in UX](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/) (Nielsen Norman Group). The same idea for interfaces.

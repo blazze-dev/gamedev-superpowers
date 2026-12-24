@@ -24,6 +24,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 ## Game feel
 
 - hits feel weak even though the damage numbers are right: [Juice and feedback layers](../lessons/juice-and-feedback-layers.md)
+- jumping off the edge of a platform is unfair or unreliable: [Coyote time](../lessons/coyote-time.md)
 - player dies instantly from overlapping hits; damage ticks every frame while touching an enemy: [Invincibility frames](../lessons/invincibility-frames.md)
 - I jumped and hit the corner and fell; jumping feels unfair even with coyote time: [Forgiveness beyond coyote time](../lessons/forgiveness-mechanics.md)
 - attacks feel sluggish or unresponsive; players can spam an attack with no risk; enemies hit you before you can react; a dodge pressed during an attack is ignored: [Attack phases and cancel windows](../lessons/attack-phases-and-cancel-windows.md)
@@ -50,6 +51,10 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 ## Story & dialogue
 
 - damage effect hides the enemies: [Diegetic and non-diegetic cues](../lessons/diegetic-and-non-diegetic.md)
+
+## Figures that act
+
+- attack comes out of nowhere: [Anticipation and follow-through](../lessons/anticipation-and-follow-through.md)
 
 ## Visual foundations
 

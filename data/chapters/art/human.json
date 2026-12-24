@@ -17,6 +17,14 @@
     "```\nfor each design:\n    fill silhouette black, scale to gameplay size (e.g. 48 px tall)\n    tally outline: round arcs / straight sides / acute corners\n    dominant = family with the largest share\n    assert dominant == intended_family(role)\n    assert share(dominant) >= 0.6\n```"
    ],
    [
+    "With an artist’s eye",
+    "Show people two blobs, one round and one spiky, and ask which is called \"bouba\" and which \"kiki\". Most agree. Shapes carry meaning before they depict anything. Lab studies also find that people tend to ==prefer curved objects== to sharp-angled ones, on average.\n\nThe craft lies in ==commitment==. Choose a dominant shape and repeat it at every scale: body, hands, hair, buttons, shoes. Then add a small amount of a second shape for interest. An even mix of all three says nothing. Contrast between characters counts too: a round one looks rounder beside a sharp one. It applies to logos, cars, furniture and fonts just as well."
+   ],
+   [
+    "Practice",
+    "Design one mug, one car and one bird in each of the three languages. Nine tiny sketches, no detail.\n\nSay it out loud: \"He's all triangles, even his shoes. I don't trust him.\""
+   ],
+   [
     "Common mistakes",
     "Mixing all three families evenly, which reads as nothing in particular. Putting the personality in surface detail (a scowl, a badge) that disappears at gameplay size. Giving a harmless pickup sharp points so players avoid it. Making every faction the same body with different colors, which fails for color-blind players and in dark scenes."
    ]
@@ -54,8 +62,16 @@
     "Freeze the pose at its most important frame and fill it with one dark color. Shrink it to 32 pixels tall, then ask a teammate which way the character is facing and what it is about to do."
    ],
    [
+    "With an artist’s eye",
+    "A design reads when its outline is ==unlike its neighbors'==. Valve planned the nine classes of Team Fortress 2 so that players could tell them apart from the outline alone. For your own characters, put them all in a row in black. If two look alike, change the big shapes: height, width, hat, weapon. Don't rely on details inside."
+   ],
+   [
+    "Practice",
+    "Draw ten silhouettes of the same character, only with a brush in black, one minute each. No lines, no inside.\n\nSay it out loud: \"In silhouette I can't see that he's holding anything.\""
+   ],
+   [
     "Common mistakes",
-    "Checking only the front view. A clear gap can close from an overhead camera."
+    "Checking only the front view. A clear gap can close from an overhead camera. Arms glued to the body. Symmetrical front views. Props held in front of the torso. Trusting color to tell two characters apart."
    ]
   ],
   "related": [
@@ -99,8 +115,16 @@
     "```\nif landedThisFrame: pulse = 0.7\npulse = approach(pulse, 1, dt * 0.3 / 0.15)\n\ntall = pulse * lerp(1, 1.3, abs(velocity.y) / MAX_FALL)\nart.scale.y = tall\nart.scale.x = 1 / tall  // same area\n```"
    ],
    [
+    "With an artist’s eye",
+    "It isn't only for balls. A face squashes before a shout. A jumping character crouches and then stretches. A button that shrinks to 96% when pressed uses the same idea. Use a lot for cartoons, hardly any for realism, but seldom zero: even in realistic work, a little in cheeks and muscles keeps flesh from looking like wood."
+   ],
+   [
+    "Practice",
+    "Draw a half-filled flour sack in eight moods: sad, proud, jumping, tired. The volume must stay the same.\n\nSay it out loud: \"It's squashing but not getting wider, so it looks like it's shrinking.\""
+   ],
+   [
     "Common mistakes",
-    "Scaling the object that holds the collider, so the character falls through the floor or gets stuck in it. Leaving the pivot in the center, which lifts the feet off the ground on every squash. Starting the squash a few frames after contact, when the eye expects it at once. Stretching the face and the text along with the body."
+    "Scaling the object that holds the collider, so the character falls through the floor or gets stuck in it. Leaving the pivot in the center, which lifts the feet off the ground on every squash. Starting the squash a few frames after contact, when the eye expects it at once. Stretching the face and the text along with the body. Scaling only one axis. Squash that lasts too long after contact."
    ]
   ],
   "related": [
@@ -148,8 +172,16 @@
     "Paint the distant hills in nearby midtones. Frame a bright opening with a dark arch and check the composition at half size."
    ],
    [
+    "With an artist’s eye",
+    "Your visual system leans on lightness for shape, depth and motion. Color adds identity and mood. So a face with green skin and correct values still looks like a face, while a face with perfect skin colors and wrong values looks like a mask.\n\nA practical structure is to give each big area of the picture its own ==value range==. Background light, middle ground medium, subject dark, or any other order, as long as the ranges barely overlap. Then the picture separates into layers before anyone reads a detail. When something \"looks flat\" or \"muddy\", this is the first place to look, well before you touch hue."
+   ],
+   [
+    "Practice",
+    "Take a picture you made. Convert to grayscale. Squint. If you can't point to three distinct value groups, repaint it with only three grays, then color that.\n\nSay it out loud: \"The figure and the wall are the same value, so she's only separated by hue.\""
+   ],
+   [
     "Common mistakes",
-    "Giving every decorative light the same contrast as the goal."
+    "Giving every decorative light the same contrast as the goal. Choosing colors by hue and never checking lightness: pure red and mid green can be the same gray. Shading every object from black to white, so every object has the same range as every other. Checking with a \"desaturate\" filter that ignores how bright each hue looks; use a luminosity or perceptual conversion."
    ]
   ],
   "related": [
@@ -193,8 +225,16 @@
     "Write the palette down as rules a script can check. OKLCh is handy because it separates lightness, chroma (how vivid) and hue:\n\n```python\nfrom math import cbrt, hypot\n\ndef chroma(r, g, b):                      # sRGB 0..255 -> OKLab chroma\n    r, g, b = (v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4\n               for v in (r / 255, g / 255, b / 255))\n    l = cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b)\n    m = cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b)\n    s = cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b)\n    return hypot(1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,\n                 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s)\n\ndef vivid_share(background_pixels, limit=0.10):\n    \"\"\"Share of the background spending the signal budget.\"\"\"\n    return sum(chroma(*p) >= limit for p in background_pixels) / len(background_pixels)\n\nassert abs(chroma(255, 0, 0) - 0.258) < 0.001   # pure red is very vivid\nassert chroma(128, 128, 128) < 0.001            # gray has no chroma\n```\n\nThe 0.10 limit is this lesson's starting value, not a standard. Set it from a screenshot you already like."
    ],
    [
+    "With an artist’s eye",
+    "Pay attention to area as well. A color that is pleasant on a swatch becomes aggressive as a full wall, because ==large areas look more intense==. When something has to be both large and colored, take chroma down. When it is tiny, like an icon, you can push it up."
+   ],
+   [
+    "Practice",
+    "Take a busy picture of yours. Halve the chroma of everything but one object. Then halve it again. Stop when it starts to feel dead, and go back one step.\n\nSay it out loud: \"All the chroma is in the scarf. Everything else is nearly gray.\""
+   ],
+   [
     "Common mistakes",
-    "Treating a harmony rule as a finished palette: two opposite hues at full strength still fight, so one must dominate and the other stay small. Giving a decoration the signal hue, which teaches players to ignore it. Turning down saturation for the whole frame with a post effect, which mutes the gems along with the grass. Comparing saturation in HSV, where pure yellow and a near-black navy both score 100% and look nothing alike. Relying on hue for a vital signal, which fails for color-blind players. Approving swatches on a white page instead of inside a screenshot, where neighboring colors change how each one looks."
+    "Treating a harmony rule as a finished palette: two opposite hues at full strength still fight, so one must dominate and the other stay small. Giving a decoration the signal hue, which teaches players to ignore it. Turning down saturation for the whole frame with a post effect, which mutes the gems along with the grass. Comparing saturation in HSV, where pure yellow and a near-black navy both score 100% and look nothing alike. Relying on hue for a vital signal, which fails for color-blind players. Approving swatches on a white page instead of inside a screenshot, where neighboring colors change how each one looks. Going fully gray: a small amount of chroma in neutrals keeps them alive."
    ]
   ],
   "related": [
@@ -238,8 +278,16 @@
     "```\ndef ease_in_out(u):            # u in 0..1\n    return u * u * (3 - 2 * u)  # smoothstep: slow, fast, slow\n\nfor frame in range(n):\n    u = frame / (n - 1)\n    pos = lerp(start, end, ease_in_out(u))   # timing: n; spacing: the curve\n```"
    ],
    [
+    "With an artist’s eye",
+    "Timing tells weight. Light things change direction quickly, heavy ones take their time. A door that closes in three frames slams; in thirty it creeps. Double the number of frames and a punch turns into a push."
+   ],
+   [
+    "Practice",
+    "Animate a ball crossing the screen three times: a balloon, a soccer ball, a bowling ball. Change only timing and spacing.\n\nSay it out loud: \"The timing is fine. The spacing is too even, so it has no weight.\""
+   ],
+   [
     "Common mistakes",
-    "Adding frames to fix floaty motion when the spacing is the problem. Easing a player attack's startup so heavily that the hit lands late and the input feels delayed. Using the engine's default linear interpolation between keys. Holding the same spacing for light and heavy objects, so everything weighs the same."
+    "Adding frames to fix floaty motion when the spacing is the problem. Easing a player attack's startup so heavily that the hit lands late and the input feels delayed. Using the engine's default linear interpolation between keys. Holding the same spacing for light and heavy objects, so everything weighs the same. The same 300 ms for everything. Slowing down an animation because it isn't clear, when the pose is the problem."
    ]
   ],
   "related": [
@@ -312,8 +360,16 @@
     "```\n# One pass per entrance, lookout and fork\n1. Stand where the player stands, at gameplay height and field of view.\n2. Write down the one thing they should notice.\n3. Take a screenshot. Blur it until only big shapes are left.\n4. That thing should still be the first you find. If it is not:\n     take contrast away from whatever beats it   (do this first)\n     then add it to the target: light, warm or cool, motion\n     point lines at it: edges, cables, paths, a character's gaze\n     block the views that lead away\n5. Step aside, turn a little, and check again.\n```"
    ],
    [
+    "With an artist’s eye",
+    "Then spend your contrast there. The strongest light-dark difference, the sharpest edge, the most saturated spot, a face, a hand, the point where lines meet: any one of these will pull the eye. Faces are extremely strong. If there is a tiny face in the corner, that is your focal point, whether you like it or not.\n\nYou can have a second and a third point, as long as they are clearly weaker. The usual mistake is not a missing focal point but ==four of them==. Squint, count the places that shout, and quiet all but one."
+   ],
+   [
+    "Practice",
+    "Take ten images you like. Put one dot where your eye lands first. Name the contrast that did it.\n\nSay it out loud: \"There are two focal points of equal strength, and I keep bouncing between them.\""
+   ],
+   [
     "Common mistakes",
-    "Lighting everything that matters, so nothing stands out. Composing one screenshot and never walking the route. Leading lines that end at a wall. Putting the brightest, busiest prop next to the objective. Relying on color alone. Dismissing the tester who walked the wrong way as careless."
+    "Lighting everything that matters, so nothing stands out. Composing one screenshot and never walking the route. Leading lines that end at a wall. Putting the brightest, busiest prop next to the objective. Relying on color alone. Dismissing the tester who walked the wrong way as careless. Putting the subject in the center and assuming that is enough. Decorating the edges with bright details."
    ]
   ],
   "related": [
@@ -365,8 +421,16 @@
     "```\n# A rough clutter map from one gameplay screenshot\ngray  = to_grayscale(screenshot)\nedges = sobel(gray) > THRESHOLD      # same threshold for every shot\nfor tile in grid(edges, 16, 9):\n    density[tile] = mean(tile)\n\n# Read the heat map, not one number:\n#   quiet tiles should surround the player, threats and goals\n#   if the whole frame is equally busy, calm walls and floors first,\n#   then thin out props\n```"
    ],
    [
+    "With an artist’s eye",
+    "AI-generated images often fail here. The model fills every square centimeter with equally sharp stuff, and the eye can't settle. A human artist ==decides where to stop==. A useful question while you work: \"Does this mark help the first read?\" If it doesn't, it belongs in a quiet area or nowhere. The rough background of a great portrait is no accident."
+   ],
+   [
+    "Practice",
+    "Take a detailed picture of yours. Paint over 60% of the detail with flat tones. Compare.\n\nSay it out loud: \"There's nowhere for my eye to rest.\""
+   ],
+   [
     "Common mistakes",
-    "Adding detail evenly because each surface looks empty up close in the editor. Calming the color while normal maps and shadow patterns still sparkle. Clearing so much that no landmark or material is left. Putting the busiest decal or bush behind a doorway, a pickup or the line of fire."
+    "Adding detail evenly because each surface looks empty up close in the editor. Calming the color while normal maps and shadow patterns still sparkle. Clearing so much that no landmark or material is left. Putting the busiest decal or bush behind a doorway, a pickup or the line of fire. Finishing every area to the same degree. Hiding a weak design under texture."
    ]
   ],
   "related": [
@@ -418,8 +482,16 @@
     "```\n# For each fixed or common camera view\nfor near, far in visible_pairs(objects):\n    a = screen_outline(near)\n    b = screen_outline(far)\n    gap = signed_distance(a, b)        # negative means they overlap\n    if abs(gap) < MARGIN:              # a few pixels, tuned by eye\n        flag(near, far)                # open a gap or overlap clearly\n\n# Also flag outlines that end on the screen edge or run along\n# a horizon, a ledge or the top of a character's head.\n```"
    ],
    [
+    "With an artist’s eye",
+    "Comic artists keep checklists for them. The common ones: object edge on frame edge, limb line continuing a background line, two outlines running parallel and almost touching, horizon at eye level. Look for them as a last pass. It is like checking off-by-one errors: a pixel either way makes the difference."
+   ],
+   [
+    "Practice",
+    "Search ten of your own images or screenshots for tangents. Most people find at least five.\n\nSay it out loud: \"The lamp post touches the edge of his hat. Move it left so it passes behind him.\""
+   ],
+   [
     "Common mistakes",
-    "Nudging by a pixel instead of committing to a gap or an overlap. Lining a horizon or a ledge up with a character's head. Letting the far edge of a jump merge with a background line of the same value. Putting rim light on everything, so nothing separates. Fixing the screenshot camera and never walking the level."
+    "Nudging by a pixel instead of committing to a gap or an overlap. Lining a horizon or a ledge up with a character's head. Letting the far edge of a jump merge with a background line of the same value. Putting rim light on everything, so nothing separates. Fixing the screenshot camera and never walking the level. Fixing it by adding an outline. Missing the ones along the frame edge."
    ]
   ],
   "related": [

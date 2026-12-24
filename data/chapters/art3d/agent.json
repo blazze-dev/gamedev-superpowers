@@ -39,7 +39,9 @@
   "prompt": "Give every hard edge near the camera a bevel that covers at least 2 px at the usual viewing distance: width = 2 * distance / focal length in pixels (about 1 cm at 5 m, at 1080p with a 60 degree vertical view). Start with one segment and face-weighted normals, so the flat faces stay flat and the bevel carries the whole curve. Add a second or third segment only where the camera comes close enough to see the profile. Remove bevels in the LODs where they fall below a pixel.",
   "symptoms": [
    "Hard edges look razor sharp",
-   "Prop corners never catch highlights"
+   "Prop corners never catch highlights",
+   "3D model looks fake",
+   "model looks low quality"
   ],
   "engines": {
    "unity": "Import the mesh with Normals = Import, so weighted normals from the modeling tool survive; Calculate replaces them. Check the highlights with a rotating light.",
@@ -60,7 +62,9 @@
    "bevel modifier",
    "edge catching light",
    "bevel width and segments",
-   "CG sharp edges look"
+   "CG sharp edges look",
+   "edge highlight",
+   "rim"
   ]
  },
  "uv-mapping": {

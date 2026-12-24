@@ -103,12 +103,8 @@
  ],
  "palette-ramps": [
   {
-   "kind": "article",
-   "title": "Pixelblog 1: Color Palettes",
-   "by": "Raymond Schlitter (Slynyrd)",
-   "year": "2018",
+   "source": "pixelblog-1-color-palettes",
    "why": "Building palettes from crossing hue-shifted ramps, with worked examples.",
-   "url": "https://www.slynyrd.com/blog/2018/1/10/pixelblog-1-color-palettes",
    "first": true
   },
   {
@@ -116,12 +112,8 @@
    "why": "How a professional pixel artist plans palettes and ramps for limited hardware."
   },
   {
-   "kind": "docs",
-   "title": "Palette List",
-   "by": "Lospec",
-   "year": "ongoing",
-   "why": "Hundreds of published game palettes to study how ramps are shared.",
-   "url": "https://lospec.com/palette-list"
+   "source": "palette-list",
+   "why": "Hundreds of published game palettes to study how ramps are shared."
   },
   {
    "source": "pixel-art-tutorials",

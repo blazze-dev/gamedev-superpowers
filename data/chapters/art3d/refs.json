@@ -63,6 +63,18 @@
   {
    "source": "sunset-overdrive-ultimate-trim",
    "why": "Beveled edges faked in normal maps across a whole city."
+  },
+  {
+   "book": "how-to-render",
+   "why": "How edges and fillets catch light."
+  },
+  {
+   "source": "physically-based-rendering-in-filament",
+   "why": "How highlights respond to surface normals."
+  },
+  {
+   "book": "imaginative-realism",
+   "why": "Making imaginary objects feel physically present."
   }
  ],
  "uv-mapping": [

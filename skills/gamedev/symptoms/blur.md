@@ -14,6 +14,14 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 
 - The picture smears where a wall is missing: [Inside the DOOM renderer](../lessons/doom-renderer.md)
 
+## Color
+
+- dark fringe in blur: [Mixing paint, mixing light](../lessons/mixing-color.md)
+
+## Style and finish
+
+- photo is too dark or blurry: [Exposure, depth of field and blur](../lessons/photographic-exposure.md)
+
 ## Retro hardware tricks
 
 - CRT filter blurs everything: [CRT blending and composite video](../lessons/crt-blending.md)

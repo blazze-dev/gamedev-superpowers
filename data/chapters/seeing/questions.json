@@ -1,0 +1,65 @@
+{
+ "seeing-vs-naming": {
+  "question": "Your drawing of a chair looks wrong, though every part is there. What should you check first?",
+  "answers": [
+   "The angles and lengths against each other, as plain shapes",
+   "Whether you included enough detail on the seat",
+   "Whether your lines are clean and confident"
+  ],
+  "why": "Wrong drawings of familiar things usually come from a symbol overriding measurement. Compare big angles and proportions before anything else."
+ },
+ "taste-is-trainable": {
+  "question": "You want to build an eye for color. Which habit gives you the most per hour?",
+  "answers": [
+   "Compare two close versions, commit to one, then check the reason",
+   "Scroll a feed of great artwork for an hour",
+   "Read a full book on color theory first, so that you know the rules before looking"
+  ],
+  "why": "Discrimination grows from judging and getting feedback. Scrolling gives examples with no judgment, and a book gives rules with no examples."
+ },
+ "squint-test": {
+  "question": "You squint at your poster and the loudest thing is a decorative corner. What does that tell you?",
+  "answers": [
+   "The corner has more contrast than the message, so rebalance contrast",
+   "The middle needs more detail and finer texture so that it can compete with it",
+   "Nothing useful, since nobody views it blurred"
+  ],
+  "why": "Blur leaves only the big contrasts. If the wrong one wins, viewers go there first at normal size too."
+ },
+ "describe-before-you-judge": {
+  "question": "Which of these is a description rather than a judgment?",
+  "answers": [
+   "The brightest area is in the top right corner",
+   "The lighting is beautiful",
+   "The composition is unbalanced and distracting"
+  ],
+  "why": "A description can be checked by pointing. \"Beautiful\" and \"distracting\" are effects or verdicts, which come later."
+ },
+ "first-read": {
+  "question": "Viewers of your key art notice the lens flare, then the title, then the hero. The hero should be first. What do you change?",
+  "answers": [
+   "Lower the contrast of the flare and give the hero the strongest contrast",
+   "Move the title below the hero",
+   "Add an outline and a glow to the hero, and keep the flare and the title as they are"
+  ],
+  "why": "Order of reading follows contrast and size. Taking contrast from the wrong first read is cleaner than adding more on top."
+ },
+ "contrast-and-affinity": {
+  "question": "A screen has bright colors, five font sizes, three textures and thick borders. It feels exhausting. Best first move?",
+  "answers": [
+   "Keep one kind of contrast for the key element and calm the others",
+   "Give the key element an even stronger color so that it wins against the rest",
+   "Make everything smaller so there is more space"
+  ],
+  "why": "When every property is in high contrast, a stronger accent only joins the noise. Lowering the rest lets one difference mean something."
+ },
+ "why-we-like-it": {
+  "question": "An illustration is instantly clear, yet people forget it. What is it probably missing?",
+  "answers": [
+   "A second layer that rewards a longer look",
+   "More symmetry and cleaner contrast",
+   "A more complicated main shape"
+  ],
+  "why": "It already has fluency. What is absent is interest: variation, a surprise or a secondary story, added without breaking the first read."
+ }
+}

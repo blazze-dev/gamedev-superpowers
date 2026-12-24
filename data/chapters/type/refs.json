@@ -1,0 +1,214 @@
+{
+ "choosing-type": [
+  {
+   "source": "fonts-knowledge",
+   "why": "A free, well-written course on choosing type.",
+   "first": true
+  },
+  {
+   "book": "typographic-style",
+   "why": "The book typographers quote."
+  },
+  {
+   "source": "typography-in-ten-minutes",
+   "why": "Five decisions that fix most documents."
+  },
+  {
+   "book": "thinking-with-type",
+   "why": "A friendly introduction with great pictures."
+  }
+ ],
+ "line-length-and-leading": [
+  {
+   "kind": "article",
+   "title": "Line length",
+   "by": "Matthew Butterick",
+   "url": "https://practicaltypography.com/line-length.html",
+   "why": "The reasoning behind 45 to 90.",
+   "first": true
+  },
+  {
+   "source": "summary-of-key-rules",
+   "why": "All the key numbers in one list."
+  },
+  {
+   "source": "typography-in-ten-minutes",
+   "why": "The short version."
+  }
+ ],
+ "grids-and-alignment": [
+  {
+   "book": "grid-systems",
+   "why": "The bible of the grid.",
+   "first": true
+  },
+  {
+   "source": "swiss-style",
+   "why": "Where the style comes from."
+  },
+  {
+   "book": "dow-composition",
+   "why": "Dividing a rectangle beautifully, a century earlier."
+  },
+  {
+   "source": "grids-and-spacing",
+   "why": "A modern grid system in practice."
+  }
+ ],
+ "type-hierarchy": [
+  {
+   "source": "summary-of-key-rules",
+   "why": "Short, strict and useful.",
+   "first": true
+  },
+  {
+   "book": "typographic-style",
+   "why": "Scales and proportion in depth."
+  },
+  {
+   "book": "grid-systems",
+   "why": "Type sizes tied to a grid."
+  },
+  {
+   "source": "swiss-style",
+   "why": "The movement that made this style."
+  }
+ ],
+ "spacing-systems": [
+  {
+   "book": "refactoring-ui",
+   "why": "Where many programmers learned this.",
+   "first": true
+  },
+  {
+   "source": "grids-and-spacing",
+   "why": "An official spacing scale."
+  },
+  {
+   "source": "proximity-principle-in-visual-design",
+   "why": "Why inside must be smaller than outside."
+  }
+ ],
+ "kerning-and-tracking": [
+  {
+   "kind": "tool",
+   "title": "Kern Type: the kerning game",
+   "by": "Mark MacKay",
+   "url": "https://type.method.ac/",
+   "why": "A quick game that gives you a score.",
+   "first": true
+  },
+  {
+   "book": "typographic-style",
+   "why": "The rules for spacing capitals and figures."
+  },
+  {
+   "book": "thinking-with-type",
+   "why": "Kerning and tracking illustrated."
+  }
+ ],
+ "pairing-type": [
+  {
+   "source": "fonts-knowledge",
+   "why": "Guides to pairing and contrast.",
+   "first": true
+  },
+  {
+   "book": "thinking-with-type",
+   "why": "Mixing typefaces, with examples to copy."
+  },
+  {
+   "book": "typographic-style",
+   "why": "Pairing by inner structure and history."
+  }
+ ],
+ "icon-systems": [
+  {
+   "source": "5-principles-of-visual-design-in-ux",
+   "why": "Consistency as a visual principle.",
+   "first": true
+  },
+  {
+   "source": "understanding-non-text-contrast",
+   "why": "Minimum contrast for icons."
+  },
+  {
+   "book": "refactoring-ui",
+   "why": "Practical tips on icon size and use."
+  }
+ ],
+ "depth-and-shadows": [
+  {
+   "kind": "article",
+   "title": "Designing Beautiful Shadows in CSS",
+   "by": "Josh W. Comeau",
+   "year": 2021,
+   "url": "https://www.joshwcomeau.com/css/designing-shadows/",
+   "why": "Layered, tinted shadows step by step.",
+   "first": true
+  },
+  {
+   "kind": "docs",
+   "title": "Elevation",
+   "by": "Material Design 2",
+   "url": "https://m2.material.io/design/environment/elevation.html",
+   "why": "A complete system of elevation levels."
+  },
+  {
+   "source": "lights-and-shadows",
+   "why": "How real shadows behave."
+  }
+ ],
+ "interface-color": [
+  {
+   "kind": "docs",
+   "title": "Color system",
+   "by": "Material Design 3",
+   "url": "https://m3.material.io/styles/color/overview",
+   "why": "A fully worked role-based system.",
+   "first": true
+  },
+  {
+   "book": "refactoring-ui",
+   "why": "How many colors you really need."
+  },
+  {
+   "source": "okhsv-and-okhsl-two-color-spaces-for-color-picking",
+   "why": "Even steps for ramps."
+  },
+  {
+   "source": "understanding-success-criterion-1-4-1-use-of-color",
+   "why": "Never rely on color alone."
+  }
+ ],
+ "logos": [
+  {
+   "source": "swiss-style",
+   "why": "A tradition of strong, simple marks.",
+   "first": true
+  },
+  {
+   "source": "bauhaus",
+   "why": "Reduction to basic shapes as a way of thinking."
+  },
+  {
+   "source": "a-century-of-gestalt-psychology-in-visual-perception-i",
+   "why": "Closure and figure-ground, the tools behind clever marks."
+  }
+ ],
+ "chart-design": [
+  {
+   "book": "data-visualization",
+   "why": "A complete book, free to read online.",
+   "first": true
+  },
+  {
+   "book": "visual-display",
+   "why": "The classic on data ink and honesty."
+  },
+  {
+   "source": "colorbrewer",
+   "why": "Safe color scales for ordered and category data."
+  }
+ ]
+}

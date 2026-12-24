@@ -8,6 +8,7 @@ A grace period after you leave the ledge. Background for people (explanation and
 
 - players say 'I pressed jump!' at ledges
 - jumps at the end of platforms get eaten
+- jumping off the edge of a platform is unfair or unreliable
 
 ## Use it when
 

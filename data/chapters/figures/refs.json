@@ -1,0 +1,147 @@
+{
+ "figure-proportions": [
+  {
+   "book": "figure-drawing-loomis",
+   "why": "The proportion charts everyone still uses.",
+   "first": true
+  },
+  {
+   "book": "figure-drawing-hampton",
+   "why": "Proportion combined with gesture."
+  },
+  {
+   "book": "science-of-drawing",
+   "why": "Proportion with a warning about formulas."
+  }
+ ],
+ "head-construction": [
+  {
+   "book": "head-and-hands",
+   "why": "The ball-and-plane method, start to finish.",
+   "first": true
+  },
+  {
+   "book": "right-side-of-the-brain",
+   "why": "Why we cut off the skull without noticing."
+  },
+  {
+   "source": "free-video-library",
+   "why": "Free videos on digital drawing basics."
+  }
+ ],
+ "character-design": [
+  {
+   "source": "dota-2-workshop-character-art-guide",
+   "why": "A production checklist: silhouette, value gradient, color, detail.",
+   "first": true
+  },
+  {
+   "source": "the-art-of-overwatch-evolving-a-legacy",
+   "why": "How a cast was built and why each reads."
+  },
+  {
+   "source": "art-direction-bootcamp-building-worlds-through-shape-language",
+   "why": "Consistent shapes across costume and culture."
+  },
+  {
+   "source": "shape-language-educator-resource",
+   "why": "Shape personalities on one page."
+  }
+ ],
+ "weight-and-balance": [
+  {
+   "kind": "article",
+   "title": "Contrapposto",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Contrapposto",
+   "why": "History and examples from Greece onward.",
+   "first": true
+  },
+  {
+   "book": "figure-drawing-loomis",
+   "why": "Balance and the standing figure."
+  },
+  {
+   "book": "force",
+   "why": "How force travels through a pose."
+  }
+ ],
+ "facial-expression": [
+  {
+   "book": "facial-expression",
+   "why": "The best visual book on the subject.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "Facial Action Coding System",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Facial_Action_Coding_System",
+   "why": "The scientific catalog of facial movements."
+  },
+  {
+   "book": "understanding-comics",
+   "why": "Mixing basic emotions like colors."
+  }
+ ],
+ "arcs-and-easing": [
+  {
+   "book": "animatorskit",
+   "why": "Arcs and breakdown poses.",
+   "first": true
+  },
+  {
+   "book": "illusion",
+   "why": "Arcs as one of the twelve principles."
+  },
+  {
+   "source": "the-illusion-of-life",
+   "why": "See the arcs principle in motion."
+  }
+ ],
+ "anticipation-and-follow-through": [
+  {
+   "book": "illusion",
+   "why": "Both principles with film examples.",
+   "first": true
+  },
+  {
+   "book": "animatorskit",
+   "why": "Many practical wind-ups to study."
+  },
+  {
+   "source": "the-illusion-of-life",
+   "why": "Watch both in a few seconds."
+  }
+ ],
+ "staging": [
+  {
+   "book": "illusion",
+   "why": "Staging defined by the people who named it.",
+   "first": true
+  },
+  {
+   "book": "framed-ink",
+   "why": "Staging in still frames."
+  },
+  {
+   "source": "league-of-legends-vfx-style-guide",
+   "why": "Keeping the important effect readable in a crowd."
+  }
+ ],
+ "drapery": [
+  {
+   "book": "figure-drawing-hampton",
+   "why": "A clear chapter on fold types.",
+   "first": true
+  },
+  {
+   "book": "figure-drawing-loomis",
+   "why": "The clothed figure."
+  },
+  {
+   "book": "creative-illustration",
+   "why": "Drapery in illustration."
+  }
+ ]
+}

@@ -72,6 +72,15 @@
      "Whether the text stays on screen for enough time in that level"
     ],
     "why": "At 30 pixels the text passes the console minimum, and it fails only where the background is bright. Size and contrast are separate, so a larger pale letter over pale snow is still pale. Give the text its own background."
+   },
+   {
+    "question": "You want captions to look secondary on a white page. Which approach is safest?",
+    "answers": [
+     "A dark gray that passes 4.5:1, at a smaller size",
+     "A light gray at 2.5:1, so that it clearly steps back behind the text",
+     "Black text at 9 px"
+    ],
+    "why": "Secondary doesn't have to mean unreadable. Passing contrast plus a smaller size gives a clear step down."
    }
   ]
  },
@@ -148,6 +157,15 @@
      "Make both outlines thicker and brighter, so that they are easier to notice"
     ],
     "why": "The shape works with any color vision, and choosing colors helps when there is no time to read it. A filter also changes everything that was fine, and thicker outlines are noticed sooner but confused just as often."
+   },
+   {
+    "question": "Which change most reliably fixes a red/green status light?",
+    "answers": [
+     "Different lightness plus a different icon shape",
+     "A purer red and a purer green",
+     "A legend explaining the colors"
+    ],
+    "why": "Hue is the channel that fails. Lightness and shape survive every type of color deficiency, and grayscale too."
    }
   ]
  },

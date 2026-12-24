@@ -1,0 +1,92 @@
+{
+ "line-quality": {
+  "question": "Your line drawing is accurate and looks nervous. What will improve it most?",
+  "answers": [
+   "Single confident strokes, even if some miss",
+   "Slower, more careful strokes",
+   "A thicker pen"
+  ],
+  "why": "Hesitation shows as wobble. Rehearse the movement, then commit. Accuracy catches up with practice."
+ },
+ "build-from-primitives": {
+  "question": "You can copy photos well, and you cannot draw the same object from another angle. Which skill is missing?",
+  "answers": [
+   "Construction from simple 3D solids",
+   "Cleaner line work",
+   "A larger memory of reference images"
+  ],
+  "why": "Copying trains the eye on one flat view. Rotating an object in your head requires knowing its volumes."
+ },
+ "simplification": {
+  "question": "Your stylized fox is often taken for a cat. What should you do?",
+  "answers": [
+   "Exaggerate the long muzzle and big tail",
+   "Add fur texture",
+   "Match the orange of a real fox more accurately"
+  ],
+  "why": "Recognition depends on the distinguishing proportions. Push what separates it from its neighbors."
+ },
+ "gesture": {
+  "question": "Your figures are anatomically right and look like mannequins. Which practice addresses it directly?",
+  "answers": [
+   "Many timed 30 to 60 second gesture drawings",
+   "Studying the names and origins of all the muscles",
+   "Shading them more carefully"
+  ],
+  "why": "Stiffness comes from missing action lines. Short time limits force you to see the overall movement first."
+ },
+ "straights-against-curves": {
+  "question": "An arm you drew looks like a balloon. What is the most direct fix?",
+  "answers": [
+   "Straighten one side and offset the bulges",
+   "Add muscle detail inside",
+   "Use thinner lines"
+  ],
+  "why": "Mirrored curves make tubes. Opposing a straight side to a curved one, with staggered high points, gives structure."
+ },
+ "linear-perspective": {
+  "question": "You drew a street from standing eye level. How do you place adults at different distances?",
+  "answers": [
+   "Put all their heads at about the horizon line",
+   "Put all their feet on the horizon line",
+   "Put the far ones higher up and make them a bit smaller"
+  ],
+  "why": "The horizon is at eye level, so anyone with the same eye height has it cross their eyes, near or far."
+ },
+ "ellipses": {
+  "question": "You look down at a drinking glass. Which ellipse is more open?",
+  "answers": [
+   "The base",
+   "The rim",
+   "Both are the same"
+  ],
+  "why": "The further below eye level a circle lies, the more you look into it. The base is lower than the rim, so it is rounder."
+ },
+ "cross-contours": {
+  "question": "Your character's striped sweater makes the chest look flat. Why?",
+  "answers": [
+   "The stripes are straight and ignore the form",
+   "The stripes have too much contrast",
+   "There are too few stripes"
+  ],
+  "why": "Viewers read lines on a surface as following it. Curve them around the volume and the chest turns round again."
+ },
+ "foreshortening": {
+  "question": "A pointing arm in your drawing looks like a stump. What usually fixes it?",
+  "answers": [
+   "A larger near end and clear overlaps between the segments",
+   "Drawing the arm at its full length, only slightly bent to the side",
+   "Darkening the outline"
+  ],
+  "why": "Depth comes from size change and overlap. Making it longer contradicts the view and flattens it."
+ },
+ "lens-and-field-of-view": {
+  "question": "Your character portrait render looks bulgy and unflattering. What should you change?",
+  "answers": [
+   "Move the camera back and narrow the field of view",
+   "Move the camera closer and widen the field of view",
+   "Scale down the nose"
+  ],
+  "why": "Bulging comes from the camera being too near. More distance evens out the proportions, and the narrow FOV restores the framing."
+ }
+}

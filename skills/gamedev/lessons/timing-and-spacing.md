@@ -1,6 +1,6 @@
 # Timing and spacing
 
-Also called: timing, spacing, slow in slow out, ease in ease out, twelve principles of animation, onion skin.
+Also called: timing, spacing, slow in slow out, ease in ease out, twelve principles of animation, onion skin, easing.
 
 How many drawings, and where they sit along the path. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/timing-and-spacing/
 
@@ -10,6 +10,8 @@ How many drawings, and where they sit along the path. Background for people (exp
 - movement feels floaty
 - attacks feel sluggish
 - UI tween looks cheap
+- animation feels robotic
+- movement has no weight
 
 ## Use it when
 
@@ -46,7 +48,7 @@ Author key poses first, then set spacing with curves: ease in and out on organic
 
 ## Traps
 
-Adding frames to fix floaty motion when the spacing is the problem. Easing a player attack's startup so heavily that the hit lands late and the input feels delayed. Using the engine's default linear interpolation between keys. Holding the same spacing for light and heavy objects, so everything weighs the same.
+Adding frames to fix floaty motion when the spacing is the problem. Easing a player attack's startup so heavily that the hit lands late and the input feels delayed. Using the engine's default linear interpolation between keys. Holding the same spacing for light and heavy objects, so everything weighs the same. The same 300 ms for everything. Slowing down an animation because it isn't clear, when the pose is the problem.
 
 ## In VR
 
@@ -61,3 +63,5 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [The Animator's Survival Kit](https://en.wikipedia.org/wiki/The_Animator%27s_Survival_Kit) (Richard Williams, 2001, Timing and spacing chapters). Charts showing how spacing, not frame count, sets the feel of a move.
 - [Juice It or Lose It](https://www.youtube.com/watch?v=Fy0aCDmgnxg) (Martin Jonasson, Petri Purho, 2012). Easing and tweening applied to a simple game, before and after.
 - [Tween](https://docs.godotengine.org/en/stable/classes/class_tween.html) (Godot Engine, stable). Easing and transition curves for code-driven animation.
+- [The Illusion of Life](https://the12principles.tumblr.com/) (Cento Lodigiani, 2014). All twelve principles in under three minutes, with a cube.
+- [Twelve basic principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation) (Wikipedia). The list with short explanations.

@@ -1,0 +1,160 @@
+{
+ "visual-hierarchy": [
+  {
+   "source": "visual-hierarchy-in-ux",
+   "why": "Clear definitions with examples.",
+   "first": true
+  },
+  {
+   "source": "5-principles-of-visual-design-in-ux",
+   "why": "Scale, hierarchy, balance, contrast and Gestalt in one page."
+  },
+  {
+   "book": "refactoring-ui",
+   "why": "\"Hierarchy is everything\", with concrete tactics."
+  }
+ ],
+ "balance": [
+  {
+   "book": "art-and-visual-perception",
+   "why": "The first chapter is the classic text on balance.",
+   "first": true
+  },
+  {
+   "book": "picture-this",
+   "why": "Learn it with a few paper triangles."
+  },
+  {
+   "book": "pictorial-composition",
+   "why": "Free 1903 book that explains balance with a steelyard."
+  }
+ ],
+ "leading-lines": [
+  {
+   "book": "framed-ink",
+   "why": "Lines of force in story frames, page after page.",
+   "first": true
+  },
+  {
+   "book": "pictorial-composition",
+   "why": "Free chapters on lines, entrances and exits."
+  },
+  {
+   "source": "the-art-of-the-witness",
+   "why": "How a game leads you with shapes and views."
+  }
+ ],
+ "negative-space": [
+  {
+   "book": "right-side-of-the-brain",
+   "why": "Drawing the space in place of the object.",
+   "first": true
+  },
+  {
+   "book": "grid-systems",
+   "why": "White space as a planned element in a grid."
+  },
+  {
+   "book": "picture-this",
+   "why": "What empty space makes you feel."
+  }
+ ],
+ "framing-and-crop": [
+  {
+   "book": "photographers-eye",
+   "why": "A whole book on what the frame does.",
+   "first": true
+  },
+  {
+   "book": "framed-ink",
+   "why": "Shot sizes and what they say."
+  },
+  {
+   "book": "understanding-comics",
+   "why": "Panel shape and pacing."
+  }
+ ],
+ "depth-layers": [
+  {
+   "book": "framed-ink",
+   "why": "Layered staging from a film storyboard artist.",
+   "first": true
+  },
+  {
+   "source": "perspective-in-the-world",
+   "why": "The full list of ways we perceive depth."
+  },
+  {
+   "source": "the-art-of-firewatch",
+   "why": "Layering as an art style."
+  }
+ ],
+ "rhythm-and-variation": [
+  {
+   "book": "visual-story",
+   "why": "Rhythm as one of the basic visual components.",
+   "first": true
+  },
+  {
+   "book": "understanding-comics",
+   "why": "Rhythm and time across panels."
+  },
+  {
+   "book": "dow-composition",
+   "why": "Exercises in repetition and spacing."
+  }
+ ],
+ "big-medium-small": [
+  {
+   "source": "dota-2-workshop-character-art-guide",
+   "why": "Areas of rest and areas of detail, as a production rule.",
+   "first": true
+  },
+  {
+   "book": "imaginative-realism",
+   "why": "How to make imagined things look large."
+  },
+  {
+   "source": "the-art-of-overwatch-evolving-a-legacy",
+   "why": "Clean large shapes with controlled detail."
+  }
+ ],
+ "gestalt-grouping": [
+  {
+   "source": "a-century-of-gestalt-psychology-in-visual-perception-i",
+   "why": "The big review of a century of evidence.",
+   "first": true
+  },
+  {
+   "source": "proximity-principle-in-visual-design",
+   "why": "Proximity in interfaces, with good and bad examples."
+  },
+  {
+   "book": "art-and-visual-perception",
+   "why": "Grouping in paintings."
+  }
+ ],
+ "thirds-and-golden-ratio": [
+  {
+   "kind": "paper",
+   "title": "Evaluating the Rule of Thirds in Photographs and Paintings",
+   "by": "Amirshahi et al.",
+   "year": 2014,
+   "url": "https://pub.inf-cv.uni-jena.de/bib/Amirshahi_2013_ROT",
+   "why": "Photographs and paintings measured against the rule.",
+   "first": true
+  },
+  {
+   "kind": "paper",
+   "title": "The golden ratio as an ecological affordance leading to aesthetic attractiveness",
+   "by": "De Bartolo et al.",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787369",
+   "why": "A recent test with eye tracking, and a review of earlier work."
+  },
+  {
+   "book": "pictorial-composition",
+   "why": "How composition was taught before the rule took over."
+  }
+ ]
+}

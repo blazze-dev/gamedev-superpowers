@@ -1,0 +1,83 @@
+{
+ "figure-proportions": {
+  "question": "A character should look adult, yet everyone says \"child\". What do you check first?",
+  "answers": [
+   "The number of head heights in the body",
+   "The clothing",
+   "The eye color"
+  ],
+  "why": "A large head relative to the body signals youth more strongly than any costume."
+ },
+ "head-construction": {
+  "question": "Your portraits look slightly off, with a low forehead. Which measurement do you check?",
+  "answers": [
+   "Whether the eyes sit at half the head height",
+   "Whether the ears are as wide as the space between the eyes",
+   "The size of the mouth"
+  ],
+  "why": "Placing the eyes too high cuts off the skull. It is the most common beginner mistake in portraits."
+ },
+ "character-design": {
+  "question": "Your character is detailed, well painted and forgettable. Where do you go back to?",
+  "answers": [
+   "The silhouette and the one-sentence idea",
+   "The texture resolution",
+   "The number of accessories"
+  ],
+  "why": "Memorability comes from the idea and the large shapes. Detail on a generic base stays generic."
+ },
+ "weight-and-balance": {
+  "question": "A standing character looks as if they are about to tip over. How do you find out why?",
+  "answers": [
+   "Drop a vertical from the neck and see if it lands on the supporting foot",
+   "Count the heads of the figure",
+   "Measure whether both arms and both legs have the same length on each side of the body"
+  ],
+  "why": "A stable pose has its weight above its support. If the line misses the foot, move the foot or shift the hips."
+ },
+ "facial-expression": {
+  "question": "Your character smiles and testers say it looks creepy. What is the most likely cause?",
+  "answers": [
+   "The eyes and cheeks do not take part in the smile",
+   "The smile is too small and should reach further up",
+   "The teeth are not white enough"
+  ],
+  "why": "A felt smile raises the cheeks and narrows the eyes. A mouth that moves alone reads as fake."
+ },
+ "arcs-and-easing": {
+  "question": "A dropdown feels slow although it lasts only 200 ms with ease-in. What do you change?",
+  "answers": [
+   "Use ease-out so that it moves immediately",
+   "Shorten it to 50 ms",
+   "Use linear"
+  ],
+  "why": "Ease-in hides the reaction at the start, so it feels like delay. Ease-out spends its speed first."
+ },
+ "anticipation-and-follow-through": {
+  "question": "Players complain they cannot see the boss attack coming. Which principle do you extend?",
+  "answers": [
+   "Anticipation, with a longer and clearer wind-up",
+   "Follow-through, with a longer and heavier recovery",
+   "Squash and stretch on impact"
+  ],
+  "why": "The wind-up is the warning. A larger opposite movement held for longer gives time to react."
+ },
+ "staging": {
+  "question": "Players miss the moment when the door opens. The flashlights, flags and crowd all move. What is the best fix?",
+  "answers": [
+   "Calm the other movement just before the door opens",
+   "Make the door open faster",
+   "Add more particles to the door"
+  ],
+  "why": "Motion competes with motion. Quiet surroundings make a single movement impossible to miss."
+ },
+ "drapery": {
+  "question": "A character's sleeve has many wrinkles and still looks wrong. What is the best way to correct it?",
+  "answers": [
+   "Keep a few folds that radiate from the bent elbow and the shoulder",
+   "Add finer wrinkles between the existing ones, because real cloth is full of detail",
+   "Spread the wrinkles evenly"
+  ],
+  "why": "Folds come from tension and compression. Lines that begin at the points of stress explain the arm underneath."
+ }
+}

@@ -192,6 +192,160 @@
   }
  },
  {
+  "name": "Learn to see",
+  "chapters": {
+   "seeing": {
+    "title": "Train your eye",
+    "description": "Judge two pictures, copy a table upside down and squint until only the big shapes are left.",
+    "lessons": [
+     "seeing-vs-naming",
+     "taste-is-trainable",
+     "squint-test",
+     "describe-before-you-judge",
+     "first-read",
+     "contrast-and-affinity",
+     "why-we-like-it"
+    ]
+   },
+   "value": {
+    "title": "Light and dark",
+    "description": "Cut a scene down to two tones, change its key and find out how a white wall in shadow can be darker than a black one in the sun.",
+    "lessons": [
+     "notan",
+     "local-value",
+     "relative-value",
+     "value-key",
+     "edges"
+    ]
+   },
+   "color": {
+    "title": "Color",
+    "description": "Turn hue, value and chroma one at a time, mask a color wheel and script the colors of a whole story.",
+    "lessons": [
+     "hue-value-chroma",
+     "color-schemes",
+     "color-proportion",
+     "color-is-relative",
+     "color-temperature",
+     "mixing-color",
+     "color-and-emotion",
+     "palette-building",
+     "beautiful-gradients",
+     "perceptual-color-spaces",
+     "gamut-masking",
+     "color-script"
+    ]
+   },
+   "shading": {
+    "title": "Painting light",
+    "description": "Move a lamp around a ball and watch the shadow, the bounce and the material change what you believe about it.",
+    "lessons": [
+     "anatomy-of-shading",
+     "cast-shadows",
+     "hard-and-soft-light",
+     "light-direction",
+     "warm-light-cool-shadow",
+     "atmospheric-perspective",
+     "key-to-fill-ratio",
+     "bounce-light",
+     "reading-materials"
+    ]
+   },
+   "composition": {
+    "title": "Composition",
+    "description": "Move, crop and quiet things until the picture has one place to look and a way to get there.",
+    "lessons": [
+     "visual-hierarchy",
+     "balance",
+     "leading-lines",
+     "negative-space",
+     "framing-and-crop",
+     "depth-layers",
+     "rhythm-and-variation",
+     "big-medium-small",
+     "gestalt-grouping",
+     "thirds-and-golden-ratio"
+    ]
+   },
+   "drawing": {
+    "title": "Drawing and form",
+    "description": "Build things from boxes and cylinders, turn them in space and draw the line that says which way a surface bends.",
+    "lessons": [
+     "line-quality",
+     "build-from-primitives",
+     "simplification",
+     "gesture",
+     "straights-against-curves",
+     "linear-perspective",
+     "ellipses",
+     "cross-contours",
+     "foreshortening",
+     "lens-and-field-of-view"
+    ]
+   },
+   "figures": {
+    "title": "Figures that act",
+    "description": "Measure a body in heads, move its weight, bend its brows and let its coat arrive a moment late.",
+    "lessons": [
+     "figure-proportions",
+     "head-construction",
+     "character-design",
+     "weight-and-balance",
+     "facial-expression",
+     "arcs-and-easing",
+     "anticipation-and-follow-through",
+     "staging",
+     "drapery"
+    ]
+   },
+   "style": {
+    "title": "Style and finish",
+    "description": "Set a style with a handful of sliders, walk through a century of them and place every pixel on purpose.",
+    "lessons": [
+     "what-is-style",
+     "constraints",
+     "studying-references",
+     "style-map",
+     "mood-and-story",
+     "pixel-clusters",
+     "texture-and-detail",
+     "photographic-exposure",
+     "art-direction"
+    ]
+   },
+   "taste": {
+    "title": "Judgment and practice",
+    "description": "Choose between two good options, say why, and find out which habits make next month’s work better.",
+    "lessons": [
+     "practice-that-works",
+     "thumbnails-and-iteration",
+     "giving-critique",
+     "curating",
+     "directing-with-words",
+     "ai-default-look"
+    ]
+   },
+   "type": {
+    "title": "Type and interface",
+    "description": "Set a page, space a menu and give a chart one thing to say.",
+    "lessons": [
+     "choosing-type",
+     "line-length-and-leading",
+     "grids-and-alignment",
+     "type-hierarchy",
+     "spacing-systems",
+     "kerning-and-tracking",
+     "pairing-type",
+     "icon-systems",
+     "depth-and-shadows",
+     "interface-color",
+     "logos",
+     "chart-design"
+    ]
+   }
+  }
+ },
+ {
   "name": "Art & audio",
   "chapters": {
    "art": {

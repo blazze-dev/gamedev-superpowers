@@ -50,8 +50,16 @@
     "Start with one chamfer on a crate. Compare it with a three-segment bevel at the same width under a moving light."
    ],
    [
+    "With an artist’s eye",
+    "The width tells the ==material and size==. A wide, soft bevel means plastic, a toy, something friendly. A narrow, crisp one means machined metal. If everything has the same bevel, a building looks like a toy brick. Vary it, and break it: a worn edge is lighter in some places and gone in others."
+   ],
+   [
+    "Practice",
+    "Look along the edge of your desk with a lamp on. Follow the bright line and see where it breaks.\n\nSay it out loud: \"The edges don't catch any light. Give them a small bevel.\""
+   ],
+   [
     "Common mistakes",
-    "Adding segments when the bevel is too narrow to cover a pixel."
+    "Adding segments when the bevel is too narrow to cover a pixel. White edge lines all around, even away from the light. Uniform edge wear made by one generator."
    ]
   ],
   "related": [

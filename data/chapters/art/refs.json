@@ -1,21 +1,13 @@
 {
  "shape-language": [
   {
-   "kind": "talk",
-   "title": "Art Direction Bootcamp: Building Worlds Through Shape Language",
-   "by": "Patrick Faulwetter",
-   "year": "GDC 2019",
+   "source": "art-direction-bootcamp-building-worlds-through-shape-language",
    "why": "How a consistent set of shapes builds a believable culture across costumes, architecture and props.",
-   "url": "https://www.gdcvault.com/play/1025897",
    "first": true
   },
   {
-   "kind": "docs",
-   "title": "Shape Language (educator resource)",
-   "by": "The Walt Disney Family Museum",
-   "year": "2020",
-   "why": "Circle, square and triangle personalities as taught from the animation tradition.",
-   "url": "https://waltdisney.org/sites/default/files/2020-04/T&T_ShapeLang_v9.pdf"
+   "source": "shape-language-educator-resource",
+   "why": "Circle, square and triangle personalities as taught from the animation tradition."
   },
   {
    "source": "clarity-in-league",
@@ -25,6 +17,29 @@
    "book": "illusion",
    "where": "Character design and appeal",
    "why": "The animation studio practice that shape language comes from."
+  },
+  {
+   "kind": "paper",
+   "title": "Humans prefer curved visual objects",
+   "by": "Bar and Neta",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16913943/",
+   "why": "The study behind \"people prefer curves\"."
+  },
+  {
+   "kind": "paper",
+   "title": "Do observers like curvature or do they dislike angularity?",
+   "by": "Bertamini et al.",
+   "year": 2016,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689",
+   "why": "A follow-up asking whether we like curves or dislike corners."
+  },
+  {
+   "kind": "article",
+   "title": "Bouba/kiki effect",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bouba/kiki_effect",
+   "why": "Shapes and sounds that go together."
   }
  ],
  "silhouette-readability": [
@@ -52,6 +67,10 @@
   {
    "source": "clarity-in-league",
    "why": "Silhouettes as the first test of champion readability in a fast game."
+  },
+  {
+   "source": "the-art-of-overwatch-evolving-a-legacy",
+   "why": "A cast designed to be told apart instantly."
   }
  ],
  "squash-and-stretch": [
@@ -73,6 +92,10 @@
    "book": "animatorskit",
    "where": "Timing, spacing and squash and stretch",
    "why": "Practical timing and spacing for bounces and impacts."
+  },
+  {
+   "source": "twelve-basic-principles-of-animation",
+   "why": "All twelve in brief."
   }
  ],
  "value-grouping": [
@@ -101,6 +124,14 @@
    "doi": "10.1126/science.3283936",
    "where": "Magnocellular vs parvocellular pathways",
    "why": "Explains why human vision reads depth, motion and figure-ground primarily from luminance contrast rather than hue."
+  },
+  {
+   "source": "tonal-value",
+   "why": "A deep, practical page on tonal value and how to judge it."
+  },
+  {
+   "book": "vision-and-art",
+   "why": "Why the brain gets depth and form from luminance."
   }
  ],
  "color-harmony-and-saturation-budgets": [
@@ -142,12 +173,16 @@
    "why": "How one shipped style ties its palette and warm-to-cool shading to gameplay readability."
   },
   {
-   "kind": "article",
-   "title": "A perceptual color space for image processing",
-   "by": "Björn Ottosson",
-   "year": 2020,
-   "url": "https://bottosson.github.io/posts/oklab/",
+   "source": "a-perceptual-color-space-for-image-processing",
    "why": "Defines OKLab lightness, chroma and hue, with the conversion code the demo and example use."
+  },
+  {
+   "source": "league-of-legends-vfx-style-guide",
+   "why": "How effects share a screen without fighting for chroma."
+  },
+  {
+   "source": "how-to-reduce-visual-confusion-in-your-game",
+   "why": "Reducing visual noise in game scenes."
   }
  ],
  "timing-and-spacing": [
@@ -177,6 +212,14 @@
    "year": "stable",
    "why": "Easing and transition curves for code-driven animation.",
    "url": "https://docs.godotengine.org/en/stable/classes/class_tween.html"
+  },
+  {
+   "source": "the-illusion-of-life",
+   "why": "All twelve principles in under three minutes, with a cube."
+  },
+  {
+   "source": "twelve-basic-principles-of-animation",
+   "why": "The list with short explanations."
   }
  ],
  "color-value-hierarchy": [
@@ -230,11 +273,7 @@
    "why": "Painting ideas carried into levels: foreground and background layers, a dominant element, balance and leading lines."
   },
   {
-   "kind": "book",
-   "title": "Framed Ink",
-   "by": "Marcos Mateu-Mestre",
-   "year": 2010,
-   "url": "https://designstudiopress.com/products/framed-ink",
+   "book": "framed-ink",
    "why": "Drawn examples of composing single images that tell a story, from a layout artist."
   },
   {
@@ -245,6 +284,14 @@
    "venue": "Journal of Vision 11(5)",
    "doi": "10.1167/11.5.5",
    "why": "The limit of composition: once someone has a task, the task steers the eye more than the picture does."
+  },
+  {
+   "book": "art-and-visual-perception",
+   "why": "Visual weight and forces in a frame."
+  },
+  {
+   "source": "visual-hierarchy-in-ux",
+   "why": "The same idea for interfaces."
   }
  ],
  "areas-of-rest-and-detail-density": [
@@ -289,6 +336,18 @@
    "venue": "Journal of Vision 7(2)",
    "doi": "10.1167/7.2.17",
    "why": "Ways to put a number on clutter, checked against how fast people find things."
+  },
+  {
+   "source": "dota-2-workshop-character-art-guide",
+   "why": "\"Areas of rest\" in Valve's own words."
+  },
+  {
+   "source": "league-of-legends-vfx-style-guide",
+   "why": "Keeping effects readable by limiting noise."
+  },
+  {
+   "source": "how-to-reduce-visual-confusion-in-your-game",
+   "why": "What clutter does to players."
   }
  ],
  "tangents-and-depth-clarity": [
@@ -336,12 +395,16 @@
    "why": "Engine controls for depth fog, aerial perspective and depth of field."
   },
   {
-   "kind": "book",
-   "title": "How To Draw",
-   "by": "Scott Robertson, Thomas Bertling",
-   "year": 2013,
-   "url": "https://designstudiopress.com/products/how-to-draw",
+   "book": "how-to-draw",
    "why": "Perspective and form drawing from the ground up, the base under any judgement about depth."
+  },
+  {
+   "book": "framed-ink",
+   "why": "Many good examples of clean overlaps."
+  },
+  {
+   "book": "creative-illustration",
+   "why": "Placement and overlap in illustration."
   }
  ],
  "scale-proportion-and-consistency": [

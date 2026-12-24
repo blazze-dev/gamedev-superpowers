@@ -1,6 +1,6 @@
 # Dithering: ordered, error diffusion and blue noise
 
-Also called: Bayer matrix, Bayer dithering, Floyd-Steinberg, error diffusion, blue noise, dither pattern, dither, screen-door transparency, alpha hash, color banding, debanding, Return of the Obra Dinn.
+Also called: Bayer matrix, Bayer dithering, Floyd-Steinberg, error diffusion, blue noise, dither pattern, dither, screen-door transparency, alpha hash, color banding, debanding, Return of the Obra Dinn, banding.
 
 Trade a few more pixels for more shades, and keep the pattern still when the camera moves. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/ordered-dithering/
 
@@ -11,6 +11,8 @@ Trade a few more pixels for more shades, and keep the pattern still when the cam
 - dither pattern swims or shimmers when the camera moves
 - alpha transparency needs sorting and looks wrong
 - LOD switch pops and needs a cross-fade without blending
+- banding in gradient
+- limited palette looks rough
 
 ## Use it when
 
@@ -87,6 +89,9 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Joel Yliluoma's arbitrary-palette positional dithering algorithm](https://bisqwit.iki.fi/story/howto/dither/jy/) (Joel Yliluoma, 2011). How to do ordered dithering when the palette is not evenly spaced, such as the fixed colors of old consoles, and why it stays stable between frames.
 - [Dither node](https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Dither-Node.html) (Unity Technologies, 2024). The built-in screen-space Bayer dither, used both to hide banding and to fake transparency on opaque objects.
 - [Standard Material 3D and ORM Material 3D: Alpha Hash](https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html#transparency) (Godot contributors, 2025). Godot's dithered transparency mode, which is all-or-nothing per pixel but needs no sorting and still casts shadows.
+- [Ordered dithering](https://en.wikipedia.org/wiki/Ordered_dithering) (Wikipedia). How the ordered matrix works.
+- [The Pixel Art Tutorial](https://pixeljoint.com/forum/forum_posts.asp?TID=11299) (Cure, Pixel Joint, 2010). When dithering helps and when it hurts.
+- [Pixel Art Tutorials](https://lospec.com/pixel-art-tutorials) (Lospec). More techniques and examples.
 
 Shipped games:
 

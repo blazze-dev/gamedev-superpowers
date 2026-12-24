@@ -1,0 +1,335 @@
+[
+ {
+  "slug": "anatomy-of-shading",
+  "num": "565",
+  "name": "The anatomy of shading",
+  "title": "Core shadow, terminator, highlight: how form reads",
+  "level": "intro",
+  "tagline": "A lit ball has seven parts, and each has a name",
+  "text": "Light a ball from one side and you get the same set of parts every time. The ==highlight== is a reflection of the lamp. The ==halftones== get darker as the surface turns away. The ==terminator== is where the light can no longer reach. Just past it sits the ==core shadow==, the darkest band on the form. Beyond that, ==reflected light== bounces back up from the table. Below, there is the ==cast shadow==, and right where the ball touches the ground, a thin, very dark ==contact shadow==.\n\nIf you write shaders you know most of this as N·L, specular and ambient. Painters found the same terms by looking.\n\nThe part beginners miss is the core shadow. Because reflected light fills the far edge, the darkest band sits inside the shadow and not at its border. Paint that band and the ball turns round. Leave it out and you get a disc with a gradient.",
+  "sections": [
+   [
+    "When to use it",
+    "When lit objects look flat or like plastic, and when you paint light into textures and sprites. Flat and cel styles reduce the seven parts to two or three."
+   ],
+   [
+    "Practice",
+    "Put an egg on white paper beside a single lamp. Draw it with five flat values. Label the seven parts.\n\nSay it out loud: \"The core shadow is missing, so the arm looks flat even though it's shaded.\""
+   ],
+   [
+    "Common mistakes",
+    "Reflected light as bright as the halftones, which makes everything look like chrome. A highlight in the middle of the form regardless of the lamp. A smooth gradient from white to black with no core."
+   ]
+  ],
+  "related": [
+   [
+    "lighting-models",
+    "Forward, deferred and clustered shading"
+   ],
+   [
+    "bounce-light",
+    "Bounce light and color bleeding"
+   ],
+   [
+    "normals",
+    "Normals"
+   ]
+  ]
+ },
+ {
+  "slug": "cast-shadows",
+  "num": "566",
+  "name": "Cast and contact shadows",
+  "title": "Cast and contact shadows: why objects float",
+  "level": "intro",
+  "tagline": "A shadow is what glues a thing to its world",
+  "text": "Take a ball and move only its shadow. The ball appears to lift, land or slide, though not one of its pixels changed. ==Cast shadows== tell the viewer where things are. Without them everything floats.\n\nThree facts cover most cases. The shadow runs ==directly away from the light==. It is ==sharp where it starts and softer further away==, because the lamp has a size. And where two things touch there is a thin dark ==contact shadow==, since almost no light can get in there.\n\nAll shadows in a scene must agree. If two objects have shadows that point in different directions under one sun, viewers feel that something is fake long before they find it. This is one of the first things to check in composited or generated images. Shadows also describe the ground: they climb steps and bend over bumps.",
+  "sections": [
+   [
+    "When to use it",
+    "When objects or characters float, in composited key art and in generated images. Flat interfaces and icons may leave both out."
+   ],
+   [
+    "Practice",
+    "Photograph a cup near a window. Trace the edge of its shadow and mark where it goes from sharp to soft.\n\nSay it out loud: \"It has a shadow, but no contact shadow, so it hovers a centimeter off the table.\""
+   ],
+   [
+    "Common mistakes",
+    "One blurry gray ellipse under everything. Pure black shadows outdoors, where the sky fills them. Leaving out the contact shadow because it looks like a small detail."
+   ]
+  ],
+  "related": [
+   [
+    "shadow-maps",
+    "Shadow maps"
+   ],
+   [
+    "ambient-occlusion",
+    "Ambient occlusion"
+   ],
+   [
+    "hard-and-soft-light",
+    "Hard light, soft light"
+   ]
+  ]
+ },
+ {
+  "slug": "hard-and-soft-light",
+  "num": "567",
+  "name": "Hard light, soft light",
+  "title": "Hard light vs soft light: size, not strength",
+  "level": "intro",
+  "tagline": "Big lamps are gentle and small lamps are cruel",
+  "text": "The hardness of light depends on one thing: how ==big the source looks from the subject==. The sun is huge and far, so it looks small and casts sharp shadows. A cloudy sky is one giant lamp, so shadows almost vanish. A softbox flatters a face because it is large and close. Move it across the room and it turns hard.\n\n==Hard light== gives crisp shadows, strong texture and drama. It shows every pore. ==Soft light== wraps around forms, hides texture and feels calm. Neither is better. A villain gets hard side light, a skin-care ad gets soft front light.\n\nDon't confuse softness with brightness or contrast. A soft light can be strong. A hard light can be dim. People often ask for \"softer\" light when they want lower contrast, which is a matter of fill light, and that is the next lesson.",
+  "sections": [
+   [
+    "When to use it",
+    "When light feels harsh or a face looks unkind, and when shadow edges disagree with the weather. Raise the fill instead when only the contrast is too strong."
+   ],
+   [
+    "Practice",
+    "Take three selfies: direct sun, open shade, and next to a big window. Compare the shadow under your nose.\n\nSay it out loud: \"It's a small source, look how crisp the nose shadow is.\""
+   ],
+   [
+    "Common mistakes",
+    "A sharp cast shadow with a blurry terminator, or the reverse. Soft shadows at noon in a desert. Assuming a weak lamp is a soft one."
+   ]
+  ],
+  "related": [
+   [
+    "soft-shadows",
+    "Contact-hardening shadows"
+   ],
+   [
+    "area-lights",
+    "Area lights and light shapes"
+   ],
+   [
+    "key-to-fill-ratio",
+    "Key, fill and rim"
+   ]
+  ]
+ },
+ {
+  "slug": "light-direction",
+  "num": "568",
+  "name": "Where the light comes from",
+  "title": "Light direction: front, side, top, under and back",
+  "level": "core",
+  "tagline": "Move the lamp and the same face becomes a saint, a suspect or a monster",
+  "text": "Direction is the strongest mood control you have. ==Front== light is flat and honest. ==Three-quarter== light, from above and to one side, shows form best, which is why portrait painters default to it. ==Side== light splits a face in two. ==Top== light hides the eyes. ==Under== light is unnatural, so it frightens. ==Back== light gives you a silhouette and mystery.\n\nWe have seen the world lit from above all our lives. The brain assumes it. Buttons look raised because their top edge is light. Flip the picture and bumps become dents. Break this expectation and viewers become uneasy without knowing why.\n\nDirection also controls texture. Light that skims along a surface shows every bump. Light from the front erases them. If your brick wall looks like wallpaper, move the lamp to the side before you buy a better normal map.",
+  "sections": [
+   [
+    "When to use it",
+    "When a scene has the wrong mood, when a texture looks like wallpaper, and before you buy a better normal map. Competitive games may need a steady light from above and the front."
+   ],
+   [
+    "Practice",
+    "In front of a mirror in a dark room, move your phone flashlight through all six positions. Photograph each and title it.\n\nSay it out loud: \"It's lit from below, that's why he feels like a threat.\""
+   ],
+   [
+    "Common mistakes",
+    "Lighting from the camera, the look of a cheap flash. Leaving the default light of the software. A dramatic face light that disagrees with the visible window."
+   ]
+  ],
+  "related": [
+   [
+    "lighting-for-readability-and-mood",
+    "Lighting for readability and mood"
+   ],
+   [
+    "key-to-fill-ratio",
+    "Key, fill and rim"
+   ],
+   [
+    "normal-map",
+    "Normal map"
+   ]
+  ]
+ },
+ {
+  "slug": "warm-light-cool-shadow",
+  "num": "569",
+  "name": "Warm light, cool shadows",
+  "title": "Warm light, cool shadows: when the rule holds",
+  "level": "core",
+  "tagline": "Outdoors there are two lamps: a small yellow one and a huge blue one",
+  "text": "On a sunny day the sun is a warm, small lamp and the ==sky is a second lamp==, enormous and blue. Where the sun reaches, it wins. In the shadow, only the sky is left, and so shadows on snow or a white wall lean blue. That is the whole trick, and it is physics.\n\nSo \"warm light, cool shadow\" is a case, not a law. Under a cloudy sky the light is cool and shadows can feel ==warm== by comparison. Indoors, shadows take the color of whatever fills them: a red wall gives red shadows. Ask what lamp fills this shadow, and you will know its color.\n\nKeep the shift gentle. \"Cool\" means cooler than the lit side. A brown table in sun has shadows that are a cooler brown, seldom actual blue. If you grade shadows bright blue, the scene turns into a film poster, which is fine if you meant it.",
+  "sections": [
+   [
+    "When to use it",
+    "When shadows look dirty or a render looks lifeless, outdoors above all. Studio shots with neutral white balance keep both sides neutral."
+   ],
+   [
+    "Practice",
+    "On a clear day, photograph white paper half in shadow. Raise the saturation of the photo a lot. Look at the shadow.\n\nSay it out loud: \"The shadows are only darker. They should be picking up some of that sky.\""
+   ],
+   [
+    "Common mistakes",
+    "Shadows made by adding black. Blue shadows in a room with no blue light. The same temperature in light and shadow, the signature of a beginner render."
+   ]
+  ],
+  "related": [
+   [
+    "color-temperature",
+    "Warm and cool"
+   ],
+   [
+    "bounce-light",
+    "Bounce light and color bleeding"
+   ],
+   [
+    "atmospheric-scattering",
+    "Sky and atmospheric scattering"
+   ]
+  ]
+ },
+ {
+  "slug": "atmospheric-perspective",
+  "num": "570",
+  "name": "Atmospheric perspective",
+  "title": "Atmospheric perspective: depth from haze",
+  "level": "core",
+  "tagline": "Air is a filter, and distance is how much of it you look through",
+  "text": "Look at hills on a clear day. The far ones are ==lighter, bluer and lower in contrast== than the near ones. Between you and them is a lot of air, and air scatters light into your view. It lifts the darks first. A black tree two kilometers away is a pale blue-gray tree.\n\nThis is the cheapest depth trick there is. Stack flat shapes, give each layer a lighter value and less contrast, and you have a landscape with kilometers in it. Nearly every flat \"mountain\" illustration works on this alone. In code it is one line: mix toward the sky color with `1 - exp(-density * distance)`.\n\nIt also gives you ==separation== wherever you need it. A little haze behind a character lifts them off a busy background. The haze takes the color of the light: blue at noon, gold at sunset, gray in rain. Night and space have less of it, or none.",
+  "sections": [
+   [
+    "When to use it",
+    "When a view has no depth, when the background competes with the characters, and for parallax layers in 2D. A small room, very dry air or space needs little of it."
+   ],
+   [
+    "Practice",
+    "Cut four strips of paper or draw four flat layers. Use only value to put a kilometer between each.\n\nSay it out loud: \"The background is as contrasty as the foreground, so there's no distance.\""
+   ],
+   [
+    "Common mistakes",
+    "Distant mountains with black shadows. The same green for a tree at 5 m and at 500 m. Fog that turns everything one flat gray with no steps."
+   ]
+  ],
+  "related": [
+   [
+    "atmospheric-scattering",
+    "Sky and atmospheric scattering"
+   ],
+   [
+    "volumetric-fog",
+    "Volumetric fog and light shafts"
+   ],
+   [
+    "parallax-layers",
+    "Parallax layers"
+   ]
+  ]
+ },
+ {
+  "slug": "key-to-fill-ratio",
+  "num": "571",
+  "name": "Key, fill and rim",
+  "title": "Key, fill and rim light: ratios that set the mood",
+  "level": "core",
+  "tagline": "Three lamps and one ratio decide how dramatic a face is",
+  "text": "Film crews start from a standard setup. The ==key== is the main light and sets the direction. The ==fill== lifts the shadows the key made. The ==rim== comes from behind and draws a bright line that separates the subject from the background.\n\nThe interesting number is the ==ratio== between lit side and shadow side. Around 2:1 is gentle and friendly, the daytime TV look. At 8:1 the dark side almost vanishes and you are in a thriller. The same face, at the same exposure, tells a different story.\n\nIn a game engine or a render, the temptation is to add lights until everything is visible. Then the ratio falls to 1:1 and the form goes flat. Start with one light. Get the shape right. Add as little fill as the story allows. Rim last, and only if the subject merges with the background.",
+  "sections": [
+   [
+    "When to use it",
+    "For cutscenes, character select screens, portraits and hero shots, and when a scene has many lights and no shape. An overcast exterior has no key, so do not invent one."
+   ],
+   [
+    "Practice",
+    "Use one desk lamp and one sheet of white paper as fill. Photograph a friend or a toy at three ratios. Choose a film genre for each.\n\nSay it out loud: \"There's no ratio here. Both sides of the face are the same, so it looks like a passport photo.\""
+   ],
+   [
+    "Common mistakes",
+    "Fill as strong as key. A rim light all the way around, as if the character were wearing neon. Lights that have no possible source in the scene, unless your style wants that."
+   ]
+  ],
+  "related": [
+   [
+    "lighting-for-readability-and-mood",
+    "Lighting for readability and mood"
+   ],
+   [
+    "light-direction",
+    "Where the light comes from"
+   ],
+   [
+    "light-units",
+    "Physical light units, color temperature and exposure"
+   ]
+  ]
+ },
+ {
+  "slug": "bounce-light",
+  "num": "572",
+  "name": "Bounce light and color bleeding",
+  "title": "Bounce light and color bleeding",
+  "level": "core",
+  "tagline": "Every lit surface is a weak lamp for its neighbors",
+  "text": "Light doesn't stop at the first thing it hits. A red book on a white table throws a ==faint red glow== onto the table. A sunlit floor lights the ceiling. Renderers call it global illumination, painters call it reflected light, and it is most of what makes a scene feel like one place.\n\nTwo rules are enough. Bounce is always ==weaker== than the light that caused it. And it carries the ==color of the surface it bounced from==. So the underside of a chin in a park picks up green from the grass, and the same chin on a beach picks up warm sand.\n\nIt ties objects to their setting. If a character looks pasted in, check whether anything around them affects them. A touch of ground color on the downward-facing planes often fixes it in a minute. Keep it below the halftones in value, or you break the shadow family.",
+  "sections": [
+   [
+    "When to use it",
+    "When a character looks pasted into a place, and when you paint light by hand. Space scenes and black stages have little bounce."
+   ],
+   [
+    "Practice",
+    "Hold a sheet of bright colored paper under your chin near a window and photograph it. Try three colors.\n\nSay it out loud: \"There's no green under his jaw. He's not standing on that grass.\""
+   ],
+   [
+    "Common mistakes",
+    "Bounce as bright as the lit side. Bounce on planes that face up. Neutral gray bounce on a green lawn."
+   ]
+  ],
+  "related": [
+   [
+    "global-illumination",
+    "Global illumination"
+   ],
+   [
+    "light-probes",
+    "Light probes and spherical harmonics"
+   ],
+   [
+    "warm-light-cool-shadow",
+    "Warm light, cool shadows"
+   ]
+  ]
+ },
+ {
+  "slug": "reading-materials",
+  "num": "573",
+  "name": "How we recognize materials",
+  "title": "How we recognize metal, plastic and cloth",
+  "level": "core",
+  "tagline": "Shape of highlight, sharpness of reflection, color of shine",
+  "text": "A ball of the same red can be clay, rubber, plastic, lacquer or metal, and you know at once which one. Almost all of that comes from the ==highlight==. Wide and faint: rough, like clay. Small and sharp: smooth, like lacquer. No clear highlight but a mirrored room: polished metal.\n\nOne rule separates metals from the rest. ==Metals tint their reflections==, others don't. Gold has yellow highlights. Red plastic has white ones. Get this wrong and gold looks like yellow plastic.\n\nThen there is the edge. All surfaces reflect more when you look along them, an effect called ==Fresnel==. Water at your feet is clear, and toward the horizon it is a mirror. You don't need to render every material fully. Usually two cues are enough: the right highlight and the right contrast. Metal is high contrast with abrupt changes. Cloth is low contrast with gentle ones.",
+  "sections": [
+   [
+    "When to use it",
+    "When metal looks like plastic, or when everything seems made of one material. Stylized work can paint highlights as shapes and still keep the tint rule."
+   ],
+   [
+    "Practice",
+    "Collect a spoon, an apple, a sponge and a glass under one lamp. Draw only their highlights, nothing else. See if a friend can name them.\n\nSay it out loud: \"It reads as plastic because the highlight is white and round. Metal would tint it.\""
+   ],
+   [
+    "Common mistakes",
+    "White highlights on gold or copper. The same soft gradient on every object. Scratches and dirt added to a material whose highlight is still wrong."
+   ]
+  ],
+  "related": [
+   [
+    "pbr-maps",
+    "PBR maps"
+   ],
+   [
+    "microfacet-brdf",
+    "Microfacet BRDF: GGX, Fresnel and energy"
+   ],
+   [
+    "surface-finish",
+    "A moving highlight"
+   ]
+  ]
+ }
+]

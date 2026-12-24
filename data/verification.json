@@ -35,21 +35,21 @@
   "how": "crossref",
   "found_title": "Shade trees",
   "found_year": 1984,
-  "score": 1.0
+  "score": 1
  },
  "10.1080/2151237X.2012.649987": {
   "ok": true,
   "how": "crossref",
   "found_title": "Tightening the Precision of Perspective Rendering",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/325165.325247": {
   "ok": true,
   "how": "crossref",
   "found_title": "An image synthesizer",
   "found_year": 1985,
-  "score": 1.0
+  "score": 1
  },
  "https://iquilezles.org/articles/": {
   "ok": true,
@@ -88,14 +88,14 @@
   "how": "crossref",
   "found_title": "Illumination for computer generated pictures",
   "found_year": 1975,
-  "score": 1.0
+  "score": 1
  },
  "10.1080/10867651.1999.10487501": {
   "ok": true,
   "how": "crossref",
   "found_title": "Weights for Computing Vertex Normals from Facet Normals",
   "found_year": 1999,
-  "score": 1.0
+  "score": 1
  },
  "https://thebookofshaders.com/": {
   "ok": true,
@@ -118,14 +118,14 @@
   "how": "crossref",
   "found_title": "Animating rotation with quaternion curves",
   "found_year": 1985,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1230100.1230107": {
   "ok": true,
   "how": "crossref",
   "found_title": "Skinning with dual quaternions",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://realtimecollisiondetection.net/": {
   "ok": true,
@@ -180,7 +180,7 @@
   "how": "crossref",
   "found_title": "Real-time skeletal skinning with optimized centers of rotation",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/class-BillboardRenderer.html": {
   "ok": true,
@@ -219,21 +219,21 @@
   "how": "crossref",
   "found_title": "Optimal depth buffer for low-cost graphics hardware",
   "found_year": 1999,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/545261.545277": {
   "ok": true,
   "how": "crossref",
   "found_title": "Footskate cleanup for motion capture editing",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/218380.218422": {
   "ok": true,
   "how": "crossref",
   "found_title": "Motion warping",
   "found_year": 1995,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-networked-movement-in-the-character-movement-component-for-unreal-engine": {
   "ok": true,
@@ -304,7 +304,7 @@
   "how": "crossref",
   "found_title": "Learned motion matching",
   "found_year": 2020,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-matching-in-unreal-engine": {
   "ok": true,
@@ -319,7 +319,7 @@
   "how": "crossref",
   "found_title": "Motion graphs",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/orangeduck/Motion-Matching": {
   "ok": true,
@@ -390,7 +390,7 @@
   "how": "crossref",
   "found_title": "Stable Proportional-Derivative Controllers",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/jrouwe/JoltPhysics/blob/master/Jolt/Physics/Ragdoll/Ragdoll.h": {
   "ok": true,
@@ -437,7 +437,7 @@
   "how": "crossref",
   "found_title": "SIMBICON",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1025331/Inertialization-High-Performance-Animation": {
   "ok": true,
@@ -468,7 +468,7 @@
   "how": "crossref",
   "found_title": "XPBD",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/hairibar/Hairibar.Ragdoll": {
   "ok": true,
@@ -571,7 +571,7 @@
   "how": "crossref",
   "found_title": "Pose space deformation",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/metahuman/metahuman-animator-in-unreal-engine": {
   "ok": true,
@@ -610,7 +610,7 @@
   "how": "crossref",
   "found_title": "JALI",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.godotengine.org/en/stable/classes/class_retargetmodifier3d.html": {
   "ok": true,
@@ -689,7 +689,7 @@
   "how": "crossref",
   "found_title": "Retargetting motion to new characters",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://research.cs.wisc.edu/graphics/Gallery/kovar.vol/Cleanup/": {
   "ok": true,
@@ -1008,7 +1008,7 @@
   "how": "crossref",
   "found_title": "Virtual Worlds: A First-Hand Account of Market and Society on the Cyberian Frontier",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Packages/com.unity.entities@1.3/manual/systems-update-order.html": {
   "ok": true,
@@ -1023,14 +1023,14 @@
   "how": "crossref",
   "found_title": "Virtual Economies",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "10.1201/9781315156422": {
   "ok": true,
   "how": "crossref",
   "found_title": "Game Balance",
   "found_year": 2021,
-  "score": 1.0
+  "score": 1
  },
  "https://gameprogrammingpatterns.com/game-loop.html": {
   "ok": true,
@@ -1141,7 +1141,7 @@
   "how": "crossref",
   "found_title": "A linear algorithm for generating random numbers with a given distribution",
   "found_year": 1991,
-  "score": 1.0
+  "score": 1
  },
  "https://maxroll.gg/d3/resources/damage-reduction-explained": {
   "ok": true,
@@ -1156,7 +1156,7 @@
   "how": "crossref",
   "found_title": "Video game loot boxes are linked to problem gambling: Results of a large-scale survey",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-attributes-and-attribute-sets-for-the-gameplay-ability-system-in-unreal-engine": {
   "ok": true,
@@ -1195,14 +1195,14 @@
   "how": "crossref",
   "found_title": "Evaluating Competitive Game Balance with Restricted Play",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/2908812.2908913": {
   "ok": true,
   "how": "crossref",
   "found_title": "Demonstrating the Feasibility of Automatic Game Balancing",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://www.keithschwarz.com/darts-dice-coins/": {
   "ok": true,
@@ -1225,7 +1225,7 @@
   "how": "crossref",
   "found_title": "Illustrative rendering in Team Fortress 2",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine": {
   "ok": true,
@@ -1240,7 +1240,7 @@
   "how": "crossref",
   "found_title": "Simulating Mechanics to Study Emergence in Games",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://gurneyjourney.blogspot.com/": {
   "ok": true,
@@ -1271,7 +1271,7 @@
   "how": "crossref",
   "found_title": "Motion Parallax as an Independent Cue for Depth Perception",
   "found_year": 1979,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/bevel.html": {
   "ok": true,
@@ -1294,7 +1294,7 @@
   "how": "crossref",
   "found_title": "Dynamic parallax occlusion mapping with approximate soft shadows",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/normals.html": {
   "ok": true,
@@ -1317,7 +1317,7 @@
   "how": "crossref",
   "found_title": "Real-time relief mapping on arbitrary polygonal surfaces",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "https://valvesoftware.github.io/steam-audio/": {
   "ok": true,
@@ -1380,7 +1380,7 @@
   "how": "crossref",
   "found_title": "Parametric wave field coding for precomputed sound propagation",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "https://www.routledge.com/Game-Audio-Programming-Principles-and-Practices/Somberg/p/book/9781498746731": {
   "ok": true,
@@ -1403,7 +1403,7 @@
   "how": "crossref",
   "found_title": "Segregation of Form, Color, Movement, and Depth: Anatomy, Physiology, and Perception",
   "found_year": 1988,
-  "score": 1.0
+  "score": 1
  },
  "https://gdcvault.com/play/1025480/Terrain-Rendering-in-Far-Cry": {
   "ok": true,
@@ -1466,7 +1466,7 @@
   "how": "crossref",
   "found_title": "Game Sound",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.machinations.io/": {
   "ok": true,
@@ -1569,7 +1569,7 @@
   "how": "crossref",
   "found_title": "Continuum crowds",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://www.redblobgames.com/pathfinding/tower-defense/": {
   "ok": true,
@@ -1656,7 +1656,7 @@
   "how": "crossref",
   "found_title": "On visible surface generation by a priori tree structures",
   "found_year": 1980,
-  "score": 1.0
+  "score": 1
  },
  "https://gdcvault.com/play/1014345/I-Shot-You-First-Networking": {
   "ok": true,
@@ -1727,7 +1727,7 @@
   "how": "crossref",
   "found_title": "Visibility preprocessing for interactive walkthroughs",
   "found_year": 1991,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/jagregory/abrash-black-book/blob/master/src/chapter-68.md": {
   "ok": true,
@@ -1766,7 +1766,7 @@
   "how": "crossref",
   "found_title": "Portals and mirrors",
   "found_year": 1995,
-  "score": 1.0
+  "score": 1
  },
  "https://gamesfromwithin.com/data-oriented-design": {
   "ok": true,
@@ -1829,7 +1829,7 @@
   "how": "crossref",
   "found_title": "Shading in valve's source engine",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/gpu-lightmass-global-illumination-in-unreal-engine": {
   "ok": true,
@@ -1948,7 +1948,7 @@
   "how": "crossref",
   "found_title": "Improved alpha-tested magnification for vector textures and special effects",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/jagregory/abrash-black-book/blob/master/src/chapter-63.md": {
   "ok": false,
@@ -1978,14 +1978,14 @@
   "how": "crossref",
   "found_title": "Adaptively sampled distance fields",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "10.1007/s003710050084": {
   "ok": true,
   "how": "crossref",
   "found_title": "Sphere tracing: a geometric method for the antialiased ray tracing of implicit surfaces",
   "found_year": 1996,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/FontAssetsSDF.html": {
   "ok": true,
@@ -2152,7 +2152,7 @@
   "how": "crossref",
   "found_title": "Fast, Minimum Storage Ray-Triangle Intersection",
   "found_year": 1997,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/jagregory/abrash-black-book": {
   "ok": true,
@@ -2167,7 +2167,7 @@
   "how": "crossref",
   "found_title": "Ray tracing complex scenes",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "https://fabiensanglard.net/gebbwolf3d/": {
   "ok": true,
@@ -2274,7 +2274,7 @@
   "how": "crossref",
   "found_title": "The psychology of sunk cost",
   "found_year": 1985,
-  "score": 1.0
+  "score": 1
  },
  "https://tynansylvester.com/book/": {
   "ok": true,
@@ -2289,7 +2289,7 @@
   "how": "crossref",
   "found_title": "Creativity and Innovation Under Constraints: A Cross-Disciplinary Integrative Review",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things": {
   "ok": true,
@@ -2312,7 +2312,7 @@
   "how": "crossref",
   "found_title": "Atypical Combinations and Scientific Impact",
   "found_year": 2013,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/design/the-designer-s-notebook-difficulty-modes-and-dynamic-difficulty-adjustment": {
   "ok": true,
@@ -2327,28 +2327,28 @@
   "how": "crossref",
   "found_title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "10.1086/261651": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Curse of Knowledge in Economic Settings: An Experimental Analysis",
   "found_year": 1989,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1178477.1178573": {
   "ok": true,
   "how": "crossref",
   "found_title": "The case for dynamic difficulty adjustment in games",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1232743.1232769": {
   "ok": true,
   "how": "crossref",
   "found_title": "Flow in games (and everything else)",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://www.theoryoffun.com/": {
   "ok": true,
@@ -2363,7 +2363,7 @@
   "how": "crossref",
   "found_title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/game-platforms/best-of-gdc-the-secrets-of-i-portal-i-s-huge-success": {
   "ok": true,
@@ -2378,14 +2378,14 @@
   "how": "crossref",
   "found_title": "GameFlow",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/j.neuroimage.2013.08.019": {
   "ok": true,
   "how": "crossref",
   "found_title": "Neural correlates of experimentally induced flow experiences",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedesignworkshop.com/": {
   "ok": true,
@@ -2400,7 +2400,7 @@
   "how": "crossref",
   "found_title": "Schedules of reinforcement.",
   "found_year": 1957,
-  "score": 1.0
+  "score": 1
  },
  "http://www.gameaipro.com/": {
   "ok": true,
@@ -2415,21 +2415,21 @@
   "how": "crossref",
   "found_title": "Video game loot boxes are psychologically akin to gambling",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "10.1126/science.275.5306.1593": {
   "ok": true,
   "how": "crossref",
   "found_title": "A Neural Substrate of Prediction and Reward",
   "found_year": 1997,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/0010-0285(80)90005-5": {
   "ok": true,
   "how": "crossref",
   "found_title": "A feature-integration theory of attention",
   "found_year": 1980,
-  "score": 1.0
+  "score": 1
  },
  "https://cdn.fastly.steamstatic.com/apps/valve/2008/GDC2008_PortalPostMortem.pdf": {
   "ok": true,
@@ -2444,49 +2444,49 @@
   "how": "crossref",
   "found_title": "Factors influencing the latency of simple reaction time",
   "found_year": 2015,
-  "score": 1.0
+  "score": 1
  },
  "10.1207/s15327051hci0701_3": {
   "ok": true,
   "how": "crossref",
   "found_title": "Fitts' Law as a Research and Design Tool in Human-Computer Interaction",
   "found_year": 1992,
-  "score": 1.0
+  "score": 1
  },
  "10.1109/TVCG.2011.127": {
   "ok": true,
   "how": "crossref",
   "found_title": "Attention and Visual Memory in Visualization and Computer Graphics",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/2556288.2557308": {
   "ok": true,
   "how": "crossref",
   "found_title": "The effectiveness (or lack thereof) of aim-assist techniques in first-person shooter games",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/S0165-0173(98)00019-8": {
   "ok": true,
   "how": "crossref",
   "found_title": "What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "10.1038/29528": {
   "ok": true,
   "how": "crossref",
   "found_title": "Signal-dependent noise determines motor planning",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/j.ijhcs.2004.09.001": {
   "ok": true,
   "how": "crossref",
   "found_title": "Towards a standard for pointing device evaluation, perspectives on 27 years of Fitts’ law research in HCI",
   "found_year": 2004,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/design/the-structure-of-fun-learning-from-i-super-mario-3d-land-i-s-director": {
   "ok": true,
@@ -2501,14 +2501,14 @@
   "how": "crossref",
   "found_title": "On the Rate of Gain of Information",
   "found_year": 1952,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/h0056940": {
   "ok": true,
   "how": "crossref",
   "found_title": "Stimulus information as a determinant of reaction time.",
   "found_year": 1953,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1024562/Breaking-Conventions-with-The-Legend": {
   "ok": true,
@@ -2555,14 +2555,14 @@
   "how": "crossref",
   "found_title": "Test-Enhanced Learning",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/h0055392": {
   "ok": true,
   "how": "crossref",
   "found_title": "The information capacity of the human motor system in controlling the amplitude of movement.",
   "found_year": 1954,
-  "score": 1.0
+  "score": 1
  },
  "https://lawsofux.com/hicks-law/": {
   "ok": true,
@@ -2577,77 +2577,77 @@
   "how": "crossref",
   "found_title": "Prospect Theory: An Analysis of Decision under Risk",
   "found_year": 1979,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/0033-2909.132.3.354": {
   "ok": true,
   "how": "crossref",
   "found_title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "10.1126/science.1134239": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Neural Basis of Loss Aversion in Decision-Making Under Risk",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/j.neuron.2008.12.031": {
   "ok": true,
   "how": "crossref",
   "found_title": "Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry",
   "found_year": 2009,
-  "score": 1.0
+  "score": 1
  },
  "10.1007/BF01019932": {
   "ok": true,
   "how": "crossref",
   "found_title": "The psychology of the near miss",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "10.1201/9780203736166": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Psychology of Human-Computer Interaction",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "10.1017/S0140525X01003922": {
   "ok": true,
   "how": "crossref",
   "found_title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
   "found_year": 2001,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/h0043158": {
   "ok": true,
   "how": "crossref",
   "found_title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information.",
   "found_year": 1956,
-  "score": 1.0
+  "score": 1
  },
  "10.1002/jcpy.1047": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1167838.1167860": {
   "ok": true,
   "how": "crossref",
   "found_title": "Latency and player actions in online games",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/2380116.2380174": {
   "ok": true,
   "how": "crossref",
   "found_title": "Designing for low-latency direct-touch input",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "https://media.contentapi.ea.com/content/dam/eacom/frostbite/files/s2016-pbs-frostbite-sky-clouds-new.pdf": {
   "ok": true,
@@ -2686,7 +2686,7 @@
   "how": "crossref",
   "found_title": "Principles of traditional animation applied to 3D computer animation",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/sky_shader.html": {
   "ok": true,
@@ -2741,14 +2741,14 @@
   "how": "crossref",
   "found_title": "How fast is fast enough?",
   "found_year": 2013,
-  "score": 1.0
+  "score": 1
  },
  "10.1038/nn827": {
   "ok": true,
   "how": "crossref",
   "found_title": "Voluntary action and conscious awareness",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/volumetric-clouds-volume-override-reference.html": {
   "ok": true,
@@ -2803,7 +2803,7 @@
   "how": "crossref",
   "found_title": "The technical art of sea of thieves",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "https://roystan.net/articles/toon-water/": {
   "ok": true,
@@ -2818,7 +2818,7 @@
   "how": "crossref",
   "found_title": "Empirical directional wave spectra for computer graphics",
   "found_year": 2015,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/simulating-waves-using-the-water-waves-asset-in-unreal-engine": {
   "ok": true,
@@ -3057,7 +3057,7 @@
   "how": "crossref",
   "found_title": "Responsive real-time grass rendering for general 3D scenes",
   "found_year": 2017,
-  "score": 1.0
+  "score": 1
  },
  "https://seblagarde.wordpress.com/2012/12/27/water-drop-2a-dynamic-rain-and-its-effects/": {
   "ok": true,
@@ -3633,7 +3633,7 @@
   "how": "crossref",
   "found_title": "Comprehensible rendering of 3-D shapes",
   "found_year": 1990,
-  "score": 1.0
+  "score": 1
  },
  "https://jcgt.org/published/0008/02/01/": {
   "ok": true,
@@ -3656,7 +3656,7 @@
   "how": "crossref",
   "found_title": "Real-time many-light management and shadows with clustered shading",
   "found_year": 2015,
-  "score": 1.0
+  "score": 1
  },
  "https://www.rastergrid.com/blog/2010/10/hierarchical-z-map-based-occlusion-culling/": {
   "ok": true,
@@ -3679,7 +3679,7 @@
   "how": "crossref",
   "found_title": "The irradiance volume",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/id-Software/DOOM/blob/master/linuxdoom-1.10/r_main.c": {
   "ok": true,
@@ -3694,7 +3694,7 @@
   "how": "crossref",
   "found_title": "An efficient representation for irradiance environment maps",
   "found_year": 2001,
-  "score": 1.0
+  "score": 1
  },
  "https://lodev.org/cgtutor/raycasting.html": {
   "ok": true,
@@ -3741,7 +3741,7 @@
   "how": "crossref",
   "found_title": "Interactive Indirect Illumination Using Voxel Cone Tracing",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://seblagarde.wordpress.com/2012/09/29/image-based-lighting-approaches-and-parallax-corrected-cubemap/": {
   "ok": true,
@@ -3764,14 +3764,14 @@
   "how": "crossref",
   "found_title": "Ray Tracing Gems",
   "found_year": 2019,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1281500.1281671": {
   "ok": true,
   "how": "crossref",
   "found_title": "Finding next gen",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-ray-tracing-in-unreal-engine": {
   "ok": true,
@@ -3786,7 +3786,7 @@
   "how": "crossref",
   "found_title": "Image-space horizon-based ambient occlusion",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://cdn.fastly.steamstatic.com/apps/valve/2004/GDC2004_Half-Life2_Shading.pdf": {
   "ok": true,
@@ -3817,7 +3817,7 @@
   "how": "crossref",
   "found_title": "Texture and reflection in computer generated images",
   "found_year": 1976,
-  "score": 1.0
+  "score": 1
  },
  "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html": {
   "ok": true,
@@ -3832,7 +3832,7 @@
   "how": "crossref",
   "found_title": "Environment Mapping and Other Applications of World Projections",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "https://pbr-book.org/4ed/contents": {
   "ok": true,
@@ -3855,7 +3855,7 @@
   "how": "crossref",
   "found_title": "An improved illumination model for shaded display",
   "found_year": 1980,
-  "score": 1.0
+  "score": 1
  },
  "10.2312/EGGH/HPG12/033-037": {
   "ok": true,
@@ -3883,21 +3883,21 @@
   "how": "crossref",
   "found_title": "The rendering equation",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/218380.218498": {
   "ok": true,
   "how": "crossref",
   "found_title": "Optimally combining sampling techniques for Monte Carlo rendering",
   "found_year": 1995,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/3386569.3392481": {
   "ok": true,
   "how": "crossref",
   "found_title": "Spatiotemporal reservoir resampling for real-time ray tracing with dynamic direct lighting",
   "found_year": 2020,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/6000.0/Documentation/Manual/urp/rendering/forward-plus-rendering-path.html": {
   "ok": true,
@@ -3912,7 +3912,7 @@
   "how": "crossref",
   "found_title": "Gradient Estimation for Real-time Adaptive Temporal Filtering",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "https://google.github.io/filament/Filament.md.html": {
   "ok": true,
@@ -3927,7 +3927,7 @@
   "how": "crossref",
   "found_title": "An ambient light illumination model",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf": {
   "ok": true,
@@ -3966,7 +3966,7 @@
   "how": "crossref",
   "found_title": "ReSTIR GI: Path Resampling for Real‐Time Path Tracing",
   "found_year": 2021,
-  "score": 1.0
+  "score": 1
  },
  "https://www.pauldebevec.com/Research/IBL/": {
   "ok": true,
@@ -4037,7 +4037,7 @@
   "how": "crossref",
   "found_title": "Spatiotemporal variance-guided filtering",
   "found_year": 2017,
-  "score": 1.0
+  "score": 1
  },
  "https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf": {
   "ok": true,
@@ -4995,7 +4995,7 @@
   "how": "crossref",
   "found_title": "FABRIK: A fast, iterative solver for the Inverse Kinematics problem",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps": {
   "ok": true,
@@ -5010,7 +5010,7 @@
   "how": "crossref",
   "found_title": "The CIPIC HRTF database",
   "found_year": null,
-  "score": 1.0
+  "score": 1
  },
  "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/cascaded-shadow-maps": {
   "ok": true,
@@ -5032,7 +5032,7 @@
   "how": "crossref",
   "found_title": "Casting curved shadows on curved surfaces",
   "found_year": 1978,
-  "score": 1.0
+  "score": 1
  },
  "https://ep.liu.se/ecp/013/007/ecp01307.pdf": {
   "ok": true,
@@ -5095,7 +5095,7 @@
   "how": "crossref",
   "found_title": "SMAA: Enhanced Subpixel Morphological Antialiasing",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-24-importance-being-linear": {
   "ok": true,
@@ -5110,7 +5110,7 @@
   "how": "crossref",
   "found_title": "A Survey of Temporal Antialiasing Techniques",
   "found_year": 2020,
-  "score": 1.0
+  "score": 1
  },
  "https://cdn.fastly.steamstatic.com/apps/valve/2006/SIGGRAPH06_Course_HDRInValvesSourceEngine_Slides.pdf": {
   "ok": true,
@@ -5189,14 +5189,14 @@
   "how": "crossref",
   "found_title": "Hierarchical Z-buffer visibility",
   "found_year": 1993,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/258734.258781": {
   "ok": true,
   "how": "crossref",
   "found_title": "Visibility culling using hierarchical occlusion maps",
   "found_year": 1997,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.godotengine.org/en/stable/tutorials/3d/resolution_scaling.html": {
   "ok": true,
@@ -5311,7 +5311,7 @@
   "how": "crossref",
   "found_title": "High‐Level Development of Multiserver Online Games",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/LinearLighting.html": {
   "ok": true,
@@ -5333,7 +5333,7 @@
   "how": "crossref",
   "found_title": "Interest management for distributed virtual environments",
   "found_year": 2014,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/OcclusionCulling.html": {
   "ok": true,
@@ -5562,7 +5562,7 @@
   "how": "crossref",
   "found_title": "Hierarchical geometric models for visible surface algorithms",
   "found_year": 1976,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/jagregory/abrash-black-book/blob/master/src/chapter-66.md": {
   "ok": true,
@@ -5577,7 +5577,7 @@
   "how": "crossref",
   "found_title": "Optimized View Frustum Culling Algorithms for Bounding Boxes",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/erincatto/box2d/blob/main/src/solver.c": {
   "ok": true,
@@ -5592,7 +5592,7 @@
   "how": "crossref",
   "found_title": "Surface simplification using quadric error metrics",
   "found_year": 1997,
-  "score": 1.0
+  "score": 1
  },
  "https://box2d.org/documentation/md_simulation.html": {
   "ok": true,
@@ -5607,7 +5607,7 @@
   "how": "crossref",
   "found_title": "Progressive meshes",
   "found_year": 1996,
-  "score": 1.0
+  "score": 1
  },
  "https://box2d.org/files/ErinCatto_SequentialImpulses_GDC2006.pdf": {
   "ok": true,
@@ -5677,7 +5677,7 @@
   "how": "crossref",
   "found_title": "Position based dynamics",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://www.cs.cmu.edu/~baraff/sigcourse/notesb.pdf": {
   "ok": true,
@@ -5692,7 +5692,7 @@
   "how": "crossref",
   "found_title": "Small steps in physics simulation",
   "found_year": 2019,
-  "score": 1.0
+  "score": 1
  },
  "https://www.youtube.com/watch?v=Cp5WWtMoeKg": {
   "ok": true,
@@ -5966,7 +5966,7 @@
   "how": "crossref",
   "found_title": "Stylized rendering techniques for scalable real-time 3D animation",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://gdcvault.com/play/1012351/Uncharted-2-HDR": {
   "ok": true,
@@ -6060,14 +6060,14 @@
   "how": "crossref",
   "found_title": "Jump flooding in GPU with applications to Voronoi diagram and distance transform",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/97879.97901": {
   "ok": true,
   "how": "crossref",
   "found_title": "Comprehensible rendering of 3-D shapes",
   "found_year": 1990,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-light-shafts-in-unreal-engine": {
   "ok": false,
@@ -6088,7 +6088,7 @@
   "how": "crossref",
   "found_title": "Image precision silhouette edges",
   "found_year": 1999,
-  "score": 1.0
+  "score": 1
  },
  "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process": {
   "ok": true,
@@ -6159,7 +6159,7 @@
   "how": "crossref",
   "found_title": "Precomputed Atmospheric Scattering",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://www.youtube.com/watch?v=DxfEbulyFcY": {
   "ok": true,
@@ -6182,14 +6182,14 @@
   "how": "crossref",
   "found_title": "A non-photorealistic lighting model for automatic technical illustration",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/166117.166140": {
   "ok": true,
   "how": "crossref",
   "found_title": "Display of the earth taking into account atmospheric scattering",
   "found_year": 1993,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview-for-unreal-engine": {
   "ok": false,
@@ -6282,7 +6282,7 @@
   "how": "crossref",
   "found_title": "Computation of rotation minimizing frames",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-splines-in-unreal-engine": {
   "ok": true,
@@ -6401,14 +6401,14 @@
   "how": "crossref",
   "found_title": "Example-based model synthesis",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/3102071.3110566": {
   "ok": true,
   "how": "crossref",
   "found_title": "WaveFunctionCollapse is constraint solving in the wild",
   "found_year": 2017,
-  "score": 1.0
+  "score": 1
  },
  "https://robertheaton.com/2018/12/17/wavefunction-collapse-algorithm/": {
   "ok": true,
@@ -6423,7 +6423,7 @@
   "how": "crossref",
   "found_title": "Mathematical models for cellular interactions in development I. Filaments with one-sided inputs",
   "found_year": 1968,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/design/unexplored-s-secret-cyclic-dungeon-generation-": {
   "ok": true,
@@ -6446,14 +6446,14 @@
   "how": "crossref",
   "found_title": "Self-organizing tree models for image synthesis",
   "found_year": 2009,
-  "score": 1.0
+  "score": 1
  },
  "10.1109/TCIAIG.2011.2149523": {
   "ok": true,
   "how": "crossref",
   "found_title": "Generating Missions and Spaces for Adaptable Play Experiences",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://natureofcode.com/autonomous-agents/": {
   "ok": true,
@@ -6632,7 +6632,7 @@
   "how": "crossref",
   "found_title": "A Fast and Robust GJK Implementation for Collision Detection of Convex Objects",
   "found_year": 1999,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/rigidbody-interpolation.html": {
   "ok": true,
@@ -7027,7 +7027,7 @@
   "how": "crossref",
   "found_title": "QuickTime VR",
   "found_year": 1995,
-  "score": 1.0
+  "score": 1
  },
  "https://www.jmeiners.com/pre-rendered-backgrounds/": {
   "ok": true,
@@ -7105,7 +7105,7 @@
   "how": "crossref",
   "found_title": "Flocks, herds and schools: A distributed behavioral model",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf": {
   "ok": true,
@@ -7135,7 +7135,7 @@
   "how": "crossref",
   "found_title": "Statecharts: a visual formalism for complex systems",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "https://gdcvault.com/play/1022268/Streaming-in-Sunset-Overdrive-s": {
   "ok": true,
@@ -7158,7 +7158,7 @@
   "how": "crossref",
   "found_title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
   "found_year": 1968,
-  "score": 1.0
+  "score": 1
  },
  "https://ojs.aaai.org/index.php/AAAI/article/view/7994": {
   "ok": true,
@@ -7197,14 +7197,14 @@
   "how": "crossref",
   "found_title": "Improving noise",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "10.1109/ROBOT.2008.4543489": {
   "ok": true,
   "how": "crossref",
   "found_title": "Reciprocal Velocity Obstacles for real-time multi-agent navigation",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://download.nvidia.com/developer/NVTextureSuite/Atlas_Tools/Texture_Atlas_Whitepaper.pdf": {
   "ok": true,
@@ -7283,14 +7283,14 @@
   "how": "crossref",
   "found_title": "Least squares conformal maps for automatic texture atlas generation",
   "found_year": 2002,
-  "score": 1.0
+  "score": 1
  },
  "10.1561/0600000011": {
   "ok": true,
   "how": "crossref",
   "found_title": "Mesh Parameterization Methods and Their Applications",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/index.html": {
   "ok": true,
@@ -7313,7 +7313,7 @@
   "how": "crossref",
   "found_title": "Survey of Texture Mapping",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "http://the-witness.net/news/2010/09/computing-alpha-mipmaps/": {
   "ok": true,
@@ -7328,7 +7328,7 @@
   "how": "crossref",
   "found_title": "Pyramidal parametrics",
   "found_year": 1983,
-  "score": 1.0
+  "score": 1
  },
  "https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf": {
   "ok": true,
@@ -7351,7 +7351,7 @@
   "how": "crossref",
   "found_title": "Simulation of wrinkled surfaces",
   "found_year": 1978,
-  "score": 1.0
+  "score": 1
  },
  "https://scholar.google.com/scholar?q=%22Simulation+of+Wrinkled+Surfaces+Revisited%22+Mikkelsen": {
   "ok": true,
@@ -7382,7 +7382,7 @@
   "how": "crossref",
   "found_title": "Appearance-preserving simplification",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/programming/improved-lerp-smoothing-": {
   "ok": true,
@@ -7397,7 +7397,7 @@
   "how": "crossref",
   "found_title": "A Reflectance Model for Computer Graphics",
   "found_year": 1982,
-  "score": 1.0
+  "score": 1
  },
  "https://www.youtube.com/watch?v=LSNQuFEDOyQ": {
   "ok": true,
@@ -7668,7 +7668,7 @@
   "how": "crossref",
   "found_title": "The asynchronous time warp for virtual reality on consumer hardware",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/sprite/sprite-editor/use-editor.html": {
   "ok": true,
@@ -7713,7 +7713,7 @@
   "how": "crossref",
   "found_title": "Foveated 3D graphics",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "https://devblogs.microsoft.com/directx/variable-rate-shading-a-scalpel-in-a-world-of-sledgehammers/": {
   "ok": true,
@@ -7728,7 +7728,7 @@
   "how": "crossref",
   "found_title": "Towards foveated rendering for gaze-tracked virtual reality",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://developers.meta.com/horizon/documentation/unity/os-fixed-foveated-rendering/": {
   "ok": false,
@@ -7750,14 +7750,14 @@
   "how": "crossref",
   "found_title": "A discussion of cybersickness in virtual environments",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "10.1109/3DUI.2016.7460053": {
   "ok": true,
   "how": "crossref",
   "found_title": "Combating VR sickness through subtle dynamic field-of-view modification",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/2967934.2968105": {
   "ok": true,
@@ -7779,7 +7779,7 @@
   "how": "crossref",
   "found_title": "Efficient Physics-Based Implementation for Realistic Hand-Object Interaction in Virtual Reality",
   "found_year": 2018,
-  "score": 1.0
+  "score": 1
  },
  "https://media.steampowered.com/apps/valve/2016/Alex_Vlachos_Advanced_VR_Rendering_Performance_GDC2016.pdf": {
   "ok": true,
@@ -7809,7 +7809,7 @@
   "how": "crossref",
   "found_title": "Vibrotactile Display: Perception, Technology, and Applications",
   "found_year": 2013,
-  "score": 1.0
+  "score": 1
  },
  "10.1117/12.529999": {
   "ok": true,
@@ -7862,7 +7862,7 @@
   "how": "crossref",
   "found_title": "Motion smear",
   "found_year": 1980,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/ScriptReference/Rigidbody-collisionDetectionMode.html": {
   "ok": true,
@@ -7885,21 +7885,21 @@
   "how": "crossref",
   "found_title": "Frequency Characteristics of Visually Induced Motion Sickness",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/0096-1523.18.3.849": {
   "ok": true,
   "how": "crossref",
   "found_title": "Temporary suppression of visual processing in an RSVP task: An attentional blink?",
   "found_year": 1992,
-  "score": 1.0
+  "score": 1
  },
  "10.1523/JNEUROSCI.05-07-01688.1985": {
   "ok": true,
   "how": "crossref",
   "found_title": "The coordination of arm movements: an experimentally confirmed mathematical model",
   "found_year": 1985,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Manual/SinglePassInstancing.html": {
   "ok": true,
@@ -7914,21 +7914,21 @@
   "how": "crossref",
   "found_title": "Sensorimotor synchronization: A review of the tapping literature",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "10.1068/p160309": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Way the Ball Bounces: Visual and Auditory Perception of Elasticity and Control of the Bounce Pass",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "10.1007/BF00234474": {
   "ok": true,
   "how": "crossref",
   "found_title": "Differential effects of central versus peripheral vision on egocentric and exocentric motion perception",
   "found_year": 1973,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/ScriptReference/XR.InputDevice.SendHapticImpulse.html": {
   "ok": true,
@@ -7943,21 +7943,21 @@
   "how": "crossref",
   "found_title": "Application of fourier analysis to the visibility of gratings",
   "found_year": 1968,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/h0046162": {
   "ok": true,
   "how": "crossref",
   "found_title": "On the psychophysical law.",
   "found_year": 1957,
-  "score": 1.0
+  "score": 1
  },
  "10.1139/y90-044": {
   "ok": true,
   "how": "crossref",
   "found_title": "Motion sickness: a synthesis and evaluation of the sensory conflict theory",
   "found_year": 1990,
-  "score": 1.0
+  "score": 1
  },
  "https://developer.nvidia.com/blog/turing-multi-view-rendering-vrworks/": {
   "ok": true,
@@ -7972,35 +7972,35 @@
   "how": "crossref",
   "found_title": "Recognition-by-components: A theory of human image understanding.",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/h0031322": {
   "ok": true,
   "how": "crossref",
   "found_title": "Belief in the law of small numbers.",
   "found_year": 1971,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1012551.1012559": {
   "ok": true,
   "how": "crossref",
   "found_title": "Perceptual sensitivity to head tracking latency in virtual environments with varying degrees of scene complexity",
   "found_year": 2004,
-  "score": 1.0
+  "score": 1
  },
  "10.1068/p5418": {
   "ok": true,
   "how": "crossref",
   "found_title": "Perceiving Illumination Inconsistencies in Scenes",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "10.1068/p3060": {
   "ok": true,
   "how": "crossref",
   "found_title": "Depth Discrimination from Shading under Diffuse Lighting",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://research.nvidia.com/publication/2012-06_scalable-ambient-obscurance": {
   "ok": true,
@@ -8015,7 +8015,7 @@
   "how": "crossref",
   "found_title": "Four channels mediate the mechanical aspects of touch",
   "found_year": 1988,
-  "score": 1.0
+  "score": 1
  },
  "10.1038/srep07861": {
   "ok": true,
@@ -8029,7 +8029,7 @@
   "how": "crossref",
   "found_title": "Real-world illumination and the perception of surface reflectance properties",
   "found_year": 2003,
-  "score": 1.0
+  "score": 1
  },
  "https://learn.microsoft.com/en-us/windows/win32/direct3d11/direct3d-11-advanced-stages-tessellation": {
   "ok": true,
@@ -8060,14 +8060,14 @@
   "how": "crossref",
   "found_title": "Geometry clipmaps",
   "found_year": 2004,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/37402.37435": {
   "ok": true,
   "how": "crossref",
   "found_title": "Rendering antialiased shadows with depth maps",
   "found_year": 1987,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/166117.166131": {
   "ok": true,
@@ -8089,7 +8089,7 @@
   "how": "crossref",
   "found_title": "Variance shadow maps",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine": {
   "ok": true,
@@ -8128,14 +8128,14 @@
   "how": "crossref",
   "found_title": "Percentage-closer soft shadows",
   "found_year": 2005,
-  "score": 1.0
+  "score": 1
  },
  "10.1121/1.1908048": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Measurement of Loudness",
   "found_year": 1955,
-  "score": 1.0
+  "score": 1
  },
  "https://arxiv.org/abs/2310.19855": {
   "ok": true,
@@ -8165,14 +8165,14 @@
   "how": "crossref",
   "found_title": "Modeling the interaction of light between diffuse surfaces",
   "found_year": 1984,
-  "score": 1.0
+  "score": 1
  },
  "10.1016/0042-6989(77)90069-4": {
   "ok": true,
   "how": "crossref",
   "found_title": "Spatial configurations for visual hyperacuity",
   "found_year": 1977,
-  "score": 1.0
+  "score": 1
  },
  "https://advances.realtimerendering.com/s2015/DynamicOcclusionWithSignedDistanceFields.pdf": {
   "ok": true,
@@ -8187,14 +8187,14 @@
   "how": "crossref",
   "found_title": "Peripheral vision and pattern recognition: A review",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/2343045.2343095": {
   "ok": true,
   "how": "crossref",
   "found_title": "Tiled and clustered forward shading",
   "found_year": 2012,
-  "score": 1.0
+  "score": 1
  },
  "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf": {
   "ok": true,
@@ -8263,7 +8263,7 @@
   "how": "crossref",
   "found_title": "Approximating dynamic global illumination in image space",
   "found_year": 2009,
-  "score": 1.0
+  "score": 1
  },
  "https://doi.org/10.1145/340916.340918": {
   "ok": false,
@@ -8298,14 +8298,14 @@
   "how": "crossref",
   "found_title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
   "found_year": 1968,
-  "score": 1.0
+  "score": 1
  },
  "10.1609/aaai.v25i1.7994": {
   "ok": true,
   "how": "crossref",
   "found_title": "Online Graph Pruning for Pathfinding On Grid Maps",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://doi.org/10.1145/166117.166140": {
   "ok": false,
@@ -8342,14 +8342,14 @@
   "how": "crossref",
   "found_title": "Visual navigation of large environments using textured clusters",
   "found_year": 1995,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/364338.364376": {
   "ok": true,
   "how": "crossref",
   "found_title": "HLODs for faster display of large static and dynamic environments",
   "found_year": 2001,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.0/manual/Block-FlipbookPlayer.html": {
   "ok": true,
@@ -8444,14 +8444,14 @@
   "how": "crossref",
   "found_title": "Phase-functioned neural networks for character control",
   "found_year": 2017,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/1882261.1866160": {
   "ok": true,
   "how": "crossref",
   "found_title": "Motion fields for interactive character locomotion",
   "found_year": 2010,
-  "score": 1.0
+  "score": 1
  },
  "https://xbpeng.github.io/projects/DeepMimic/index.html": {
   "ok": true,
@@ -9435,7 +9435,7 @@
   "how": "crossref",
   "found_title": "Juicy Game Design",
   "found_year": 2019,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gamedeveloper.com/game-platforms/anatomy-of-an-enemy-attack-in-dark-souls-3": {
   "ok": true,
@@ -9466,14 +9466,14 @@
   "how": "crossref",
   "found_title": "A Motivational Model of Video Game Engagement",
   "found_year": 2010,
-  "score": 1.0
+  "score": 1
  },
  "10.1007/s11031-006-9051-8": {
   "ok": true,
   "how": "crossref",
   "found_title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1022243/Scroll-Back-The-Theory-and": {
   "ok": true,
@@ -9504,7 +9504,7 @@
   "how": "crossref",
   "found_title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1023148/Math-for-Game-Programmers-Building": {
   "ok": true,
@@ -9572,7 +9572,7 @@
   "how": "crossref",
   "found_title": "Motion Planning in Dynamic Environments Using Velocity Obstacles",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://cgvr.cs.uni-bremen.de/teaching/cg_literatur/simplexnoise.pdf": {
   "ok": true,
@@ -9587,7 +9587,7 @@
   "how": "crossref",
   "found_title": "A robust layered control system for a mobile robot",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/recastnavigation/recastnavigation": {
   "ok": true,
@@ -9602,14 +9602,14 @@
   "how": "crossref",
   "found_title": "Game Analytics",
   "found_year": 2013,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/237170.237267": {
   "ok": true,
   "how": "crossref",
   "found_title": "A cellular texture basis function",
   "found_year": 1996,
-  "score": 1.0
+  "score": 1
  },
  "https://cdn.fastly.steamstatic.com/apps/valve/2009/GDC2009_ReplayableCooperativeGameDesign_Left4Dead.pdf": {
   "ok": true,
@@ -9688,7 +9688,7 @@
   "how": "crossref",
   "found_title": "Fast allocation and deallocation of memory based on object lifetimes",
   "found_year": 1990,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1012210/The-Implementation-of-Rewind-in": {
   "ok": true,
@@ -9703,7 +9703,7 @@
   "how": "crossref",
   "found_title": "Towards gameplay analysis via gameplay metrics",
   "found_year": 2009,
-  "score": 1.0
+  "score": 1
  },
  "https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator": {
   "ok": true,
@@ -9782,14 +9782,14 @@
   "how": "crossref",
   "found_title": "Augmenting Automated Game Testing with Deep Reinforcement Learning",
   "found_year": 2020,
-  "score": 1.0
+  "score": 1
  },
  "10.1145/7529.8927": {
   "ok": true,
   "how": "crossref",
   "found_title": "Stochastic sampling in computer graphics",
   "found_year": 1986,
-  "score": 1.0
+  "score": 1
  },
  "https://gameprogrammingpatterns.com/double-buffer.html": {
   "ok": true,
@@ -9852,7 +9852,7 @@
   "how": "crossref",
   "found_title": "Strips: A new approach to the application of theorem proving to problem solving",
   "found_year": 1971,
-  "score": 1.0
+  "score": 1
  },
  "http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter28_Modeling_Perception_and_Awareness_in_Tom_Clancy's_Splinter_Cell_Blacklist.pdf": {
   "ok": true,
@@ -9929,7 +9929,7 @@
   "how": "crossref",
   "found_title": "The synthesis and rendering of eroded fractal terrains",
   "found_year": 1989,
-  "score": 1.0
+  "score": 1
  },
  "http://digestingduck.blogspot.com/2010/03/simple-stupid-funnel-algorithm.html": {
   "ok": true,
@@ -9944,7 +9944,7 @@
   "how": "crossref",
   "found_title": "Reciprocal n-Body Collision Avoidance",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/id-Software/Quake/blob/master/WinQuake/cvar.c": {
   "ok": false,
@@ -10824,7 +10824,7 @@
   "how": "crossref",
   "found_title": "Continuous Shading of Curved Surfaces",
   "found_year": 1971,
-  "score": 1.0
+  "score": 1
  },
  "https://advances.realtimerendering.com/s2015/Stochastic%20Screen-Space%20Reflections.pptx": {
   "ok": true,
@@ -11640,7 +11640,7 @@
   "how": "crossref",
   "found_title": "Color harmonization",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs": {
   "ok": true,
@@ -14392,21 +14392,21 @@
   "how": "crossref",
   "found_title": "Decision making and the avoidance of cognitive demand.",
   "found_year": 2010,
-  "score": 1.0
+  "score": 1
  },
  "10.1080/13546783.2016.1141798": {
   "ok": true,
   "how": "crossref",
   "found_title": "Insight solutions are correct more often than analytic solutions",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "10.1093/jla/laaa006": {
   "ok": true,
   "how": "crossref",
   "found_title": "Shining a Light on Dark Patterns",
   "found_year": 2021,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1025756/": {
   "ok": true,
@@ -14645,14 +14645,14 @@
   "how": "crossref",
   "found_title": "The effects of choice on intrinsic motivation and related outcomes: A meta-analysis of research findings.",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "10.1037/0096-1523.24.3.830": {
   "ok": true,
   "how": "crossref",
   "found_title": "On the relations between seen objects and components of potential actions.",
   "found_year": 1998,
-  "score": 1.0
+  "score": 1
  },
  "https://www.designer-notes.com/game-developer-column-8-turn-based-vs-real-time/": {
   "ok": true,
@@ -15413,7 +15413,7 @@
   "how": "crossref",
   "found_title": "Exploring the \"planning fallacy\": Why people underestimate their task completion times.",
   "found_year": 1994,
-  "score": 1.0
+  "score": 1
  },
  "https://docs.godotengine.org/en/stable/tutorials/best_practices/version_control_systems.html": {
   "ok": true,
@@ -15548,14 +15548,14 @@
   "how": "crossref",
   "found_title": "What went right and what went wrong",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "10.1080/01449290500330448": {
   "ok": true,
   "how": "crossref",
   "found_title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://www.esrb.org/ratings-guide/": {
   "ok": true,
@@ -15642,7 +15642,7 @@
   "how": "crossref",
   "found_title": "An empirical study of early access games on the Steam platform",
   "found_year": 2017,
-  "score": 1.0
+  "score": 1
  },
  "https://partner.steamgames.com/doc/gettingstarted/contentsurvey": {
   "ok": true,
@@ -15879,7 +15879,7 @@
   "how": "crossref",
   "found_title": "Telling more than we can know: Verbal reports on mental processes.",
   "found_year": 1977,
-  "score": 1.0
+  "score": 1
  },
  "https://partner.steamgames.com/doc/steamdeck/recommendations": {
   "ok": true,
@@ -16037,7 +16037,7 @@
   "how": "crossref",
   "found_title": "FusionRender: Harnessing WebGPU's Power for Enhanced Graphics Performance on Web Browsers",
   "found_year": 2024,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1020349/Avoiding-Catastrophic-Performance-Loss-Detecting": {
   "ok": true,
@@ -16076,7 +16076,7 @@
   "how": "crossref",
   "found_title": "A real-time garbage collector with low overhead and consistent utilization",
   "found_year": 2003,
-  "score": 1.0
+  "score": 1
  },
  "https://www.lua.org/wshop18/Ierusalimschy.pdf": {
   "ok": true,
@@ -16155,7 +16155,7 @@
   "how": "crossref",
   "found_title": "Eye guidance in natural vision: Reinterpreting salience",
   "found_year": 2011,
-  "score": 1.0
+  "score": 1
  },
  "https://technology.riotgames.com/news/valorant-shaders-and-gameplay-clarity": {
   "ok": true,
@@ -16186,7 +16186,7 @@
   "how": "crossref",
   "found_title": "Measuring visual clutter",
   "found_year": 2007,
-  "score": 1.0
+  "score": 1
  },
  "http://www.davidshaver.net/DShaver_Invisible_Intuition_DirectorsCut.pdf": {
   "ok": true,
@@ -16217,7 +16217,7 @@
   "how": "crossref",
   "found_title": "Image enhancement by unsharp masking the depth buffer",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1025179/Level-Design-Workshop-Invisible-Intuition": {
   "ok": true,
@@ -16248,7 +16248,7 @@
   "how": "crossref",
   "found_title": "Perception of shape from shading",
   "found_year": 1988,
-  "score": 1.0
+  "score": 1
  },
  "https://www.worldofleveldesign.com/categories/ue5/guide-to-scale-dimensions-proportions.php": {
   "ok": true,
@@ -16347,25 +16347,27 @@
   "page_title": null
  },
  "https://designstudiopress.com/products/framed-ink": {
-  "ok": false,
+  "ok": true,
   "how": "http",
-  "status": 429,
+  "status": 200,
   "final": "https://designstudiopress.com/products/framed-ink",
-  "blocked": true
+  "blocked": false,
+  "page_title": "Framed Ink &ndash; Design Studio Press"
  },
  "https://designstudiopress.com/products/how-to-draw": {
-  "ok": false,
+  "ok": true,
   "how": "http",
-  "status": 429,
+  "status": 200,
   "final": "https://designstudiopress.com/products/how-to-draw",
-  "blocked": true
+  "blocked": false,
+  "page_title": "How To Draw &ndash; Design Studio Press"
  },
  "10.1523/JNEUROSCI.20-17-06594.2000": {
   "ok": true,
   "how": "crossref",
   "found_title": "Coding of Border Ownership in Monkey Visual Cortex",
   "found_year": 2000,
-  "score": 1.0
+  "score": 1
  },
  "http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/billboards/": {
   "ok": true,
@@ -16491,7 +16493,7 @@
   "how": "crossref",
   "found_title": "Capture Point: A Step toward Humanoid Push Recovery",
   "found_year": 2006,
-  "score": 1.0
+  "score": 1
  },
  "https://www.pcgamer.com/overwatchs-high-bandwidth-update-is-live-heres-a-rundown-of-what-it-means/": {
   "ok": true,
@@ -16998,7 +17000,7 @@
   "how": "crossref",
   "found_title": "A comparative study of navigation meshes",
   "found_year": 2016,
-  "score": 1.0
+  "score": 1
  },
  "https://www.youtube.com/watch?v=HCnZhs-92j0": {
   "ok": true,
@@ -17013,14 +17015,14 @@
   "how": "crossref",
   "found_title": "The many faces of publish/subscribe",
   "found_year": 2003,
-  "score": 1.0
+  "score": 1
  },
  "10.1109/VR.2009.4811022": {
   "ok": true,
   "how": "crossref",
   "found_title": "Efficient Large-Scale Sweep and Prune Methods with AABB Insertion and Removal",
   "found_year": 2009,
-  "score": 1.0
+  "score": 1
  },
  "https://digitalcommons.calpoly.edu/csse_fac/34": {
   "ok": true,
@@ -17051,7 +17053,7 @@
   "how": "crossref",
   "found_title": "Cheat-proof playout for centralized and distributed online games",
   "found_year": null,
-  "score": 1.0
+  "score": 1
  },
  "https://arxiv.org/abs/2210.16471": {
   "ok": true,
@@ -17098,7 +17100,7 @@
   "how": "crossref",
   "found_title": "Cambria",
   "found_year": 2021,
-  "score": 1.0
+  "score": 1
  },
  "https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-pillai.pdf": {
   "ok": true,
@@ -17145,7 +17147,7 @@
   "how": "crossref",
   "found_title": "The pitfalls of verifying floating-point computations",
   "found_year": 2008,
-  "score": 1.0
+  "score": 1
  },
  "https://www.gdcvault.com/play/1015714/In-Game-Debugging-and-Visualization": {
   "ok": true,
@@ -18666,7 +18668,7 @@
   "how": "crossref",
   "found_title": "Tracery: An Author-Focused Generative Text Tool",
   "found_year": 2015,
-  "score": 1.0
+  "score": 1
  },
  "https://emshort.blog/2016/09/21/bowls-of-oatmeal-and-text-generation/": {
   "ok": true,
@@ -19055,7 +19057,7 @@
   "how": "crossref",
   "found_title": "Decoupled Fallback: A Portable Single-Pass GPU Scan",
   "found_year": 2025,
-  "score": 1.0
+  "score": 1
  },
  "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot": {
   "ok": true,
@@ -26203,5 +26205,936 @@
   "final": "https://howtomarketagame.com/2023/01/18/how-a-pixel-art-shooter-achieved-a-million-dollar-launch-the-zero-sievert-story/",
   "blocked": false,
   "page_title": "How a pixel art shooter achieved a million dollar launch (the ZERO Sievert story) &#8211; How To Market A Game"
+ },
+ "https://colorbrewer2.org/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://colorbrewer2.org/",
+  "blocked": false,
+  "page_title": "ColorBrewer: Color Advice for Maps"
+ },
+ "https://en.wikipedia.org/wiki/Bauhaus": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Bauhaus",
+  "blocked": false,
+  "page_title": "Bauhaus - Wikipedia"
+ },
+ "https://drawpaintacademy.com/how-to-paint-under-different-light-sources/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://drawpaintacademy.com/how-to-paint-under-different-light-sources/",
+  "blocked": false,
+  "page_title": "Color And Light - How To Paint Under Different Light Sources"
+ },
+ "https://en.wikipedia.org/wiki/Checker_shadow_illusion": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Checker_shadow_illusion",
+  "blocked": false,
+  "page_title": "Checker shadow illusion - Wikipedia"
+ },
+ "https://www.handprint.com/HP/WCL/color12.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.handprint.com/HP/WCL/color13.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://drawabox.com/lesson/1": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://drawabox.com/lesson/1",
+  "blocked": false,
+  "page_title": "Drawabox"
+ },
+ "https://dl.acm.org/doi/10.1145/3822301.3822304": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://dl.acm.org/doi/10.1145/3822301.3822304",
+  "blocked": true
+ },
+ "https://www.nngroup.com/articles/principles-visual-design/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.nngroup.com/articles/principles-visual-design/",
+  "blocked": false,
+  "page_title": "5 Principles of Visual Design in UX - NN/G"
+ },
+ "https://help.steampowered.com/faqs/view/0688-7692-4D5A-1935": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935",
+  "blocked": false,
+  "page_title": "Steam Support :: Dota 2 Workshop - Character Art Guide"
+ },
+ "https://www.handprint.com/HP/WCL/tech10.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+  "blocked": false,
+  "page_title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization - PMC"
+ },
+ "https://doi.org/10.1111/j.1467-9280.2008.02127.x": {
+  "ok": false,
+  "how": "http",
+  "status": 403,
+  "final": "https://doi.org/10.1111/j.1467-9280.2008.02127.x",
+  "blocked": true
+ },
+ "https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf": {
+  "ok": false,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.leagueoflegends.com/pt-br/",
+  "blocked": false,
+  "why": "redirected to a shallower page on another host; article probably removed",
+  "page_title": "League of Legends"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/",
+  "blocked": false,
+  "page_title": "Aesthetic response to color combinations: preference, harmony, and similarity - PMC"
+ },
+ "https://www.khanacademy.org/computing/pixar": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.khanacademy.org/computing/pixar",
+  "blocked": false,
+  "page_title": "Client Challenge"
+ },
+ "https://bottosson.github.io/posts/colorpicker/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://bottosson.github.io/posts/colorpicker/",
+  "blocked": false,
+  "page_title": "Two new color spaces for color picking - Okhsv and Okhsl"
+ },
+ "https://fonts.google.com/knowledge": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://fonts.google.com/knowledge",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://gurneyjourney.blogspot.com/2008/02/from-mask-to-palette.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gurneyjourney.blogspot.com/2008/02/from-mask-to-palette.html",
+  "blocked": false,
+  "page_title": "Gurney Journey: From Mask to Palette"
+ },
+ "https://www.handprint.com/HP/WCL/perspect1.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://ciechanow.ski/color-spaces/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ciechanow.ski/color-spaces/",
+  "blocked": false,
+  "page_title": "Color Spaces – Bartosz Ciechanowski"
+ },
+ "https://iquilezles.org/articles/palettes/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://iquilezles.org/articles/palettes/",
+  "blocked": false,
+  "page_title": "Inigo Quilez :: computer graphics, maths, shaders, fractals, demoscene"
+ },
+ "https://www.ctrlpaint.com/library": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.ctrlpaint.com/library",
+  "blocked": false,
+  "page_title": "Free Video Library &mdash; Ctrl+Paint - Digital Painting Simplified"
+ },
+ "https://m3.material.io/foundations/layout/understanding-layout/spacing": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://m3.material.io/foundations/layout/grids-spacing/spacing",
+  "blocked": false,
+  "page_title": "Grids & spacing – Material Design 3"
+ },
+ "https://en.wikipedia.org/wiki/Swiss_Style_(design)": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Swiss_Style_(design)",
+  "blocked": false,
+  "page_title": "Swiss Style (design) - Wikipedia"
+ },
+ "https://ciechanow.ski/lights-and-shadows/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://ciechanow.ski/lights-and-shadows/",
+  "blocked": false,
+  "page_title": "Lights and Shadows – Bartosz Ciechanowski"
+ },
+ "https://www.nngroup.com/articles/gestalt-proximity/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.nngroup.com/articles/gestalt-proximity/",
+  "blocked": false,
+  "page_title": "Proximity Principle in Visual Design - NN/G"
+ },
+ "https://practicaltypography.com/summary-of-key-rules.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://practicaltypography.com/summary-of-key-rules.html",
+  "blocked": false,
+  "page_title": "Summary of key rules | Butterick’s Practical Typography"
+ },
+ "https://www.illustrationhistory.org/essays/pyle-as-a-picture-maker": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.illustrationhistory.org/essays/pyle-as-a-picture-maker",
+  "blocked": false,
+  "page_title": "Pyle as a Picture Maker - Illustration History"
+ },
+ "https://gdcvault.com/play/1023707/The-Art-of": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1023707/The-Art-of",
+  "blocked": false,
+  "page_title": "GDC Vault - The Art of Firewatch"
+ },
+ "http://www.huevaluechroma.com/021.php": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "http://www.huevaluechroma.com/021.php",
+  "blocked": false,
+  "page_title": "The Dimensions of Colour, specular and diffuse reflection, interface"
+ },
+ "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation",
+  "blocked": false,
+  "page_title": "Twelve basic principles of animation - Wikipedia"
+ },
+ "https://gdcvault.com/play/1024268/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1024268/",
+  "blocked": false,
+  "page_title": "GDC Vault - The Art of 'Overwatch': Evolving a Legacy"
+ },
+ "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "blocked": false,
+  "page_title": "Understanding Formal Analysis"
+ },
+ "https://www.tate.org.uk/art/art-terms": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.tate.org.uk/art/art-terms",
+  "blocked": false,
+  "page_title": "Art Terms | Tate"
+ },
+ "https://pixeljoint.com/forum/forum_posts.asp?TID=11299": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+  "blocked": false,
+  "page_title": "Pixel Joint Forum: The Pixel Art Tutorial"
+ },
+ "https://arxiv.org/abs/2002.06260": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2002.06260",
+  "blocked": false,
+  "page_title": "[2002.06260] Why Do Line Drawings Work? A Realism Hypothesis"
+ },
+ "http://www.huevaluechroma.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "http://www.huevaluechroma.com/",
+  "blocked": false,
+  "page_title": "The Dimensions of Colour, modern colour theory"
+ },
+ "https://clauswilke.com/dataviz/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://clauswilke.com/dataviz/",
+  "blocked": false,
+  "page_title": "Fundamentals of Data Visualization"
+ },
+ "https://www.handprint.com/HP/WCL/color11.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.gutenberg.org/ebooks/50572": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gutenberg.org/ebooks/50572",
+  "blocked": false,
+  "page_title": "Goethe's Theory of Colours by Johann Wolfgang von Goethe | Project Gutenberg"
+ },
+ "https://en.wikipedia.org/wiki/Zone_System": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Zone_System",
+  "blocked": false,
+  "page_title": "Zone System - Wikipedia"
+ },
+ "https://the12principles.tumblr.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://the12principles.tumblr.com/",
+  "blocked": false,
+  "page_title": "THE ILLUSION OF LIFE"
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/16913943/": {
+  "ok": true,
+  "how": "http",
+  "status": 203,
+  "final": "https://pubmed.ncbi.nlm.nih.gov/16913943/",
+  "blocked": false,
+  "page_title": "pubmed.ncbi.nlm.nih.gov"
+ },
+ "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+  "blocked": false,
+  "page_title": "Visual Hierarchy in UX: Definition - NN/G"
+ },
+ "https://practicaltypography.com/typography-in-ten-minutes.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://practicaltypography.com/typography-in-ten-minutes.html",
+  "blocked": false,
+  "page_title": "Typography in ten minutes | Butterick’s Practical Typography"
+ },
+ "https://gdcvault.com/play/1020552/The-Art-of-The-Witness": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gdcvault.com/play/1020552/The-Art-of-The-Witness",
+  "blocked": false,
+  "page_title": "GDC Vault - The Art of The Witness"
+ },
+ "https://gamedeveloper.com/design/how-to-reduce-visual-confusion-in-your-game": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gamedeveloper.com/design/how-to-reduce-visual-confusion-in-your-game",
+  "blocked": false,
+  "page_title": "How to Reduce Visual Confusion in Your Game"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689/",
+  "blocked": false,
+  "page_title": "Do observers like curvature or do they dislike angularity? - PMC"
+ },
+ "https://en.wikipedia.org/wiki/Bouba/kiki_effect": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Bouba/kiki_effect",
+  "blocked": false,
+  "page_title": "Bouba/kiki effect - Wikipedia"
+ },
+ "https://en.wikipedia.org/wiki/Munsell_color_system": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Munsell_color_system",
+  "blocked": false,
+  "page_title": "Munsell color system - Wikipedia"
+ },
+ "https://www.refactoringui.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://refactoringui.com/",
+  "blocked": false,
+  "page_title": "Refactoring UI"
+ },
+ "https://www.gdcvault.com/play/1017799/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gdcvault.com/play/1017799/",
+  "blocked": false,
+  "page_title": "GDC Vault - The Art of Journey"
+ },
+ "https://www.joshwcomeau.com/css/make-beautiful-gradients/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.joshwcomeau.com/css/make-beautiful-gradients/",
+  "blocked": false,
+  "page_title": "Make Beautiful Gradients in CSS (with linear-gradient, radial-gradient, or conic-gradient) • Josh W. Comeau"
+ },
+ "https://www.studiobinder.com/blog/three-point-lighting-setup/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.studiobinder.com/blog/three-point-lighting-setup/",
+  "blocked": false,
+  "page_title": "Three-Point Video Lighting: Key, Fill, &#038; Backlight Setup Guide"
+ },
+ "https://gurneyjourney.blogspot.com/2022/05/color-wheel-masking-basics.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gurneyjourney.blogspot.com/2022/05/color-wheel-masking-basics.html",
+  "blocked": false,
+  "page_title": "Gurney Journey: Color Wheel Masking Basics"
+ },
+ "https://www.nngroup.com/articles/color-enhance-design/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.nngroup.com/articles/color-enhance-design/",
+  "blocked": false,
+  "page_title": "Using Color to Enhance Your Design - NN/G"
+ },
+ "https://en.wikipedia.org/wiki/Color_grading": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Color_grading",
+  "blocked": false,
+  "page_title": "Color grading - Wikipedia"
+ },
+ "https://www.gutenberg.org/ebooks/26638": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gutenberg.org/ebooks/26638",
+  "blocked": false,
+  "page_title": "Pictorial Composition and the Critical Judgment of Pictures by Henry Rankin Poore | Project Gutenberg"
+ },
+ "https://eprints.whiterose.ac.uk/id/eprint/169496/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://eprints.whiterose.ac.uk/id/eprint/169496/",
+  "blocked": false,
+  "page_title": "Universal Patterns in Color-Emotion Associations Are Further Shaped by Linguistic and Geographic Proximity - White Rose "
+ },
+ "https://gurneyjourney.blogspot.com/2011/09/part-3-gamut-masking-method.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://gurneyjourney.blogspot.com/2011/09/part-3-gamut-masking-method.html",
+  "blocked": false,
+  "page_title": "Gurney Journey: Part 3, Gamut Masking Method"
+ },
+ "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+  "blocked": false,
+  "page_title": "Interaction of Color"
+ },
+ "https://www.gutenberg.org/ebooks/45410": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gutenberg.org/ebooks/45410",
+  "blocked": false,
+  "page_title": "Composition by Arthur W. Dow | Project Gutenberg"
+ },
+ "https://www.routledge.com/The-Visual-Story-Creating-the-Visual-Structure-of-Film-TV-and-Digital/Block/p/book/9781138014152": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.routledge.com/The-Visual-Story-Creating-the-Visual-Structure-of-Film-TV-and-Digital/Block/p/book/9781138014152",
+  "blocked": false,
+  "page_title": "The Visual Story: Creating the Visual Structure of Film, TV, and Digit"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787369": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787369",
+  "blocked": false,
+  "page_title": "Checking your browser - reCAPTCHA"
+ },
+ "https://www.gutenberg.org/ebooks/14264": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.gutenberg.org/ebooks/14264",
+  "blocked": false,
+  "page_title": "The Practice and Science of Drawing by Harold Speed | Project Gutenberg"
+ },
+ "https://pub.inf-cv.uni-jena.de/bib/Amirshahi_2013_ROT": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pub.inf-cv.uni-jena.de/bib/Amirshahi_2013_ROT",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://line-of-action.com/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://line-of-action.com/",
+  "blocked": false,
+  "page_title": "Line of Action"
+ },
+ "https://quickposes.com/en": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://quickposes.com/en",
+  "blocked": false,
+  "page_title": "Quickposes: free image library and gesture drawing tool for artists"
+ },
+ "https://openlibrary.org/works/OL12164892W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Drawing on the Right Side of the Brain"
+ },
+ "https://openlibrary.org/works/OL3106695W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Grid Systems in Graphic Design"
+ },
+ "https://openlibrary.org/works/OL15178362W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Photographer's Eye"
+ },
+ "https://openlibrary.org/works/OL276032W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Understanding Comics"
+ },
+ "https://en.wikipedia.org/wiki/Contrapposto": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Contrapposto",
+  "blocked": false,
+  "page_title": "Contrapposto - Wikipedia"
+ },
+ "https://drawabox.com/lesson/250boxes": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://drawabox.com/lesson/250boxes",
+  "blocked": false,
+  "page_title": "Drawabox"
+ },
+ "https://en.wikipedia.org/wiki/Facial_Action_Coding_System": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Facial_Action_Coding_System",
+  "blocked": false,
+  "page_title": "Facial Action Coding System - Wikipedia"
+ },
+ "https://en.wikipedia.org/wiki/Subsurface_scattering": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Subsurface_scattering",
+  "blocked": false,
+  "page_title": "Subsurface scattering - Wikipedia"
+ },
+ "https://openlibrary.org/works/OL11359032W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Drawing the Head and Hands"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC3170917": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3170917",
+  "blocked": false,
+  "page_title": "Checking your browser - reCAPTCHA"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526639": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526639",
+  "blocked": false,
+  "page_title": "Checking your browser - reCAPTCHA"
+ },
+ "https://plato.stanford.edu/entries/aesthetic-judgment/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+  "blocked": false,
+  "page_title": "Aesthetic Judgment (Stanford Encyclopedia of Philosophy)"
+ },
+ "https://www.nature.com/news/2006/060109/full/news060109-13.html": {
+  "ok": false,
+  "how": "http",
+  "status": 503,
+  "final": "https://www.nature.com/news/2006/060109/full/news060109-13.html",
+  "blocked": true
+ },
+ "https://openlibrary.org/works/OL8152795W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Force"
+ },
+ "https://openlibrary.org/works/OL8481890W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Vision and Art"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095118": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095118",
+  "blocked": false,
+  "page_title": "Checking your browser - reCAPTCHA"
+ },
+ "https://openlibrary.org/works/OL980214W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art and Visual Perception"
+ },
+ "https://openlibrary.org/works/OL11359038W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Creative Illustration"
+ },
+ "https://openlibrary.org/works/OL24341734W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as How to Render"
+ },
+ "https://realismtoday.com/painting-shadows-warmer-cooler/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://realismtoday.com/painting-shadows-warmer-cooler/",
+  "blocked": false,
+  "page_title": "Does Warmer Light Have Cooler Shadows? - Realism Today"
+ },
+ "https://openlibrary.org/works/OL2732683W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Picture This"
+ },
+ "https://openlibrary.org/works/OL14935263W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Imaginative Realism"
+ },
+ "https://en.wikipedia.org/wiki/Aerial_perspective": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Aerial_perspective",
+  "blocked": false,
+  "page_title": "Aerial perspective - Wikipedia"
+ },
+ "https://en.wikipedia.org/wiki/Fresnel_equations": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Fresnel_equations",
+  "blocked": false,
+  "page_title": "Fresnel equations - Wikipedia"
+ },
+ "https://en.wikipedia.org/wiki/Japonisme": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Japonisme",
+  "blocked": false,
+  "page_title": "Japonisme - Wikipedia"
+ },
+ "https://physicallybased.info/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://physicallybased.info/",
+  "blocked": false,
+  "page_title": "Physically Based - The PBR values database"
+ },
+ "https://en.wikipedia.org/wiki/Impressionism": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Impressionism",
+  "blocked": false,
+  "page_title": "Impressionism - Wikipedia"
+ },
+ "https://saint11.org/blog/pixel-art-tutorials/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://saint11.org/blog/pixel-art-tutorials/",
+  "blocked": false,
+  "page_title": "Redirecting to https://saint11.art"
+ },
+ "https://link.springer.com/article/10.3758/s13421-013-0371-0": {
+  "ok": false,
+  "how": "http",
+  "status": 503,
+  "final": "https://link.springer.com/article/10.3758/s13421-013-0371-0",
+  "blocked": true
+ },
+ "https://pages.ucsd.edu/~pwinkielman/reber-schwarz-winkielman-beauty-PSPR-2004.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pages.ucsd.edu/~pwinkielman/reber-schwarz-winkielman-beauty-PSPR-2004.pdf",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://michafrar.gumroad.com/l/pixel-logic": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://michafrar.gumroad.com/l/pixel-logic",
+  "blocked": false,
+  "page_title": "Pixel Logic - A Guide to Pixel Art"
+ },
+ "https://drawabox.com/lesson/0/2": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://drawabox.com/lesson/0/2",
+  "blocked": false,
+  "page_title": "Drawabox"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745/",
+  "blocked": false,
+  "page_title": "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe &amp; Tesch-Römer (1993) - PMC"
+ },
+ "https://arxiv.org/abs/2502.11989": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2502.11989",
+  "blocked": false,
+  "page_title": "[2502.11989] Characterizing Photorealism and Artifacts in Diffusion Model-Generated Images"
+ },
+ "https://arxiv.org/abs/2402.03214": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://arxiv.org/abs/2402.03214",
+  "blocked": false,
+  "page_title": "[2402.03214] Organic or Diffused: Can We Distinguish Human Art from AI-generated Images?"
+ },
+ "https://research.google.com/pubs/archive/38315.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/38315.pdf",
+  "blocked": false,
+  "page_title": null
+ },
+ "https://insight.kellogg.northwestern.edu/article/ai-photos-identification": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://insight.kellogg.northwestern.edu/article/ai-photos-identification",
+  "blocked": false,
+  "page_title": "5 Telltale Signs That a Photo Is AI-generated"
+ },
+ "https://openlibrary.org/works/OL16945002W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Figure Drawing"
+ },
+ "https://openlibrary.org/works/OL181332W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Figure Drawing for All It's Worth"
+ },
+ "https://practicaltypography.com/line-length.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://practicaltypography.com/line-length.html",
+  "blocked": false,
+  "page_title": "Line length | Butterick’s Practical Typography"
+ },
+ "https://openlibrary.org/works/OL4480183W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Artist's Complete Guide to Facial Expression"
+ },
+ "https://www.joshwcomeau.com/css/designing-shadows/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.joshwcomeau.com/css/designing-shadows/",
+  "blocked": false,
+  "page_title": "Designing Beautiful Shadows in CSS • Josh W. Comeau"
+ },
+ "https://openlibrary.org/works/OL686192W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art and Illusion"
+ },
+ "https://m3.material.io/styles/color/overview": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://m3.material.io/styles/color/overview",
+  "blocked": false,
+  "page_title": "Material Design"
+ },
+ "https://m2.material.io/design/environment/elevation.html": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://m2.material.io/design/environment/elevation.html",
+  "blocked": false,
+  "page_title": "Material Design"
+ },
+ "https://type.method.ac/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://type.method.ac/",
+  "blocked": false,
+  "page_title": "Kern Type"
+ },
+ "https://drawpaintacademy.com/edges/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://drawpaintacademy.com/edges/",
+  "blocked": false,
+  "page_title": "Edges in Art - Everything You Need to Know - Draw Paint Academy"
+ },
+ "https://en.wikipedia.org/wiki/Notan": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://en.wikipedia.org/wiki/Notan",
+  "blocked": false,
+  "page_title": "Notan - Wikipedia"
+ },
+ "https://www.studiobinder.com/blog/what-is-chiaroscuro-definition-examples/": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://www.studiobinder.com/blog/what-is-chiaroscuro-definition-examples/",
+  "blocked": false,
+  "page_title": "What is Chiaroscuro in Film? Definition, Techniques, &amp; Examples"
+ },
+ "https://openlibrary.org/works/OL3522297W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Painting with Light"
+ },
+ "https://openlibrary.org/works/OL16489931W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Steal Like an Artist"
+ },
+ "https://openlibrary.org/works/OL686193W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Story of Art"
+ },
+ "https://openlibrary.org/works/OL3936078W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art & Fear"
+ },
+ "https://openlibrary.org/works/OL4496831W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Art Spirit"
+ },
+ "https://openlibrary.org/works/OL1980231W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Ways of Seeing"
+ },
+ "https://openlibrary.org/works/OL854086W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Elements of Typographic Style"
+ },
+ "https://openlibrary.org/works/OL2969855W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Thinking with Type"
+ },
+ "https://openlibrary.org/works/OL2824012W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Visual Display of Quantitative Information"
+ },
+ "https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf": {
+  "ok": true,
+  "how": "http",
+  "status": 200,
+  "final": "https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf",
+  "blocked": false,
+  "page_title": null
  }
 }

@@ -1,6 +1,6 @@
 # Value grouping
 
-Also called: value structure, grayscale test, squint test, tonal values, visual hierarchy, focal point, landmark contrast, value study, notan, luminance contrast, desaturate to check contrast.
+Also called: value structure, grayscale test, squint test, tonal values, visual hierarchy, focal point, landmark contrast, value study, notan, luminance contrast, desaturate to check contrast, value, tone, lightness, grayscale check.
 
 Make the exit easy to spot even in grayscale. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/value-grouping/
 
@@ -8,6 +8,9 @@ Make the exit easy to spot even in grayscale. Background for people (explanation
 
 - Exit blends into scenery
 - Players miss the objective
+- looks flat
+- looks muddy
+- character blends into the background
 
 ## Use it when
 
@@ -44,7 +47,7 @@ Sort the scene into three groups of lightness: dark, middle and light. Start wit
 
 ## Traps
 
-Giving every decorative light the same contrast as the goal.
+Giving every decorative light the same contrast as the goal. Choosing colors by hue and never checking lightness: pure red and mid green can be the same gray. Shading every object from black to white, so every object has the same range as every other. Checking with a "desaturate" filter that ignores how bright each hue looks; use a luminosity or perceptual conversion.
 
 ## In VR
 
@@ -58,6 +61,8 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Color and Light: A Guide for the Realist Painter](https://gurneyjourney.blogspot.com/) (James Gurney, 2010, Chapter 2, Light and Form & Value Grouping). James Gurney's classic demonstration that clear light/dark value masses carry readability before color.
 - [Illustrative Rendering in Team Fortress 2](https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf) (Jason Mitchell, Moby Francke, Dhabih Eng, 2007, Section 4.3, Texture Painting). Explains why the world uses mostly muted colors and little fine detail: so that lightness can lead the eye to what matters.
 - [Segregation of Form, Color, Movement, and Depth: Anatomy, Physiology, and Perception](https://doi.org/10.1126/science.3283936) (Margaret Livingstone, David Hubel, 1988, Magnocellular vs parvocellular pathways). Explains why human vision reads depth, motion and figure-ground primarily from luminance contrast rather than hue.
+- [Tonal value](https://www.handprint.com/HP/WCL/color11.html) (Bruce MacEvoy, handprint). A deep, practical page on tonal value and how to judge it.
+- [Vision and Art: The Biology of Seeing](https://openlibrary.org/works/OL8481890W) (Margaret Livingstone, 2002). Why the brain gets depth and form from luminance.
 
 Shipped games:
 

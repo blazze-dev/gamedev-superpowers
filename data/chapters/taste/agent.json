@@ -1,0 +1,125 @@
+{
+ "practice-that-works": {
+  "prompt": "Plan sessions of 15-25 minutes with one named target, a reference and a comparison step. Interleave topics across the week; reserve half the time for free work.",
+  "symptoms": [
+   "how do I practice art",
+   "not improving"
+  ],
+  "engines": {
+   "unity": "Keep one small practice scene with a fixed camera. Light it again each week with one aim, and save a dated screenshot.",
+   "unreal": "Keep one small practice level with a fixed camera. Light it again each week with one aim, and save a dated screenshot.",
+   "godot": "Keep one small practice scene with a fixed camera. Light it again each week with one aim, and save a dated screenshot."
+  },
+  "vr": "Practice in the headset from time to time. Scale and light at arm’s length are skills of their own.",
+  "avoid": "Do not prescribe volume without feedback.",
+  "verify": "Each session leaves one dated piece and one written observation.",
+  "terms": [
+   "deliberate practice",
+   "interleaving",
+   "spaced practice",
+   "50% rule"
+  ]
+ },
+ "thumbnails-and-iteration": {
+  "prompt": "Generate 12-20 low-fidelity options varying camera, crop, value plan and placement. Select 3, do grayscale studies, then one color study before any detail.",
+  "symptoms": [
+   "stuck on one idea",
+   "spent hours and it still looks bad"
+  ],
+  "engines": {
+   "unity": "Make 3D thumbnails: move a camera around a gray blockout, save a dozen small screenshots, and choose from the sheet.",
+   "unreal": "Make 3D thumbnails: set a dozen camera bookmarks around a gray blockout, save small screenshots, and choose from the sheet.",
+   "godot": "Make 3D thumbnails: move a camera around a gray CSG blockout, save a dozen small screenshots, and choose from the sheet."
+  },
+  "vr": "Sketch at real scale with boxes, or in a drawing app inside the headset. Paper thumbnails do not show what surrounds you.",
+  "avoid": "Tiny fixes to existing work need no exploration round.",
+  "verify": "Options differ in structure and not only in surface; the final keeps the approved value plan.",
+  "terms": [
+   "thumbnails",
+   "iteration",
+   "value study",
+   "color comp"
+  ]
+ },
+ "giving-critique": {
+  "prompt": "Ask for goal and stage. Give at most 3 points ranked by impact: location, observed effect, likely cause. Offer a fix only as an option.",
+  "symptoms": [
+   "review my art",
+   "how do I give feedback"
+  ],
+  "engines": {
+   "unity": "Look at the work in the build, at the final size and light. A model on a gray background hides the problems that matter.",
+   "unreal": "Look at the work in the build, at the final size and light. A model in the asset editor hides the problems that matter.",
+   "godot": "Look at the work in the running game, at the final size and light. A model in the import preview hides the problems that matter."
+  },
+  "vr": "Pass the headset around before anyone speaks. People who watch the mirror window comment on a different picture.",
+  "avoid": "Do not list every flaw at the sketch stage.",
+  "verify": "Each point is locatable and tied to the goal; tone addresses the work.",
+  "terms": [
+   "critique",
+   "feedback",
+   "crit"
+  ]
+ },
+ "curating": {
+  "prompt": "Before generating variants, fix 3 ranked criteria from the brief. Present a contact sheet at thumbnail size, eliminate by criterion, then compare finalists pairwise with reasons.",
+  "symptoms": [
+   "too many options",
+   "which version is best"
+  ],
+  "engines": {
+   "unity": "Put the finalists in the real screen or level and compare them there, two at a time, with one key to switch.",
+   "unreal": "Put the finalists in the real screen or level and compare them there, two at a time, with one key to switch.",
+   "godot": "Put the finalists in the real screen or scene and compare them there, two at a time, with one key to switch."
+  },
+  "vr": "Do the last comparison in the headset. The most detailed version often loses there to the calmest one.",
+  "avoid": "Do not optimize for detail or polish alone.",
+  "verify": "Final choice cites the criteria; rejected finalists have one-line reasons.",
+  "terms": [
+   "curation",
+   "selection",
+   "contact sheet"
+  ]
+ },
+ "directing-with-words": {
+  "prompt": "Translate vague wishes into parameters: camera, composition, light (direction, softness, ratio), value plan, palette (dominant, accent), material, exclusions. Change one parameter per iteration.",
+  "symptoms": [
+   "how to prompt images",
+   "AI does not give me what I want"
+  ],
+  "engines": {
+   "unity": "Attach a gray blockout screenshot from the game camera to the brief. It fixes camera, scale and light better than words.",
+   "unreal": "Attach a gray blockout screenshot from the game camera to the brief. It fixes camera, scale and light better than words.",
+   "godot": "Attach a gray blockout screenshot from the game camera to the brief. It fixes camera, scale and light better than words."
+  },
+  "vr": "State the viewing distance and the real size in the brief. Without them, detail lands at the wrong scale.",
+  "avoid": "Avoid prompts based on named living artists.",
+  "verify": "Each instruction refers to a property that can be measured or pointed at.",
+  "terms": [
+   "art brief",
+   "prompting",
+   "visual vocabulary"
+  ]
+ },
+ "ai-default-look": {
+  "prompt": "Before delivering generated visuals, audit defaults: centered subject, uniform detail, backlight glow, teal/orange, lens flare, uniform sharpness. Change at least three with a stated reason.",
+  "symptoms": [
+   "looks AI generated",
+   "AI slop",
+   "generic image"
+  ],
+  "engines": {
+   "unity": "Give generated placeholders their own folder and label, and have a build script list the ones that are still in use before release.",
+   "unreal": "Give generated placeholders their own folder, and use the Reference Viewer to list the ones still in use before release.",
+   "godot": "Give generated placeholders their own folder, and have a tool script list the ones still in use before release."
+  },
+  "vr": "Generated textures often have light painted in, which disagrees with the real light as the player moves. Flatten it or repaint it.",
+  "avoid": "Do not present AI detection from visual signs as proof.",
+  "verify": "Detail density map is uneven; light direction is consistent; no unexplained objects.",
+  "terms": [
+   "AI artifacts",
+   "generic aesthetics",
+   "default look"
+  ]
+ }
+}

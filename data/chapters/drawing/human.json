@@ -1,0 +1,372 @@
+[
+ {
+  "slug": "line-quality",
+  "num": "584",
+  "name": "Line quality",
+  "title": "Line quality and line weight in drawing",
+  "level": "intro",
+  "tagline": "A line has weight, speed and confidence, and all three show",
+  "text": "Two people trace the same circle. One line is hairy, made of many small, nervous strokes. The other is a single sweep. The second looks professional even when it is less accurate. ==Confidence reads before accuracy.==\n\nThe method taught at Drawabox is called ==ghosting==: place your start and end, rehearse the motion in the air from the shoulder, then commit in one stroke. If you miss, you miss. A wobbly line that hits the target looks worse than a smooth one that slips past.\n\nNext comes ==line weight==. A uniform line looks like a technical diagram. Thicken it where a form is in shadow, where it carries weight or where one object passes in front of another. Thin it where the light hits. Keep the changes gradual. The result is depth without a single tone. As for why lines work at all, when the world has no outlines: one recent theory says our eyes read them as if they were a kind of realistic image.",
+  "sections": [
+   [
+    "When to use it",
+    "For drawn sprites, concept sheets, comics and outlined 3D styles. Technical drawings and icons keep one width."
+   ],
+   [
+    "Practice",
+    "Fill a page with ghosted lines between two dots, then a page with ellipses. Ten minutes. Do it as a warm-up before each session.\n\nSay it out loud: \"The line gets heavier under the chin, so the head sits in front of the neck.\""
+   ],
+   [
+    "Common mistakes",
+    "Petting the line with short strokes. Drawing from the wrist for long curves. Outer outline three times thicker everywhere, with no reason."
+   ]
+  ],
+  "related": [
+   [
+    "outline-rendering",
+    "Outlines"
+   ],
+   [
+    "toon-shading",
+    "Toon and cel shading"
+   ],
+   [
+    "gesture",
+    "Gesture"
+   ]
+  ]
+ },
+ {
+  "slug": "build-from-primitives",
+  "num": "585",
+  "name": "Build from simple solids",
+  "title": "Draw and model anything from simple solids",
+  "level": "intro",
+  "tagline": "Everything is a box, a ball, a cylinder or a cone, until you add details",
+  "text": "Modelers start with a cube and artists do as well. A car is two boxes. An arm is a chain of cylinders. A head is a ball with a wedge attached. If you can draw a box and a cylinder at any angle, you can draw nearly anything ==from imagination==, because you are no longer remembering pictures; you are building objects.\n\nThis is called ==construction==. Work from large to small: place the big solids, check their proportions and angles, then cut into them and add on. Details come last and follow the surface of the solids below. An eye sits on a ball. A pocket wraps around a cylinder.\n\nIt has a second payoff. Light on a box is easy: three sides, three values. Once your object is made of simple solids, you know how to light it, since each part behaves like the solid it came from.",
+  "sections": [
+   [
+    "When to use it",
+    "At the start of every model, drawing and blockout, before details. A flat graphic style may skip volume."
+   ],
+   [
+    "Practice",
+    "Break five objects on your desk into three to five primitives each. Draw them at an angle you cannot currently see.\n\nSay it out loud: \"What box does this fit in, and how is that box turned?\""
+   ],
+   [
+    "Common mistakes",
+    "Starting with the outline and hoping it turns into a volume. Adding details before the big forms sit right. Drawing solids so lightly that you ignore them two minutes later."
+   ]
+  ],
+  "related": [
+   [
+    "level-blockout",
+    "Blockouts"
+   ],
+   [
+    "linear-perspective",
+    "Linear perspective"
+   ],
+   [
+    "topology-for-deformation",
+    "Topology for deformation"
+   ]
+  ]
+ },
+ {
+  "slug": "simplification",
+  "num": "586",
+  "name": "Simplify, then exaggerate",
+  "title": "How to simplify and exaggerate a design",
+  "level": "core",
+  "tagline": "Stylizing is deciding what to keep",
+  "text": "Take a photo of a bird and remove detail in steps. Feathers go, then the toes, then the shading. At some point you have five shapes and it is still clearly that bird. One step more and it is just a blob. ==Good simplification stops right before the blob.==\n\nScott McCloud describes a scale from photo to smiley: as a face gets simpler, it stands for more people. Simple is not less work. It is choosing. You need to know what makes this thing itself: the neck of a heron, the hump of a bison.\n\nAfter simplifying, ==exaggerate== those features. Longer neck, bigger hump. Caricature is often recognized faster than a photograph, since it removes the noise and turns up the signal. A usual error is keeping everything and simplifying it all a little, which gives you a poor realistic drawing instead of a strong stylized one.",
+  "sections": [
+   [
+    "When to use it",
+    "When you stylize from photos, when a small sprite is a blur, and when a cartoon version has lost what made it recognizable. Scientific pictures need accuracy."
+   ],
+   [
+    "Practice",
+    "Choose an animal. Draw it in 40 lines, then 20, 10 and 5. The last one is a logo.\n\nSay it out loud: \"You could lose half of these lines, and the gesture would be clearer.\""
+   ],
+   [
+    "Common mistakes",
+    "Simple shapes with realistic eyes stuck on. Removing the one feature that identifies it. The same level of simplification not applied across the entire picture."
+   ]
+  ],
+  "related": [
+   [
+    "shape-language",
+    "Shape language"
+   ],
+   [
+    "what-is-style",
+    "What style is"
+   ],
+   [
+    "level-of-detail",
+    "Level of detail"
+   ]
+  ]
+ },
+ {
+  "slug": "gesture",
+  "num": "587",
+  "name": "Gesture",
+  "title": "Gesture and line of action for strong poses",
+  "level": "core",
+  "tagline": "Draw what the body is doing before you draw the body",
+  "text": "Figure students start with 30-second drawings. In that time you can't draw a person; you can only catch the ==gesture==: the long curve that runs from head to foot and carries the whole action. Everything else hangs on it.\n\nLook for the ==line of action==. In a stiff drawing it is a straight vertical. In a lively one it is a C or an S. Push it a little further than what you see. Reality looks stiff when you copy it exactly, since a still drawing has lost its motion and you need to give some back.\n\nA gesture drawing should look a bit wild. If it is neat, you were drawing contours. The payoff comes later: a careful figure built on a dead gesture stays dead, while a rough figure on a strong gesture looks alive. This works for trees, horses, clouds and folds of cloth as well.",
+  "sections": [
+   [
+    "When to use it",
+    "At the start of every pose, idle and attack key, before you touch fingers or cloth. Guards at attention and robots can be stiff on purpose."
+   ],
+   [
+    "Practice",
+    "Ten minutes on Line of Action or Quickposes: ten poses at 30 seconds, five at one minute. Only long lines. Daily if you can.\n\nSay it out loud: \"There's a clear C-curve from the back foot up to the raised hand.\""
+   ],
+   [
+    "Common mistakes",
+    "Starting with the head and working downward in detail. Straight spines. Parallel limbs, both arms doing the same thing."
+   ]
+  ],
+  "related": [
+   [
+    "silhouette-readability",
+    "Silhouette readability"
+   ],
+   [
+    "keyframe-animation",
+    "From keyframes to poses"
+   ],
+   [
+    "weight-and-balance",
+    "Weight and balance in a pose"
+   ]
+  ]
+ },
+ {
+  "slug": "straights-against-curves",
+  "num": "588",
+  "name": "Straights against curves",
+  "title": "Straights against curves in character design",
+  "level": "core",
+  "tagline": "Bone on one side, muscle on the other",
+  "text": "Draw a leg with two matching curves and you get a sausage. Look at a real leg: the front of the shin is almost straight, the calf bulges on the other side, and the high points are at ==different heights==. One side is structure, the other is flesh.\n\n==Straights against curves== is a favorite of animation designers. A straight side feels firm and fast. A curved side feels soft and full. Set them against each other and a shape gains tension, direction and weight. Two parallel curves cancel out and go limp.\n\nThe same idea makes good letters, cars, vases and logos. As a check, look at both sides of any limb or form. Are they mirror images? Offset them: ==never put two bumps directly opposite each other==. This single fix can turn a balloon animal into an animal.",
+  "sections": [
+   [
+    "When to use it",
+    "When limbs look like sausages and shapes look limp, in characters, creatures, vehicles and logos. Machine parts are often symmetrical by nature."
+   ],
+   [
+    "Practice",
+    "Take photos of five legs or arms. Trace each side with as few straight and curved segments as possible.\n\nSay it out loud: \"Straighten the back of the forearm and let the front carry the curve.\""
+   ],
+   [
+    "Common mistakes",
+    "Snowman arms: symmetrical bulges. All curves, which looks like rubber. All straights, which looks like wood, unless that is your style."
+   ]
+  ],
+  "related": [
+   [
+    "shape-language",
+    "Shape language"
+   ],
+   [
+    "silhouette-readability",
+    "Silhouette readability"
+   ],
+   [
+    "topology-for-deformation",
+    "Topology for deformation"
+   ]
+  ]
+ },
+ {
+  "slug": "linear-perspective",
+  "num": "589",
+  "name": "Linear perspective",
+  "title": "Linear perspective: horizon and vanishing points",
+  "level": "core",
+  "tagline": "Parallel lines meet at eye level, and that explains the rest",
+  "text": "Stand on a straight railway and the rails meet at the horizon. The ==horizon line== is always at the height of your eyes. If you sit down, it goes down with you. Each set of parallel lines runs to its own ==vanishing point==, and for level lines that point sits on the horizon.\n\nFace a wall and one set of lines recedes: ==one point==. Turn to a corner: ==two points==. Look up at a tower and the verticals lean together: ==three points==. These are not different systems. It is one camera, turned.\n\nYou know this as a projection: divide by z. Artists find the same results with a ruler. The practical rules are short. Things above your eye level show you their undersides, things below show their tops. People of your height have their heads on the horizon, at any distance. If boxes look distorted, your vanishing points are usually ==too close together==.",
+  "sections": [
+   [
+    "When to use it",
+    "For painted backgrounds, concept art, fake 3D and UI art that has to sit in a rendered scene. Isometric and naive styles use parallel lines on purpose."
+   ],
+   [
+    "Practice",
+    "Trace the edges of a street photo and extend them until they meet. Draw the horizon. Then add one person at three distances.\n\nSay it out loud: \"His head should touch the horizon if he's as tall as we are. He's a giant or he's floating.\""
+   ],
+   [
+    "Common mistakes",
+    "A different horizon for each object. Vanishing points inside the page for a normal view. Verticals that converge only a tiny bit, which looks like a mistake."
+   ]
+  ],
+  "related": [
+   [
+    "camera-projection",
+    "Cameras and projection"
+   ],
+   [
+    "lens-and-field-of-view",
+    "Lens and field of view"
+   ],
+   [
+    "mode-7",
+    "Mode 7 and the road to the horizon"
+   ]
+  ]
+ },
+ {
+  "slug": "ellipses",
+  "num": "590",
+  "name": "Circles in perspective",
+  "title": "Drawing ellipses: circles in perspective",
+  "level": "core",
+  "tagline": "A wheel seen from the side is an ellipse, and it has rules",
+  "text": "A circle seen at an angle is an ==ellipse==. Cups, wheels, coins, sleeves, planets with rings: they are everywhere, and a wrong one is visible to everybody. Two rules catch nearly all errors.\n\nFirst, an ellipse has round ends. No corners, ever. Beginners draw a lemon, with points at both sides. Second, its ==short axis lines up with the axle==. On a wheel, the narrow direction of the ellipse points along the axle. On a cup, it points up the middle of the cup. Get this right and tilted cylinders suddenly work.\n\n==How open== the ellipse is tells how much you look into the circle. At eye level it is a line. Above or below, it opens. So in one upright glass, the lower rim is rounder than the upper one if you look from above. Many logos of coffee cups get this wrong.",
+  "sections": [
+   [
+    "When to use it",
+    "For wheels, cups, rings, columns and shields in 2D art, and for judging drawn or generated pictures. A naive style may flatten the bottom of a cup on purpose."
+   ],
+   [
+    "Practice",
+    "Draw 30 ellipses through two full turns each. Then ten cylinders at random tilts with the axis drawn first.\n\nSay it out loud: \"The bottom ellipse should be rounder than the top one, since we're looking down.\""
+   ],
+   [
+    "Common mistakes",
+    "Pointy ends. A flat line at the bottom of a cup with a curved rim. The same openness for every ellipse in a stack."
+   ]
+  ],
+  "related": [
+   [
+    "linear-perspective",
+    "Linear perspective"
+   ],
+   [
+    "cross-contours",
+    "Cross-contours"
+   ],
+   [
+    "camera-projection",
+    "Cameras and projection"
+   ]
+  ]
+ },
+ {
+  "slug": "cross-contours",
+  "num": "591",
+  "name": "Cross-contours",
+  "title": "Cross-contours: lines that show form",
+  "level": "core",
+  "tagline": "Lines that wrap tell the eye how a surface turns",
+  "text": "Draw a circle. It is a disc. Draw a few curved lines across it, like the lines on a globe, and it is a ball. You added no shading. These are ==cross-contours==, and they are everywhere once you look: stripes on a shirt, the cuff of a sleeve, a belt, wood grain, scales, wrinkles, tire marks.\n\nThey work because we assume that a line on a surface follows that surface. So any line you place on a form is a statement about its shape. ==A straight stripe across a round arm flattens the arm.== A curved one makes it round and even tells you whether it tilts toward or away from you.\n\nUse them as a tool to think, and as a way to choose details. When you design clothes or armor, put a band at the wrist, the knee and the neck. Each one gives you form for free. Hatching works the same way: strokes that follow the surface describe it twice.",
+  "sections": [
+   [
+    "When to use it",
+    "When sleeves, stripes and armor bands look pasted on, in drawings, sprites and texture work. Flat pattern styles ignore form on purpose."
+   ],
+   [
+    "Practice",
+    "Draw five wobbly sausages. Wrap contour lines around each to show three pointing at you and two away.\n\nSay it out loud: \"The belt is a straight line, so his waist looks like cardboard.\""
+   ],
+   [
+    "Common mistakes",
+    "Flat stripes on round things. Curves that bend the wrong way. Texture pasted on without following the form."
+   ]
+  ],
+  "related": [
+   [
+    "uv-mapping",
+    "UV mapping"
+   ],
+   [
+    "build-from-primitives",
+    "Build from simple solids"
+   ],
+   [
+    "ellipses",
+    "Circles in perspective"
+   ]
+  ]
+ },
+ {
+  "slug": "foreshortening",
+  "num": "592",
+  "name": "Foreshortening and overlap",
+  "title": "Foreshortening: draw limbs that point at you",
+  "level": "core",
+  "tagline": "An arm pointing at you is a stack of circles",
+  "text": "Point your finger at a mirror. The arm all but disappears: hand, a bit of sleeve, shoulder. This is ==foreshortening==, and it is hard because your knowledge (\"arms are long\") argues with your eyes (\"this one is short\").\n\nTrust measurement: the part that points toward you is short, wide and has a strong size change from near to far. Then use ==overlap== to say which part is in front. The hand covers the wrist, the forearm covers the elbow. Small T-shaped line junctions do this work: where one contour stops behind another, we read depth.\n\nIt gives a picture energy, because something comes at the viewer. Comics and film posters love it. To learn it, think in cylinders and boxes again. Draw each segment as a tube, show its near end, and stack them. If it looks like a stump, you usually need ==more overlap and a bigger near end==.",
+  "sections": [
+   [
+    "When to use it",
+    "For key art, first-person arms and dramatic poses. Side-view games avoid it, because an arm that points at the camera cannot be read."
+   ],
+   [
+    "Practice",
+    "Photograph your own hand pointing at the camera from three angles. Draw it as three simple solids each time.\n\nSay it out loud: \"The fist needs to be bigger and to cover more of the forearm.\""
+   ],
+   [
+    "Common mistakes",
+    "Making the arm longer because it \"should\" be. Even sizes from near to far. No overlaps, only a short arm."
+   ]
+  ],
+  "related": [
+   [
+    "lens-and-field-of-view",
+    "Lens and field of view"
+   ],
+   [
+    "gesture",
+    "Gesture"
+   ],
+   [
+    "linear-perspective",
+    "Linear perspective"
+   ]
+  ]
+ },
+ {
+  "slug": "lens-and-field-of-view",
+  "num": "593",
+  "name": "Lens and field of view",
+  "title": "Field of view and focal length in games",
+  "level": "core",
+  "tagline": "Distance changes faces; zoom only crops",
+  "text": "A selfie makes your nose look large. Blame distance, not the lens. At 30 cm your nose is much closer to the camera than your ears are, so it is much bigger. Step back two meters and zoom in, and the proportions become normal. ==Perspective depends on where you stand==, and focal length only decides how much of the view you keep.\n\nThis gives you two looks. ==Wide and close==: big nose, stretched corners, deep space, energy, a feeling of being right there. ==Long and far==: flat, compressed, calm, layers stacked on each other. Portraits are usually shot from a couple of meters with a moderately long lens.\n\nIn a game, the camera has the same choice through ==field of view==. A high FOV feels fast and distorts the edges. A low FOV feels cinematic and makes things look large. When you draw, close vanishing points are a wide lens and far ones a long lens. Mixing them in one picture is why things don't fit together.",
+  "sections": [
+   [
+    "When to use it",
+    "When faces look distorted, when a scene looks like a toy, and when you choose the FOV of play and cutscenes. Extreme wide shots work for comedy and dread."
+   ],
+   [
+    "Practice",
+    "Photograph a face from 30 cm, 1 m and 3 m, and crop them to the same head size. Compare nose and ears.\n\nSay it out loud: \"It's shot too close. Move back and zoom in.\""
+   ],
+   [
+    "Common mistakes",
+    "Portrait renders with FOV 90. Buildings with wide-angle distortion next to figures with none. Fixing a distorted face by editing the nose."
+   ]
+  ],
+  "related": [
+   [
+    "camera-projection",
+    "Cameras and projection"
+   ],
+   [
+    "vr-comfort",
+    "Comfort: vignette, snap turn, teleport"
+   ],
+   [
+    "framing-and-crop",
+    "Framing and cropping"
+   ]
+  ]
+ }
+]

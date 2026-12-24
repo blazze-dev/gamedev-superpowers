@@ -1,0 +1,186 @@
+{
+ "figure-proportions": {
+  "prompt": "Set head count by role: toddler 4, child 5-6, adult 7-7.5, hero 8+, mascot 2-3. Place crotch at 50% height, knees at 25%.",
+  "symptoms": [
+   "body looks wrong",
+   "adult looks like a child"
+  ],
+  "engines": {
+   "unity": "Humanoid retargeting copies rotations, so a cast with different head counts needs foot and hand IK to stay on the ground and on props.",
+   "unreal": "Set up IK Retargeter chains and retarget poses per body type, so that a cast with different head counts keeps feet and hands in place.",
+   "godot": "Use a SkeletonProfileHumanoid for retargeting, and add IK for hands and feet when head counts differ between characters."
+  },
+  "vr": "People compare characters with themselves. Check the height at real scale: a hero of 2.2 meters feels like a threat.",
+  "avoid": "Realistic portraits follow the individual, not the canon.",
+  "verify": "Measured landmarks fall within 3% of the target unless noted.",
+  "terms": [
+   "head heights",
+   "proportion",
+   "canon"
+  ]
+ },
+ "head-construction": {
+  "prompt": "Place eye line at 50% of head height, nose base at about 70-72%, mouth at about 80-83%, head width about five eye widths. Then apply individual offsets.",
+  "symptoms": [
+   "face looks off",
+   "portrait looks wrong"
+  ],
+  "engines": {
+   "unity": "Check a sculpt with an orthographic Scene view and guide lines at half the head height, before you judge its expression.",
+   "unreal": "Check a sculpt in the front orthographic view with guide lines at half the head height. MetaHuman faces are a useful average to compare with.",
+   "godot": "Check a sculpt in the front orthogonal view with guide lines at half the head height, before you judge its expression."
+  },
+  "vr": "A face at talking distance gets the closest look of any asset. Check it from below and above eye level, not only from the front.",
+  "avoid": "Stylized faces move the eyes down and enlarge them for youth.",
+  "verify": "Landmark ratios within 3% of target for generic heads.",
+  "terms": [
+   "Loomis head",
+   "facial proportions",
+   "brow line"
+  ]
+ },
+ "character-design": {
+  "prompt": "Sequence: brief with contradiction, 20+ silhouettes, 3 value studies, 3 color variants, details. Value gradient dark (feet) to light (head) by default. Maximum one high-chroma accent.",
+  "symptoms": [
+   "character is generic",
+   "character design is boring"
+  ],
+  "engines": {
+   "unity": "Line up the whole cast in one scene with an Unlit black material and the game camera, and look for two that swap without being noticed.",
+   "unreal": "Line up the whole cast in one level with an Unlit black material and the game camera, and look for two that swap without being noticed.",
+   "godot": "Line up the whole cast in one scene with an unshaded black material and the game camera, and look for two that swap without being noticed."
+  },
+  "vr": "The player may stand face to face with the design, or look down on it. Check the read from standing and sitting height.",
+  "avoid": "Background crowd characters should be deliberately less distinct.",
+  "verify": "Testers match each silhouette to its brief above chance; cast silhouettes are pairwise distinct.",
+  "terms": [
+   "character design",
+   "silhouette",
+   "value gradient",
+   "thumbnails"
+  ]
+ },
+ "weight-and-balance": {
+  "prompt": "For standing poses keep center of mass over the support polygon. Tilt pelvis and shoulder line in opposite directions by 5-15 degrees; raise the hip on the loaded side.",
+  "symptoms": [
+   "character looks like falling",
+   "stiff standing pose"
+  ],
+  "engines": {
+   "unity": "Draw the center of mass with Animator.bodyPosition as a gizmo, drop a line to the ground, and see if it lands on the loaded foot.",
+   "unreal": "Read the center of mass of the physics asset with GetSkeletalCenterOfMass, draw a debug line to the ground, and see if it lands on the loaded foot.",
+   "godot": "Add up bone positions with rough masses in a tool script, drop a line to the ground, and see if it lands on the loaded foot."
+  },
+  "vr": "A character that shifts its weight now and then feels present. A perfectly still one at real scale feels like a shop dummy.",
+  "avoid": "Falling, running and leaning poses break this intentionally.",
+  "verify": "Projected neck pit falls within the support foot area.",
+  "terms": [
+   "contrapposto",
+   "plumb line",
+   "center of gravity"
+  ]
+ },
+ "facial-expression": {
+  "prompt": "Drive brows, lids, cheeks and mouth together. For joy combine cheek raise and lid narrowing with the mouth. Add 10-20% left-right asymmetry.",
+  "symptoms": [
+   "smile looks creepy",
+   "character has no emotion"
+  ],
+  "engines": {
+   "unity": "Drive brows, lids and cheeks together with the mouth as blend shapes on the Skinned Mesh Renderer, with a small difference between left and right.",
+   "unreal": "Drive brows, lids and cheeks together with the mouth through Control Rig or MetaHuman curves, with a small difference between left and right.",
+   "godot": "Drive brows, lids and cheeks together with the mouth as blend shapes from an AnimationPlayer, with a small difference between left and right."
+  },
+  "vr": "Eye contact is strong in a headset. Let characters look at the player and away again, and blink, before you add more face shapes.",
+  "avoid": "Icon-size faces rely on mouth and brow shapes alone.",
+  "verify": "Cropped to the eyes only, testers still name the emotion.",
+  "terms": [
+   "FACS",
+   "Duchenne smile",
+   "expression"
+  ]
+ },
+ "arcs-and-easing": {
+  "prompt": "Route end-effectors along arcs by inserting an off-line breakdown pose. UI: ease-out 150-300 ms for entry, ease-in 100-200 ms for exit. Never ease-in on direct input response.",
+  "symptoms": [
+   "UI animation feels slow",
+   "animation looks mechanical"
+  ],
+  "engines": {
+   "unity": "Look at the path of the hand with a Trail Renderer or the Animation Rigging gizmos, and add a breakdown key off the straight line.",
+   "unreal": "Turn on motion trails in Sequencer’s Animation Mode, and add a breakdown key off the straight line. Use curve assets for widgets.",
+   "godot": "Draw the path of the hand with an ImmediateMesh while you scrub, and add a key off the straight line. Use Tween with EASE_OUT for menus."
+  },
+  "vr": "Never ease the player’s own head or hands. Ease panels and props, and keep camera moves out of it.",
+  "avoid": "Mechanical and glitch styles may use straight or stepped motion.",
+  "verify": "Plotted path of hands and head is curved; 50% of UI travel happens in the first third of the duration.",
+  "terms": [
+   "arc",
+   "ease-out",
+   "cubic-bezier",
+   "breakdown"
+  ]
+ },
+ "anticipation-and-follow-through": {
+  "prompt": "Precede actions with a counter-move sized to force (player 2-4 frames, enemy telegraph 12-40 frames at 60 fps). Offset child parts by 2-5 frames each down the chain and let them overshoot and settle.",
+  "symptoms": [
+   "attack comes out of nowhere",
+   "animation stops abruptly"
+  ],
+  "engines": {
+   "unity": "Offset child bones with the Animation Rigging Damped Transform, or add secondary keys that peak a few frames after the parent.",
+   "unreal": "Use the AnimDynamics or Spring Bone nodes, or RigidBody in the Animation Blueprint, so that loose parts arrive after the body.",
+   "godot": "Use SpringBoneSimulator3D for loose parts, or add keys that peak a few frames after the parent in the AnimationPlayer."
+  },
+  "vr": "Hands must follow the controller at once, with no wind-up. Put follow-through in what hangs from them.",
+  "avoid": "Player input must react within about 100 ms.",
+  "verify": "Child joints reach peak later than parents; enemies show a readable pose before impact.",
+  "terms": [
+   "anticipation",
+   "follow-through",
+   "overlapping action",
+   "telegraph"
+  ]
+ },
+ "staging": {
+  "prompt": "At each beat allow one primary motion. Reduce ambient motion amplitude by 50%+ within 300 ms before and during it. Present actions in clear silhouette to the camera.",
+  "symptoms": [
+   "players miss important events",
+   "too much going on"
+  ],
+  "engines": {
+   "unity": "Lower the weight of ambient animation layers and particle rates around the event with one Timeline signal, then bring them back.",
+   "unreal": "Lower ambient animation and Niagara spawn rates around the event from one Sequencer track, then bring them back.",
+   "godot": "Lower ambient animation speed and particle amount_ratio around the event from one AnimationPlayer track, then bring them back."
+  },
+  "vr": "The player may look the other way. Wait until the event is in view, or call them with a sound from its direction.",
+  "avoid": "Crowd chaos may be the message in battle scenes.",
+  "verify": "Motion energy map peaks at the intended element during the beat.",
+  "terms": [
+   "staging",
+   "attention",
+   "motion hierarchy"
+  ]
+ },
+ "drapery": {
+  "prompt": "Place folds from tension points (shoulder, elbow, hip, knee) outward. Choose type by cause: hang, sag, compress, twist. Scale count and sharpness by material thickness.",
+  "symptoms": [
+   "clothes look fake",
+   "wrinkles look random"
+  ],
+  "engines": {
+   "unity": "Sculpt or bake the large folds from tension points, and use Cloth only for parts that hang free, such as a cape or a skirt.",
+   "unreal": "Sculpt or bake the large folds from tension points, and use Chaos Cloth only for parts that hang free, such as a cape or a skirt.",
+   "godot": "Sculpt or bake the large folds from tension points, and use SpringBoneSimulator3D or SoftBody3D for parts that hang free."
+  },
+  "vr": "Normal-mapped folds look painted on at arm’s length, since both eyes see no depth. Model the large folds on sleeves and gloves.",
+  "avoid": "Skin-tight and cartoon styles may drop folds.",
+  "verify": "At least 80% of major folds trace back to a support or bend.",
+  "terms": [
+   "drapery",
+   "pipe fold",
+   "zigzag fold",
+   "tension point"
+  ]
+ }
+}

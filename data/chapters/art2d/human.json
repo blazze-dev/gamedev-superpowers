@@ -136,8 +136,16 @@
     "```\ndef toward(hue, target, degrees):          # turn the shorter way, never past the target\n    d = (target - hue + 180) % 360 - 180\n    return hue + max(-degrees, min(degrees, d))\n\ndef ramp(base_hue, chroma=0.12, steps=5, shift=14):   # hue as in OKLCh: yellow 100, blue 265\n    out = []\n    for k in range(steps):\n        t = k / (steps - 1)                # 0 = darkest\n        turn = (t - 0.5) * shift * (steps - 1)\n        if turn >= 0: hue = toward(base_hue, 100, turn)    # lights toward yellow\n        else:         hue = toward(base_hue, 280, -turn)   # shadows toward blue-violet\n        light = 0.28 + 0.64 * t            # even steps to the eye\n        out.append(oklch_to_srgb(light, chroma * (1 - 0.4 * abs(2 * t - 1)), hue))\n    return out   # neighbors end up about 17 L* apart\n```"
    ],
    [
+    "With an artist’s eye",
+    "The reason is outdoors: light is warm, and shadow is filled by blue sky. We have seen it all our lives, so it feels natural even in a cartoon. Reverse the direction, with warm darks and cool lights, and you get something like moonlight or neon.\n\nAround 15 to 25 degrees of hue per step is a good start. Saturation usually peaks ==in the middle or darker third== and fades toward white. In small palettes, ramps can ==share== colors: the dark step of the green can be the dark step of the blue. That saves colors, and it ties the picture together."
+   ],
+   [
+    "Practice",
+    "Recolor one sprite with three ramps: straight, warm light, cool light. Name the time of day of each.\n\nSay it out loud: \"It's a straight ramp. Push the shadows toward blue.\""
+   ],
+   [
     "Common mistakes",
-    "Shifting the hue in the wrong direction (shadows toward yellow) and getting sickly results. Making steps so close in value that two of them merge at 1× zoom. Picking colors per sprite instead of from shared ramps, so objects never look like they share a light. Saturating every step to the maximum."
+    "Shifting the hue in the wrong direction (shadows toward yellow) and getting sickly results. Making steps so close in value that two of them merge at 1× zoom. Picking colors per sprite instead of from shared ramps, so objects never look like they share a light. Saturating every step to the maximum. Shifting so far that the object changes color. Highlights at full saturation."
    ]
   ],
   "related": [

@@ -53,7 +53,9 @@
    "UI is unreadable on Steam Deck",
    "HUD text disappears against the sky",
    "players say the font is hard to read",
-   "text overlaps when I make it bigger"
+   "text overlaps when I make it bigger",
+   "text is hard to read",
+   "text on image"
   ],
   "engines": {
    "unity": "In uGUI set the Canvas Scaler to Scale With Screen Size with a reference resolution, then apply the player's text scale. TextMeshPro Auto Size can shrink text below your minimum and costs time on text that changes often; set its minimum or grow the box.",
@@ -71,7 +73,8 @@
    "body height",
    "UI scale",
    "10-foot UI",
-   "legibility"
+   "legibility",
+   "WCAG"
   ],
   "levers": [
    "body height: whether letters are large enough from where the player sits",
@@ -140,7 +143,8 @@
    "I didn't see the enemy warning",
    "players with sound off miss the cue",
    "a red and green puzzle is impossible for some players",
-   "the colorblind mode doesn't help"
+   "the colorblind mode doesn't help",
+   "color-blind players cannot tell teams apart"
   ],
   "engines": {
    "unity": "Change the sprite or material pattern together with the color from one data asset per state, so the two cannot drift apart. For rumble call SetMotorSpeeds on Gamepad.current and allow for no gamepad.",
@@ -157,7 +161,11 @@
    "colorblind mode",
    "visual sound cue",
    "damage indicator",
-   "color alone"
+   "color alone",
+   "deuteranopia",
+   "protanopia",
+   "CVD",
+   "accessibility"
   ],
   "levers": [
    "second visual channel: shape, icon, pattern or label",

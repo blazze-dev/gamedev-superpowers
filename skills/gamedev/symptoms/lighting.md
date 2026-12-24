@@ -11,9 +11,35 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - A moving light leaves a bright patch behind: [Quake and the cost of lighting a wall](../lessons/quake-surface-cache.md)
 - A glow stays on the wall after the light is gone: [Quake II: from surface cache to GPU lightmaps](../lessons/quake2-hardware-lightmaps.md)
 
+## Light and dark
+
+- light does not glow: [Value is relative](../lessons/relative-value.md)
+
+## Color
+
+- colors look random: [Proportion: 60, 30, 10](../lessons/color-proportion.md)
+- dark fringe in blur: [Mixing paint, mixing light](../lessons/mixing-color.md)
+- yellow is too bright: [Why HSL lies to you](../lessons/perceptual-color-spaces.md)
+
+## Painting light
+
+- lighting looks amateur: [Key, fill and rim](../lessons/key-to-fill-ratio.md)
+
+## Style and finish
+
+- photo is too dark or blurry: [Exposure, depth of field and blur](../lessons/photographic-exposure.md)
+
+## Type and interface
+
+- UI colors look random; dark mode looks bad: [Color systems for interfaces](../lessons/interface-color.md)
+
 ## Visual foundations
 
 - players miss the way forward in a dark area: [Lighting for readability and mood](../lessons/lighting-for-readability-and-mood.md)
+
+## 2D game art
+
+- colors look flat: [Palette ramps and hue shifting](../lessons/palette-ramps.md)
 
 ## Retro hardware tricks
 

@@ -66,7 +66,18 @@
    "Push saturation close to maximum across all five green swatches so shadows stay vibrant",
    "Insert two intermediate green steps between midtone and shadow to smooth the dark transition"
   ],
-  "why": "Mixing with black and white keeps the hue fixed and drains chroma in the shadows. Turning the hue across the ramp keeps shadows colorful at the same values; maximum saturation everywhere looks garish and more steps add colors without fixing the gray shadows."
+  "why": "Mixing with black and white keeps the hue fixed and drains chroma in the shadows. Turning the hue across the ramp keeps shadows colorful at the same values; maximum saturation everywhere looks garish and more steps add colors without fixing the gray shadows.",
+  "practice": [
+   {
+    "question": "Your grass uses five greens of the same hue and looks artificial. What do you try?",
+    "answers": [
+     "Shift dark steps toward blue and light steps toward yellow",
+     "Add five more greens between the existing ones, all of the same hue",
+     "Increase the contrast"
+    ],
+    "why": "Real light changes hue along with value. More steps of the same hue stay just as flat."
+   }
+  ]
  },
  "subpixel-animation": {
   "question": "A floating island in a 320×180 pixel-art game bobs 2 px up and down over 2 seconds and visibly jerks between positions. Bilinear filtering is off on purpose. How do artists usually make that bob smooth without blurring?",

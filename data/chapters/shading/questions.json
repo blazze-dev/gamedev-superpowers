@@ -1,0 +1,83 @@
+{
+ "anatomy-of-shading": {
+  "question": "On a lit ball, where is the darkest part of the ball itself?",
+  "answers": [
+   "In a band just past the terminator",
+   "At the edge furthest from the light",
+   "Right under the highlight"
+  ],
+  "why": "The far edge gets light bounced from the table. The band after the terminator gets neither the lamp nor much bounce, so it is darkest."
+ },
+ "cast-shadows": {
+  "question": "A prop looks as if it floats, though it has a soft drop shadow. What is the smallest fix?",
+  "answers": [
+   "Add a thin dark contact shadow where it touches",
+   "Make the whole drop shadow darker and a little larger",
+   "Move the drop shadow further away"
+  ],
+  "why": "Contact is signaled by the dark, tight line at the touching point. A darker, wider blur only suggests more height."
+ },
+ "hard-and-soft-light": {
+  "question": "You want softer shadows without changing brightness. What do you do with the lamp?",
+  "answers": [
+   "Make it larger or bring it closer",
+   "Dim it",
+   "Move it further away and make it stronger to compensate"
+  ],
+  "why": "Softness follows apparent size. Closer or larger both make the source look bigger from the subject."
+ },
+ "light-direction": {
+  "question": "A stone texture looks printed on. The material maps are fine. What should you try?",
+  "answers": [
+   "Light it from a low side angle",
+   "Light it from the front with more power",
+   "Add more ambient light"
+  ],
+  "why": "Grazing light turns small bumps into light and shadow. Front and ambient light erase them."
+ },
+ "warm-light-cool-shadow": {
+  "question": "A character stands in shade beside a red brick wall, away from the sky. What color do the shadows lean toward?",
+  "answers": [
+   "Red, from light bounced off the wall",
+   "Blue, since shadows are always cool",
+   "Neutral gray, because shade has no color"
+  ],
+  "why": "Shadow color comes from the light that still gets in. Here it is mostly the bounce from the bricks."
+ },
+ "atmospheric-perspective": {
+  "question": "Your background castle seems close and small, like a toy. What makes it large and far?",
+  "answers": [
+   "Raise its darks toward the sky color and cut its contrast",
+   "Blur it heavily, because distant things are always out of focus",
+   "Add finer detail to its walls"
+  ],
+  "why": "Air lifts darks and flattens contrast with distance. Blur suggests a camera focused nearby, which makes it look even more like a miniature."
+ },
+ "key-to-fill-ratio": {
+  "question": "Your render shows every detail clearly and looks dull. Which change is most likely to help?",
+  "answers": [
+   "Reduce the fill so one side falls into shadow",
+   "Add a second rim light",
+   "Raise the brightness of key and fill by equal amounts"
+  ],
+  "why": "Flat light comes from equal light everywhere. Lowering fill restores the ratio, and form and mood come back."
+ },
+ "bounce-light": {
+  "question": "A 3D character looks pasted into a desert scene. Exposure and shadows match. What is a likely missing piece?",
+  "answers": [
+   "Warm sand-colored bounce on the downward planes",
+   "A stronger white rim light around the whole outline of the figure",
+   "A sharper cast shadow"
+  ],
+  "why": "Sunlit sand lights everything above it. Without that warm fill from below, the character looks lit somewhere else."
+ },
+ "reading-materials": {
+  "question": "Your gold coin looks like yellow plastic. What is the first thing to correct?",
+  "answers": [
+   "Tint the highlights and reflections yellow",
+   "Make the yellow of the base color more saturated",
+   "Add scratches and edge wear"
+  ],
+  "why": "Metals color their reflections and have almost no diffuse body color. White highlights on yellow are how plastic looks."
+ }
+}

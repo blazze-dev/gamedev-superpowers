@@ -36,6 +36,15 @@
      "Disable mipmapping on the normal map so the shader samples sharp texels across the hard corner"
     ],
     "why": "Face-weighted normals bend vertex shading smoothly across a single chamfer strip without extra triangles, reserving multi-segment bevels for large curved hero silhouettes right in front of the camera."
+   },
+   {
+    "question": "Your 3D room looks clean and fake. Geometry and textures are correct. What is a cheap improvement?",
+    "answers": [
+     "Add small bevels so edges catch the light",
+     "Double the texture resolution",
+     "Add more objects"
+    ],
+    "why": "Sharp edges never show a highlight, which does not happen in reality. Small bevels add these lines everywhere."
    }
   ]
  },

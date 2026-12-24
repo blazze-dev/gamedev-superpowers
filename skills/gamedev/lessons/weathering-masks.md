@@ -1,6 +1,6 @@
 # Weathering: wear, dirt, wetness and snow
 
-Also called: procedural wear, edge wear, cavity dirt, wet surfaces, wetness shader, puddles, rain wetness, snow accumulation, procedural snow, moss mask, smart material, smart mask, curvature mask, dirt mask, dynamic weather materials, material layering, world aligned blend, up vector blend.
+Also called: procedural wear, edge wear, cavity dirt, wet surfaces, wetness shader, puddles, rain wetness, snow accumulation, procedural snow, moss mask, smart material, smart mask, curvature mask, dirt mask, dynamic weather materials, material layering, world aligned blend, up vector blend, weathering, environmental storytelling.
 
 Drive dirt, edge wear, rain and snow from a few masks instead of repainting every asset. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/weathering-masks/
 
@@ -11,6 +11,8 @@ Drive dirt, edge wear, rain and snow from a few masks instead of repainting ever
 - snow should cover only the tops of objects and not the undersides
 - wet surfaces look like plastic or are too dark everywhere, even on metal
 - the edges of my props look too clean and brand new
+- props look generic
+- weathering looks random
 
 ## Use it when
 
@@ -59,7 +61,7 @@ After the base material, sample curvature (0.5 flat), AO, height (0 low to 1 hig
 
 ## Traps
 
-Darkening every surface the same amount, metals and smooth materials included; the darkening comes from water soaking into rough porous material, so scale it by porosity, skip metal, and work in linear color (Lagarde criticises games that apply one factor to every surface). Snow from the vertex normal only, which ignores normal-map detail (the CoH2 talk uses the pixel normal) and snows under roofs; add a shelter mask, for example a top-down depth map. Making snow a pure color swap: it also needs its own roughness, a flatter normal and a thinner edge, because real snow melts back from edges first. Estimating curvature from screen-space derivatives for edge wear, which changes with resolution and distance and fails at silhouettes; bake it for static meshes. Reusing baked AO on kit pieces placed in new spots, so grime shows in the wrong seams. Puddles with no reflections, which read as dark paint.
+Darkening every surface the same amount, metals and smooth materials included; the darkening comes from water soaking into rough porous material, so scale it by porosity, skip metal, and work in linear color (Lagarde criticises games that apply one factor to every surface). Snow from the vertex normal only, which ignores normal-map detail (the CoH2 talk uses the pixel normal) and snows under roofs; add a shelter mask, for example a top-down depth map. Making snow a pure color swap: it also needs its own roughness, a flatter normal and a thinner edge, because real snow melts back from edges first. Estimating curvature from screen-space derivatives for edge wear, which changes with resolution and distance and fails at silhouettes; bake it for static meshes. Reusing baked AO on kit pieces placed in new spots, so grime shows in the wrong seams. Puddles with no reflections, which read as dark paint. Scratches in places nobody can reach. Rust on plastic.
 
 ## Variants
 
@@ -88,6 +90,9 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Mask Editor generator](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/generators/mask-editor) (Adobe (Substance 3D Painter), 2026). A general mask builder that combines textures, AO, curvature, world-space normal, position gradient and thickness. A good map of which baked inputs a weathering mask can use.
 - [Utility Material Expressions (Distance Field nodes)](https://dev.epicgames.com/documentation/en-us/unreal-engine/utility-material-expressions-in-unreal-engine) (Epic Games, 2026). DistanceToNearestSurface and DistanceFieldGradient, which sample distance and direction in the global distance field (they need Generate Mesh Distance Fields in the project settings).
 - [Spatial shaders](https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/spatial_shader.html) (Godot Engine contributors). NORMAL, INV_VIEW_MATRIX and the world_vertex_coords render mode, which is what you need to get a world-space up mask in a Godot shader.
+- [Imaginative Realism](https://openlibrary.org/works/OL14935263W) (James Gurney, 2009). Making invented places feel lived in.
+- [The Art of Journey](https://www.gdcvault.com/play/1017799/) (Matt Nava, 2013). A world told by its surfaces and ruins.
+- [Art Direction Bootcamp: Building Worlds Through Shape Language](https://www.gdcvault.com/play/1025897) (Patrick Faulwetter, GDC 2019). Materials and shapes as signs of a culture.
 
 Shipped games:
 

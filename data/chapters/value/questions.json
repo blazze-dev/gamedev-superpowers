@@ -1,0 +1,47 @@
+{
+ "notan": {
+  "question": "Your two-value study shows about fifteen small dark patches. What should you try?",
+  "answers": [
+   "Merge neighboring darks into two or three larger shapes",
+   "Add a mid gray to soften the patches",
+   "Outline the patches with a thin line so that each one reads clearly"
+  ],
+  "why": "Scattered patches have no hierarchy. Letting objects lose their borders and join into masses gives the design a structure the eye can hold."
+ },
+ "local-value": {
+  "question": "In a sunny painting, the shaded side of a white wall looks chalky and flat. What went wrong?",
+  "answers": [
+   "It was painted too close to white instead of clearly darker",
+   "It needs a blue tint",
+   "It needs visible brush texture, because smooth white always looks like chalk"
+  ],
+  "why": "Light multiplies local value. In sun, the shadow side of white is often several steps darker. Hue comes after the value is right."
+ },
+ "relative-value": {
+  "question": "A lantern in your scene is already pure white and still looks weak. What now?",
+  "answers": [
+   "Darken the area around the lantern",
+   "Increase its size",
+   "Add a wider ring of pure white around it"
+  ],
+  "why": "Brightness is judged against neighbors. With no headroom left, lowering the surround is the only way up, and it costs nothing."
+ },
+ "value-key": {
+  "question": "You need a night scene to feel dark on every screen. What makes it read as dark?",
+  "answers": [
+   "Mostly low values with a few small, clearly brighter lights",
+   "The whole image darkened by the same amount, lights included",
+   "Tint the whole image blue at the same brightness"
+  ],
+  "why": "Darkness is relative. The eye needs a bright reference to judge the rest as dark; uniform dimming just looks like a badly set screen."
+ },
+ "edges": {
+  "question": "A character looks like a sticker pasted on the background. Color and value are fine. What helps?",
+  "answers": [
+   "Soften or lose some of the outer edges, keep a few sharp near the face",
+   "Add a stronger drop shadow all around, so that the figure lifts off the background",
+   "Sharpen the background so both match"
+  ],
+  "why": "A uniform hard contour cuts the figure out. Varying edges lets it belong to the space, and the remaining sharp ones guide the eye."
+ }
+}

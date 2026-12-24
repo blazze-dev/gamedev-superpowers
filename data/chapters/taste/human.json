@@ -1,0 +1,224 @@
+[
+ {
+  "slug": "practice-that-works",
+  "num": "612",
+  "name": "Practice that works",
+  "title": "How to practice art and get better",
+  "level": "intro",
+  "tagline": "Fifteen honest minutes, with feedback, most days",
+  "text": "Hours alone don't make you better. Decades of research on ==deliberate practice== point to the same ingredients: a clear target slightly above your level, full attention, immediate feedback, repetition. (How much of expertise it explains is still argued about.) Playing the song you already know is fun, and it isn't practice.\n\nSo give each session ==one aim==: \"Today only edges.\" Compare with the reference at the end, and write one line about the largest difference. ==Mix topics== over the week. In studies on learning painters' styles, mixed examples beat blocks, although learners felt it was the other way round. Feeling that it's easy is a poor sign.\n\nAnd protect the fun. Drawabox has a ==50% rule==: half of your time goes to drawing just because you want to. People who only do exercises quit. Date your work and keep the bad pages. In three months, they are the best proof you have.",
+  "sections": [
+   [
+    "When to use it",
+    "When you want to improve over months, not to fix one asset by Friday. Do not plan hours of drills without somebody or something to compare with."
+   ],
+   [
+    "Practice",
+    "Open the Plan page and start week one. Put a time in your calendar, the same each day.\n\nSay it out loud: \"Today I'm only looking at values. Color can be terrible.\""
+   ],
+   [
+    "Common mistakes",
+    "Three-hour sessions once a month. Watching tutorials and calling it practice. Comparing your week two with someone's year ten."
+   ]
+  ],
+  "related": [
+   [
+    "taste-is-trainable",
+    "Taste is trainable"
+   ],
+   [
+    "studying-references",
+    "Using references"
+   ],
+   [
+    "learning-from-postmortems",
+    "Learning from postmortems"
+   ]
+  ]
+ },
+ {
+  "slug": "thumbnails-and-iteration",
+  "num": "613",
+  "name": "Thumbnails and iteration",
+  "title": "Thumbnail sketches: iterate while it is cheap",
+  "level": "core",
+  "tagline": "Be wrong twenty times while it is cheap",
+  "text": "Beginners start the first idea at full size and defend it for ten hours. Professionals make ==twenty tiny sketches== and throw away nineteen. A thumbnail the size of a matchbox takes a minute. It can only hold the big things: shapes, values, placement. Those decide whether a picture works.\n\nYou know this as failing fast. Go through stages, and only move on when the current one is solid: ==thumbnail → value study → color study → rough → finish==. A problem in the thumbnail costs a minute there and a day at the end.\n\nThe first five ideas are what everyone would think of. ==Push past them.== Change the camera, the crop, the light, the time of day. When you get stuck, combine two bad ones. And learn when to stop: when changes make it different and no longer better, it's done. Finishing many things teaches more than perfecting one.",
+  "sections": [
+   [
+    "When to use it",
+    "At the start of key art, places, characters and screens. A small fix to finished work needs no new round."
+   ],
+   [
+    "Practice",
+    "Choose any subject. Twenty thumbnails in thirty minutes. Mark three. Make value studies for these.\n\nSay it out loud: \"The idea's in number eleven. The first three were all the same picture.\""
+   ],
+   [
+    "Common mistakes",
+    "One sketch and straight to detail. Thumbnails with faces and fingers. Polishing for hours to avoid admitting the layout is weak."
+   ]
+  ],
+  "related": [
+   [
+    "rapid-prototyping",
+    "Rapid graybox prototyping"
+   ],
+   [
+    "notan",
+    "Notan: the two-value design"
+   ],
+   [
+    "curating",
+    "Choosing is the work"
+   ]
+  ]
+ },
+ {
+  "slug": "giving-critique",
+  "num": "614",
+  "name": "Giving and taking critique",
+  "title": "How to give and take art feedback",
+  "level": "core",
+  "tagline": "Talk about the picture, never about the person",
+  "text": "Code review for pictures. The same manners apply. Ask first: ==what is it for, and what kind of feedback do you want?== A rough sketch needs comments about the idea, not about the fingers. Then say what you see, what it does to you, and where it departs from the goal.\n\nGood: \"My eye goes to the lamp first. I think you want the boy. The lamp is the only warm spot.\" It has a place, an effect and a cause. Bad: \"The colors are weird.\" Give ==problems rather than solutions==, unless you're asked. The maker often finds a better fix than you.\n\nTaking it is harder. ==Listen without defending.== If you have to explain the picture, note that; you won't be there when others see it. When someone says something is wrong, they are usually right about the ==place== and often wrong about the ==cure==. Look for the comment that comes up three times.",
+  "sections": [
+   [
+    "When to use it",
+    "In every art review, on your own work after a break, and when you answer players’ comments. At the sketch stage, leave out the small flaws."
+   ],
+   [
+    "Practice",
+    "Show a picture to three people. Ask only those two questions. Write down their words without answering.\n\nSay it out loud: \"What do you see first? What do you think is going on?\""
+   ],
+   [
+    "Common mistakes",
+    "\"I would have done it in blue.\" Ten comments with the same weight. Praise with no content. Explaining your work before anyone has looked."
+   ]
+  ],
+  "related": [
+   [
+    "describe-before-you-judge",
+    "Describe before you judge"
+   ],
+   [
+    "art-direction",
+    "Art direction"
+   ],
+   [
+    "running-a-playtest",
+    "Running a playtest"
+   ]
+  ]
+ },
+ {
+  "slug": "curating",
+  "num": "615",
+  "name": "Choosing is the work",
+  "title": "Curation: how to choose the best version",
+  "level": "core",
+  "tagline": "Making a hundred is easy now; picking one is the skill",
+  "text": "Photographers have always known this. They shoot three hundred pictures and show one. When images cost nothing, that becomes everyone's situation, and the value moves to ==selection==. Research on AI use points to a side effect: individual results may improve while ==all results become more alike==. What makes yours different is what you refuse.\n\nA method that works: ==1. Set the criteria before you look.== Otherwise you will fall for whatever is shiny. ==2. View small and all at once.== Weak ones drop out. ==3. Remove quickly, twice.== ==4. Compare the last few in pairs==, never one by one. ==5. Wait a night.==\n\nKeep a ==museum of your taste==: a folder of things you find really good, with one line each about why. After a hundred entries you will see patterns, and they are yours. When you are stuck, open it. A feed shows what others like. A museum shows what you like.",
+  "sections": [
+   [
+    "When to use it",
+    "When there are twenty options and time for one: icons, capsules, concepts, generated variants. Do not choose by detail or polish alone."
+   ],
+   [
+    "Practice",
+    "Start the folder today. Ten pictures, one sentence each. Look at it again in a month.\n\nSay it out loud: \"It's the prettiest, but it's not the one the brief asks for.\""
+   ],
+   [
+    "Common mistakes",
+    "Choosing the most detailed one. Asking ten people and taking the average. Falling in love before reading the brief."
+   ]
+  ],
+  "related": [
+   [
+    "thumbnails-and-iteration",
+    "Thumbnails and iteration"
+   ],
+   [
+    "playtesting-and-kill-your-darlings",
+    "Playtesting & killing your darlings"
+   ],
+   [
+    "giving-critique",
+    "Giving and taking critique"
+   ]
+  ]
+ },
+ {
+  "slug": "directing-with-words",
+  "num": "616",
+  "name": "Directing with words",
+  "title": "How to brief an artist or an image generator",
+  "level": "core",
+  "tagline": "You get what you can name",
+  "text": "\"Make it more epic\" gives you a random walk. \"Low camera, one hard light from the left, 8:1 ratio, dark foreground, figure a tenth of the height\" gives you a picture. The words in these lessons are ==controls==, for AI tools as well as for people.\n\nA useful order: ==subject and moment==, camera, composition, light, color, material and style, and ==what to leave out==. Talk about properties rather than praise. \"Masterpiece, stunning, 8k\" describes a reaction. \"Soft window light, muted greens, lots of empty wall\" describes a picture.\n\nWhen the result is wrong, don't add more words. ==Name what is wrong== and change that. This is debugging: isolate one variable. \"Values are too close between figure and wall\" leads to a fix, \"I don't like it\" leads to another roll of the dice. The same sentences work with a human artist, who will thank you.",
+  "sections": [
+   [
+    "When to use it",
+    "When you write a brief or a prompt, and when “make it more epic” is the best note you have. Name what you like about a living artist’s work instead of the artist."
+   ],
+   [
+    "Practice",
+    "Describe a picture you love in 60 words, with no names and no praise. Give it to a friend or a tool. Compare the result with the original.\n\nSay it out loud: \"Keep everything, but take the background two steps darker and lose the edge of the coat.\""
+   ],
+   [
+    "Common mistakes",
+    "Piling up adjectives. Naming a living artist in place of describing what you like in their work. Changing five things per attempt."
+   ]
+  ],
+  "related": [
+   [
+    "art-direction",
+    "Art direction"
+   ],
+   [
+    "describe-before-you-judge",
+    "Describe before you judge"
+   ],
+   [
+    "ai-default-look",
+    "The default look of AI images"
+   ]
+  ]
+ },
+ {
+  "slug": "ai-default-look",
+  "num": "617",
+  "name": "The default look of AI images",
+  "title": "Why AI images look generic, and how to fix it",
+  "level": "core",
+  "tagline": "Everything is polished and nothing is decided",
+  "text": "You can often sense a generated picture before you know why. People have studied the signs: impossible ==anatomy==, textures that look like ==plastic==, light and shadow that disagree, objects with no function, text that isn't text. These are bugs, and new models fix a few every year. In one large study with over 50,000 participants, accuracy depended on the scene, on time to look, and on whether a human had picked the best outputs.\n\nThe deeper sign is ==indecision==. Every area is equally sharp and equally detailed. The subject is centered. There is a glow behind it. The palette is teal and orange. It looks like the average of a million pictures, because in a way that's what it is.\n\nBe careful before you accuse anyone. Expert artists did very well at spotting AI images in a test, and still ==blamed some human artists by mistake==. Use what you know to improve your own work. When a picture feels generic, ask where nobody made a choice.",
+  "sections": [
+   [
+    "When to use it",
+    "When you use generated pictures for concept, placeholders or anything players will see. Signs in a picture are not proof that a person used AI, so do not accuse anyone with them."
+   ],
+   [
+    "Practice",
+    "Take three generated images. For each, mark two places where a human would have left something out.\n\nSay it out loud: \"It's well rendered, and nobody decided what it's about.\""
+   ],
+   [
+    "Common mistakes",
+    "Counting fingers and calling it critique. Assuming smooth means AI. Accepting the first output because it is polished."
+   ]
+  ],
+  "related": [
+   [
+    "directing-with-words",
+    "Directing with words"
+   ],
+   [
+    "curating",
+    "Choosing is the work"
+   ],
+   [
+    "areas-of-rest-and-detail-density",
+    "Areas of rest and detail density"
+   ]
+  ]
+ }
+]

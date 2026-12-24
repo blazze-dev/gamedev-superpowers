@@ -1,0 +1,174 @@
+{
+ "what-is-style": [
+  {
+   "book": "art-and-illusion",
+   "why": "Why different times see and draw differently.",
+   "first": true
+  },
+  {
+   "book": "understanding-comics",
+   "why": "Styles arranged on a map between real and abstract."
+  },
+  {
+   "source": "team-fortress-2-illustrative-rendering",
+   "why": "A style written down as rules."
+  },
+  {
+   "book": "steal-like-an-artist",
+   "why": "Building a voice out of influences."
+  }
+ ],
+ "constraints": [
+  {
+   "book": "steal-like-an-artist",
+   "why": "\"Creativity is subtraction\", a short chapter.",
+   "first": true
+  },
+  {
+   "source": "palette-list",
+   "why": "Palettes built around hard limits."
+  },
+  {
+   "source": "the-art-of-the-witness",
+   "why": "A small team that chose simplicity."
+  }
+ ],
+ "studying-references": [
+  {
+   "book": "imaginative-realism",
+   "why": "How a working illustrator builds references and models.",
+   "first": true
+  },
+  {
+   "book": "steal-like-an-artist",
+   "why": "Copying as a way to learn, done with respect."
+  },
+  {
+   "book": "creative-illustration",
+   "why": "Studies and working methods."
+  },
+  {
+   "source": "free-video-library",
+   "why": "Free lessons on doing studies."
+  }
+ ],
+ "style-map": [
+  {
+   "book": "story-of-art",
+   "why": "The best single book on the history of art.",
+   "first": true
+  },
+  {
+   "source": "swiss-style",
+   "why": "Grid, type and space."
+  },
+  {
+   "source": "bauhaus",
+   "why": "The school and its ideas."
+  },
+  {
+   "kind": "article",
+   "title": "Impressionism",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Impressionism",
+   "why": "Light instead of outline."
+  },
+  {
+   "kind": "article",
+   "title": "Japonisme",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Japonisme",
+   "why": "How Japanese prints changed European art."
+  }
+ ],
+ "mood-and-story": [
+  {
+   "book": "framed-ink",
+   "why": "Story first, page after page.",
+   "first": true
+  },
+  {
+   "source": "pyle-as-a-picture-maker",
+   "why": "An illustrator who chose moments very carefully."
+  },
+  {
+   "book": "picture-this",
+   "why": "How shapes alone create fear."
+  },
+  {
+   "source": "pixar-in-a-box",
+   "why": "Free lessons on visual storytelling."
+  }
+ ],
+ "pixel-clusters": [
+  {
+   "source": "the-pixel-art-tutorial",
+   "why": "The classic tutorial that named these mistakes.",
+   "first": true
+  },
+  {
+   "kind": "course",
+   "title": "Pixel art tutorials",
+   "by": "Pedro Medeiros (saint11)",
+   "url": "https://saint11.org/blog/pixel-art-tutorials/",
+   "why": "Hundreds of tiny animated lessons."
+  },
+  {
+   "source": "pixel-art-tutorials",
+   "why": "A large collection, sorted by topic."
+  },
+  {
+   "book": "pixel-logic",
+   "why": "A full book on the craft."
+  }
+ ],
+ "texture-and-detail": [
+  {
+   "source": "dota-2-workshop-character-art-guide",
+   "why": "Texture contrast rules for readable characters.",
+   "first": true
+  },
+  {
+   "source": "how-to-reduce-visual-confusion-in-your-game",
+   "why": "Background textures that fight the player."
+  },
+  {
+   "source": "the-art-of-the-witness",
+   "why": "Removing texture noise on purpose."
+  }
+ ],
+ "photographic-exposure": [
+  {
+   "book": "photographers-eye",
+   "why": "How technical choices shape a picture.",
+   "first": true
+  },
+  {
+   "source": "zone-system",
+   "why": "Planning tones before you press the button."
+  },
+  {
+   "book": "imaginative-realism",
+   "why": "Cues of scale for imaginary scenes."
+  }
+ ],
+ "art-direction": [
+  {
+   "source": "dota-2-workshop-character-art-guide",
+   "why": "A public style guide, precise enough to follow.",
+   "first": true
+  },
+  {
+   "source": "the-art-of-overwatch-evolving-a-legacy",
+   "why": "How a look is found and defended."
+  },
+  {
+   "source": "the-art-of-firewatch",
+   "why": "From a 2D style to a 3D world."
+  },
+  {
+   "source": "art-direction-bootcamp-building-worlds-through-shape-language",
+   "why": "Shapes as rules for a world."
+  }
+ ]
+}

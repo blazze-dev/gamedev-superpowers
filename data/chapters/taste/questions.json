@@ -1,0 +1,56 @@
+{
+ "practice-that-works": {
+  "question": "You have two hours a week. Which plan is likely to teach you the most?",
+  "answers": [
+   "Six sessions of 20 minutes, each with one aim and a comparison",
+   "One long session on Sunday, so that you have time to get into the flow",
+   "Two hours of tutorial videos"
+  ],
+  "why": "Short, spaced sessions with feedback beat one long block, and watching gives you no feedback on your own work."
+ },
+ "thumbnails-and-iteration": {
+  "question": "You are eight hours into an illustration, and the composition feels weak. What is the wise move?",
+  "answers": [
+   "Go back to small thumbnails and fix the layout",
+   "Add details to draw attention away",
+   "Change the colors"
+  ],
+  "why": "Detail and color can't repair the structure. An hour with thumbnails costs less than finishing a weak picture."
+ },
+ "giving-critique": {
+  "question": "Which comment helps most?",
+  "answers": [
+   "\"I look at the window first because it is the brightest area. Is that where you want me?\"",
+   "\"I love it, great vibe!\"",
+   "\"You should make the sky purple and move the tree a bit to the left, that always looks better.\""
+  ],
+  "why": "It gives a place, a cause and a question about intent. Praise has no information, and an instruction without a reason skips the problem."
+ },
+ "curating": {
+  "question": "You have 60 variants for a cover. What is the best first step?",
+  "answers": [
+   "Write down what the cover must achieve, then judge the thumbnails",
+   "Enlarge each one to full size and compare how well the details are drawn",
+   "Post them all and count likes"
+  ],
+  "why": "Without criteria you pick what is shiny. Small and side by side shows which one does the job."
+ },
+ "directing-with-words": {
+  "question": "Your generated scene feels flat. Which instruction is most likely to fix it?",
+  "answers": [
+   "One light from the left, darker foreground, pale background",
+   "Make it more cinematic, epic, dramatic, moody and atmospheric",
+   "Higher quality, more detailed"
+  ],
+  "why": "It names light direction and value layers, which cause depth. The other two describe wishes."
+ },
+ "ai-default-look": {
+  "question": "A generated picture is flawless and forgettable. What is the best description of the problem?",
+  "answers": [
+   "Detail and emphasis are even everywhere, so nothing is chosen",
+   "The resolution is too low",
+   "It needs a higher resolution and more small details in the background"
+  ],
+  "why": "Polish isn't the same as intention. A picture needs a hierarchy: something important and something left quiet."
+ }
+}

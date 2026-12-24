@@ -1,6 +1,6 @@
 # Silhouette readability
 
-Also called: silhouette test, character silhouette, readable shapes, shape language, readability at small size, thumbnail test, black fill test, pose clarity, visual readability, negative space pose.
+Also called: silhouette test, character silhouette, readable shapes, shape language, readability at small size, thumbnail test, black fill test, pose clarity, visual readability, negative space pose, silhouette, readability, staging.
 
 Can you recognize a pose with all the detail removed?. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/silhouette-readability/
 
@@ -8,6 +8,8 @@ Can you recognize a pose with all the detail removed?. Background for people (ex
 
 - Character pose is hard to read
 - Arms disappear against the body
+- pose is unclear
+- characters look alike
 
 ## Use it when
 
@@ -44,7 +46,7 @@ Pick the key frame of each action, fill the character with one flat color and re
 
 ## Traps
 
-Checking only the front view. A clear gap can close from an overhead camera.
+Checking only the front view. A clear gap can close from an overhead camera. Arms glued to the body. Symmetrical front views. Props held in front of the torso. Trusting color to tell two characters apart.
 
 ## In VR
 
@@ -59,6 +61,7 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [The Illusion of Life: Disney Animation](https://en.wikipedia.org/wiki/The_Illusion_of_Life) (Frank Thomas, Ollie Johnston, 1981, Chapter 3, Staging). Disney's classic rule of staging actions in clear silhouette so the eye reads intent in a fraction of a second.
 - [The Animator's Survival Kit](https://en.wikipedia.org/wiki/The_Animator%27s_Survival_Kit) (Richard Williams, 2001, Poses & Silhouettes). Practical breakdowns showing how pulling limbs clear of the torso turns muddy poses into readable action.
 - [Clarity in League](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/) (Riot Games). Silhouettes as the first test of champion readability in a fast game.
+- [The Art of 'Overwatch': Evolving a Legacy](https://gdcvault.com/play/1024268/) (Bill Petras and Arnold Tsang, 2017). A cast designed to be told apart instantly.
 
 Shipped games:
 

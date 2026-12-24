@@ -103,7 +103,9 @@
    "i want rain to make the world wet and leave puddles",
    "snow should cover only the tops of objects and not the undersides",
    "wet surfaces look like plastic or are too dark everywhere, even on metal",
-   "the edges of my props look too clean and brand new"
+   "the edges of my props look too clean and brand new",
+   "props look generic",
+   "weathering looks random"
   ],
   "engines": {
    "unity": "Lit and Terrain Lit have no weathering inputs. Build it as a Shader Graph subgraph from the Normal Vector node (World space) and the Position node (World space) with a noise node. Use baked curvature and AO packed into a mask texture or vertex colors. Wet or dirty patches can also come from decals: URP DBuffer Surface Data Albedo Normal MAOS changes base color, normal, metallic, smoothness and occlusion, so a decal can darken and gloss a spot. For terrain the Shader Graph Terrain Shaders sample has an Altitude Mask and a Terrain Angle Mask (white on flat, black on steep) that drive snow and rock automatically.",
@@ -131,7 +133,9 @@
    "dynamic weather materials",
    "material layering",
    "world aligned blend",
-   "up vector blend"
+   "up vector blend",
+   "weathering",
+   "environmental storytelling"
   ],
   "levers": [
    "Porosity: how much the color darkens. Without it, metal and glazed surfaces darken too.",
@@ -321,7 +325,9 @@
    "ears and fingers do not glow when lit from behind",
    "leaves and grass look opaque and flat against the sun",
    "bright halo around a character's silhouette or ears after the skin blur",
-   "marble, candle or jade looks like painted stone"
+   "marble, candle or jade looks like painted stone",
+   "skin looks like plastic",
+   "face looks dead"
   ],
   "engines": {
    "unity": "HDRP only. On the Lit material set Material Type to Subsurface Scattering (blur plus transmission) or Translucent (transmission only, no blur) and assign a Diffusion Profile asset (Assets > Create > Rendering > HDRP Diffusion Profile); also add the asset to the Diffusion Profile List in an active Volume so HDRP can find it. Profile fields: Scattering Color, Multiplier, Max Radius, World Scale (1 unit = 1 meter), Texturing Mode (Post-Scatter, or Pre- and Post-Scatter), Dual Lobe settings, and for transmission Transmission Mode (Thick Object uses shadow maps, Thin Object is for leaves), Transmission Tint and Min-Max Thickness (mm). Material inputs: Subsurface Mask, Thickness Map and Thickness. Enable SSS and Transmission in the HDRP Asset and Frame Settings; the High Quality option costs about 2.5 times more. SSS materials do not use Metallic. URP has no SSS, so use wrap lighting or a Shader Graph with the fast translucency formula.",
@@ -355,7 +361,8 @@
    "Two Sided Foliage",
    "thickness map",
    "skin shading",
-   "Preintegrated Skin"
+   "Preintegrated Skin",
+   "terminator color"
   ],
   "levers": [
    "Specular: a single broad highlight or a blurred one is the usual cause of plastic or waxy skin.",

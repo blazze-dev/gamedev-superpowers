@@ -1,0 +1,251 @@
+{
+ "choosing-type": {
+  "prompt": "Derive 2 adjectives from the brief, shortlist 3 faces, test each with real copy at final size. Body: x-height large, distinct I/l/1, real italic and bold. Max 2 families.",
+  "symptoms": [
+   "which font should I use",
+   "font looks wrong"
+  ],
+  "engines": {
+   "unity": "Make a TextMesh Pro font asset with the characters of all languages you ship and a fallback font. Test real strings at the final size.",
+   "unreal": "Import the font as a Composite Font with sub-fonts for other scripts. Test real strings at the final size.",
+   "godot": "Set the font and its fallbacks in the project Theme. Turn on multichannel signed distance fields if the text scales a lot."
+  },
+  "vr": "Use a face with open shapes and a sturdy weight, drawn with distance fields. Hairline serifs shimmer.",
+  "avoid": "Do not default to the same trendy face for every project.",
+  "verify": "Sample paragraph at final size is readable at arm's length; I, l, 1 are distinguishable.",
+  "terms": [
+   "typeface",
+   "serif",
+   "sans serif",
+   "x-height",
+   "display type"
+  ]
+ },
+ "line-length-and-leading": {
+  "prompt": "Body: max-width 60-75ch, line-height 1.4-1.6 on screens, left-aligned. Headings: line-height 1.0-1.2. Separate paragraphs by space or indent, not both.",
+  "symptoms": [
+   "text is hard to read",
+   "page looks unprofessional"
+  ],
+  "engines": {
+   "unity": "Cap the width of the text box, not only its anchors, and set Line Spacing in TextMesh Pro, which counts in hundredths of an em.",
+   "unreal": "Set Wrap Text At or a Size Box with a maximum width, and Line Height Percentage on the text block.",
+   "godot": "Cap the width of the RichTextLabel with a container, and set line_separation in the Theme."
+  },
+  "vr": "Keep a panel narrow enough to read with the eyes alone. If the head has to turn for each line, the line is too long.",
+  "avoid": "Tables, code and captions have their own measures.",
+  "verify": "Average characters per line falls between 45 and 90 at every breakpoint.",
+  "terms": [
+   "measure",
+   "leading",
+   "line height",
+   "rivers"
+  ]
+ },
+ "grids-and-alignment": {
+  "prompt": "Snap elements to a shared column grid; allow at most 2-3 distinct left edges per view. Correct optical alignment for round and triangular shapes by 1-4%.",
+  "symptoms": [
+   "layout looks messy",
+   "looks amateur"
+  ],
+  "engines": {
+   "unity": "Let Layout Groups or UI Toolkit flexbox place things, with one set of margins. Do not drag elements to positions by eye.",
+   "unreal": "Let boxes and grid panels place things, with one set of paddings. On a Canvas Panel, turn on snapping to the grid.",
+   "godot": "Let containers place things, with one set of margins from the Theme. Turn on grid snapping for what stays free."
+  },
+  "vr": "Align to a curve around the player, with all panels at one distance, so that the eyes do not refocus between them.",
+  "avoid": "Playful layouts may break the grid once, clearly.",
+  "verify": "Count unique x-positions of left edges: at most 3 per section.",
+  "terms": [
+   "grid",
+   "alignment",
+   "columns",
+   "optical alignment",
+   "baseline grid"
+  ]
+ },
+ "type-hierarchy": {
+  "prompt": "Generate sizes from one ratio (1.2 to 1.5). Use at most 4 sizes and 2 weights per view. Tighten line height to 1.0-1.2 and tracking to -1 to -3% for sizes over 32 px.",
+  "symptoms": [
+   "text looks messy",
+   "headings do not stand out"
+  ],
+  "engines": {
+   "unity": "Put the four sizes in a TextMesh Pro style sheet or in USS variables, and search the project for sizes that are not on the list.",
+   "unreal": "Put the four sizes in CommonUI text styles, and search the widgets for sizes that are not on the list.",
+   "godot": "Put the four sizes in the Theme as type variations of Label, and search the scenes for font size overrides."
+  },
+  "vr": "Set sizes as an angle: decide the distance of the panel first, then the smallest size that reads there, then the scale above it.",
+  "avoid": "Editorial and poster work may use one extreme jump instead of a scale.",
+  "verify": "Distinct font sizes per view at most 4; adjacent levels differ by 20% or more.",
+  "terms": [
+   "type scale",
+   "modular scale",
+   "weight",
+   "heading"
+  ]
+ },
+ "spacing-systems": {
+  "prompt": "Use only tokens 4, 8, 12, 16, 24, 32, 48, 64, 96. Nested gaps increase outward by at least one step at each level.",
+  "symptoms": [
+   "spacing feels off",
+   "UI looks homemade"
+  ],
+  "engines": {
+   "unity": "Define the steps as USS variables in UI Toolkit, or as constants that set Layout Group spacing, and allow no other numbers.",
+   "unreal": "Define the steps as named Margin values in one Blueprint function library or data asset, and allow no other numbers in padding.",
+   "godot": "Define the steps as constants in the Theme, for separation and margins, and allow no other numbers."
+  },
+  "vr": "Space also prevents wrong presses. Give targets for a hand ray or a finger more room than a mouse needs.",
+  "avoid": "Icons and optical corrections may use 1-2 px nudges.",
+  "verify": "Lint: no spacing values outside the token list; inner gap is smaller than outer gap for every group.",
+  "terms": [
+   "spacing scale",
+   "8pt grid",
+   "padding",
+   "whitespace"
+  ]
+ },
+ "kerning-and-tracking": {
+  "prompt": "Enable font kerning. Track caps and text under 12 px at +4-10%, display sizes over 40 px at -1 to -3%, lowercase body at 0. Optically adjust logo pairs with diagonals and open shapes.",
+  "symptoms": [
+   "logo spacing looks off",
+   "gaps between letters"
+  ],
+  "engines": {
+   "unity": "Keep Kerning on in TextMesh Pro, adjust pairs in the font asset’s glyph adjustment table, and set Character Spacing for tracking.",
+   "unreal": "Set Letter Spacing on the font of a text block for tracking. Draw the logo as a texture or vector shape with its pairs set by hand.",
+   "godot": "Use a FontVariation with spacing_glyph for tracking. Draw the logo as a texture with its pairs set by hand."
+  },
+  "vr": "Give small text a little extra spacing, since blur from the lenses closes the gaps between letters.",
+  "avoid": "Monospaced settings do not kern.",
+  "verify": "Area between adjacent letters at cap height is within about 15% across the word.",
+  "terms": [
+   "kerning",
+   "tracking",
+   "letter-spacing",
+   "optical spacing"
+  ]
+ },
+ "pairing-type": {
+  "prompt": "Use one family, or two with different classification and similar x-height ratio (within 5%). Assign fixed roles. Never pair two faces from the same classification.",
+  "symptoms": [
+   "fonts do not go together"
+  ],
+  "engines": {
+   "unity": "Allow two font assets in the project, one per role, and set them only through styles.",
+   "unreal": "Allow two font assets in the project, one per role, and set them only through text styles.",
+   "godot": "Allow two fonts in the Theme, one per role, and do not override fonts on single nodes."
+  },
+  "vr": "Each font needs its own atlas, and thin display faces break up in the headset. One sturdy family is often enough.",
+  "avoid": "Expressive posters may collide faces on purpose.",
+  "verify": "Each family appears only in its role.",
+  "terms": [
+   "font pairing",
+   "superfamily",
+   "contrast"
+  ]
+ },
+ "icon-systems": {
+  "prompt": "One icon set per product. Fix stroke width, cap style, corner radius and grid. Scale by integer multiples. Optical overshoot of 3-6% for round and triangular shapes. Pair with labels unless universal.",
+  "symptoms": [
+   "icons look inconsistent"
+  ],
+  "engines": {
+   "unity": "Pack icons in one Sprite Atlas from the same source size, and draw a sheet of all of them at the final size for review.",
+   "unreal": "Keep icons at one source size in one texture group, and draw a sheet of all of them at the final size for review.",
+   "godot": "Import SVG icons at the scale you use, keep them in one folder, and draw a sheet of all of them at the final size for review."
+  },
+  "vr": "Use bolder strokes than on a monitor, and add a label or a tooltip on hover, since pointing takes effort.",
+  "avoid": "Do not enlarge 16 px icons to hero size; draw a detailed version.",
+  "verify": "Stroke width varies by under 5% across icons at the same size.",
+  "terms": [
+   "iconography",
+   "stroke",
+   "optical size",
+   "keyline"
+  ]
+ },
+ "depth-and-shadows": {
+  "prompt": "Define 3 elevation tokens, each 2-3 stacked shadows, y-offset = blur/2, alpha 4-12%, hue tinted to the background. Dark theme: raise surface L by 3-5% per level instead.",
+  "symptoms": [
+   "shadow looks dirty",
+   "UI looks dated"
+  ],
+  "engines": {
+   "unity": "Bake soft shadows into 9-sliced sprites. The Shadow component of uGUI draws a hard copy and is right only for hard styles.",
+   "unreal": "Bake soft shadows into 9-sliced images set to Draw As Box. The shadow of a text block is a hard copy.",
+   "godot": "Use shadow_size, shadow_offset and shadow_color on StyleBoxFlat, or a baked soft shadow in a StyleBoxTexture."
+  },
+  "vr": "Use real distance between layers, a centimeter or two, before you paint shadows. The eyes read it at once.",
+  "avoid": "Flat or brutalist styles use none, or a hard offset.",
+  "verify": "All shadows share direction; no single layer exceeds 15% alpha.",
+  "terms": [
+   "elevation",
+   "box-shadow",
+   "drop shadow"
+  ]
+ },
+ "interface-color": {
+  "prompt": "Tokens: 9-10 neutrals (C 0.005-0.02 tinted), 5-9 primary steps, 4 semantic hues with 3 steps each. Components use role tokens only. Dark theme remaps roles; surfaces L 0.18-0.28; accents C reduced by 10-20%.",
+  "symptoms": [
+   "UI colors look random",
+   "dark mode looks bad"
+  ],
+  "engines": {
+   "unity": "Name colors by role as USS variables or in one ScriptableObject, and let components read only the role.",
+   "unreal": "Name colors by role in one Data Asset or a Material Parameter Collection for widgets, and let components read only the role.",
+   "godot": "Name colors by role in the Theme, and swap the Theme for another look. Components read only the role."
+  },
+  "vr": "Prefer dark panels with light text, and avoid pure white areas, which glare close to the eyes.",
+  "avoid": "Marketing pages may add campaign colors on top.",
+  "verify": "No raw color values in components; contrast passes in both themes.",
+  "terms": [
+   "design tokens",
+   "semantic color",
+   "dark mode",
+   "neutrals"
+  ]
+ },
+ "logos": {
+  "prompt": "Design in solid black on a square at 512, 64 and 16 px. Maximum 2-3 shapes. Verify inverted and monochrome before adding color. Consider wordmark-only first.",
+  "symptoms": [
+   "logo looks amateur",
+   "logo unreadable when small"
+  ],
+  "engines": {
+   "unity": "Check the app icon at every size in Player Settings, and the title over the brightest and darkest screens of the game.",
+   "unreal": "Check the icon at every size in the platform settings, and the title over the brightest and darkest screens of the game.",
+   "godot": "Check the icon at every size in the export presets, and the title over the brightest and darkest screens of the game."
+  },
+  "vr": "Fix the title in the world, about two meters away, and do not attach it to the head.",
+  "avoid": "Seals and crests for ceremonies may be complex.",
+  "verify": "Recognisable at 16 px; testers can redraw the gist after 5 seconds.",
+  "terms": [
+   "logomark",
+   "wordmark",
+   "favicon",
+   "negative space"
+  ]
+ },
+ "chart-design": {
+  "prompt": "Remove borders, background and redundant grid lines. Direct-label series. Title states the finding. One highlight hue, others neutral. Bars start at zero. Sequential data: single-hue lightness ramp.",
+  "symptoms": [
+   "chart looks ugly",
+   "graph is confusing"
+  ],
+  "engines": {
+   "unity": "Draw lines with a custom Graphic or UI Toolkit’s Painter2D, label them at their end, and drop the legend.",
+   "unreal": "Draw lines in a widget’s OnPaint, label them at their end, and drop the legend. Unreal Insights covers performance data.",
+   "godot": "Draw lines in _draw() of a Control with draw_polyline, label them at their end, and drop the legend."
+  },
+  "vr": "Keep charts flat on a panel. Bars in depth hide each other and make lengths hard to compare.",
+  "avoid": "Exploratory dashboards may need all series equal.",
+  "verify": "Chart is understood without a legend; grayscale print still reads.",
+  "terms": [
+   "data-ink ratio",
+   "direct labeling",
+   "data visualization"
+  ]
+ }
+}

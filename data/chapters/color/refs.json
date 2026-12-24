@@ -1,0 +1,219 @@
+{
+ "hue-value-chroma": [
+  {
+   "kind": "article",
+   "title": "Munsell color system",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munsell_color_system",
+   "why": "The system that gave painters hue, value and chroma.",
+   "first": true
+  },
+  {
+   "source": "the-dimensions-of-colour",
+   "why": "The most thorough free text on the dimensions of color."
+  },
+  {
+   "book": "colorandlight",
+   "why": "Color for painters, in plain words with many examples."
+  }
+ ],
+ "color-schemes": [
+  {
+   "source": "aesthetic-response-to-color-combinations-preference-harmony-and-similarity",
+   "why": "992 rated pairs: similarity in hue drives harmony.",
+   "first": true
+  },
+  {
+   "source": "color-wheels",
+   "why": "How color wheels are built and where they mislead."
+  },
+  {
+   "source": "theory-of-colours",
+   "why": "An early argument for complementary pairs."
+  }
+ ],
+ "color-proportion": [
+  {
+   "kind": "article",
+   "title": "Using Color to Enhance Your Design",
+   "by": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/color-enhance-design/",
+   "why": "Using color deliberately in interfaces.",
+   "first": true
+  },
+  {
+   "book": "interaction-of-color",
+   "why": "Quantity studies: the same colors in different amounts."
+  },
+  {
+   "book": "refactoring-ui",
+   "why": "Practical advice on how many colors an interface really needs."
+  }
+ ],
+ "color-is-relative": [
+  {
+   "book": "interaction-of-color",
+   "why": "The original exercises, still the best training there is.",
+   "first": true
+  },
+  {
+   "source": "aesthetic-response-to-color-combinations-preference-harmony-and-similarity",
+   "why": "People prefer pairs with lightness contrast and related hues."
+  },
+  {
+   "source": "theory-of-colours",
+   "why": "An early, sharp-eyed record of colored shadows."
+  }
+ ],
+ "color-temperature": [
+  {
+   "source": "color-temperature",
+   "why": "Where the warm and cool idea comes from, and what holds up.",
+   "first": true
+  },
+  {
+   "book": "colorandlight",
+   "why": "Temperature of light and shadow in practice."
+  },
+  {
+   "source": "color-and-light-how-to-paint-under-different-light",
+   "why": "Paintings compared under different light sources."
+  }
+ ],
+ "mixing-color": [
+  {
+   "source": "color-spaces",
+   "why": "Light, primaries and gamma, with interactive figures.",
+   "first": true
+  },
+  {
+   "source": "the-dimensions-of-colour",
+   "why": "Additive and subtractive mixing explained in full."
+  },
+  {
+   "source": "color-wheels",
+   "why": "Why pigment mixing defeats every simple wheel."
+  }
+ ],
+ "color-and-emotion": [
+  {
+   "kind": "paper",
+   "title": "Universal Patterns in Color-Emotion Associations",
+   "by": "Jonauskaite et al.",
+   "year": 2020,
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/169496/",
+   "why": "The 30-nation study.",
+   "first": true
+  },
+  {
+   "source": "pixar-in-a-box",
+   "why": "Pixar's free lessons on using color to tell a story."
+  },
+  {
+   "book": "colorandlight",
+   "why": "Mood and light in story pictures."
+  }
+ ],
+ "palette-building": [
+  {
+   "source": "pixelblog-1-color-palettes",
+   "why": "A step-by-step palette method from pixel art, usable anywhere.",
+   "first": true
+  },
+  {
+   "source": "palette-list",
+   "why": "Thousands of palettes to study and take apart."
+  },
+  {
+   "source": "palettes-from-cosines",
+   "why": "A compact formula for generating palettes in code."
+  },
+  {
+   "source": "from-mask-to-palette",
+   "why": "Building strings of paint from a mask."
+  }
+ ],
+ "beautiful-gradients": [
+  {
+   "kind": "article",
+   "title": "Make Beautiful Gradients in CSS",
+   "by": "Josh W. Comeau",
+   "year": 2022,
+   "url": "https://www.joshwcomeau.com/css/make-beautiful-gradients/",
+   "why": "The dead zone explained, with a generator.",
+   "first": true
+  },
+  {
+   "source": "a-perceptual-color-space-for-image-processing",
+   "why": "Why interpolation in OKLab looks smoother."
+  },
+  {
+   "source": "palettes-from-cosines",
+   "why": "Cosine palettes for procedural gradients."
+  }
+ ],
+ "perceptual-color-spaces": [
+  {
+   "source": "a-perceptual-color-space-for-image-processing",
+   "why": "The original post, with the reasoning and a few lines of code.",
+   "first": true
+  },
+  {
+   "source": "okhsv-and-okhsl-two-color-spaces-for-color-picking",
+   "why": "Turning OKLab into friendly sliders."
+  },
+  {
+   "source": "color-spaces",
+   "why": "Beautiful interactive explanation of what a color space is."
+  }
+ ],
+ "gamut-masking": [
+  {
+   "kind": "article",
+   "title": "Color Wheel Masking Basics",
+   "by": "James Gurney",
+   "year": 2022,
+   "url": "https://gurneyjourney.blogspot.com/2022/05/color-wheel-masking-basics.html",
+   "why": "Gurney's short introduction with pictures.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "The Gamut Masking Method",
+   "by": "James Gurney",
+   "year": 2011,
+   "url": "https://gurneyjourney.blogspot.com/2011/09/part-3-gamut-masking-method.html",
+   "why": "The method step by step."
+  },
+  {
+   "source": "from-mask-to-palette",
+   "why": "From mask to a usable palette."
+  },
+  {
+   "book": "colorandlight",
+   "why": "The full chapter."
+  }
+ ],
+ "color-script": [
+  {
+   "source": "pixar-in-a-box",
+   "why": "Color scripts taught by the people who make them.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "Color grading",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Color_grading",
+   "why": "What grading is and how it developed."
+  },
+  {
+   "source": "the-art-of-journey",
+   "why": "A game that tells its story almost entirely in color shifts."
+  },
+  {
+   "source": "the-art-of-firewatch",
+   "why": "Layered color as the look of a whole game."
+  }
+ ]
+}

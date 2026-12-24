@@ -1,0 +1,335 @@
+[
+ {
+  "slug": "what-is-style",
+  "num": "603",
+  "name": "What style is",
+  "title": "What is an art style? A set of parameters",
+  "level": "intro",
+  "tagline": "Style is a set of consistent answers",
+  "text": "Style sounds mysterious. Look closely and it is a list of ==choices made the same way every time==. How are edges handled? How many values? What is the line like? How saturated? How simplified? Which shapes repeat? Answer ten questions like these and stick to the answers, and you have a style.\n\nThat makes it learnable. You can take a style apart, note its parameters and try them. For a programmer, think of a config file: `edges: hard, values: 3, outline: none, palette: warm-muted, texture: grain`.\n\nIt also explains why things look inconsistent. One asset has outlines, and the next doesn't. One has soft shadows, and the next hard ones. ==Each may be good and the set still fails.== Your own style grows from what you repeat, what you like and what you can't do yet. Don't hunt for it. Copy many people, keep what feels right, and it turns up.",
+  "sections": [
+   [
+    "When to use it",
+    "Before the first asset, when assets from several sources do not match, and when you brief a tool or a person. Within one scene, do not mix values without a reason."
+   ],
+   [
+    "Practice",
+    "Choose an artist you love. Write the config file of their style in ten lines. Draw one apple with it.\n\nSay it out loud: \"Three values, no outlines, hard edges, muted warm palette, one bright accent.\""
+   ],
+   [
+    "Common mistakes",
+    "Looking for a style before learning basics. Mixing assets from five packs. Calling mistakes \"my style\" to avoid fixing them."
+   ]
+  ],
+  "related": [
+   [
+    "art-direction",
+    "Art direction"
+   ],
+   [
+    "constraints",
+    "Constraints make style"
+   ],
+   [
+    "shape-language",
+    "Shape language"
+   ]
+  ]
+ },
+ {
+  "slug": "constraints",
+  "num": "604",
+  "name": "Constraints make style",
+  "title": "Art constraints: how limits make a style",
+  "level": "core",
+  "tagline": "Four colors will teach you more than four million",
+  "text": "Give a beginner unlimited tools, and they freeze or use everything. Give them four colors and one brush, and they start to design. ==Constraints== remove decisions, and the ones left get your full attention. The result also looks consistent on its own.\n\nMany looks we love were limits first. Four greens on the Game Boy. Woodblock printing, with one block per color. Low-poly models on early 3D consoles. People keep the look by choice, because it has ==character that comes from everything obeying the same rule==.\n\nChoose limits that fit your weaknesses. If you can't draw, use only geometric shapes. If you have no time, use two values and one accent. If colors scare you, make it monochrome. A small game with a strict limit looks more professional than one with ambitious, uneven art. Write down the limits before you start and don't allow exceptions for a week.",
+  "sections": [
+   [
+    "When to use it",
+    "When you cannot draw and need game art, when the art is uneven, and in jams. Drop a limit as soon as it stops people from reading the game."
+   ],
+   [
+    "Practice",
+    "Make one poster with two colors, one typeface and one shape. An hour, no more.\n\nSay it out loud: \"Two colors, circles only. Now solve it.\""
+   ],
+   [
+    "Common mistakes",
+    "Adding \"just one more\" color. A limit that hides the message. Changing rules mid-project."
+   ]
+  ],
+  "related": [
+   [
+    "creative-constraints",
+    "Creative constraints"
+   ],
+   [
+    "palette-tricks",
+    "Indexed color and palette tricks"
+   ],
+   [
+    "what-is-style",
+    "What style is"
+   ]
+  ]
+ },
+ {
+  "slug": "studying-references",
+  "num": "605",
+  "name": "Using references",
+  "title": "How to use art references without copying",
+  "level": "core",
+  "tagline": "Professionals look things up; amateurs guess",
+  "text": "It is a myth that real artists draw from their heads. Studios collect ==references== before anything else: photos, films, paintings, objects. Drawing without them means drawing your brain's symbols, and that is what makes work generic.\n\nCollect with a question. \"How does wet asphalt reflect a lamp?\" is a search; \"cool stuff\" is a pile. Take ==several sources for each thing==, so you don't copy one. One for the pose, one for the light, one for the colors, one for the mood. Include at least one from outside your field: insects for robots, bread for rocks.\n\nThen do ==studies==, small copies with a purpose. A color study: only the big color areas, in 20 minutes. A value study: three grays. Copying to learn is an old and honest method. Publishing the copy as your own isn't. The difference is easy: when you study, say whose work it is.",
+  "sections": [
+   [
+    "When to use it",
+    "Before every new asset, place or character. Do not use the work of a living artist as a template for something you publish."
+   ],
+   [
+    "Practice",
+    "Three 20-minute studies from the X-ray lab: one in values, one in color, one in edges. Write what you learned below each.\n\nSay it out loud: \"The light's from this Hopper, the palette from a film still, and the pose is me in the mirror.\""
+   ],
+   [
+    "Common mistakes",
+    "One reference followed too closely. Only looking at other games. Collecting for hours and never doing a study."
+   ]
+  ],
+  "related": [
+   [
+    "style-map",
+    "A map of styles"
+   ],
+   [
+    "combinatorial-ideation",
+    "Combinatorial ideation & remixes"
+   ],
+   [
+    "learning-from-postmortems",
+    "Learning from postmortems"
+   ]
+  ]
+ },
+ {
+  "slug": "style-map",
+  "num": "606",
+  "name": "A map of styles",
+  "title": "Art styles: a short map from Baroque to flat",
+  "level": "core",
+  "tagline": "Eight looks you should be able to name",
+  "text": "Names help you search, brief people and prompt tools. A short map. ==Chiaroscuro== (Baroque, 1600s): dark rooms, one hard light, drama. ==Impressionism== (1870s): broken strokes, colored shadows, light over outline. ==Ukiyo-e== (Japan): flat color, strong contour, daring crops. Europeans fell in love with it and changed because of it.\n\n==Art Nouveau== (around 1900): plant curves, decorative borders. ==Bauhaus and Constructivism== (1920s): circle, square, triangle, primary colors. ==Swiss style== (1950s): grid, sans serif, white space. ==Memphis== (1980s): clashing colors, squiggles, fun. ==Flat and material== (2010s): simple shapes and soft shadows.\n\nEach was an ==answer to a problem== of its time: a new material, a new machine, boredom with what came before. Knowing the reason stops you from copying only the surface. When someone says \"make it retro\", ask which retro. 1925, 1955 and 1985 have nothing in common.",
+  "sections": [
+   [
+    "When to use it",
+    "When somebody says “make it retro”, and when you look for words to brief or search with. Describe the principles of a period and do not copy a living artist."
+   ],
+   [
+    "Practice",
+    "Choose one movement. Look at thirty works in a museum collection online. Write five rules that would fool a friend.\n\nSay it out loud: \"It's Swiss layout with a Memphis palette.\""
+   ],
+   [
+    "Common mistakes",
+    "Copying ornaments and missing the structure. Mixing three periods by accident. Thinking that newer is better."
+   ]
+  ],
+  "related": [
+   [
+    "what-is-style",
+    "What style is"
+   ],
+   [
+    "toon-shading",
+    "Toon and cel shading"
+   ],
+   [
+    "studying-references",
+    "Using references"
+   ]
+  ]
+ },
+ {
+  "slug": "mood-and-story",
+  "num": "607",
+  "name": "Mood and story in one image",
+  "title": "Tell a story with a single image",
+  "level": "core",
+  "tagline": "Every picture answers: what just happened, and what happens next?",
+  "text": "A picture of a chair is an object. A chair lying on its side by an open door is a ==story==. Still images tell stories through ==evidence== and through ==tension==. Show the moment just before or just after, and the viewer's mind adds the rest. The peak itself is often less interesting.\n\nMood comes from all the tools you have learned, pulling the same way. Lonely: small figure, large space, cool, low contrast, horizontal lines. Threat: low angle, diagonals, hard side light, hidden face. Joy: warm, light, round, close. Pick the feeling ==first== and then test every decision against it.\n\nContrast makes it stronger. A cheerful balloon in a gray ruin is sadder than a gray ruin. One detail that doesn't fit is often the entire story. To check a picture, ask someone to tell you what is going on. If you hear a list of objects, there's no story yet.",
+  "sections": [
+   [
+    "When to use it",
+    "For key art, loading screens, vistas and rooms that should say who lived there. Product shots and interface pictures need clarity more than a story."
+   ],
+   [
+    "Practice",
+    "Draw or photograph an empty room that shows who lives there and what happened an hour ago. No people, no text.\n\nSay it out loud: \"The second cup is still steaming. So someone just left.\""
+   ],
+   [
+    "Common mistakes",
+    "Everything in the scene explaining itself. Mood from a color filter alone. The peak of the action with no before or after."
+   ]
+  ],
+  "related": [
+   [
+    "environmental-storytelling",
+    "Environmental storytelling"
+   ],
+   [
+    "color-and-emotion",
+    "Color and emotion"
+   ],
+   [
+    "framing-and-crop",
+    "Framing and cropping"
+   ]
+  ]
+ },
+ {
+  "slug": "pixel-clusters",
+  "num": "608",
+  "name": "Pixel clusters and clean lines",
+  "title": "Pixel art: clusters, jaggies, pillow shading",
+  "level": "core",
+  "tagline": "In pixel art, the smallest unit is a group",
+  "text": "Beginners place pixels. Experienced artists place ==clusters==: groups of same-colored pixels that make a clear shape. A lone pixel is usually noise, unless it is a star or a glint in an eye.\n\nLines come next. A clean curve has steps that change ==in order==: 5, 3, 2, 1, 1, 2, 3, 5. If the lengths jump around, say 4, 1, 3, you see a dent, called a ==jaggie==. Count the steps, and fix the odd ones.\n\nTwo more traps have names. ==Pillow shading== is dark at the edge and light in the middle, everywhere, ignoring the lamp; the object looks like a cushion. ==Banding== is when shading bands follow each other so exactly that the grid becomes visible. The cure for both: decide where the light is and shade with a few bold shapes. Work at 100% zoom often. At 800% everything looks important.",
+  "sections": [
+   [
+    "When to use it",
+    "When pixel art looks messy, puffy or jagged. Sparkles and dither patterns use single pixels on purpose."
+   ],
+   [
+    "Practice",
+    "Draw a 16 by 16 apple with four colors. Then remove every single pixel that stands alone.\n\nSay it out loud: \"That curve goes 3, 1, 3. Smooth it to 3, 2, 1.\""
+   ],
+   [
+    "Common mistakes",
+    "Automatic antialiasing brushes. Too many colors for a small sprite. Scaling by 1.5x. Lines two pixels thick at the corners."
+   ]
+  ],
+  "related": [
+   [
+    "pixel-scaling",
+    "Integer pixel scaling"
+   ],
+   [
+    "sprite-sheet-animation",
+    "Sprite sheet animation"
+   ],
+   [
+    "palette-ramps",
+    "Palette ramps and hue shifting"
+   ]
+  ]
+ },
+ {
+  "slug": "texture-and-detail",
+  "num": "609",
+  "name": "Texture that helps",
+  "title": "Texture frequency: detail that helps",
+  "level": "core",
+  "tagline": "Texture is seasoning",
+  "text": "Texture gives a surface a history: brush strokes, grain, scratches, paper. A little removes the sterile look of digital work. A lot turns everything into sandpaper. ==Texture must not beat the shapes.==\n\nThink in ==frequencies==. Large variation: patches lighter or darker across a wall. Medium: cracks, stains. Fine: grain. Many digital textures only have the fine level, so from a distance they turn to flat gray, and up close they repeat. Large, soft variation is what most of them lack.\n\nThink about ==where==. Light side and halftones show texture, since grazing light brings it out. Deep shadow and highlights show less. Edges wear, corners collect dirt. And texture has ==value contrast==: if the bricks have black gaps and white faces, no character in front of them will be readable. Lower the contrast of background textures until they whisper.",
+  "sections": [
+   [
+    "When to use it",
+    "When walls look noisy, repetitive or too clean, and when characters vanish in front of a surface. Flat, clean styles use only the large variation."
+   ],
+   [
+    "Practice",
+    "Photograph three walls. Blur each photo a lot. What you still see is the large variation you usually forget.\n\nSay it out loud: \"There's only fine noise here. It needs some big, slow variation.\""
+   ],
+   [
+    "Common mistakes",
+    "A photo texture at full contrast behind a character. The same grain on every material. Visible repeats every two meters."
+   ]
+  ],
+  "related": [
+   [
+    "anti-tiling",
+    "Hiding texture tiling"
+   ],
+   [
+    "weathering-masks",
+    "Weathering: wear, dirt, wetness and snow"
+   ],
+   [
+    "areas-of-rest-and-detail-density",
+    "Areas of rest and detail density"
+   ]
+  ]
+ },
+ {
+  "slug": "photographic-exposure",
+  "num": "610",
+  "name": "Exposure, depth of field and blur",
+  "title": "Aperture, shutter, ISO: the camera look in games",
+  "level": "core",
+  "tagline": "A camera has three knobs, and each leaves a fingerprint",
+  "text": "Three settings control how bright a photo is, and each has a side effect. ==Aperture==: a wider hole gives more light and a ==blurred background==. ==Shutter==: a longer time gives more light and ==motion blur==. ==ISO==: more gain gives brightness and ==noise==. If you change one, you must balance it with another.\n\nEven if you never hold a camera, these effects are part of the visual language. A blurred background says \"look here\" and \"this is small or near\". Motion blur says fast. Grain says night, old, documentary. Renderers imitate all of them.\n\nThat includes a common mistake: ==strong blur makes things tiny==. We know that shallow focus happens close up, so a city with a blurred foreground and background looks like a model. Use a little for a portrait, almost none for a landscape. And protect the highlights. Blown-out white has no information left.",
+  "sections": [
+   [
+    "When to use it",
+    "When a render looks like a miniature or a photo-like look feels wrong. Tilt-shift scenes use strong blur on purpose."
+   ],
+   [
+    "Practice",
+    "Use the manual mode on your phone. Photograph one moving thing with a short and a long exposure.\n\nSay it out loud: \"It's so shallow that the castle looks like a toy.\""
+   ],
+   [
+    "Common mistakes",
+    "Blur to hide a weak background. Bloom on everything. A large landscape with the depth of field of a macro photo."
+   ]
+  ],
+  "related": [
+   [
+    "depth-of-field",
+    "Depth of field and bokeh"
+   ],
+   [
+    "motion-blur",
+    "Motion blur"
+   ],
+   [
+    "light-units",
+    "Physical light units, color temperature and exposure"
+   ]
+  ]
+ },
+ {
+  "slug": "art-direction",
+  "num": "611",
+  "name": "Art direction",
+  "title": "Art direction: pillars, key image, style guide",
+  "level": "deep",
+  "tagline": "Writing the rules, so that ten people make one picture",
+  "text": "An ==art director== makes a hundred separate things feel like one. The work is mainly deciding, writing down and saying no. As a solo developer, or with AI tools, you now have this job.\n\nBegin with ==pillars==: three short phrases that settle arguments. \"Warm, handmade, a bit lonely.\" Every asset can be tested against them. Then a ==key image==: one finished picture that shows how the whole thing should look. Then a ==style guide==: palette, value rules, shapes, line, light, texture, with right and wrong examples. The wrong examples are the more useful ones.\n\nValve's guides for Dota 2 show how concrete this can be, right down to where on a hero the contrast belongs. Review everything ==in context==, side by side, at final size, never one by one. The question is never \"is it good?\" but \"does it belong here?\". A brilliant asset that breaks the rules has to go.",
+  "sections": [
+   [
+    "When to use it",
+    "As soon as more than one person, pack or tool makes assets. Do not write a rule that nobody has broken."
+   ],
+   [
+    "Practice",
+    "Write three pillars, five rules and three \"never\" examples for a project of yours. One page.\n\nSay it out loud: \"It's lovely, and it isn't ours. The edges are too soft.\""
+   ],
+   [
+    "Common mistakes",
+    "Pillars so vague that they fit everything (\"epic, fun, unique\"). A style guide nobody opens. Approving things one at a time on a white background."
+   ]
+  ],
+  "related": [
+   [
+    "what-is-style",
+    "What style is"
+   ],
+   [
+    "giving-critique",
+    "Giving and taking critique"
+   ],
+   [
+    "one-page-design-docs",
+    "One-page designs"
+   ]
+  ]
+ }
+]

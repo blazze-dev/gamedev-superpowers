@@ -30,7 +30,7 @@ SITE = "https://gamedevsuperpowers.com"
 ENGINES = (("unity", "Unity"), ("unreal", "Unreal"), ("godot", "Godot"))
 VARIANTS = ("no-hook", "map", "method-only")
 # Sections written for a person reading the website. Every other section reaches the agent.
-HUMAN_SECTIONS = {"Implementation example", "Why it matters today", "Timeline", "Common myths"}
+HUMAN_SECTIONS = {"Implementation example", "Why it matters today", "Timeline", "Common myths", "Practice", "With an artist’s eye"}
 # Shared sections that the lesson page places itself, under an agent-facing heading.
 PLACED_SECTIONS = {"When to use it": "Use it when", "Common mistakes": "Traps"}
 

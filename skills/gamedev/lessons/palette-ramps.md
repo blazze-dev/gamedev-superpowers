@@ -1,6 +1,6 @@
 # Palette ramps and hue shifting
 
-Also called: color ramp, hue shifting, palette, pixel art shading, chroma.
+Also called: color ramp, hue shifting, palette, pixel art shading, chroma, straight ramp.
 
 Shade by turning the hue, not only by adding black. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/palette-ramps/
 
@@ -10,6 +10,8 @@ Shade by turning the hue, not only by adding black. Background for people (expla
 - sprites look flat
 - palette keeps growing
 - objects look lit by different lights
+- colors look flat
+- grass looks like plastic
 
 ## Use it when
 
@@ -35,7 +37,7 @@ Build each material ramp with 4–6 steps at least 10 L* apart. Rotate hue 10–
 
 ## Traps
 
-Shifting the hue in the wrong direction (shadows toward yellow) and getting sickly results. Making steps so close in value that two of them merge at 1× zoom. Picking colors per sprite instead of from shared ramps, so objects never look like they share a light. Saturating every step to the maximum.
+Shifting the hue in the wrong direction (shadows toward yellow) and getting sickly results. Making steps so close in value that two of them merge at 1× zoom. Picking colors per sprite instead of from shared ramps, so objects never look like they share a light. Saturating every step to the maximum. Shifting so far that the object changes color. Highlights at full saturation.
 
 ## In VR
 

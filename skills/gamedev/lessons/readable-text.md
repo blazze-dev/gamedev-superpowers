@@ -1,6 +1,6 @@
 # Text people can read
 
-Also called: text size, font size, readability, contrast ratio, body height, UI scale, 10-foot UI, legibility.
+Also called: text size, font size, readability, contrast ratio, body height, UI scale, 10-foot UI, legibility, WCAG.
 
 Size text for the distance it is read from. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/readable-text/
 
@@ -11,6 +11,8 @@ Size text for the distance it is read from. Background for people (explanation a
 - HUD text disappears against the sky
 - players say the font is hard to read
 - text overlaps when I make it bigger
+- text is hard to read
+- text on image
 
 ## Use it when
 
@@ -49,7 +51,7 @@ Give every on-screen string a style from one table (font, size, weight, color, b
 
 ## Traps
 
-Judging size in the editor, half a meter from the screen. Assuming a layout that reads on a TV also reads on a handheld. Thin type over a moving scene with only a soft shadow. A text size slider that clips labels at its largest step, or that grows the menus and not the HUD. Checking contrast against the average color of the sky and not the white cloud the text passes over. Adding a text size option whose larger sizes overflow every box.
+Judging size in the editor, half a meter from the screen. Assuming a layout that reads on a TV also reads on a handheld. Thin type over a moving scene with only a soft shadow. A text size slider that clips labels at its largest step, or that grows the menus and not the HUD. Checking contrast against the average color of the sky and not the white cloud the text passes over. Adding a text size option whose larger sizes overflow every box. Placeholder text as the only label.
 
 ## In VR
 
@@ -67,3 +69,5 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Human Interface Guidelines: Typography](https://developer.apple.com/design/human-interface-guidelines/typography) (Apple). Default and minimum sizes in points for phone, desktop, TV and headset, which shows how far the right size moves with the screen.
 - [Canvas Scaler](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-CanvasScaler.html) (Unity Technologies). How uGUI sizes follow the screen, the first thing to check when text is right on one resolution only.
 - [Use an easily readable default font size](https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/) (Game Accessibility Guidelines). Players on small text, and the 28 px at 1080p that TV interface guidelines ask for as a minimum.
+- [Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) (W3C). The same for icons, borders and controls.
+- [Refactoring UI](https://www.refactoringui.com/) (Adam Wathan and Steve Schoger, 2018). "Don't use gray text on colored backgrounds".

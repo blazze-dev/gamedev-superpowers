@@ -1,0 +1,92 @@
+{
+ "visual-hierarchy": {
+  "question": "A card has a title, date, author and description, all 16 px and dark. You may change only one thing. What helps most?",
+  "answers": [
+   "Make the date and author smaller and lighter",
+   "Add a border and a soft shadow around the whole card",
+   "Make all the text larger"
+  ],
+  "why": "Demoting secondary information creates levels immediately. The title and description gain importance without extra noise."
+ },
+ "balance": {
+  "question": "A heavy dark tree fills the left third. What could balance it with the least effort?",
+  "answers": [
+   "A small bright figure far to the right",
+   "An identical tree of the same height on the right",
+   "A slightly smaller tree in the middle"
+  ],
+  "why": "Distance and contrast add weight. A small strong accent far from the center balances a large mass and keeps the space open."
+ },
+ "leading-lines": {
+  "question": "In your level, players miss the exit although it is lit. What could help without adding UI?",
+  "answers": [
+   "Arrange pipes, floor lines and light so they run toward it",
+   "Make the exit twice as large",
+   "Add many more props near the exit, so that the area looks more interesting"
+  ],
+  "why": "Lines guide attention across the whole view. Extra props compete, and size alone does not lead someone who is looking elsewhere."
+ },
+ "negative-space": {
+  "question": "A page feels cheap and cramped. The content cannot be cut. What do you try first?",
+  "answers": [
+   "Increase spacing around the main groups",
+   "Shrink all text and images by the same amount",
+   "Add divider lines between sections"
+  ],
+  "why": "Space separates and gives importance. Lines add more marks to an already crowded page, and shrinking everything keeps the crowding."
+ },
+ "framing-and-crop": {
+  "question": "A runner moves to the right in your frame. Where should most of the empty space be?",
+  "answers": [
+   "In front of them, on the right",
+   "Behind them, on the left",
+   "Equally on both sides, so the frame is calm"
+  ],
+  "why": "Space ahead gives the motion somewhere to go. Space behind makes it feel as if they are leaving the picture, which is right only for an escape or an ending."
+ },
+ "depth-layers": {
+  "question": "A wide landscape feels flat, though it has haze. What is the most effective addition?",
+  "answers": [
+   "A dark foreground element that overlaps the scene",
+   "A higher resolution background",
+   "More mountains at the same distance"
+  ],
+  "why": "Overlap is the strongest cue, and a near object gives a scale to compare against."
+ },
+ "rhythm-and-variation": {
+  "question": "Your procedural forest looks fake. Trees have varied models and random rotation. What is the likely cause?",
+  "answers": [
+   "The spacing and sizes are too even",
+   "There are too few tree models",
+   "The rotation should be aligned"
+  ],
+  "why": "Uniform random placement with a minimum distance spreads things evenly. Natural growth clusters, leaves clearings and mixes old with young."
+ },
+ "big-medium-small": {
+  "question": "Your spaceship is covered in fine panels and looks like a small toy. What would make it feel enormous?",
+  "answers": [
+   "Large calm areas with small details clustered in a few places",
+   "Finer panels and more antennas spread evenly over the whole hull",
+   "A larger model"
+  ],
+  "why": "Scale comes from the ratio of big to small. Even detail has no reference, while tiny clusters on huge plain surfaces give one."
+ },
+ "gestalt-grouping": {
+  "question": "A heading has 24 px above and 24 px below. Users link it to the wrong section. What fixes it?",
+  "answers": [
+   "More space above and less below",
+   "A larger and bolder font for the heading",
+   "A line under the heading"
+  ],
+  "why": "Proximity decides what belongs together. An underline pushes it away from its own content even more."
+ },
+ "thirds-and-golden-ratio": {
+  "question": "A colleague says your design fails because it does not use the golden ratio. What does the evidence support?",
+  "answers": [
+   "Preference for the golden ratio is weak and inconsistent across studies",
+   "Studies agree that the golden ratio makes nearly every layout more beautiful",
+   "People always prefer centered layouts"
+  ],
+  "why": "Studies over 150 years disagree, and effects are small. Judge the design by hierarchy, balance and purpose."
+ }
+}

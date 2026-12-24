@@ -1,6 +1,6 @@
 # Shape language
 
-Also called: shape language, character silhouette, circle square triangle, design readability.
+Also called: shape language, character silhouette, circle square triangle, design readability, bouba kiki.
 
 Round, square or pointed: a character tells you who it is before it moves. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/shape-language/
 
@@ -9,6 +9,8 @@ Round, square or pointed: a character tells you who it is before it moves. Backg
 - players attack the friendly NPC
 - enemies look interchangeable
 - faction reads only by color
+- character personality is not clear
+- enemies look friendly
 
 ## Use it when
 
@@ -48,6 +50,9 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Shape Language (educator resource)](https://waltdisney.org/sites/default/files/2020-04/T&T_ShapeLang_v9.pdf) (The Walt Disney Family Museum, 2020). Circle, square and triangle personalities as taught from the animation tradition.
 - [Clarity in League](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/) (Riot Games). Silhouette and ability clarity as the first test of a champion design.
 - [The Illusion of Life: Disney Animation](https://en.wikipedia.org/wiki/The_Illusion_of_Life) (Frank Thomas, Ollie Johnston, 1981, Character design and appeal). The animation studio practice that shape language comes from.
+- [Humans prefer curved visual objects](https://pubmed.ncbi.nlm.nih.gov/16913943/) (Bar and Neta, 2006). The study behind "people prefer curves".
+- [Do observers like curvature or do they dislike angularity?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975689) (Bertamini et al., 2016). A follow-up asking whether we like curves or dislike corners.
+- [Bouba/kiki effect](https://en.wikipedia.org/wiki/Bouba/kiki_effect) (Wikipedia). Shapes and sounds that go together.
 
 Shipped games:
 

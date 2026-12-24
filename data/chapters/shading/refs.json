@@ -1,0 +1,157 @@
+{
+ "anatomy-of-shading": [
+  {
+   "source": "the-dimensions-of-colour-specular-and-diffuse-reflection",
+   "why": "Diffuse and specular reflection for painters, with diagrams.",
+   "first": true
+  },
+  {
+   "book": "how-to-render",
+   "why": "The standard book on rendering form from imagination."
+  },
+  {
+   "book": "colorandlight",
+   "why": "The form principle, in a few clear pages."
+  }
+ ],
+ "cast-shadows": [
+  {
+   "source": "lights-and-shadows",
+   "why": "Drag lamps and watch penumbras form. Superb.",
+   "first": true
+  },
+  {
+   "book": "how-to-render",
+   "why": "How to construct shadows exactly."
+  },
+  {
+   "source": "checker-shadow-illusion",
+   "why": "Shadows change how you judge everything under them."
+  }
+ ],
+ "hard-and-soft-light": [
+  {
+   "source": "lights-and-shadows",
+   "why": "Shows exactly how source size makes a penumbra.",
+   "first": true
+  },
+  {
+   "source": "three-point-lighting-setup-guide",
+   "why": "Practical notes on softening a key light."
+  },
+  {
+   "book": "painting-with-light",
+   "why": "What each kind of light says."
+  }
+ ],
+ "light-direction": [
+  {
+   "book": "painting-with-light",
+   "why": "A catalog of light directions and their effect.",
+   "first": true
+  },
+  {
+   "book": "framed-ink",
+   "why": "Lighting choices in service of story."
+  },
+  {
+   "book": "colorandlight",
+   "why": "Chapters on front, side, contre-jour and under light."
+  }
+ ],
+ "warm-light-cool-shadow": [
+  {
+   "kind": "article",
+   "title": "Does Warmer Light Have Cooler Shadows?",
+   "by": "Realism Today",
+   "url": "https://realismtoday.com/painting-shadows-warmer-cooler/",
+   "why": "A painter tests the rule and finds its limits.",
+   "first": true
+  },
+  {
+   "source": "color-and-light-how-to-paint-under-different-light",
+   "why": "Sun, overcast, indoor and moonlight compared."
+  },
+  {
+   "book": "colorandlight",
+   "why": "Outdoor light explained with paintings."
+  },
+  {
+   "source": "color-temperature",
+   "why": "What \"warm\" and \"cool\" mean."
+  }
+ ],
+ "atmospheric-perspective": [
+  {
+   "kind": "article",
+   "title": "Aerial perspective",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aerial_perspective",
+   "why": "Physics and history, from Leonardo onward.",
+   "first": true
+  },
+  {
+   "book": "colorandlight",
+   "why": "Atmospheric effects and their exceptions."
+  },
+  {
+   "source": "the-art-of-firewatch",
+   "why": "A game built from stacked layers of colored air."
+  }
+ ],
+ "key-to-fill-ratio": [
+  {
+   "source": "three-point-lighting-setup-guide",
+   "why": "Placement and ratios with diagrams.",
+   "first": true
+  },
+  {
+   "book": "painting-with-light",
+   "why": "The book that named much of this."
+  },
+  {
+   "source": "team-fortress-2-illustrative-rendering",
+   "why": "Rim light used to make characters readable in a fast game."
+  }
+ ],
+ "bounce-light": [
+  {
+   "book": "colorandlight",
+   "why": "Reflected light, with outdoor examples.",
+   "first": true
+  },
+  {
+   "source": "lights-and-shadows",
+   "why": "How light travels between surfaces."
+  },
+  {
+   "book": "how-to-render",
+   "why": "How much bounce to add and where."
+  }
+ ],
+ "reading-materials": [
+  {
+   "kind": "docs",
+   "title": "Physically Based: material values database",
+   "by": "Anton Palmqvist",
+   "url": "https://physicallybased.info/",
+   "why": "Measured values for real materials.",
+   "first": true
+  },
+  {
+   "source": "physically-based-rendering-in-filament",
+   "why": "How a renderer models this, in readable docs."
+  },
+  {
+   "kind": "article",
+   "title": "Fresnel equations",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fresnel_equations",
+   "why": "Why glancing angles turn into mirrors."
+  },
+  {
+   "book": "how-to-render",
+   "why": "Rendering matte, gloss and chrome by hand."
+  }
+ ]
+}

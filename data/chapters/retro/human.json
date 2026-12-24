@@ -215,6 +215,14 @@
     "```\n// Ordered dither: threshold map is Bayer 4x4 or a blue-noise texture\nconst float BAYER4[16] = float[16](\n   0., 8., 2.,10.,\n  12., 4.,14., 6.,\n   3.,11., 1., 9.,\n  15., 7.,13., 5.);\nfloat threshold(ivec2 p) {\n  return (BAYER4[(p.y & 3) * 4 + (p.x & 3)] + 0.5) / 16.0;\n  // blue noise: return texelFetch(blueNoise, p & 63, 0).r;\n}\nvec3 dither(vec3 color, ivec2 pixel, float levels) { // colors per channel\n  float t = threshold(pixel);\n  return floor(color * (levels - 1.0) + t) / (levels - 1.0);\n}\n// Floyd-Steinberg (stills only): round pixel (x,y), err = old - new, then\n// add err*7/16 to (x+1,y), 3/16 to (x-1,y+1), 5/16 to (x,y+1), 1/16 to (x+1,y+1)\n```"
    ],
    [
+    "With an artist’s eye",
+    "By hand, use it in small amounts: at the seam between two shades, or on rough materials such as stone and rust. On smooth things like glass or skin it looks like sand. Fine noise can also ==hide banding== in modern gradients, using the same principle with a pattern too small to see."
+   ],
+   [
+    "Practice",
+    "Convert a photo to four colors with no dithering, with ordered and with error diffusion. Choose one for a poster.\n\nSay it out loud: \"Two bands and a line of dither between them. That's enough.\""
+   ],
+   [
     "Common mistakes",
     "Dithering in the wrong space: thresholds applied to sRGB-encoded values make the pattern's average brightness wrong, so work in linear light and encode afterwards, or accept the shift on purpose. Using white noise (a fresh random number per pixel) where Bayer or blue noise would do: it clumps and, if redrawn every frame, it twinkles. Scaling a dithered image with filtering or by a fractional factor, which turns the pattern into mush; render at low resolution and upscale by whole numbers with nearest sampling. Running error diffusion every frame: its serial dependency is slow on a GPU and any change boils the whole image after it. Using a blue noise texture that does not tile, which leaves a visible seam every 64 pixels. When hiding banding, adding the noise before tone mapping or before sRGB encoding: there it has to be the very last step before rounding to the display format."
    ]

@@ -54,6 +54,15 @@
      "White noise cannot be generated deterministically in fragment shaders without stalling the GPU pipeline"
     ],
     "why": "White noise has equal energy at all frequencies, creating visible dark/bright clumps and holes. Blue noise packs its variance into high spatial frequencies that the human eye effortlessly integrates into a smooth gradient."
+   },
+   {
+    "question": "A dark sky gradient in your game shows visible steps. What is the cheapest fix?",
+    "answers": [
+     "Add a tiny amount of noise before the final output",
+     "Increase the texture resolution",
+     "Use a more saturated blue"
+    ],
+    "why": "The steps come from 8-bit output. Noise of about one level breaks up the edges, and the eye averages it."
    }
   ]
  },

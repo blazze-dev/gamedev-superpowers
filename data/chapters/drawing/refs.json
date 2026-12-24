@@ -1,0 +1,165 @@
+{
+ "line-quality": [
+  {
+   "source": "drawabox-lesson-1-lines-ellipses-and-boxes",
+   "why": "The free course that starts with exactly this.",
+   "first": true
+  },
+  {
+   "source": "why-do-line-drawings-work-a-realism-hypothesis",
+   "why": "A theory of why line drawings look like things."
+  },
+  {
+   "book": "science-of-drawing",
+   "why": "\"Line drawing and mass drawing\", a classic chapter."
+  }
+ ],
+ "build-from-primitives": [
+  {
+   "source": "drawabox-lesson-1-lines-ellipses-and-boxes",
+   "why": "The course is built around construction.",
+   "first": true
+  },
+  {
+   "book": "how-to-draw",
+   "why": "The most rigorous book on constructing objects."
+  },
+  {
+   "book": "head-and-hands",
+   "why": "The ball-and-plane head, the best-known construction of all."
+  }
+ ],
+ "simplification": [
+  {
+   "book": "understanding-comics",
+   "why": "The famous chapter on icons and faces.",
+   "first": true
+  },
+  {
+   "source": "the-art-of-the-witness",
+   "why": "Why the team removed detail from nature."
+  },
+  {
+   "source": "team-fortress-2-illustrative-rendering",
+   "why": "Choosing which details to drop, and why."
+  }
+ ],
+ "gesture": [
+  {
+   "kind": "tool",
+   "title": "Line of Action: timed figure drawing",
+   "by": "Line of Action",
+   "url": "https://line-of-action.com/",
+   "why": "Free timed poses, with a class mode.",
+   "first": true
+  },
+  {
+   "kind": "tool",
+   "title": "Quickposes",
+   "by": "Quickposes",
+   "url": "https://quickposes.com/en",
+   "why": "Another timed pose library."
+  },
+  {
+   "book": "force",
+   "why": "A book about nothing but energy in figures."
+  },
+  {
+   "book": "figure-drawing-hampton",
+   "why": "Gesture as the first step of a construction method."
+  }
+ ],
+ "straights-against-curves": [
+  {
+   "book": "figure-drawing-hampton",
+   "why": "Rhythm and asymmetry in the figure.",
+   "first": true
+  },
+  {
+   "book": "illusion",
+   "why": "\"Solid drawing\" and avoiding twins."
+  },
+  {
+   "book": "figure-drawing-loomis",
+   "why": "Figure construction from the master of the clean contour."
+  }
+ ],
+ "linear-perspective": [
+  {
+   "source": "elements-of-perspective",
+   "why": "A full free textbook on perspective.",
+   "first": true
+  },
+  {
+   "book": "how-to-draw",
+   "why": "From basics to complex curved surfaces."
+  },
+  {
+   "kind": "course",
+   "title": "Drawabox: 250 Box Challenge",
+   "by": "Uncomfortable (Irshad Karim)",
+   "url": "https://drawabox.com/lesson/250boxes",
+   "why": "The training that makes it automatic."
+  }
+ ],
+ "ellipses": [
+  {
+   "source": "drawabox-lesson-1-lines-ellipses-and-boxes",
+   "why": "Ellipse drills with common mistakes.",
+   "first": true
+  },
+  {
+   "book": "how-to-draw",
+   "why": "Minor axis, degree and all the constructions."
+  },
+  {
+   "source": "elements-of-perspective",
+   "why": "Circles in perspective, with proof."
+  }
+ ],
+ "cross-contours": [
+  {
+   "source": "drawabox-lesson-1-lines-ellipses-and-boxes",
+   "why": "Lesson 2 trains contour lines on organic forms.",
+   "first": true
+  },
+  {
+   "book": "how-to-draw",
+   "why": "Sections and contours in construction."
+  },
+  {
+   "source": "why-do-line-drawings-work-a-realism-hypothesis",
+   "why": "How surface marks carry shape."
+  }
+ ],
+ "foreshortening": [
+  {
+   "book": "figure-drawing-loomis",
+   "why": "Foreshortened figures in perspective.",
+   "first": true
+  },
+  {
+   "book": "figure-drawing-hampton",
+   "why": "Overlap as a depth tool."
+  },
+  {
+   "source": "why-do-line-drawings-work-a-realism-hypothesis",
+   "why": "How line junctions tell us about depth."
+  }
+ ],
+ "lens-and-field-of-view": [
+  {
+   "book": "photographers-eye",
+   "why": "How focal length changes a picture.",
+   "first": true
+  },
+  {
+   "source": "perspective-in-the-world",
+   "why": "Perspective and viewing distance."
+  },
+  {
+   "book": "visual-story",
+   "why": "Deep space and flat space as a storytelling choice."
+  }
+ ]
+}

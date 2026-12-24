@@ -20,10 +20,27 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - the jump feels floaty: [Jump arcs from height and time](../lessons/jump-arcs-from-height-and-time.md)
 - hits feel weightless; combat feels floaty: [Hit stop](../lessons/hit-stop.md)
 
+## Light and dark
+
+- stiff rendering: [Hard, soft and lost edges](../lessons/edges.md)
+
+## Color
+
+- gradient looks cheap: [Gradients that glow](../lessons/beautiful-gradients.md)
+
+## Drawing and form
+
+- pose is stiff: [Gesture](../lessons/gesture.md)
+
+## Figures that act
+
+- stiff standing pose: [Weight and balance in a pose](../lessons/weight-and-balance.md)
+- animation looks mechanical: [Arcs and easing](../lessons/arcs-and-easing.md)
+
 ## Visual foundations
 
-- landings feel stiff; fast objects look static; characters feel rigid: [Squash and stretch](../lessons/squash-and-stretch.md)
-- animation looks robotic; movement feels floaty; UI tween looks cheap: [Timing and spacing](../lessons/timing-and-spacing.md)
+- landings feel stiff; fast objects look static; characters feel rigid; ball looks stiff: [Squash and stretch](../lessons/squash-and-stretch.md)
+- animation looks robotic; movement feels floaty; UI tween looks cheap; animation feels robotic: [Timing and spacing](../lessons/timing-and-spacing.md)
 
 ## Audio
 

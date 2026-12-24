@@ -1,0 +1,213 @@
+{
+ "visual-hierarchy": {
+  "prompt": "Rank elements 1 to 3. Use at most three text levels, each step 1.25-2x in size or a clear change in weight or lightness. De-emphasize secondary before emphasizing primary.",
+  "symptoms": [
+   "flat design",
+   "do not know where to look on the page"
+  ],
+  "engines": {
+   "unity": "Define three text styles as TextMesh Pro style sheet entries, or as USS classes in UI Toolkit, and forbid sizes typed by hand.",
+   "unreal": "Define three text styles as Data Assets for CommonUI’s CommonTextStyle, and forbid sizes typed by hand in widgets.",
+   "godot": "Define three text styles as Theme type variations of Label, and forbid font size overrides on single nodes."
+  },
+  "vr": "Size in degrees of view counts, not pixels. Place the first item straight ahead, a little below eye level, because looking up tires the neck.",
+  "avoid": "Reference tables need even weight in the body.",
+  "verify": "Five-second test: users name the level-1 element first.",
+  "terms": [
+   "hierarchy",
+   "emphasis",
+   "scale"
+  ]
+ },
+ "balance": {
+  "prompt": "Compute weighted centroid: sum(position * area * contrast). For stable moods keep it within 5% of the frame center; for tension offset it on purpose.",
+  "symptoms": [
+   "feels lopsided",
+   "composition feels heavy on one side"
+  ],
+  "engines": {
+   "unity": "Frame with Cinemachine’s composition guides, and save the view as a virtual camera so that the balance can be compared between versions.",
+   "unreal": "Frame with a CineCameraActor and the viewport composition overlays, and keep the shot in a Level Sequence so that versions can be compared.",
+   "godot": "Frame with a Camera3D preview or a Camera2D, and draw guides on a CanvasLayer that only debug builds show."
+  },
+  "vr": "There is no frame, so balance the space around the player: a large dark mass on one side feels heavy even behind the edge of view.",
+  "avoid": "Do not force symmetry on narrative scenes.",
+  "verify": "Centroid offset matches the mood in the brief.",
+  "terms": [
+   "visual weight",
+   "symmetry",
+   "asymmetrical balance"
+  ]
+ },
+ "leading-lines": {
+  "prompt": "List dominant edges, limbs and gaze vectors. At least two should converge within 10% of the frame width of the focal point; none should run uninterrupted to a corner.",
+  "symptoms": [
+   "players get lost",
+   "eye leaves the picture"
+  ],
+  "engines": {
+   "unity": "Lay roads, cables and fences along a Spline toward the goal, and check from the spots where the player enters the space.",
+   "unreal": "Lay roads, cables and fences along Landscape Splines or spline meshes toward the goal, and check from the spots where the player enters.",
+   "godot": "Lay roads, cables and fences along a Path3D toward the goal, and check from the spots where the player enters the space."
+  },
+  "vr": "Lines on the floor and ceiling work at any head angle. Lines that only meet from one viewpoint fall apart when the player leans.",
+  "avoid": "Too many converging lines look like a comic speed effect; use only if intended.",
+  "verify": "Extend the vectors and count intersections near the focal point.",
+  "terms": [
+   "leading lines",
+   "gaze direction",
+   "eye flow",
+   "implied line"
+  ]
+ },
+ "negative-space": {
+  "prompt": "Reserve an intentional empty region of 30-60% for calm or premium tone. Make margins unequal by role: outer larger than inner. Check that the negative shape is simple.",
+  "symptoms": [
+   "cramped",
+   "cheap looking layout",
+   "cluttered"
+  ],
+  "engines": {
+   "unity": "Set padding and spacing on Layout Groups or in USS from one list of sizes, and leave the area in front of the subject free of props.",
+   "unreal": "Set padding in UMG slots from one list of sizes, and exclude foliage and props around the subject with a blocking volume.",
+   "godot": "Use MarginContainer and separation values from the Theme, and keep props out of the area in front of the subject."
+  },
+  "vr": "Empty space around the player is comfort. Keep a free zone at arm’s length, and let quiet walls sit behind important things.",
+  "avoid": "Dense tools and dashboards prioritize information per screen.",
+  "verify": "Largest empty rectangle is contiguous and placed on the side the subject faces.",
+  "terms": [
+   "white space",
+   "figure-ground",
+   "breathing room"
+  ]
+ },
+ "framing-and-crop": {
+  "prompt": "Choose shot size from story intent. Keep lead room of about 1.5-2x on the side of gaze or motion. Avoid cuts at joints; crop by at least 10% of the part or not at all.",
+  "symptoms": [
+   "photo is boring",
+   "subject feels lost"
+  ],
+  "engines": {
+   "unity": "Use Cinemachine with a Rotation Composer for lead room, and preview the aspect ratios you support in the Game view.",
+   "unreal": "Use a CineCameraActor with the filmback and crop you ship, and offset the look-at target for lead room.",
+   "godot": "Set keep_aspect on Camera3D on purpose, offset with h_offset for lead room, and preview the aspect ratios you support."
+  },
+  "vr": "You do not own the frame. Doorways, windows and light do the framing, and the player crops by turning.",
+  "avoid": "Security-camera or documentary looks may break these on purpose.",
+  "verify": "Frame edges do not pass within 2% of joints or contours.",
+  "terms": [
+   "crop",
+   "aspect ratio",
+   "lead room",
+   "shot size"
+  ]
+ },
+ "depth-layers": {
+  "prompt": "Compose with three depth layers in separated value bands. Include overlap plus at least two other cues (scale, haze, height, focus, shadow).",
+  "symptoms": [
+   "scene looks flat",
+   "no depth"
+  ],
+  "engines": {
+   "unity": "Sort 2D art into three Sorting Layers with their own tint. In 3D, frame through something near the camera and add fog behind the subject.",
+   "unreal": "Frame through something near the camera, and give the three depths their own light with fog and Lighting Channels.",
+   "godot": "Use Parallax2D layers with their own modulate color in 2D. In 3D, frame through something near the camera and add fog behind the subject."
+  },
+  "vr": "Stereo makes near layers strong. Give the player something within two meters, but keep it off the nose and out of the way of the hands.",
+  "avoid": "Flat graphic and icon styles skip depth deliberately.",
+  "verify": "Each layer overlaps the one behind; mean L differs by 0.12+ between layers.",
+  "terms": [
+   "foreground",
+   "midground",
+   "background",
+   "overlap",
+   "depth cues"
+  ]
+ },
+ "rhythm-and-variation": {
+  "prompt": "For scatter use clustered distributions: parent points plus children, heavy-tailed size distribution, density mask with clearings. Keep one shared property constant.",
+  "symptoms": [
+   "procedural placement looks fake",
+   "repetitive",
+   "boring pattern"
+  ],
+  "engines": {
+   "unity": "Scatter with clusters: choose parent points first, then children around them. Give scale a wide range with few large ones in the terrain brush.",
+   "unreal": "In PCG, sample points, prune with a density noise, and give scale a wide range with few large ones. The foliage tool’s even spread is a start only.",
+   "godot": "Place parent points and then children for a MultiMeshInstance3D, and give scale a wide range with few large ones."
+  },
+  "vr": "Repetition shows at once when the player can lean and compare two copies. Turn and scale the ones within reach.",
+  "avoid": "UI lists and grids need equal intervals.",
+  "verify": "Ratio of variance to mean of neighbor distance is well above a uniform grid; sizes span at least 3x.",
+  "terms": [
+   "rhythm",
+   "repetition",
+   "clustering",
+   "variation"
+  ]
+ },
+ "big-medium-small": {
+  "prompt": "Histogram segment areas on a log scale: target roughly 60-70% area in 1-2 large shapes, 20-30% medium, 5-10% small. Cluster small shapes near joints and focal areas.",
+  "symptoms": [
+   "boring design",
+   "noisy design",
+   "scale feels wrong"
+  ],
+  "engines": {
+   "unity": "Look at the asset at three distances with the LOD Group preview: each step back should lose the small shapes and keep the big ones.",
+   "unreal": "Look at the asset at three distances with forced LODs: each step back should lose the small shapes and keep the big ones.",
+   "godot": "Look at the asset at three distances with the lod_bias setting: each step back should lose the small shapes and keep the big ones."
+  },
+  "vr": "Small shapes give scale. Something the player knows the size of, such as a door handle, makes a large thing feel large.",
+  "avoid": "Repeating patterns and grids are exempt.",
+  "verify": "Largest to smallest shape ratio is at least 10:1.",
+  "terms": [
+   "primary secondary tertiary",
+   "shape hierarchy",
+   "70/30",
+   "greebles"
+  ]
+ },
+ "gestalt-grouping": {
+  "prompt": "Set inner spacing (within group) to at most half of outer spacing (between groups). Remove borders that duplicate grouping already shown by space.",
+  "symptoms": [
+   "layout is confusing",
+   "do not know what belongs together"
+  ],
+  "engines": {
+   "unity": "Nest Layout Groups so that the spacing inside a group is at most half of the spacing between groups, then delete the extra panels.",
+   "unreal": "Nest Vertical and Horizontal Boxes so that padding inside a group is at most half of the padding between groups, then delete extra borders.",
+   "godot": "Nest BoxContainers so that separation inside a group is at most half of the separation between groups, then delete the extra panels."
+  },
+  "vr": "Depth groups too: controls on one plane belong together. A label floating nearer than its button belongs to nothing.",
+  "avoid": "Dense data grids may need rules in addition to space.",
+  "verify": "For each label, nearest neighbor is its own content.",
+  "terms": [
+   "Gestalt",
+   "proximity",
+   "similarity",
+   "closure",
+   "common region"
+  ]
+ },
+ "thirds-and-golden-ratio": {
+  "prompt": "Use thirds only as an initial placement. Evaluate by focal clarity, balance and the direction of gaze or motion, not by grid alignment.",
+  "symptoms": [
+   "should I use the golden ratio"
+  ],
+  "engines": {
+   "unity": "Cinemachine’s Rotation Composer has a screen position and a dead zone. Try thirds there, then the center, and compare the shots.",
+   "unreal": "Turn on the Grid (3x3) composition overlay in the cinematic viewport. Try thirds, then the center, and compare the shots.",
+   "godot": "Offset the camera with h_offset and v_offset on Camera3D. Try thirds, then the center, and compare the shots."
+  },
+  "vr": "The player frames the picture with their head, so thirds have no meaning. Place things by distance and by angle from straight ahead.",
+  "avoid": "Never cite the golden ratio as proof of quality.",
+  "verify": "Justification of placement refers to subject, space or balance.",
+  "terms": [
+   "rule of thirds",
+   "golden ratio",
+   "phi",
+   "golden spiral"
+  ]
+ }
+}

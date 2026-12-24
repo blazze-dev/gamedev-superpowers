@@ -140,6 +140,18 @@
   {
    "source": "godot-spatial-shaders",
    "why": "NORMAL, INV_VIEW_MATRIX and the world_vertex_coords render mode, which is what you need to get a world-space up mask in a Godot shader."
+  },
+  {
+   "book": "imaginative-realism",
+   "why": "Making invented places feel lived in."
+  },
+  {
+   "source": "the-art-of-journey",
+   "why": "A world told by its surfaces and ruins."
+  },
+  {
+   "source": "art-direction-bootcamp-building-worlds-through-shape-language",
+   "why": "Materials and shapes as signs of a culture."
   }
  ],
  "triplanar-mapping": [
@@ -458,6 +470,21 @@
    "year": 2025,
    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/subsurface-profile-shading-model-in-unreal-engine",
    "why": "Unreal's screen-space SSS: Scatter Radius, Falloff Color, Boundary Color Bleed, the Enable Burley option with Mean Free Path and Transmission settings, and the console variables for scale and sample set."
+  },
+  {
+   "kind": "article",
+   "title": "Subsurface scattering",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Subsurface_scattering",
+   "why": "What happens inside the material."
+  },
+  {
+   "book": "colorandlight",
+   "why": "Subsurface scattering for painters."
+  },
+  {
+   "source": "physically-based-rendering-in-filament",
+   "why": "How real-time engines approximate it."
   }
  ],
  "microfacet-brdf": [

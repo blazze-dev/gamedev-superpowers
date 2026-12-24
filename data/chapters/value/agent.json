@@ -1,0 +1,106 @@
+{
+ "notan": {
+  "prompt": "Threshold the image at its median lightness and at plus or minus 0.1. Count connected dark regions above 1% of area. Aim for 1 to 4 dominant regions with unequal sizes.",
+  "symptoms": [
+   "scattered composition",
+   "no strong design"
+  ],
+  "engines": {
+   "unity": "Add a full screen pass in URP or HDRP that thresholds luminance, with the threshold on a slider, and look at common views through it.",
+   "unreal": "Make a Post Process Material that compares scene luminance with a scalar parameter and returns black or white.",
+   "godot": "Use a full screen ColorRect with a shader that reads the screen texture and applies step() to its luminance."
+  },
+  "vr": "Threshold the views from the spots where players stand and wait. While they walk, the masses change too fast to matter.",
+  "avoid": "Pattern design may want even scatter.",
+  "verify": "Largest dark region covers at least 40% of all dark pixels.",
+  "terms": [
+   "notan",
+   "massing",
+   "two-value study",
+   "thumbnail"
+  ]
+ },
+ "local-value": {
+  "prompt": "Treat displayed value as reflectance times illumination. Keep all shadow-side values below the darkest light-side value for materials of similar albedo.",
+  "symptoms": [
+   "objects look flat",
+   "white object looks wrong in shadow"
+  ],
+  "engines": {
+   "unity": "View the scene with the Albedo and Lighting debug modes of the Rendering Debugger to see which of the two makes a surface too bright.",
+   "unreal": "Compare the Base Color buffer visualization with the Lighting Only view mode to see which of the two makes a surface too bright.",
+   "godot": "Use Debug Draw > Unshaded and Lighting in the 3D viewport to see material and light apart from each other."
+  },
+  "vr": "Brightness adapts over the whole view. Judge light and shadow families after a minute in the headset, not in the first second.",
+  "avoid": "Flat graphic styles may drop light families entirely.",
+  "verify": "Sample lit and shaded pixels of the same material: ratio in linear light matches the key-to-fill ratio.",
+  "terms": [
+   "local value",
+   "albedo",
+   "light family",
+   "shadow family"
+  ]
+ },
+ "relative-value": {
+  "prompt": "To make an element look brighter when it is near maximum, lower the lightness of the surround within about two element widths, with a soft falloff.",
+  "symptoms": [
+   "light does not glow",
+   "highlight looks dull"
+  ],
+  "engines": {
+   "unity": "Lower the surroundings with a Light Layer, a vignette or a darker decal around the object before you raise emission and bloom.",
+   "unreal": "Darken the surroundings with a decal, a lower fill light or a vignette before you raise emissive strength and bloom.",
+   "godot": "Darken the surroundings with a Decal, less ambient light or a negative light before you raise emission energy and glow."
+  },
+  "vr": "Screens in a headset are the only light the eyes get, so a dark surround makes a mid tone look very bright. That is cheaper than bloom.",
+  "avoid": "Do not crush surrounding detail the viewer needs.",
+  "verify": "Local contrast ratio of element to surround rises while element value is unchanged.",
+  "terms": [
+   "simultaneous contrast",
+   "lightness constancy",
+   "checker shadow"
+  ]
+ },
+ "value-key": {
+  "prompt": "Pick a key (mean L) and contrast (L spread) that match the mood. High key: mean L above 0.7. Low key: below 0.35 with accents above 0.8 covering under 5%.",
+  "symptoms": [
+   "night scene looks gray",
+   "no mood"
+  ],
+  "engines": {
+   "unity": "Set fixed exposure in the Volume while you choose the key, because automatic exposure pulls every scene back toward the middle.",
+   "unreal": "Set Min EV100 and Max EV100 to the same value in the Post Process Volume while you choose the key, so that eye adaptation does not undo it.",
+   "godot": "Turn off auto exposure in CameraAttributes while you choose the key, and set the tonemap exposure in the Environment by hand."
+  },
+  "vr": "Headset panels differ in how dark black gets. Check low-key scenes on the device, and keep a few lights the eyes can hold on to.",
+  "avoid": "UI for long reading should not be low key and low contrast.",
+  "verify": "Histogram mean and spread fall in the intended quadrant; extremes appear only near the focal point.",
+  "terms": [
+   "high key",
+   "low key",
+   "tonal key",
+   "chiaroscuro"
+  ]
+ },
+ "edges": {
+  "prompt": "Rank contour segments by importance. Keep high gradient near the focal point; soften or merge contours where subject and background values are within 0.05 L or away from focus.",
+  "symptoms": [
+   "looks cut out",
+   "pasted on look",
+   "stiff rendering"
+  ],
+  "engines": {
+   "unity": "Soften far or unimportant contours with fog and a gentle depth of field, and match character and background values where an edge may get lost.",
+   "unreal": "Use height fog, a gentle depth of field and Pixel Depth Offset with dither on set pieces, so that not every contour is equally sharp.",
+   "godot": "Use fog, CameraAttributes depth of field and proximity fade on materials, so that not every contour is equally sharp."
+  },
+  "vr": "Avoid blur for soft edges, because the eyes try to focus through it. Let edges get lost through matching values and haze.",
+  "avoid": "Icons, vector UI and pixel art need crisp edges.",
+  "verify": "Edge strength map peaks at the focal area; at least 15% of the silhouette has low gradient.",
+  "terms": [
+   "lost and found edges",
+   "sfumato",
+   "edge control"
+  ]
+ }
+}

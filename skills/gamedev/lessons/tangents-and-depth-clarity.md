@@ -1,6 +1,6 @@
 # Tangents and depth clarity
 
-Also called: tangent, overlap, figure-ground, border ownership, aerial perspective, depth cues, rim light.
+Also called: tangent, overlap, figure-ground, border ownership, aerial perspective, depth cues, rim light, kissing edges.
 
 When two edges only just touch, the picture goes flat. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/tangents-and-depth-clarity/
 
@@ -11,6 +11,8 @@ When two edges only just touch, the picture goes flat. Background for people (ex
 - a pole seems to grow out of a character's head
 - platforms blend into the background
 - objects look stuck together
+- something feels stuck
+- flat depth
 
 ## Use it when
 
@@ -48,7 +50,7 @@ For every fixed or common camera view, find outlines that touch or run together 
 
 ## Traps
 
-Nudging by a pixel instead of committing to a gap or an overlap. Lining a horizon or a ledge up with a character's head. Letting the far edge of a jump merge with a background line of the same value. Putting rim light on everything, so nothing separates. Fixing the screenshot camera and never walking the level.
+Nudging by a pixel instead of committing to a gap or an overlap. Lining a horizon or a ledge up with a character's head. Letting the far edge of a jump merge with a background line of the same value. Putting rim light on everything, so nothing separates. Fixing the screenshot camera and never walking the level. Fixing it by adding an outline. Missing the ones along the frame edge.
 
 ## In VR
 
@@ -64,4 +66,6 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [Coding of Border Ownership in Monkey Visual Cortex](https://doi.org/10.1523/JNEUROSCI.20-17-06594.2000) (Hong Zhou, Howard S. Friedman, Rüdiger von der Heydt, 2000). How early the visual system decides which side of an edge is the object.
 - [Image enhancement by unsharp masking the depth buffer](https://doi.org/10.1145/1141911.1142016) (Thomas Luft, Carsten Colditz, Oliver Deussen, 2006). A post process that uses the depth buffer to find depth steps and adds local contrast there.
 - [Environment and post-processing](https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html) (Godot Engine). Engine controls for depth fog, aerial perspective and depth of field.
-- [How To Draw](https://designstudiopress.com/products/how-to-draw) (Scott Robertson, Thomas Bertling, 2013). Perspective and form drawing from the ground up, the base under any judgement about depth.
+- [How to Draw](https://designstudiopress.com/products/how-to-draw) (Scott Robertson and Thomas Bertling, 2013). Perspective and form drawing from the ground up, the base under any judgement about depth.
+- [Framed Ink](https://designstudiopress.com/products/framed-ink) (Marcos Mateu-Mestre, 2010). Many good examples of clean overlaps.
+- [Creative Illustration](https://openlibrary.org/works/OL11359038W) (Andrew Loomis, 1947). Placement and overlap in illustration.

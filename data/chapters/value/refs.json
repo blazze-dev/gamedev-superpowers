@@ -1,0 +1,86 @@
+{
+ "notan": [
+  {
+   "book": "dow-composition",
+   "why": "The original textbook, free, with dozens of notan exercises.",
+   "first": true
+  },
+  {
+   "kind": "article",
+   "title": "Notan",
+   "by": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Notan",
+   "why": "Where the word comes from."
+  },
+  {
+   "source": "pyle-as-a-picture-maker",
+   "why": "How Howard Pyle worked through many small sketches before a painting."
+  }
+ ],
+ "local-value": [
+  {
+   "source": "the-dimensions-of-colour-specular-and-diffuse-reflection",
+   "why": "How reflectance and light combine, explained for painters.",
+   "first": true
+  },
+  {
+   "source": "tonal-value",
+   "why": "Judging value in context."
+  },
+  {
+   "source": "checker-shadow-illusion",
+   "why": "The illusion that proves your brain edits brightness."
+  }
+ ],
+ "relative-value": [
+  {
+   "source": "checker-shadow-illusion",
+   "why": "See it, then check it.",
+   "first": true
+  },
+  {
+   "book": "interaction-of-color",
+   "why": "The classic set of exercises on how neighbors change a color."
+  },
+  {
+   "source": "the-dimensions-of-colour",
+   "why": "Lightness and brightness, defined carefully."
+  }
+ ],
+ "value-key": [
+  {
+   "kind": "article",
+   "title": "What is Chiaroscuro in Film?",
+   "by": "StudioBinder",
+   "url": "https://www.studiobinder.com/blog/what-is-chiaroscuro-definition-examples/",
+   "why": "Strong light-dark as a storytelling tool, with film frames.",
+   "first": true
+  },
+  {
+   "source": "zone-system",
+   "why": "Ansel Adams' way of planning where each tone lands."
+  },
+  {
+   "book": "painting-with-light",
+   "why": "A cinematographer's classic on lighting for mood."
+  }
+ ],
+ "edges": [
+  {
+   "kind": "article",
+   "title": "Edges in Art",
+   "by": "Dan Scott, Draw Paint Academy",
+   "url": "https://drawpaintacademy.com/edges/",
+   "why": "A clear tour of edge types with paintings.",
+   "first": true
+  },
+  {
+   "book": "science-of-drawing",
+   "why": "A 1913 chapter on lost and found edges that still holds up."
+  },
+  {
+   "book": "creative-illustration",
+   "why": "Edges as one of Loomis' main design tools."
+  }
+ ]
+}

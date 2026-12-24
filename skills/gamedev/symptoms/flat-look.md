@@ -21,18 +21,58 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - moral choices feel fake: [Ludonarrative alignment](../lessons/ludonarrative-alignment.md)
 - ending feels flat: [Narrative pacing and framing](../lessons/narrative-pacing-and-framing.md)
 
+## Light and dark
+
+- objects look flat: [Local value and light](../lessons/local-value.md)
+- pasted on look: [Hard, soft and lost edges](../lessons/edges.md)
+
+## Color
+
+- flat neutral design: [Warm and cool](../lessons/color-temperature.md)
+- palette looks flat: [Building a palette](../lessons/palette-building.md)
+
+## Painting light
+
+- shading looks flat; looks like plastic: [The anatomy of shading](../lessons/anatomy-of-shading.md)
+- looks fake: [Cast and contact shadows](../lessons/cast-shadows.md)
+- texture looks flat: [Where the light comes from](../lessons/light-direction.md)
+- render looks flat: [Key, fill and rim](../lessons/key-to-fill-ratio.md)
+- looks pasted in: [Bounce light and color bleeding](../lessons/bounce-light.md)
+- metal looks like plastic: [How we recognize materials](../lessons/reading-materials.md)
+
+## Composition
+
+- flat design: [Visual hierarchy](../lessons/visual-hierarchy.md)
+- scene looks flat: [Foreground, midground, background](../lessons/depth-layers.md)
+- procedural placement looks fake: [Rhythm and variation](../lessons/rhythm-and-variation.md)
+
+## Drawing and form
+
+- lineart looks flat: [Line quality](../lessons/line-quality.md)
+- drawing looks flat: [Build from simple solids](../lessons/build-from-primitives.md)
+- clothes look flat: [Cross-contours](../lessons/cross-contours.md)
+- pose looks flat: [Foreshortening and overlap](../lessons/foreshortening.md)
+
+## Figures that act
+
+- clothes look fake: [Folds and drapery](../lessons/drapery.md)
+
+## Type and interface
+
+- text is hard to read: [Line length and line spacing](../lessons/line-length-and-leading.md)
+
 ## Visual foundations
 
 - Character pose is hard to read: [Silhouette readability](../lessons/silhouette-readability.md)
-- Exit blends into scenery: [Value grouping](../lessons/value-grouping.md)
-- the scene looks flat: [Tangents and depth clarity](../lessons/tangents-and-depth-clarity.md)
+- Exit blends into scenery; looks flat; character blends into the background: [Value grouping](../lessons/value-grouping.md)
+- the scene looks flat; flat depth: [Tangents and depth clarity](../lessons/tangents-and-depth-clarity.md)
 - characters are hard to read from a top-down camera: [Scale, proportion and consistency](../lessons/scale-proportion-and-consistency.md)
 - scene looks flat: [Lighting for readability and mood](../lessons/lighting-for-readability-and-mood.md)
 
 ## 2D game art
 
 - Background looks flat: [Parallax layers](../lessons/parallax-layers.md)
-- sprites look flat: [Palette ramps and hue shifting](../lessons/palette-ramps.md)
+- sprites look flat; colors look flat; grass looks like plastic: [Palette ramps and hue shifting](../lessons/palette-ramps.md)
 
 ## Retro hardware tricks
 
@@ -42,7 +82,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 ## 3D modeling
 
 - Round mesh looks faceted; Smooth shading still has angular outline: [Flat and smooth shading](../lessons/flat-smooth-shading.md)
-- Hard edges look razor sharp; Prop corners never catch highlights: [Beveled edges](../lessons/beveled-edges.md)
+- Hard edges look razor sharp; Prop corners never catch highlights; 3D model looks fake: [Beveled edges](../lessons/beveled-edges.md)
 
 ## Audio
 
@@ -90,7 +130,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - wet surfaces look like plastic or are too dark everywhere, even on metal: [Weathering: wear, dirt, wetness and snow](../lessons/weathering-masks.md)
 - triplanar normals look flat or lit from the wrong side: [Triplanar mapping](../lessons/triplanar-mapping.md)
 - grass to dirt blend looks smeared and fake: [Height-based material blending](../lessons/height-blending.md)
-- skin looks like plastic or wax; leaves and grass look opaque and flat against the sun: [Subsurface scattering and translucency](../lessons/subsurface-scattering.md)
+- skin looks like plastic or wax; leaves and grass look opaque and flat against the sun; skin looks like plastic: [Subsurface scattering and translucency](../lessons/subsurface-scattering.md)
 - metal and plastic look like the same material: [Microfacet BRDF: GGX, Fresnel and energy](../lessons/microfacet-brdf.md)
 - car paint looks like flat colored plastic with no depth; velvet or cloth looks like hard plastic with no glow at the edges: [Clear coat, sheen, anisotropy and thin film](../lessons/material-lobes.md)
 - eyes look flat from the side; the iris looks painted on the surface of the eye: [Cornea, iris and catchlights](../lessons/eye-shading.md)
@@ -128,5 +168,5 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 
 ## Accessibility & localization
 
-- players say the font is hard to read: [Text people can read](../lessons/readable-text.md)
+- players say the font is hard to read; text is hard to read: [Text people can read](../lessons/readable-text.md)
 - subtitles are hard to read: [Subtitles and captions](../lessons/subtitles-and-captions.md)

@@ -1,0 +1,141 @@
+{
+ "seeing-vs-naming": {
+  "prompt": "When generating or checking a drawing from reference, compare proportions, angles and negative shapes as measurements before labeling parts.",
+  "symptoms": [
+   "my drawings look childish"
+  ],
+  "engines": {
+   "unity": "Put the reference on a Quad or UI image behind the model, match the camera to the photo with a Physical Camera, and compare angles in the Scene view.",
+   "unreal": "Use a reference plane or Media Plate behind the mesh and set the CineCamera to the focal length of the photo before you compare proportions.",
+   "godot": "Show the reference as a Sprite3D or TextureRect behind the model, and set the fov of the Camera3D to match the photo."
+  },
+  "vr": "Trace proportions at real scale: stand a photo of known height next to the model and compare them by eye from where the player will stand.",
+  "avoid": "Not relevant to deliberately iconic or symbolic work such as icons.",
+  "verify": "Overlay reference and result; large landmarks agree within a few percent of image height.",
+  "terms": [
+   "symbol drawing",
+   "observational drawing",
+   "negative space"
+  ]
+ },
+ "taste-is-trainable": {
+  "prompt": "When a user cannot say what is wrong with a visual, offer two variants that differ in one property and name the property after they choose.",
+  "symptoms": [
+   "I have no taste",
+   "I do not know why it looks bad"
+  ],
+  "engines": {
+   "unity": "Keep two variants of a scene as Prefab Variants or two Volume profiles, and switch them with one key in Play mode, so that a comparison takes a second.",
+   "unreal": "Save two Level Sequences or two Post Process Volume settings and toggle them in the editor. Take both pictures with HighResShot from the same camera.",
+   "godot": "Give a scene two Environment resources and swap them on the WorldEnvironment node with one input action. Save both pictures from the viewport texture."
+  },
+  "vr": "Compare in the headset. A pair judged on a monitor misses scale, stereo depth and lens blur toward the edges.",
+  "avoid": "Do not present ten variants at once; the comparison is lost.",
+  "verify": "The user can state the difference in one sentence naming a visual property.",
+  "terms": [
+   "visual literacy",
+   "perceptual learning"
+  ]
+ },
+ "squint-test": {
+  "prompt": "Before reviewing any image or UI, downscale to about 64 px wide and to grayscale. State the first and second most prominent regions and whether they match intent.",
+  "symptoms": [
+   "the image looks busy",
+   "nothing stands out"
+  ],
+  "engines": {
+   "unity": "Render the camera into a small RenderTexture, about 64 pixels wide with bilinear filtering, and show it in a corner of the Game view behind a debug key.",
+   "unreal": "Set r.ScreenPercentage to a very low value for a moment, or add a debug Post Process Material that blurs and desaturates, and look at the result.",
+   "godot": "Draw the scene in a SubViewport about 64 pixels wide and show its texture in a corner, with a small shader for grayscale."
+  },
+  "vr": "Look through half-closed eyes in the headset as well. The edges of the lenses already blur, so the subject has to survive away from the center.",
+  "avoid": "Do not use as the only test for text-heavy pages; they also need reading tests.",
+  "verify": "The most prominent region at 64 px is the intended focal point.",
+  "terms": [
+   "squint test",
+   "low-pass",
+   "thumbnail read"
+  ]
+ },
+ "describe-before-you-judge": {
+  "prompt": "Structure visual feedback as: observation (pointable), arrangement, effect on the viewer, verdict against the stated goal, one proposed change.",
+  "symptoms": [
+   "give me feedback on this image",
+   "it looks off"
+  ],
+  "engines": {
+   "unity": "Attach a screenshot with the camera position to each note. Unity’s Scene view camera can be copied to a Camera with GameObject > Align With View.",
+   "unreal": "Save the view with a camera bookmark (Ctrl and a number key) so that everyone in the review looks at the same frame.",
+   "godot": "Save the review view as a Camera3D in the scene, and use Preview on it, so that everyone looks at the same frame."
+  },
+  "vr": "Describe where the head was and what the player looked at. A flat screenshot leaves out both.",
+  "avoid": "Do not open with a verdict.",
+  "verify": "Each criticism cites a location and a visual property.",
+  "terms": [
+   "Feldman method",
+   "formal analysis",
+   "critique"
+  ]
+ },
+ "first-read": {
+  "prompt": "State the intended first, second and third read. Rank regions by value contrast times area at low resolution and compare to the intended order.",
+  "symptoms": [
+   "people miss the main thing",
+   "confusing key art"
+  ],
+  "engines": {
+   "unity": "Take the shot at capsule size as well as full size with ScreenCapture, and rank the areas by contrast before you add detail.",
+   "unreal": "Take the shot with HighResShot, shrink it to capsule size, and compare which area wins at both sizes.",
+   "godot": "Save the viewport image, resize it with Image.resize to capsule size, and compare which area wins at both sizes."
+  },
+  "vr": "The player chooses where to look, so the first read needs a sound, a light or a movement that turns the head.",
+  "avoid": "Reference sheets and tables have no single first read.",
+  "verify": "Order of prominence at 64 px, 200 px and full size matches first, second, third read.",
+  "terms": [
+   "visual hierarchy",
+   "read",
+   "glance value"
+  ]
+ },
+ "contrast-and-affinity": {
+  "prompt": "List the contrast level (low/med/high) of value, hue, chroma, size, shape, texture and spacing. Reduce every property that is high outside the focal area; leave at most two high inside it.",
+  "symptoms": [
+   "make it pop",
+   "too busy",
+   "boring"
+  ],
+  "engines": {
+   "unity": "Expose value, saturation and scale variation as material or spawner parameters, so that one property can be turned down across an area.",
+   "unreal": "Use Material Parameter Collections to change saturation or value contrast of a whole set of materials with one number.",
+   "godot": "Use global shader parameters to change saturation or value contrast across all materials of a scene at once."
+  },
+  "vr": "Large contrast in motion and brightness at the edge of view tires people. Spend contrast near the center and keep the periphery calm.",
+  "avoid": "Maximalist styles raise many contrasts on purpose; then hold hue or shape constant.",
+  "verify": "Focal region has the largest value contrast; other properties are low to medium elsewhere.",
+  "terms": [
+   "contrast",
+   "affinity",
+   "visual intensity"
+  ]
+ },
+ "why-we-like-it": {
+  "prompt": "Check two things separately: does the main structure read in under one second, and is there secondary detail that appears only on closer inspection. Fix the first before adding the second.",
+  "symptoms": [
+   "forgettable",
+   "generic looking"
+  ],
+  "engines": {
+   "unity": "Check the far read with a small RenderTexture and the near read with detail that only appears at LOD0 or through a detail map.",
+   "unreal": "Check the far read with a low screen percentage, and add the near read with detail textures and decals that fade out with distance.",
+   "godot": "Check the far read in a small SubViewport, and add near detail with a detail texture on StandardMaterial3D or Decal nodes with distance fade."
+  },
+  "vr": "Players can lean in, so near detail pays off within arm’s reach. Keep the wide view simple, since it surrounds them.",
+  "avoid": "Signage and warnings need only the first.",
+  "verify": "A blurred view names the subject; a full view shows at least one secondary discovery.",
+  "terms": [
+   "processing fluency",
+   "inverted U",
+   "complexity"
+  ]
+ }
+}

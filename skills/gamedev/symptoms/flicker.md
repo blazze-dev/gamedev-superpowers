@@ -16,8 +16,17 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - The next room flickers when I walk through the door: [Build and the view through a door](../lessons/build-portals.md)
 - Frame rate drops when a light flickers; A muzzle flash stalls the frame: [Quake II: from surface cache to GPU lightmaps](../lessons/quake2-hardware-lightmaps.md)
 
+## Composition
+
+- noisy design: [Big, medium, small](../lessons/big-medium-small.md)
+
+## Style and finish
+
+- texture is too noisy: [Texture that helps](../lessons/texture-and-detail.md)
+
 ## Visual foundations
 
+- noisy texture: [Areas of rest and detail density](../lessons/areas-of-rest-and-detail-density.md)
 - level looks noisy: [Color and value hierarchy](../lessons/color-value-hierarchy.md)
 
 ## 2D game art

@@ -1,6 +1,6 @@
 # Color harmony, temperature and saturation budgets
 
-Also called: color palette, color harmony, color scheme, complementary colors, analogous colors, triadic, color temperature, warm and cool, saturation, chroma, OKLCh, gamut mask, art style, visual style.
+Also called: color palette, color harmony, color scheme, complementary colors, analogous colors, triadic, color temperature, warm and cool, saturation, chroma, OKLCh, gamut mask, art style, visual style, saturation budget, accent color, muted palette.
 
 Pick a few hues, keep them quiet, and spend vivid color where you want the eye. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/color-harmony-and-saturation-budgets/
 
@@ -11,6 +11,9 @@ Pick a few hues, keep them quiet, and spend vivid color where you want the eye. 
 - assets from different packs do not match
 - everything on screen is competing for attention
 - I cannot find a color palette for my game
+- garish
+- oversaturated
+- pickup is not visible
 
 ## Use it when
 
@@ -36,7 +39,7 @@ Define the palette as data before editing assets: one key hue, one or two suppor
 
 ## Traps
 
-Treating a harmony rule as a finished palette: two opposite hues at full strength still fight, so one must dominate and the other stay small. Giving a decoration the signal hue, which teaches players to ignore it. Turning down saturation for the whole frame with a post effect, which mutes the gems along with the grass. Comparing saturation in HSV, where pure yellow and a near-black navy both score 100% and look nothing alike. Relying on hue for a vital signal, which fails for color-blind players. Approving swatches on a white page instead of inside a screenshot, where neighboring colors change how each one looks.
+Treating a harmony rule as a finished palette: two opposite hues at full strength still fight, so one must dominate and the other stay small. Giving a decoration the signal hue, which teaches players to ignore it. Turning down saturation for the whole frame with a post effect, which mutes the gems along with the grass. Comparing saturation in HSV, where pure yellow and a near-black navy both score 100% and look nothing alike. Relying on hue for a vital signal, which fails for color-blind players. Approving swatches on a white page instead of inside a screenshot, where neighboring colors change how each one looks. Going fully gray: a small amount of chroma in neutrals keeps them alive.
 
 ## In VR
 
@@ -53,3 +56,5 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [A non-photorealistic lighting model for automatic technical illustration](https://doi.org/10.1145/280814.280950) (Amy Gooch, Bruce Gooch, Peter Shirley, Elaine Cohen, 1998). Uses a warm-to-cool shift to show which way a surface faces, leaving the lightness extremes for edges and highlights.
 - [Illustrative Rendering in Team Fortress 2](https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf) (Jason Mitchell, Moby Francke, Dhabih Eng, 2007). How one shipped style ties its palette and warm-to-cool shading to gameplay readability.
 - [A perceptual color space for image processing](https://bottosson.github.io/posts/oklab/) (Björn Ottosson, 2020). Defines OKLab lightness, chroma and hue, with the conversion code the demo and example use.
+- [League of Legends VFX Style Guide](https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf) (Riot Games, 2017). How effects share a screen without fighting for chroma.
+- [How to Reduce Visual Confusion in Your Game](https://gamedeveloper.com/design/how-to-reduce-visual-confusion-in-your-game) (Game Developer). Reducing visual noise in game scenes.

@@ -1,0 +1,335 @@
+[
+ {
+  "slug": "figure-proportions",
+  "num": "594",
+  "name": "Figure proportions",
+  "title": "Figure proportions: count in heads",
+  "level": "intro",
+  "tagline": "Measure people in heads",
+  "text": "Artists measure bodies in ==heads==. An average adult is about seven and a half heads tall. Fashion and heroic figures get eight or more. Small children have about four. Cartoon mascots have two or three. Changing one number moves you from a superhero to a toddler.\n\nA few landmarks do the rest. The ==halfway point is at the crotch==, not the belly. The elbows line up with the waist. The wrists hang about level with the crotch, and hands reach mid-thigh. The knees sit about halfway down the legs. Beginners draw legs too short and heads too big, because we pay most attention to faces.\n\nUse the numbers to check, not to build robots. Real people vary a lot, and that variation is character. But when a figure looks wrong and you can't say why, count heads. It takes ten seconds and finds the error most of the time.",
+  "sections": [
+   [
+    "When to use it",
+    "When a body looks wrong or an adult looks like a child, and when you set the proportions of a cast. A portrait of a real person follows the person, not the canon."
+   ],
+   [
+    "Practice",
+    "Stack eight equal boxes and draw a figure in them. Then do the same for a child of four with four boxes.\n\nSay it out loud: \"She's five heads tall, so she reads as a kid, even with that adult face.\""
+   ],
+   [
+    "Common mistakes",
+    "Drawing head first and running out of paper for the feet. Child faces with adult proportions. Hands smaller than the face: a hand covers it from chin to brow."
+   ]
+  ],
+  "related": [
+   [
+    "scale-proportion-and-consistency",
+    "Scale, proportion and consistency"
+   ],
+   [
+    "retargeting",
+    "Animation retargeting"
+   ],
+   [
+    "head-construction",
+    "Constructing a head"
+   ]
+  ]
+ },
+ {
+  "slug": "head-construction",
+  "num": "595",
+  "name": "Constructing a head",
+  "title": "How to draw a head: proportions that work",
+  "level": "core",
+  "tagline": "Eyes sit halfway down, and other surprises",
+  "text": "Ask anyone where the eyes are and they point to the upper part of the head. Measure: they are ==halfway== between the top of the skull and the chin. We forget the forehead and hair because nothing happens there. This one fact repairs most beginner portraits.\n\nMore rules of thumb: the head is about ==five eyes wide==. There is one eye's width between the eyes. The bottom of the nose is about halfway from brow to chin. The ears run from brow to nose. The corners of the mouth fall roughly below the pupils.\n\nAndrew Loomis built heads from a ==ball with the sides cut off and a jaw attached==. It has survived for generations because it turns: once you can rotate the ball, you know where the features go. Learn the average first. Likeness is then the list of ways one person differs from it: wider jaw, lower brow, longer nose.",
+  "sections": [
+   [
+    "When to use it",
+    "When a face looks off and you cannot say why, for portraits, sculpts and character creators. Cute styles move the eyes down and make them larger on purpose."
+   ],
+   [
+    "Practice",
+    "Draw five front heads with the guidelines, then five of real people. For each one, write three deviations from the average.\n\nSay it out loud: \"There's no room for a brain. Lower the eyes to the middle.\""
+   ],
+   [
+    "Common mistakes",
+    "Eyes too high, with a skull cut off flat above. Drawing features before the head shape and tilt are set. Both sides identical in a turned head."
+   ]
+  ],
+  "related": [
+   [
+    "figure-proportions",
+    "Figure proportions"
+   ],
+   [
+    "facial-expression",
+    "Facial expression"
+   ],
+   [
+    "facial-animation",
+    "Blend shapes and facial animation"
+   ]
+  ]
+ },
+ {
+  "slug": "character-design",
+  "num": "596",
+  "name": "Designing a character",
+  "title": "Character design: sentence, shape, odd detail",
+  "level": "core",
+  "tagline": "One sentence, one shape, one odd detail",
+  "text": "Memorable characters can be described in a sentence and drawn by a child. Begin with words: who they are, what they want, what ==contradiction== they carry. \"A tidy, nervous giant.\" The contradiction is where the design becomes interesting.\n\nThen go from large to small. ==Silhouette first==: choose a dominant shape and push the proportions. ==Values next==: many game guides ask for a gradient from dark feet to a light head, so the eye goes to the face. ==Then color==: one dominant, one support, one accent. ==Details last==: clustered near the face, and each telling something. A patched elbow, a clean collar.\n\nMake ==many variations== before you like any of them. Thirty thumbnails is normal, and the first five are what everyone would draw. Then line up the whole cast. A character is only distinct in comparison. If you swap two heads and nobody notices, keep designing.",
+  "sections": [
+   [
+    "When to use it",
+    "For heroes, enemies and anyone the player has to know at once. Crowds should be less distinct on purpose."
+   ],
+   [
+    "Practice",
+    "Write three one-line characters with a contradiction. Draw ten black thumbnails for one of them. Ask a friend to match thumbnail and line.\n\nSay it out loud: \"Take away the colors and the props, and I still know who that is.\""
+   ],
+   [
+    "Common mistakes",
+    "Starting with the belt buckles. Symmetrical everything. A cool design that says nothing about the person. Falling for the first sketch."
+   ]
+  ],
+  "related": [
+   [
+    "silhouette-readability",
+    "Silhouette readability"
+   ],
+   [
+    "shape-language",
+    "Shape language"
+   ],
+   [
+    "figure-proportions",
+    "Figure proportions"
+   ]
+  ]
+ },
+ {
+  "slug": "weight-and-balance",
+  "num": "597",
+  "name": "Weight and balance in a pose",
+  "title": "Contrapposto: weight and balance in a pose",
+  "level": "core",
+  "tagline": "Put the head over the foot that carries the body",
+  "text": "People almost never stand evenly on both legs. We rest on one. Then the hip on that side goes up, the shoulder on the same side drops, and the spine bends in an S. Greek sculptors worked this out in the fifth century BC. The Italian word for it is ==contrapposto==, and it is the quickest route from mannequin to human.\n\nTo check balance, drop a line from the pit of the neck. In a stable standing pose it lands ==on the supporting foot==, or between the feet when both carry weight. If it falls outside, the figure is falling, running or leaning on something. All fine, if you meant it.\n\nTilting hips and shoulders in opposite directions works in action poses too, only more so. And show the weight: the planted foot is flat, the other can point. Heavy things pull the body the other way: a bucket in the right hand leans the torso left.",
+  "sections": [
+   [
+    "When to use it",
+    "For idles, key poses and drawings in which a figure looks as if it will fall or stands like a mannequin. Falls, runs and leans break balance on purpose."
+   ],
+   [
+    "Practice",
+    "Stand in front of a mirror and shift from leg to leg. Watch hips and shoulders. Draw both as two lines and a plumb line.\n\nSay it out loud: \"His weight's on the left leg, but the hip on that side is low. Flip it.\""
+   ],
+   [
+    "Common mistakes",
+    "Shoulders and hips parallel. The plumb line landing in empty space in a \"standing\" pose. Carrying a heavy box with a straight back."
+   ]
+  ],
+  "related": [
+   [
+    "balance-and-recovery",
+    "Balance and recovery"
+   ],
+   [
+    "gesture",
+    "Gesture"
+   ],
+   [
+    "procedural-animation",
+    "Procedural animation and foot placement"
+   ]
+  ]
+ },
+ {
+  "slug": "facial-expression",
+  "num": "598",
+  "name": "Facial expression",
+  "title": "Facial expressions: eyes and brows first",
+  "level": "core",
+  "tagline": "Brows and lids do more than the mouth",
+  "text": "A smiley changes its mouth and we read it at once. Real faces are read mostly around the eyes. ==Brows down and together==: anger or focus. ==Inner brows up==: sadness or worry. ==Brows high and lids wide==: surprise or fear. The mouth finishes the sentence.\n\nA smile shows this well. When only the mouth moves, it looks polite or false. In a felt smile the cheeks push up and the ==eyes narrow==. Researchers catalogd these muscle movements in the Facial Action Coding System, and animators use it daily.\n\nCombine parts and you get mixed feelings: smiling mouth with worried brows is brave sadness; smiling mouth with lowered brows is a villain. And context changes the reading. In a famous film experiment, the same neutral face seemed hungry, sad or loving, depending on the shot next to it. So don't overact. Often a small change in the brows is enough.",
+  "sections": [
+   [
+    "When to use it",
+    "When a smile looks creepy, when a character feels empty, and when you choose which blend shapes to make. At icon size, only mouth and brows survive."
+   ],
+   [
+    "Practice",
+    "Use a mirror. Make six emotions and draw only the brows and lids of each. See whether someone else can name them.\n\nSay it out loud: \"The mouth is smiling and the eyes aren't. I don't believe her.\""
+   ],
+   [
+    "Common mistakes",
+    "Changing only the mouth. Perfectly symmetrical expressions. Maximum intensity in every shot."
+   ]
+  ],
+  "related": [
+   [
+    "facial-animation",
+    "Blend shapes and facial animation"
+   ],
+   [
+    "head-construction",
+    "Constructing a head"
+   ],
+   [
+    "staging",
+    "Staging"
+   ]
+  ]
+ },
+ {
+  "slug": "arcs-and-easing",
+  "num": "599",
+  "name": "Arcs and easing",
+  "title": "Arcs in animation, and ease-in vs ease-out",
+  "level": "core",
+  "tagline": "Joints rotate, so living things move in curves",
+  "text": "Swing your arm. The hand draws a curve, because the arm turns around a shoulder. Almost all natural movement follows ==arcs==: heads, hands, tails, thrown balls. A hand that moves in a straight line from A to B looks like a crane.\n\nThis is an easy mistake with keyframes, as software connects two points with a straight line. Add a middle pose that is off the line, and it comes to life. When a head turns from left to right, let it dip a little in the middle.\n\nFor interfaces, ==ease-out== is the workhorse: fast at the start, so it responds at once, and soft at the end. ==Ease-in== suits things leaving the screen. ==Ease-in-out== suits things that move from one place to another on screen. Keep it short: about 150 to 300 ms for most interface moves. If people can see your animation the tenth time, it is too long.",
+  "sections": [
+   [
+    "When to use it",
+    "When a hand, a head or a camera moves like a crane, and when you pick curves for menus. Machines and glitches may move in straight lines."
+   ],
+   [
+    "Practice",
+    "Film yourself waving. Mark the fingertip in every third frame. Connect the dots.\n\nSay it out loud: \"The hand slides in a straight line. Give it an arc through the middle.\""
+   ],
+   [
+    "Common mistakes",
+    "Straight paths for hands and heads. Ease-in on a button, which feels like lag. Bounce on everything."
+   ]
+  ],
+  "related": [
+   [
+    "easing",
+    "Easing"
+   ],
+   [
+    "timing-and-spacing",
+    "Timing and spacing"
+   ],
+   [
+    "keyframe-animation",
+    "From keyframes to poses"
+   ]
+  ]
+ },
+ {
+  "slug": "anticipation-and-follow-through",
+  "num": "600",
+  "name": "Anticipation and follow-through",
+  "title": "Anticipation and follow-through in games",
+  "level": "core",
+  "tagline": "Before the action, wind up; after it, settle",
+  "text": "Nobody jumps from standing straight. First you crouch. This small opposite movement is ==anticipation==, and it does two jobs: it is physically needed, and it ==tells the viewer to look==. Without it, fast actions are missed.\n\nAfter the action, things don't stop at once. The arm swings past, the hair comes later, the coat last. This is ==follow-through== and ==overlapping action==: parts arrive at different times, depending on how loosely they are attached. A character whose parts all stop in one frame looks like a statue on wheels.\n\nIt works in interfaces as well: a card that lifts slightly before flying off, a panel that runs a little past its target and settles. Use both in small doses. In games, there is a conflict: anticipation looks good, and it ==delays the response==. A common answer is a short wind-up for the player and a long one for enemies, so that you can see them coming.",
+  "sections": [
+   [
+    "When to use it",
+    "When actions come from nowhere or stop as if they hit concrete. Keep the wind-up of the player’s own moves to a few frames."
+   ],
+   [
+    "Practice",
+    "Film someone throwing a ball. Count the frames of wind-up, throw and settling. The throw will be the shortest.\n\nSay it out loud: \"It stops dead. Let the scarf arrive a few frames later.\""
+   ],
+   [
+    "Common mistakes",
+    "All parts starting and stopping together. A half-second wind-up on the player's attack. Overshoot on every menu."
+   ]
+  ],
+  "related": [
+   [
+    "telegraphing",
+    "Telegraphing attacks"
+   ],
+   [
+    "secondary-motion",
+    "Secondary motion: spring bones, cloth and hair"
+   ],
+   [
+    "attack-phases-and-cancel-windows",
+    "Attack phases and cancel windows"
+   ]
+  ]
+ },
+ {
+  "slug": "staging",
+  "num": "601",
+  "name": "Staging",
+  "title": "Staging: make sure the player sees the action",
+  "level": "core",
+  "tagline": "One idea at a time, seen from the best angle",
+  "text": "==Staging== means presenting an idea so clearly that nobody can miss it. The word comes from theater: where do the actors stand, where does the light fall, who moves? If two people wave at the same time, the audience misses one of them.\n\nThe rule is ==one thing at a time==. When something important moves, the rest should be quiet. Movement is the strongest attention magnet there is, stronger than color or size. So a blinking icon in a corner steals the scene from everything, and an idle animation in the background can ruin a dialogue.\n\nChoose the angle where the action shows in ==silhouette==. Put the important hand on the visible side. Leave time: the viewer needs a moment to find the place before it happens. In interfaces, it means bringing in one group at a time and letting the eye rest between. If everything flies in at once, nobody sees anything.",
+  "sections": [
+   [
+    "When to use it",
+    "When players miss an event that happened in front of them, in cutscenes, boss intros and busy interfaces. Chaos can be the message in a big battle."
+   ],
+   [
+    "Practice",
+    "Watch a scene from an animated film with no sound. For every shot, write the one idea it shows.\n\nSay it out loud: \"I was looking at the flag when he drew the sword.\""
+   ],
+   [
+    "Common mistakes",
+    "Three animated banners on one page. Important action hidden behind the character's back. Effects that cover the thing they celebrate."
+   ]
+  ],
+  "related": [
+   [
+    "telegraphing",
+    "Telegraphing attacks"
+   ],
+   [
+    "feedback-latency",
+    "Feedback latency"
+   ],
+   [
+    "silhouette-readability",
+    "Silhouette readability"
+   ]
+  ]
+ },
+ {
+  "slug": "drapery",
+  "num": "602",
+  "name": "Folds and drapery",
+  "title": "How to draw folds and drapery",
+  "level": "deep",
+  "tagline": "Cloth hangs from points and wrinkles where it is squeezed",
+  "text": "Folds look random and are not. Cloth can only ==hang== from what holds it, or ==bunch up== where it is pressed. Ask two questions at each fold: what is pulling here, and what is pushing?\n\nA handful of types cover most cases. ==Pipe folds== fall in long tubes from a support, like a curtain. ==Diaper folds== sag between two points, like a scarf. ==Zigzag folds== pile up where a tube is squeezed, like pants above a shoe. ==Spiral folds== wrap around a twisted sleeve. ==Drop folds== fall freely from one point. ==Half-lock folds== appear in a bent knee or elbow.\n\nFolds ==radiate from tension points==: shoulder, elbow, hip, knee. Draw a few lines from there and leave the rest calm. Material changes the scale: silk has many small, sharp folds, wool has a few large, soft ones. And folds must follow the body below, or the clothes look empty.",
+  "sections": [
+   [
+    "When to use it",
+    "For clothing in sculpts, normal maps, sprites and paintings, when wrinkles look random. Skin-tight and cartoon styles may leave folds out."
+   ],
+   [
+    "Practice",
+    "Hang a tea towel from one nail, then from two. Draw only the main lines of each. Name the fold types.\n\nSay it out loud: \"All the folds start at the knee, so I can feel the leg bend.\""
+   ],
+   [
+    "Common mistakes",
+    "Evenly spaced wrinkles everywhere. Folds that cross the form at random. The same folds for leather and silk."
+   ]
+  ],
+  "related": [
+   [
+    "cloth-simulation",
+    "Cloth as a constraint mesh"
+   ],
+   [
+    "normal-map-baking",
+    "Baking normal maps"
+   ],
+   [
+    "cross-contours",
+    "Cross-contours"
+   ]
+  ]
+ }
+]

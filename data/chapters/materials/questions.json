@@ -45,6 +45,15 @@
      "A baked curvature mask so snow gathers only along exposed convex rooftop edges"
     ],
     "why": "World-up normals alone cannot distinguish an outdoor rooftop from an indoor floor. Combining the slope test with sky visibility (top-down depth map or baked sky AO) keeps snow outdoors."
+   },
+   {
+    "question": "You are weathering a wooden staircase. Where does it wear first?",
+    "answers": [
+     "In the middle of the steps, at the front edge",
+     "Evenly across every step",
+     "In the corners near the wall"
+    ],
+    "why": "Feet land in the middle and roll over the front edge. The corners collect dust and keep their paint."
    }
   ]
  },
@@ -125,6 +134,15 @@
      "Render all stone walls after transparent particles so walls paint over the character's ear halos"
     ],
     "why": "A naive 2D screen-space blur doesn't know two adjacent pixels sit 4 meters apart in 3D space. Bilateral depth weighting and skin-profile stencil masks confine subsurface diffusion strictly to continuous skin surfaces."
+   },
+   {
+    "question": "A portrait looks like a painted statue. Values and proportions are right. What is probably missing?",
+    "answers": [
+     "A warm, saturated transition between light and shadow",
+     "A sharper highlight on the nose",
+     "Darker shadows"
+    ],
+    "why": "Skin scatters light, so the border turns warm and red. A neutral transition reads as an opaque, hard material."
    }
   ]
  },

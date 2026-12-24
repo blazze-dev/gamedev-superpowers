@@ -63,7 +63,7 @@ A source that one lesson cites is written out where it is cited: `kind`, `title`
 
 | Reader | Fields | Write it as |
 | --- | --- | --- |
-| Person, on the site | `tagline`, `text`, `brain`, questions, `data/lessons/`, `data/launches/`, `data/people.json`, `data/consoles.json`, and the sections `Implementation example`, `Why it matters today`, `Timeline` and `Common myths` | A teacher: the problem, the idea, the cost |
+| Person, on the site | `tagline`, `text`, `brain`, questions, `data/lessons/`, `data/launches/`, `data/people.json`, `data/consoles.json`, and the sections `Implementation example`, `Why it matters today`, `Timeline`, `Common myths`, `Practice` (an exercise to do with your own hands) and `With an artist’s eye` | A teacher: the problem, the idea, the cost |
 | Both | `family`, `refs.json`, `data/cases.json`, `data/builds.json`, and the sections `When to use it` and `Common mistakes` | Plain and concrete |
 | Agent, in someone's project | Everything in `agent.json`, `data/gamedev/`, `data/translator.json`, `data/symptoms.json`, `data/verify/`, `hooks/` | Imperative and checkable: what to build, what to measure, when not to |
 

@@ -8,7 +8,7 @@ Every lesson serves a person learning on the website and a coding agent working 
 
 | Reader | Fields | Voice |
 | --- | --- | --- |
-| Person on the website | `tagline`, `text`, the sections `Implementation example`, `Why it matters today`, `Timeline` and `Common myths`, `data/lessons/<slug>.md`, `data/questions.json` | A teacher next to you: show the problem, then the idea, then the cost. Second person, concrete, short sentences. |
+| Person on the website | `tagline`, `text`, the sections `Implementation example`, `Why it matters today`, `Timeline`, `Common myths`, `Practice` and `With an artist’s eye`, `data/lessons/<slug>.md`, `data/questions.json` | A teacher next to you: show the problem, then the idea, then the cost. Second person, concrete, short sentences. |
 | Both | the sections `When to use it` and `Common mistakes`, `data/cases.json` | Plain and concrete; the agent skills show these too. |
 | Coding agent | `prompt` (implementation spec), refs `avoid`, `verify`, `engines`, `symptoms`, `levers`, `bar`, any other section, `data/gamedev/*.md`, `data/translator.json`, `data/symptoms.json`, `data/verify/*.md` | Imperative and checkable: what to build, what to measure, when not to. No storytelling. |
 

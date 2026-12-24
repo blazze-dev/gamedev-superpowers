@@ -62,8 +62,16 @@
     "```\n// body height = bottom of 'p' to top of 'b', in screen pixels\nmin_px = { console: 26, pc: 18 }              // at 1080p, Xbox guidance\ntarget = min_px[platform] * screen_height / 1080\n\n// size from a measured glyph: two fonts at the same point size differ\nratio     = measure_height(\"bp\", size=100) / 100\nfont_size = ceil(target / ratio) * user_text_scale      // 1.0 to 2.0\n\n// contrast against the worst patch of background, linear R G B from 0 to 1\nL        = 0.2126*R + 0.7152*G + 0.0722*B\ncontrast = (L_lighter + 0.05) / (L_darker + 0.05)     // 4.5, or 3 for large text\n```"
    ],
    [
+    "With an artist’s eye",
+    "To quiet text down without losing people, use the other tools too: make it smaller or lighter in weight ==or== lower in contrast, not all three. Over photos, add a dark gradient or move the text to a calm area. On a colored background, don't use gray text; use a lighter or darker version of ==the same hue==, which looks far better."
+   ],
+   [
+    "Practice",
+    "Check the ten most common text and background pairs in your product. Fix all that fail.\n\nSay it out loud: \"It's 2.8 to 1. Darken it until it passes, and it still feels secondary.\""
+   ],
+   [
     "Common mistakes",
-    "Judging size in the editor, half a meter from the screen. Assuming a layout that reads on a TV also reads on a handheld. Thin type over a moving scene with only a soft shadow. A text size slider that clips labels at its largest step, or that grows the menus and not the HUD. Checking contrast against the average color of the sky and not the white cloud the text passes over. Adding a text size option whose larger sizes overflow every box."
+    "Judging size in the editor, half a meter from the screen. Assuming a layout that reads on a TV also reads on a handheld. Thin type over a moving scene with only a soft shadow. A text size slider that clips labels at its largest step, or that grows the menus and not the HUD. Checking contrast against the average color of the sky and not the white cloud the text passes over. Adding a text size option whose larger sizes overflow every box. Placeholder text as the only label."
    ]
   ],
   "related": [
@@ -156,8 +164,16 @@
     "```\n// one table for every signal the player has to notice\nsignal          color    shape or icon       sound        rumble\nally            blue     circle              -            -\nenemy seen      red      triangle            sting        short\npoisoned        green    skull, striped bar  hiss         -\ngrenade close   -        arrow toward it     rising beep  rising\n\n// cover the color column, then the sound column:\n// every row must still be told apart\n```"
    ],
    [
+    "With an artist’s eye",
+    "Blue against orange is a safe pair for the common types. This is one reason you see it in so many charts and games. Designing this way tends to improve the picture for everyone, because it pushes you back toward clear value structure."
+   ],
+   [
+    "Practice",
+    "Run your last project through a simulator (browser developer tools have one). List each place where meaning is lost.\n\nSay it out loud: \"Those two states only differ in hue. Give them different lightness and a shape.\""
+   ],
+   [
     "Common mistakes",
-    "A second cue so small or so alike that it disappears at play distance. Two hues of the same lightness, which merge for more people than a light and a dark one. A grayed-out button with nothing else to say it is off. Stereo sound as the only hint of where a threat is. Judging from a color blindness simulator and never asking a colorblind player. Swapping red and green for red and orange and calling it done."
+    "A second cue so small or so alike that it disappears at play distance. Two hues of the same lightness, which merge for more people than a light and a dark one. A grayed-out button with nothing else to say it is off. Stereo sound as the only hint of where a threat is. Judging from a color blindness simulator and never asking a colorblind player. Swapping red and green for red and orange and calling it done. A color-blind mode hidden in a menu, while the default is unreadable."
    ]
   ],
   "related": [

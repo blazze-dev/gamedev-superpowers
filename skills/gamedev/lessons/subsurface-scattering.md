@@ -1,6 +1,6 @@
 # Subsurface scattering and translucency
 
-Also called: SSS, subsurface scattering, sub-surface scattering, translucency, transmission, BSSRDF, diffusion profile, Diffusion Profile, Subsurface Profile, separable SSS, screen-space SSS, SSSSS, pre-integrated skin, normalized diffusion, Burley diffusion, wrap lighting, half lambert, fast translucency, back lighting, thin translucency, Two Sided Foliage, thickness map, skin shading, Preintegrated Skin.
+Also called: SSS, subsurface scattering, sub-surface scattering, translucency, transmission, BSSRDF, diffusion profile, Diffusion Profile, Subsurface Profile, separable SSS, screen-space SSS, SSSSS, pre-integrated skin, normalized diffusion, Burley diffusion, wrap lighting, half lambert, fast translucency, back lighting, thin translucency, Two Sided Foliage, thickness map, skin shading, Preintegrated Skin, terminator color.
 
 Light that goes in here and comes out over there. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/subsurface-scattering/
 
@@ -11,6 +11,8 @@ Light that goes in here and comes out over there. Background for people (explana
 - leaves and grass look opaque and flat against the sun
 - bright halo around a character's silhouette or ears after the skin blur
 - marble, candle or jade looks like painted stone
+- skin looks like plastic
+- face looks dead
 
 ## Use it when
 
@@ -59,7 +61,7 @@ Flag scattering materials and separate diffuse light from specular. Blur only th
 
 ## Traps
 
-Blurring the specular lighting as well, so skin goes matte and waxy; blur diffuse only and add specular back sharp. Ignoring depth in the filter, which makes halos: a bright wall or the neck bleeds into an ear or a jaw, so weights must drop where linear depth jumps. Measuring the kernel in pixels instead of world units, so the glow changes with zoom; keep scatter distance in centimeters or meters and scale by depth. Too much scattering: skin needs millimeters, mostly in red, and an even radius for all channels looks like wax or jade; reserve big distances for wax, jade and marble. Applying the whole albedo before the blur, which smears freckles and pores; apply it after the blur, or split it as Unity's Pre- and Post-Scatter mode does. Authoring the thickness map backwards: Frostbite's map is white where light passes easily, Unity's Thickness Map is a real thickness, and swapping the convention gives black ears and glowing torsos.
+Blurring the specular lighting as well, so skin goes matte and waxy; blur diffuse only and add specular back sharp. Ignoring depth in the filter, which makes halos: a bright wall or the neck bleeds into an ear or a jaw, so weights must drop where linear depth jumps. Measuring the kernel in pixels instead of world units, so the glow changes with zoom; keep scatter distance in centimeters or meters and scale by depth. Too much scattering: skin needs millimeters, mostly in red, and an even radius for all channels looks like wax or jade; reserve big distances for wax, jade and marble. Applying the whole albedo before the blur, which smears freckles and pores; apply it after the blur, or split it as Unity's Pre- and Post-Scatter mode does. Authoring the thickness map backwards: Frostbite's map is white where light passes easily, Unity's Thickness Map is a real thickness, and swapping the convention gives black ears and glowing torsos. Gray shadows on skin. Making the entire figure red instead of only the transition and thin parts.
 
 ## Variants
 
@@ -91,6 +93,9 @@ This page is a summary. Open a source when a number, a limit or a failure case d
 - [GPU Gems: Programming Techniques, Tips, and Tricks for Real-Time Graphics](https://developer.nvidia.com/gpugems/gpugems/contributors) (Randima Fernando (ed.), 2004, Ch. 16 Real-Time Approximations to Subsurface Scattering). Simon Green's wrap lighting and the reasoning for why scattering softens lighting and shifts shadow edges toward red. The cheapest rung of the ladder.
 - [Skin and diffusive surfaces (subsurface scattering) in HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/skin-and-diffusive-surfaces-subsurface-scattering.html) (Unity Technologies, 2025). How the HDRP setup works: the Diffusion Profile asset, Texturing Mode, thin versus thick Transmission Mode, the High Quality option and the frame settings that must be on.
 - [Subsurface Profile Shading Model](https://dev.epicgames.com/documentation/en-us/unreal-engine/subsurface-profile-shading-model-in-unreal-engine) (Epic Games, 2025). Unreal's screen-space SSS: Scatter Radius, Falloff Color, Boundary Color Bleed, the Enable Burley option with Mean Free Path and Transmission settings, and the console variables for scale and sample set.
+- [Subsurface scattering](https://en.wikipedia.org/wiki/Subsurface_scattering) (Wikipedia). What happens inside the material.
+- [Color and Light: A Guide for the Realist Painter](https://gurneyjourney.blogspot.com/) (James Gurney, 2010). Subsurface scattering for painters.
+- [Physically Based Rendering in Filament](https://google.github.io/filament/Filament.md.html) (Romain Guy, Mathias Agopian (Google), 2018). How real-time engines approximate it.
 
 Shipped games:
 

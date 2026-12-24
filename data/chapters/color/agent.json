@@ -1,0 +1,256 @@
+{
+ "hue-value-chroma": {
+  "prompt": "Specify and adjust colors in OKLCH. When correcting, change exactly one of L, C or H and name which.",
+  "symptoms": [
+   "color looks wrong",
+   "too saturated"
+  ],
+  "engines": {
+   "unity": "The color picker offers HSV, whose V is not perceived lightness. Convert to OKLCH in a small helper when you compare two colors.",
+   "unreal": "The color picker works in linear RGB and HSV, whose V is not perceived lightness. Convert to OKLCH when you compare two colors.",
+   "godot": "The ColorPicker has an OKHSL mode, and Color has ok_hsl_h, ok_hsl_s and ok_hsl_l, so one of the three can change alone."
+  },
+  "vr": "Check vivid colors on the device: headset panels cover different color ranges and lens edges add fringes to strong contrasts.",
+  "avoid": "Brand colors with fixed values are not adjustable.",
+  "verify": "Before/after differ in one channel by a stated amount.",
+  "terms": [
+   "hue",
+   "value",
+   "chroma",
+   "saturation",
+   "Munsell",
+   "HSL"
+  ]
+ },
+ "color-schemes": {
+  "prompt": "Choose scheme by desired hue contrast: mono/analogous for calm, split-complementary for accent, triadic for playful. Assign one dominant hue at 60%+ area; keep at most one hue at high chroma.",
+  "symptoms": [
+   "colors clash",
+   "which colors go together"
+  ],
+  "engines": {
+   "unity": "Store the scheme as a ScriptableObject of named colors and let materials and UI read from it, so a scheme can be swapped in one place.",
+   "unreal": "Store the scheme in a Material Parameter Collection and a data asset for UI, so a scheme can be swapped in one place.",
+   "godot": "Store the scheme as a custom Resource of named colors that themes and materials read, so it can be swapped in one place."
+  },
+  "vr": "A strong complementary pair around the whole view is tiring. Give one hue the surroundings and the other a small object.",
+  "avoid": "Do not justify a palette by wheel geometry alone.",
+  "verify": "Area-weighted hue histogram shows one dominant cluster.",
+  "terms": [
+   "analogous",
+   "complementary",
+   "split complementary",
+   "triadic",
+   "monochromatic"
+  ]
+ },
+ "color-proportion": {
+  "prompt": "Assign area shares: dominant 55-70%, secondary 20-35%, accent 3-10%. Reserve the accent for one role.",
+  "symptoms": [
+   "accent color does not stand out",
+   "colors look random"
+  ],
+  "engines": {
+   "unity": "Measure it: read back a small RenderTexture, assign each pixel to the nearest palette color and count the shares.",
+   "unreal": "Measure it: take a screenshot, reduce it to the palette in an editor script or an image tool, and count the shares.",
+   "godot": "Measure it: take the viewport image, assign each pixel to the nearest palette color in a tool script and count the shares."
+  },
+  "vr": "Count shares over the whole sphere around the player, floor and ceiling included, and not over one framed view.",
+  "avoid": "Flags, patterns and data graphics follow other rules.",
+  "verify": "Quantize the render to the palette and measure pixel share.",
+  "terms": [
+   "60-30-10",
+   "dominance",
+   "accent"
+  ]
+ },
+ "color-is-relative": {
+  "prompt": "Evaluate colors only in final context. When importing a reference palette, sample pairs and preserve the differences between them, not absolute values.",
+  "symptoms": [
+   "eyedropped color looks dead",
+   "shadow looks too blue"
+  ],
+  "engines": {
+   "unity": "Judge a material in the final lighting and Volume, not on the preview sphere, and compare it with its real neighbors.",
+   "unreal": "Judge a material in the level with its final Post Process Volume, not in the material preview, and compare it with its real neighbors.",
+   "godot": "Judge a material in the scene with its WorldEnvironment, not in the inspector preview, and compare it with its real neighbors."
+  },
+  "vr": "The eyes adapt to the whole scene. After a few minutes in an orange world, gray looks blue, so check colors after that time.",
+  "avoid": "Brand color matching needs absolute measurement.",
+  "verify": "Re-check each color against its actual neighbors after layout.",
+  "terms": [
+   "simultaneous contrast",
+   "color interaction",
+   "Albers"
+  ]
+ },
+ "color-temperature": {
+  "prompt": "Create low-key separation by shifting hue at constant L and low C: warm (h 40-90) for lit or primary surfaces, cool (h 220-280) for shadow or secondary ones.",
+  "symptoms": [
+   "grays look dead",
+   "flat neutral design"
+  ],
+  "engines": {
+   "unity": "Turn on Color Temperature for lights and set kelvin per light, then lean the ambient light the other way.",
+   "unreal": "Turn on Use Temperature on lights and set kelvin, then tint the Sky Light the other way. Leave the post process white balance alone while you do it.",
+   "godot": "Set light_temperature on lights, which works with physical light units, or tint light_color, and lean the ambient color the other way."
+  },
+  "vr": "Small temperature shifts separate planes without the glare of strong value contrast, which helps over long sessions.",
+  "avoid": "Do not encode meaning in temperature alone.",
+  "verify": "Delta L under 0.02 and visible separation at normal zoom.",
+  "terms": [
+   "warm",
+   "cool",
+   "color temperature",
+   "chromatic gray"
+  ]
+ },
+ "mixing-color": {
+  "prompt": "Blend, blur, resize and composite in linear light. Interpolate UI gradients in OKLab. Never average sRGB bytes.",
+  "symptoms": [
+   "dark fringe in blur",
+   "muddy gradient"
+  ],
+  "engines": {
+   "unity": "Use the Linear color space in Player Settings, and mark data textures as not sRGB, so that blending happens on light.",
+   "unreal": "Rendering is linear already. Set the sRGB flag correctly on each texture, and remember that UMG blends in display space.",
+   "godot": "Forward+ and Mobile blend 3D in linear light. 2D blends in sRGB unless HDR 2D is on in the project settings."
+  },
+  "vr": "No special rule, but dark fringes around foliage and text are easier to see in a headset, where each pixel is large.",
+  "avoid": "Matching an existing tool's sRGB blending may be required for parity.",
+  "verify": "50/50 blend of sRGB (255,0,0) and (0,255,0) in linear gives about (188,188,0).",
+  "terms": [
+   "additive",
+   "subtractive",
+   "gamma",
+   "linear light",
+   "CMYK"
+  ]
+ },
+ "color-and-emotion": {
+  "prompt": "Translate mood words into L, C and hue separately. Establish and reuse an in-work color code for characters and states; keep a table and check for collisions.",
+  "symptoms": [
+   "wrong mood",
+   "which color means danger"
+  ],
+  "engines": {
+   "unity": "Keep a table of roles and colors in one ScriptableObject, and have a test fail when two roles share a color family.",
+   "unreal": "Keep a table of roles and colors in one Data Asset, and have an editor check report two roles with the same color family.",
+   "godot": "Keep a table of roles and colors in one Resource, and have a tool script report two roles with the same color family."
+  },
+  "vr": "Color fills the whole view, so its effect is stronger. Move into an intense color over some seconds instead of cutting to it.",
+  "avoid": "Do not claim universal meanings for a hue.",
+  "verify": "Each narrative role maps to one color family with no reuse.",
+  "terms": [
+   "color psychology",
+   "mood",
+   "color coding"
+  ]
+ },
+ "palette-building": {
+  "prompt": "Output: 6-7 step ramp in the dominant hue (L 0.18 to 0.96, hue shift about 20 degrees toward 270 in darks and 90 in lights), 3 tinted neutrals at C 0.01-0.02, 1 accent. Name by role.",
+  "symptoms": [
+   "need a color palette",
+   "palette looks flat"
+  ],
+  "engines": {
+   "unity": "Keep the palette as a color preset library, and give shared materials references to role-named colors in one ScriptableObject.",
+   "unreal": "Save the palette in the color picker’s theme bar and in one Material Parameter Collection with names by role.",
+   "godot": "Save the palette as presets in the ColorPicker and as one Resource or Theme with names by role."
+  },
+  "vr": "Leave out pure white and pure black for large surfaces: white glares, and black smears on some OLED panels.",
+  "avoid": "Do not exceed two accent hues without a stated need.",
+  "verify": "Text pairs reach 4.5:1; scene reads in grayscale.",
+  "terms": [
+   "palette",
+   "ramp",
+   "swatches",
+   "design tokens"
+  ]
+ },
+ "beautiful-gradients": {
+  "prompt": "Interpolate gradients with \"in oklch shorter hue\" or add a mid stop off the straight path. Include 15-40 degrees of hue shift across a lightness ramp. Add 1-2 levels of noise on dark ramps.",
+  "symptoms": [
+   "gray middle in gradient",
+   "gradient looks cheap",
+   "banding"
+  ],
+  "engines": {
+   "unity": "Set a Gradient to the Perceptual blend mode, or add a key by hand in the middle. Turn on dithering on the camera against banding.",
+   "unreal": "Add a middle key to the Curve Linear Color or Color Atlas by hand, off the straight path. Film grain or dither hides bands.",
+   "godot": "Set the Gradient’s interpolation color space to OKLab, or add a middle point. Turn on Use Debanding for the viewport."
+  },
+  "vr": "Bands in a dark sky are easy to see in a headset. Dither the sky, and check it on the device.",
+  "avoid": "Data color scales need monotonic lightness first.",
+  "verify": "Chroma at the midpoint is at least 70% of the mean of the ends.",
+  "terms": [
+   "gradient",
+   "dead zone",
+   "banding",
+   "interpolation"
+  ]
+ },
+ "perceptual-color-spaces": {
+  "prompt": "Generate palettes and ramps in OKLCH. For out-of-gamut results, reduce C at fixed L and H until in sRGB. Do not use HSL lighten/darken.",
+  "symptoms": [
+   "generated palette looks uneven",
+   "yellow is too bright"
+  ],
+  "engines": {
+   "unity": "Gradient has a Perceptual blend mode that interpolates in Oklab. For palettes, write the short OKLab conversion in C# or HLSL.",
+   "unreal": "Convert OKLab to linear RGB in a Material Function or an editor utility, and feed the result to parameters. The built-in HSV nodes are not perceptual.",
+   "godot": "Use Color.from_ok_hsl, and set a Gradient’s interpolation color space to OKLab."
+  },
+  "vr": "Even lightness matters more here, because one glaring label in a dark scene fills the view with glare.",
+  "avoid": "Physical light mixing belongs in linear RGB.",
+  "verify": "Category colors share L within 0.03; ramp steps have even delta L.",
+  "terms": [
+   "OKLCH",
+   "OKLab",
+   "HSL",
+   "perceptual uniformity",
+   "gamut"
+  ]
+ },
+ "gamut-masking": {
+  "prompt": "Define a gamut as a center (a0,b0) and radius in OKLab ab. Map each color: ab' = center + (ab - center) * k with k under 1, then clamp to the polygon. Keep L.",
+  "symptoms": [
+   "colors do not belong together",
+   "asset looks out of place"
+  ],
+  "engines": {
+   "unity": "Bake the mask into a color lookup texture and apply it with the Color Lookup override of URP or Tonemapping > External in HDRP.",
+   "unreal": "Bake the mask into a lookup table and set it as Color Grading LUT in the Post Process Volume, or use the color grading wheels.",
+   "godot": "Bake the mask into a lookup texture and set it as Color Correction in the Environment adjustments."
+  },
+  "vr": "A graded world tints everything, hands included. Leave interface panels outside the mask so that their text keeps its contrast.",
+  "avoid": "Skip for data encoding and brand systems.",
+  "verify": "All sampled ab values lie inside the mask polygon.",
+  "terms": [
+   "gamut mask",
+   "limited palette",
+   "subjective neutral"
+  ]
+ },
+ "color-script": {
+  "prompt": "Plan a strip with one entry per scene: dominant hue, mean L, mean C. Ensure adjacent scenes differ in at least one by a clear step and the climax holds the extreme.",
+  "symptoms": [
+   "levels all look the same",
+   "no emotional arc"
+  ],
+  "engines": {
+   "unity": "Give each area a Volume profile, blend between them with local Volumes, and keep a strip of small screenshots in level order.",
+   "unreal": "Give each area a Post Process Volume with a blend radius, and keep a strip of small screenshots in level order.",
+   "godot": "Give each area an Environment, tween its values when the player enters, and keep a strip of small screenshots in level order."
+  },
+  "vr": "Fade between grades over seconds. A sudden change of the whole view feels like a fault in the headset.",
+  "avoid": "Tools and productivity apps should stay constant.",
+  "verify": "Plot mean L and C over scenes; extremes align with story beats.",
+  "terms": [
+   "color script",
+   "color grading",
+   "teal and orange",
+   "lift gamma gain"
+  ]
+ }
+}

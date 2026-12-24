@@ -120,5 +120,155 @@
   "ok": true,
   "how": "manual",
   "note": "checked by hand: loads in curl and a reader, closes the connection on the checker"
+ },
+ "https://www.handprint.com/HP/WCL/color11.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.handprint.com/HP/WCL/color12.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.handprint.com/HP/WCL/color13.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.handprint.com/HP/WCL/perspect1.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://www.handprint.com/HP/WCL/tech10.html": {
+  "ok": true,
+  "how": "manual",
+  "note": "handprint closes the connection to scripts; page opened with curl"
+ },
+ "https://openlibrary.org/works/OL11359038W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Creative Illustration"
+ },
+ "https://openlibrary.org/works/OL181332W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Figure Drawing for All It's Worth"
+ },
+ "https://openlibrary.org/works/OL11359032W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Drawing the Head and Hands"
+ },
+ "https://openlibrary.org/works/OL14935263W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Imaginative Realism"
+ },
+ "https://openlibrary.org/works/OL12164892W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Drawing on the Right Side of the Brain"
+ },
+ "https://openlibrary.org/works/OL980214W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art and Visual Perception"
+ },
+ "https://openlibrary.org/works/OL2732683W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Picture This"
+ },
+ "https://openlibrary.org/works/OL854086W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Elements of Typographic Style"
+ },
+ "https://openlibrary.org/works/OL3106695W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Grid Systems in Graphic Design"
+ },
+ "https://openlibrary.org/works/OL2969855W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Thinking with Type"
+ },
+ "https://openlibrary.org/works/OL24341734W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as How to Render"
+ },
+ "https://openlibrary.org/works/OL16945002W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Figure Drawing"
+ },
+ "https://openlibrary.org/works/OL8152795W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Force"
+ },
+ "https://openlibrary.org/works/OL4480183W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Artist's Complete Guide to Facial Expression"
+ },
+ "https://openlibrary.org/works/OL686193W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Story of Art"
+ },
+ "https://openlibrary.org/works/OL686192W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art and Illusion"
+ },
+ "https://openlibrary.org/works/OL1980231W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Ways of Seeing"
+ },
+ "https://openlibrary.org/works/OL4496831W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Art Spirit"
+ },
+ "https://openlibrary.org/works/OL16489931W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Steal Like an Artist"
+ },
+ "https://openlibrary.org/works/OL3936078W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Art & Fear"
+ },
+ "https://openlibrary.org/works/OL8481890W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Vision and Art"
+ },
+ "https://openlibrary.org/works/OL2824012W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Visual Display of Quantitative Information"
+ },
+ "https://openlibrary.org/works/OL276032W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Understanding Comics"
+ },
+ "https://openlibrary.org/works/OL3522297W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as Painting with Light"
+ },
+ "https://openlibrary.org/works/OL15178362W": {
+  "ok": true,
+  "how": "manual",
+  "note": "Open Library limits scripts; its search API returned this work as The Photographer's Eye"
  }
 }

@@ -1,0 +1,49 @@
+# Warm light, cool shadows
+
+Also called: ambient light, skylight, color temperature, bounce.
+
+Outdoors there are two lamps: a small yellow one and a huge blue one. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/warm-light-cool-shadow/
+
+## Symptoms
+
+- shadows look dirty
+- render looks lifeless
+
+## Use it when
+
+When shadows look dirty or a render looks lifeless, outdoors above all. Studio shots with neutral white balance keep both sides neutral.
+
+## Not when
+
+Studio white-balance shots keep both neutral.
+
+## Targets and checks
+
+Shadow-side hue moves toward ambient source hue; delta C is modest. Runnable recipes: [visual](../../game-verify/visual.md).
+
+## Reference design
+
+One proven design with starting values, not a list to copy. Where it gives a formula, take the numbers from the outcome this game needs. Handle every cause of the complaint, including causes this design does not cover, and let the project's conventions and engine overrule it.
+
+Tint ambient by its real source (sky, wall, ground) and key by its own. Offset hue between lit and shadow by 20-60 degrees at low chroma; avoid neutral gray ambient.
+
+- **Unity:** Use a skybox or a Gradient ambient source in the Lighting window in place of a gray Color, so that shadows take the hue of the sky.
+- **Unreal:** Let a Sky Light with real-time capture read the Sky Atmosphere, so that shadows take the hue of the sky at each time of day.
+- **Godot:** Set the ambient source of the Environment to Sky in place of a gray color, so that shadows take the hue of the sky.
+
+## Traps
+
+Shadows made by adding black. Blue shadows in a room with no blue light. The same temperature in light and shadow, the signature of a beginner render.
+
+## In VR
+
+Tinted ambient light is almost free, and it separates planes in mobile scenes that cannot afford real-time bounce.
+
+## Sources
+
+This page is a summary. Open a source when a number, a limit or a failure case decides the work and the page does not settle it. Lines marked "Verified fact" were read in the source when the lesson was written. Start with the first.
+
+- [Does Warmer Light Have Cooler Shadows?](https://realismtoday.com/painting-shadows-warmer-cooler/) (Realism Today). A painter tests the rule and finds its limits.
+- [Color and Light: How To Paint Under Different Light Sources](https://drawpaintacademy.com/how-to-paint-under-different-light-sources/) (Dan Scott, Draw Paint Academy). Sun, overcast, indoor and moonlight compared.
+- [Color and Light: A Guide for the Realist Painter](https://gurneyjourney.blogspot.com/) (James Gurney, 2010). Outdoor light explained with paintings.
+- [Color temperature](https://www.handprint.com/HP/WCL/color12.html) (Bruce MacEvoy, handprint). What "warm" and "cool" mean.

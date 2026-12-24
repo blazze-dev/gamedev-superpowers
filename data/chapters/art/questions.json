@@ -25,6 +25,15 @@
      "Compare the color palettes under studio lighting"
     ],
     "why": "Projection changes which shapes overlap. A solid gameplay view reveals whether the hand merges with the torso."
+   },
+   {
+    "question": "A character raises a cup, but testers do not notice. The cup is in front of the chest. Best fix?",
+    "answers": [
+     "Turn the pose so arm and cup sit against empty background",
+     "Give the cup a brighter color and a highlight, and keep the pose",
+     "Add a sparkle to the cup"
+    ],
+    "why": "A clear outline shows the action instantly. Bright details inside the shape still have to be searched for."
    }
   ]
  },
@@ -65,6 +74,15 @@
      "Increase detail at the same average value"
     ],
     "why": "A value study removes hue. A larger light–dark difference separates the major shapes."
+   },
+   {
+    "question": "Your character is orange on a teal background, and still gets lost. Why?",
+    "answers": [
+     "The orange and the teal have similar lightness",
+     "Orange and teal are complementary and cancel out",
+     "The character needs a darker outline"
+    ],
+    "why": "Hue contrast alone separates weakly, especially at small sizes. Check grayscale: if they merge there, shift one of them lighter or darker."
    }
   ]
  },
@@ -85,6 +103,15 @@
      "Match the lightness of the blue and orange so they blend together"
     ],
     "why": "A harmony names which hues to use, not how much of each. One quiet dominant hue with a small vivid accent keeps the contrast and gives the eye somewhere to land."
+   },
+   {
+    "question": "Players keep missing the pickup, although it is bright red. The level is full of vivid props. Best fix?",
+    "answers": [
+     "Lower the saturation of the props",
+     "Make the pickup a brighter red",
+     "Add more red elements so players learn the color"
+    ],
+    "why": "Saturation works by comparison. The pickup is already at the maximum; the props are what drown it."
    }
   ]
  },
@@ -95,7 +122,18 @@
    "Double the clip to 24 frames so finer in-between drawings give the slash heavier weight",
    "Play the same 12 evenly spaced frames at 30 fps instead of 24 fps to tighten swing speed"
   ],
-  "why": "Floatiness comes from even spacing (constant speed), not from the frame count. Redistributing the same frames toward the poses creates acceleration and weight; more frames or a faster playback rate keep the constant speed."
+  "why": "Floatiness comes from even spacing (constant speed), not from the frame count. Redistributing the same frames toward the poses creates acceleration and weight; more frames or a faster playback rate keep the constant speed.",
+  "practice": [
+   {
+    "question": "Your robot arm should feel heavy. Which change matters most?",
+    "answers": [
+     "Longer acceleration and deceleration at each end",
+     "A darker color",
+     "A constant and much slower speed from start to stop"
+    ],
+    "why": "Mass shows as resistance to change. Constant speed, even slow, has no force and reads as weightless."
+   }
+  ]
  },
  "color-value-hierarchy": {
   "question": "A jungle level uses saturated greens, pinks and yellows everywhere. The player's red-orange robot is easy to spot in the editor, but in grayscale it vanishes, and color-blind testers lose it constantly. What change helps most?",
@@ -132,6 +170,15 @@
      "Make the optional route dark so that only one opening can be seen at all"
     ],
     "why": "Players need a hierarchy, not one choice. Ranked light and lines say which is the way on while keeping the side path visible. A sign works but reads as UI, and a black opening removes the choice."
+   },
+   {
+    "question": "Your scene has a hero, a glowing sign and a bright window. Testers look at the sign. You want the hero. Best move?",
+    "answers": [
+     "Dim the sign and window until the hero has the strongest contrast",
+     "Make the hero glow as well",
+     "Move the hero to the exact center, since the center always gets the first look"
+    ],
+    "why": "Attention goes to the strongest contrast. Lowering the rivals is cleaner than raising the hero into a three-way shouting match."
    }
   ]
  },
@@ -161,6 +208,15 @@
      "The distant mountain that sits behind the main sniping position"
     ],
     "why": "Detail pays off where the player is close and nothing urgent competes. The bridge floor sits behind the fight, and detail on the distant mountain becomes noise exactly where someone is searching for a target."
+   },
+   {
+    "question": "An armor design is covered in engraving and looks cheap. What do you remove?",
+    "answers": [
+     "Most of it, keeping clusters near the face, chest and joints",
+     "The engraving near the face, chest and joints, so that these places stay clean",
+     "Nothing; make the engraving finer"
+    ],
+    "why": "Clusters beside calm surfaces give contrast and guide the eye. Finer detail everywhere becomes noise."
    }
   ]
  },
@@ -190,6 +246,15 @@
      "Lock the camera to angles where no prop can ever touch the hero"
     ],
     "why": "With a free camera some tangents always happen for a moment. Make the hero separate from any backdrop, and fix placements only in views players sit in."
+   },
+   {
+    "question": "A character's head just touches the bottom of a sign behind them. Which fix is right?",
+    "answers": [
+     "Move the sign so it clearly overlaps the head or clearly clears it",
+     "Outline the head with a bright line, so that it separates from the sign",
+     "Blur the sign"
+    ],
+    "why": "The touch destroys the depth cue. A clear overlap or a clear gap tells the viewer where things are."
    }
   ]
  },

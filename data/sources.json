@@ -16,6 +16,12 @@
   "url": "https://thomas-zimmermann.com/publications/files/washburn-icse-2016.pdf",
   "doi": "10.1145/2889160.2889253"
  },
+ "5-principles-of-visual-design-in-ux": {
+  "kind": "article",
+  "title": "5 Principles of Visual Design in UX",
+  "by": "Nielsen Norman Group",
+  "url": "https://www.nngroup.com/articles/principles-visual-design/"
+ },
  "8-bit-8-bitish-graphics-outside-the-box": {
   "kind": "talk",
   "title": "8 Bit & '8 Bitish' Graphics-Outside the Box",
@@ -32,6 +38,13 @@
   "venue": "GDC 2018",
   "url": "https://www.gdcvault.com/play/1025471/8-Frames-in-16ms-Rollback"
  },
+ "a-century-of-gestalt-psychology-in-visual-perception-i": {
+  "kind": "paper",
+  "title": "A Century of Gestalt Psychology in Visual Perception I",
+  "by": "Wagemans et al.",
+  "year": 2012,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144"
+ },
  "a-data-driven-game-object-system": {
   "kind": "talk",
   "title": "A Data-Driven Game Object System",
@@ -47,6 +60,13 @@
   "year": 2020,
   "venue": "godotengine.org",
   "url": "https://godotengine.org/article/retrospective-and-future/"
+ },
+ "a-perceptual-color-space-for-image-processing": {
+  "kind": "article",
+  "title": "A perceptual color space for image processing",
+  "by": "Björn Ottosson",
+  "year": 2020,
+  "url": "https://bottosson.github.io/posts/oklab/"
  },
  "a-survey-of-temporal-antialiasing-techniques": {
   "kind": "paper",
@@ -132,6 +152,13 @@
   "venue": "PCGames 2010 workshop",
   "url": "https://www.pcgworkshop.com/archive/dormans2010adventures.pdf"
  },
+ "aesthetic-response-to-color-combinations-preference-harmony-and-similarity": {
+  "kind": "paper",
+  "title": "Aesthetic response to color combinations: preference, harmony, and similarity",
+  "by": "Schloss and Palmer",
+  "year": 2011,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488"
+ },
  "alpha-tested-magnification": {
   "kind": "paper",
   "title": "Improved Alpha-Tested Magnification for Vector Textures and Special Effects",
@@ -192,6 +219,19 @@
   "by": "Jolt Physics",
   "url": "https://jrouwe.github.io/JoltPhysics/"
  },
+ "art-direction-bootcamp-building-worlds-through-shape-language": {
+  "kind": "talk",
+  "title": "Art Direction Bootcamp: Building Worlds Through Shape Language",
+  "by": "Patrick Faulwetter",
+  "year": "GDC 2019",
+  "url": "https://www.gdcvault.com/play/1025897"
+ },
+ "art-terms": {
+  "kind": "docs",
+  "title": "Art Terms",
+  "by": "Tate",
+  "url": "https://www.tate.org.uk/art/art-terms"
+ },
  "asset-systems-and-scalability": {
   "kind": "talk",
   "title": "Asset Systems and Scalability",
@@ -236,6 +276,12 @@
   "title": "Barycentrics DirectX® Shader Extension Samples",
   "by": "AMD GPUOpen",
   "url": "https://gpuopen.com/learn/barycentrics12-dx12-gcnshader-ext-sample/"
+ },
+ "bauhaus": {
+  "kind": "article",
+  "title": "Bauhaus",
+  "by": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bauhaus"
  },
  "bernier-latency-compensation": {
   "kind": "article",
@@ -436,6 +482,12 @@
   "url": "https://www.comp.nus.edu.sg/~bleong/hydra/related/baughman01cheatproof.pdf",
   "doi": "10.1109/INFCOM.2001.916692"
  },
+ "checker-shadow-illusion": {
+  "kind": "article",
+  "title": "Checker shadow illusion",
+  "by": "Wikipedia, after Edward Adelson",
+  "url": "https://en.wikipedia.org/wiki/Checker_shadow_illusion"
+ },
  "clarity-in-league": {
   "kind": "article",
   "title": "Clarity in League",
@@ -489,6 +541,37 @@
   "by": "Daniel Holden",
   "year": 2021,
   "url": "https://theorangeduck.com/page/code-vs-data-driven-displacement"
+ },
+ "color-and-light-how-to-paint-under-different-light": {
+  "kind": "article",
+  "title": "Color and Light: How To Paint Under Different Light Sources",
+  "by": "Dan Scott, Draw Paint Academy",
+  "url": "https://drawpaintacademy.com/how-to-paint-under-different-light-sources/"
+ },
+ "color-spaces": {
+  "kind": "article",
+  "title": "Color Spaces",
+  "by": "Bartosz Ciechanowski",
+  "year": 2019,
+  "url": "https://ciechanow.ski/color-spaces/"
+ },
+ "color-temperature": {
+  "kind": "article",
+  "title": "Color temperature",
+  "by": "Bruce MacEvoy, handprint",
+  "url": "https://www.handprint.com/HP/WCL/color12.html"
+ },
+ "color-wheels": {
+  "kind": "article",
+  "title": "Color wheels",
+  "by": "Bruce MacEvoy, handprint",
+  "url": "https://www.handprint.com/HP/WCL/color13.html"
+ },
+ "colorbrewer": {
+  "kind": "tool",
+  "title": "ColorBrewer",
+  "by": "Cynthia Brewer and Mark Harrower",
+  "url": "https://colorbrewer2.org/"
  },
  "common-techniques-to-improve-shadow-depth-maps": {
   "kind": "article",
@@ -727,6 +810,12 @@
   "venue": "Steam Support",
   "url": "https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935"
  },
+ "drawabox-lesson-1-lines-ellipses-and-boxes": {
+  "kind": "course",
+  "title": "Drawabox Lesson 1: Lines, Ellipses and Boxes",
+  "by": "Uncomfortable (Irshad Karim)",
+  "url": "https://drawabox.com/lesson/1"
+ },
  "dreamscaper-killer-combat-on-an-indie-budget": {
   "kind": "talk",
   "title": "Dreamscaper: Killer Combat on an Indie Budget",
@@ -757,6 +846,12 @@
   "year": 2014,
   "venue": "Journal of Computer Graphics Techniques 3(4)",
   "url": "https://jcgt.org/published/0003/04/04/"
+ },
+ "elements-of-perspective": {
+  "kind": "article",
+  "title": "Elements of perspective",
+  "by": "Bruce MacEvoy, handprint",
+  "url": "https://www.handprint.com/HP/WCL/tech10.html"
  },
  "evaluating-competitive-game-balance-with-restricted-play": {
   "kind": "paper",
@@ -898,6 +993,12 @@
   "venue": "Communications of the ACM 50(4)",
   "doi": "10.1145/1232743.1232769"
  },
+ "fonts-knowledge": {
+  "kind": "docs",
+  "title": "Fonts Knowledge",
+  "by": "Google Fonts",
+  "url": "https://fonts.google.com/knowledge"
+ },
  "footskate-cleanup-for-motion-capture-editing": {
   "kind": "paper",
   "title": "Footskate Cleanup for Motion Capture Editing",
@@ -929,6 +1030,12 @@
   "by": "Android Developers",
   "url": "https://developer.android.com/games/sdk/frame-pacing"
  },
+ "free-video-library": {
+  "kind": "course",
+  "title": "Free Video Library",
+  "by": "Ctrl+Paint",
+  "url": "https://www.ctrlpaint.com/library"
+ },
  "friday-facts-366-the-only-way-to-go-fast-is-to-go-well": {
   "kind": "article",
   "title": "Friday Facts #366 - The only way to go fast, is to go well!",
@@ -936,6 +1043,13 @@
   "year": 2021,
   "venue": "Factorio blog",
   "url": "https://factorio.com/blog/post/fff-366"
+ },
+ "from-mask-to-palette": {
+  "kind": "article",
+  "title": "From Mask to Palette",
+  "by": "James Gurney",
+  "year": 2008,
+  "url": "https://gurneyjourney.blogspot.com/2008/02/from-mask-to-palette.html"
  },
  "gag-no-information-by-sound-alone": {
   "kind": "article",
@@ -995,6 +1109,13 @@
   "year": 2018,
   "venue": "GDC 2018",
   "url": "https://www.gdcvault.com/play/1025331/Inertialization-High-Performance-Animation"
+ },
+ "generative-ai-makes-creative-output-more-homogeneous": {
+  "kind": "paper",
+  "title": "Generative AI Makes Creative Output More Homogeneous",
+  "by": "de Rooij and Biskjaer",
+  "year": 2026,
+  "url": "https://dl.acm.org/doi/10.1145/3822301.3822304"
  },
  "geometry-clipmaps": {
   "kind": "paper",
@@ -1193,6 +1314,12 @@
   "url": "https://cg.ivd.kit.edu/publications/2018/adaptive_temporal_filtering/adaptive_temporal_filtering.pdf",
   "doi": "10.1145/3233301"
  },
+ "grids-and-spacing": {
+  "kind": "docs",
+  "title": "Grids and spacing",
+  "by": "Material Design 3",
+  "url": "https://m3.material.io/foundations/layout/understanding-layout/spacing"
+ },
  "gta-iv-euphoria": {
   "kind": "article",
   "title": "Product: Grand Theft Auto IV Using NaturalMotion's Euphoria",
@@ -1314,6 +1441,12 @@
   "by": "Kyle Gray, Kyle Gabler, Shalin Shodhan, Matt Kucic",
   "year": 2005,
   "url": "https://www.gamedeveloper.com/game-platforms/how-to-prototype-a-game-in-under-7-days"
+ },
+ "how-to-reduce-visual-confusion-in-your-game": {
+  "kind": "article",
+  "title": "How to Reduce Visual Confusion in Your Game",
+  "by": "Game Developer",
+  "url": "https://gamedeveloper.com/design/how-to-reduce-visual-confusion-in-your-game"
  },
  "hullett-science-of-level-design": {
   "kind": "paper",
@@ -1509,6 +1642,13 @@
   "venue": "SIGGRAPH 1987 (Computer Graphics 21(4))",
   "doi": "10.1145/37402.37407"
  },
+ "league-of-legends-vfx-style-guide": {
+  "kind": "docs",
+  "title": "League of Legends VFX Style Guide",
+  "by": "Riot Games",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20220215003607/https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf"
+ },
  "learned-motion-matching": {
   "kind": "paper",
   "title": "Learned Motion Matching",
@@ -1517,6 +1657,13 @@
   "venue": "SIGGRAPH 2020",
   "url": "https://theorangeduck.com/page/learned-motion-matching",
   "doi": "10.1145/3386569.3392440"
+ },
+ "learning-concepts-and-categories-is-spacing-the-enemy-of": {
+  "kind": "paper",
+  "title": "Learning Concepts and Categories: Is Spacing the \"Enemy of Induction\"?",
+  "by": "Kornell and Bjork",
+  "year": 2008,
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02127.x"
  },
  "learnopengl-hdr": {
   "kind": "article",
@@ -1585,6 +1732,13 @@
   "title": "The Level Design Book: Wayfinding",
   "by": "The Level Design Book",
   "url": "https://book.leveldesignbook.com/process/blockout/wayfinding"
+ },
+ "lights-and-shadows": {
+  "kind": "article",
+  "title": "Lights and Shadows",
+  "by": "Bartosz Ciechanowski",
+  "year": 2020,
+  "url": "https://ciechanow.ski/lights-and-shadows/"
  },
  "linearly-transformed-cosines": {
   "kind": "paper",
@@ -1790,6 +1944,13 @@
   "venue": "Shader Bits",
   "url": "https://shaderbits.com/blog/octahedral-impostors"
  },
+ "okhsv-and-okhsl-two-color-spaces-for-color-picking": {
+  "kind": "article",
+  "title": "Okhsv and Okhsl: two color spaces for color picking",
+  "by": "Björn Ottosson",
+  "year": 2021,
+  "url": "https://bottosson.github.io/posts/colorpicker/"
+ },
  "onesweep": {
   "kind": "paper",
   "title": "Onesweep: A Faster Least Significant Digit Radix Sort for GPUs",
@@ -1838,6 +1999,19 @@
   "venue": "GDC 2016",
   "url": "https://www.youtube.com/watch?v=zF_jcrTCMsA"
  },
+ "palette-list": {
+  "kind": "docs",
+  "title": "Palette List",
+  "by": "Lospec",
+  "year": "ongoing",
+  "url": "https://lospec.com/palette-list"
+ },
+ "palettes-from-cosines": {
+  "kind": "article",
+  "title": "Palettes from cosines",
+  "by": "Inigo Quilez",
+  "url": "https://iquilezles.org/articles/palettes/"
+ },
  "parallax-corrected-cubemaps": {
   "kind": "article",
   "title": "Image-based Lighting approaches and parallax-corrected cubemap",
@@ -1883,6 +2057,12 @@
   "venue": "PEGI",
   "url": "https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories"
  },
+ "perspective-in-the-world": {
+  "kind": "article",
+  "title": "Perspective in the world",
+  "by": "Bruce MacEvoy, handprint",
+  "url": "https://www.handprint.com/HP/WCL/perspect1.html"
+ },
  "phase-functioned-neural-networks-for-character-control": {
   "kind": "paper",
   "title": "Phase-Functioned Neural Networks for Character Control",
@@ -1921,6 +2101,12 @@
   "year": 2024,
   "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html"
  },
+ "pixar-in-a-box": {
+  "kind": "course",
+  "title": "Pixar in a Box",
+  "by": "Khan Academy and Pixar",
+  "url": "https://www.khanacademy.org/computing/pixar"
+ },
  "pixel-art-tutorials": {
   "kind": "docs",
   "title": "Pixel Art Tutorials",
@@ -1932,6 +2118,13 @@
   "title": "Pixel Shader Stage",
   "by": "Microsoft",
   "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/pixel-shader-stage"
+ },
+ "pixelblog-1-color-palettes": {
+  "kind": "article",
+  "title": "Pixelblog 1: Color Palettes",
+  "by": "Raymond Schlitter (Slynyrd)",
+  "year": "2018",
+  "url": "https://www.slynyrd.com/blog/2018/1/10/pixelblog-1-color-palettes"
  },
  "platformer-toolkit": {
   "kind": "interactive",
@@ -2015,6 +2208,18 @@
   "year": 2026,
   "venue": "tomlooman.com",
   "url": "https://tomlooman.com/unreal-engine-sample-game-action-roguelike/"
+ },
+ "proximity-principle-in-visual-design": {
+  "kind": "article",
+  "title": "Proximity Principle in Visual Design",
+  "by": "Nielsen Norman Group",
+  "url": "https://www.nngroup.com/articles/gestalt-proximity/"
+ },
+ "pyle-as-a-picture-maker": {
+  "kind": "article",
+  "title": "Pyle as a Picture Maker",
+  "by": "Illustration History, Norman Rockwell Museum",
+  "url": "https://www.illustrationhistory.org/essays/pyle-as-a-picture-maker"
  },
  "q2rtx": {
   "kind": "code",
@@ -2208,6 +2413,13 @@
   "venue": "SIGGRAPH 2006 Course: Advanced Real-Time Rendering in 3D Graphics and Games",
   "url": "https://cdn.fastly.steamstatic.com/apps/valve/2006/SIGGRAPH06_Course_ShadingInValvesSourceEngine.pdf",
   "doi": "10.1145/1185657.1185832"
+ },
+ "shape-language-educator-resource": {
+  "kind": "docs",
+  "title": "Shape Language (educator resource)",
+  "by": "The Walt Disney Family Museum",
+  "year": "2020",
+  "url": "https://waltdisney.org/sites/default/files/2020-04/T&T_ShapeLang_v9.pdf"
  },
  "shape-up-set-boundaries": {
   "kind": "book-chapter",
@@ -2469,6 +2681,12 @@
   "venue": "GDC 2008",
   "url": "https://www.ppsloan.org/publications/StupidSH36.pdf"
  },
+ "summary-of-key-rules": {
+  "kind": "article",
+  "title": "Summary of key rules",
+  "by": "Matthew Butterick",
+  "url": "https://practicaltypography.com/summary-of-key-rules.html"
+ },
  "sunset-overdrive-ultimate-trim": {
   "kind": "talk",
   "title": "The Ultimate Trim: Texturing Techniques of Sunset Overdrive",
@@ -2489,6 +2707,12 @@
   "by": "Jan Bender, Matthias Müller, Miles Macklin",
   "year": 2017,
   "url": "https://matthias-research.github.io/pages/publications/PBDTutorial2017-CourseNotes.pdf"
+ },
+ "swiss-style": {
+  "kind": "article",
+  "title": "Swiss Style",
+  "by": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)"
  },
  "team-fortress-2-illustrative-rendering": {
   "kind": "paper",
@@ -2533,6 +2757,29 @@
   "venue": "AIIDE 2009",
   "url": "https://steamcdn-a.akamaihd.net/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf"
  },
+ "the-art-of-firewatch": {
+  "kind": "talk",
+  "title": "The Art of Firewatch",
+  "by": "Jane Ng",
+  "venue": "GDC",
+  "url": "https://gdcvault.com/play/1023707/The-Art-of"
+ },
+ "the-art-of-journey": {
+  "kind": "talk",
+  "title": "The Art of Journey",
+  "by": "Matt Nava",
+  "year": 2013,
+  "venue": "GDC 2013",
+  "url": "https://www.gdcvault.com/play/1017799/"
+ },
+ "the-art-of-overwatch-evolving-a-legacy": {
+  "kind": "talk",
+  "title": "The Art of 'Overwatch': Evolving a Legacy",
+  "by": "Bill Petras and Arnold Tsang",
+  "year": 2017,
+  "venue": "GDC 2017",
+  "url": "https://gdcvault.com/play/1024268/"
+ },
  "the-art-of-screenshake": {
   "kind": "talk",
   "title": "The Art of Screenshake",
@@ -2540,6 +2787,14 @@
   "year": 2013,
   "venue": "INDIGO Classes 2013",
   "url": "https://www.youtube.com/watch?v=AJdEqssNZ-U"
+ },
+ "the-art-of-the-witness": {
+  "kind": "talk",
+  "title": "The Art of The Witness",
+  "by": "Luis Antonio",
+  "year": 2014,
+  "venue": "GDC 2014",
+  "url": "https://gdcvault.com/play/1020552/The-Art-of-The-Witness"
  },
  "the-behavior-tree-starter-kit": {
   "kind": "book-chapter",
@@ -2580,6 +2835,25 @@
   "venue": "IEEE WASPAA 2001",
   "doi": "10.1109/ASPAA.2001.969552"
  },
+ "the-dimensions-of-colour": {
+  "kind": "article",
+  "title": "The Dimensions of Colour",
+  "by": "David Briggs",
+  "url": "http://www.huevaluechroma.com/"
+ },
+ "the-dimensions-of-colour-specular-and-diffuse-reflection": {
+  "kind": "article",
+  "title": "The Dimensions of Colour: specular and diffuse reflection",
+  "by": "David Briggs",
+  "url": "http://www.huevaluechroma.com/021.php"
+ },
+ "the-illusion-of-life": {
+  "kind": "video",
+  "title": "The Illusion of Life",
+  "by": "Cento Lodigiani",
+  "year": 2014,
+  "url": "https://the12principles.tumblr.com/"
+ },
  "the-last-of-us-part-ii-accessibility": {
   "kind": "article",
   "title": "The Last of Us Part II: Accessibility features detailed",
@@ -2602,6 +2876,13 @@
   "year": 1981,
   "venue": "www.masswerk.at",
   "url": "https://www.masswerk.at/spacewar/SpacewarOrigin.html"
+ },
+ "the-pixel-art-tutorial": {
+  "kind": "article",
+  "title": "The Pixel Art Tutorial",
+  "by": "Cure, Pixel Joint",
+  "year": 2010,
+  "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299"
  },
  "the-role-of-skill-in-matchmaking": {
   "kind": "whitepaper",
@@ -2627,6 +2908,25 @@
   "venue": "GDC",
   "url": "https://www.gamedevs.org/uploads/tribes-networking-model.pdf"
  },
+ "theory-of-colours": {
+  "kind": "book",
+  "title": "Theory of Colours",
+  "by": "Johann Wolfgang von Goethe",
+  "year": 1810,
+  "url": "https://www.gutenberg.org/ebooks/50572"
+ },
+ "three-point-lighting-setup-guide": {
+  "kind": "article",
+  "title": "Three-Point Lighting Setup Guide",
+  "by": "StudioBinder",
+  "url": "https://www.studiobinder.com/blog/three-point-lighting-setup/"
+ },
+ "tonal-value": {
+  "kind": "article",
+  "title": "Tonal value",
+  "by": "Bruce MacEvoy, handprint",
+  "url": "https://www.handprint.com/HP/WCL/color11.html"
+ },
  "tracy-profiler": {
   "kind": "code",
   "title": "Tracy Profiler",
@@ -2634,12 +2934,24 @@
   "venue": "GitHub",
   "url": "https://github.com/wolfpld/tracy"
  },
+ "twelve-basic-principles-of-animation": {
+  "kind": "article",
+  "title": "Twelve basic principles of animation",
+  "by": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
  "twisting-the-system-seeds": {
   "kind": "article",
   "title": "Twisting the system seeds",
   "by": "Mark Moxon",
   "venue": "elite.bbcelite.com",
   "url": "https://elite.bbcelite.com/deep_dives/twisting_the_system_seeds.html"
+ },
+ "typography-in-ten-minutes": {
+  "kind": "article",
+  "title": "Typography in ten minutes",
+  "by": "Matthew Butterick",
+  "url": "https://practicaltypography.com/typography-in-ten-minutes.html"
  },
  "understanding-bcn-texture-compression-formats": {
   "kind": "article",
@@ -2656,6 +2968,12 @@
   "venue": "GDC 2014",
   "url": "https://box2d.org/files/ErinCatto_UnderstandingConstraints_GDC2014.pdf"
  },
+ "understanding-formal-analysis": {
+  "kind": "article",
+  "title": "Understanding Formal Analysis",
+  "by": "J. Paul Getty Museum",
+  "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html"
+ },
  "understanding-game-balance-with-quantitative-methods": {
   "kind": "paper",
   "title": "Understanding Game Balance with Quantitative Methods",
@@ -2664,12 +2982,24 @@
   "venue": "PhD thesis, University of Washington",
   "url": "https://digital.lib.washington.edu/bitstreams/9817c1be-4389-4a4d-8f6f-8a5077d78330/download"
  },
+ "understanding-non-text-contrast": {
+  "kind": "docs",
+  "title": "Understanding Non-text Contrast",
+  "by": "W3C",
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+ },
  "understanding-slerp-then-not-using-it": {
   "kind": "article",
   "title": "Understanding Slerp, Then Not Using It",
   "by": "Jonathan Blow",
   "year": 2004,
   "url": "http://number-none.com/product/Understanding%20Slerp,%20Then%20Not%20Using%20It/"
+ },
+ "understanding-success-criterion-1-4-1-use-of-color": {
+  "kind": "docs",
+  "title": "Understanding Success Criterion 1.4.1: Use of Color",
+  "by": "W3C",
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
  },
  "unexploreds-secret-cyclic-dungeon-generation": {
   "kind": "article",
@@ -2996,6 +3326,12 @@
   "venue": "ACM SIGGRAPH Computer Graphics 25(4) (SIGGRAPH '91)",
   "doi": "10.1145/127719.122725"
  },
+ "visual-hierarchy-in-ux": {
+  "kind": "article",
+  "title": "Visual Hierarchy in UX",
+  "by": "Nielsen Norman Group",
+  "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+ },
  "water-drop-1-observe-rainy-world": {
   "kind": "article",
   "title": "Water drop 1 - Observe rainy world",
@@ -3038,6 +3374,13 @@
   "venue": "Gaffer On Games",
   "url": "https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/"
  },
+ "why-do-line-drawings-work-a-realism-hypothesis": {
+  "kind": "paper",
+  "title": "Why Do Line Drawings Work? A Realism Hypothesis",
+  "by": "Aaron Hertzmann",
+  "year": 2020,
+  "url": "https://arxiv.org/abs/2002.06260"
+ },
  "why-rockstar-dropped-renderware": {
   "kind": "article",
   "title": "We Now Know Why Rockstar Dropped RenderWare For HD Universe GTA",
@@ -3077,5 +3420,11 @@
   "title": "Saliency",
   "by": "Yarn Spinner",
   "url": "https://docs.yarnspinner.dev/write-yarn-scripts/advanced-scripting/saliency"
+ },
+ "zone-system": {
+  "kind": "article",
+  "title": "Zone System",
+  "by": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zone_System"
  }
 }

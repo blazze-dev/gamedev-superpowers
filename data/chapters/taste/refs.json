@@ -1,0 +1,131 @@
+{
+ "practice-that-works": [
+  {
+   "kind": "paper",
+   "title": "The Role of Deliberate Practice in Expert Performance: Revisiting Ericsson et al.",
+   "by": "Macnamara and Maitra",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745",
+   "why": "What the original study claimed and what holds up.",
+   "first": true
+  },
+  {
+   "source": "learning-concepts-and-categories-is-spacing-the-enemy-of",
+   "why": "The painters study: mixing won, and people believed the opposite."
+  },
+  {
+   "kind": "paper",
+   "title": "Putting category learning in order",
+   "by": "Carvalho and Goldstone",
+   "year": 2014,
+   "url": "https://link.springer.com/article/10.3758/s13421-013-0371-0",
+   "why": "When mixing beats blocking, and when not."
+  },
+  {
+   "kind": "course",
+   "title": "Drawabox Lesson 0: the 50% rule",
+   "by": "Uncomfortable (Irshad Karim)",
+   "url": "https://drawabox.com/lesson/0/2",
+   "why": "The rule that keeps people drawing."
+  },
+  {
+   "book": "art-and-fear",
+   "why": "Why people stop, and how not to."
+  }
+ ],
+ "thumbnails-and-iteration": [
+  {
+   "source": "pyle-as-a-picture-maker",
+   "why": "Dozens of small sketches before each painting.",
+   "first": true
+  },
+  {
+   "book": "creative-illustration",
+   "why": "From idea to finished illustration, stage by stage."
+  },
+  {
+   "book": "art-and-fear",
+   "why": "The story of the pottery class and quantity."
+  }
+ ],
+ "giving-critique": [
+  {
+   "source": "understanding-formal-analysis",
+   "why": "A structure for talking about pictures.",
+   "first": true
+  },
+  {
+   "book": "art-and-fear",
+   "why": "On making work and surviving opinions about it."
+  },
+  {
+   "book": "art-spirit",
+   "why": "Letters from a legendary teacher."
+  }
+ ],
+ "curating": [
+  {
+   "source": "generative-ai-makes-creative-output-more-homogeneous",
+   "why": "The research on outputs growing alike.",
+   "first": true
+  },
+  {
+   "book": "steal-like-an-artist",
+   "why": "Collecting and choosing influences."
+  },
+  {
+   "book": "art-spirit",
+   "why": "An old painter on trusting your own eye."
+  },
+  {
+   "book": "ways-of-seeing",
+   "why": "How we look, and who taught us to."
+  }
+ ],
+ "directing-with-words": [
+  {
+   "book": "framed-ink",
+   "why": "Learn the words for camera and staging.",
+   "first": true
+  },
+  {
+   "source": "art-terms",
+   "why": "Look up terms you half know."
+  },
+  {
+   "book": "painting-with-light",
+   "why": "A vocabulary of light."
+  }
+ ],
+ "ai-default-look": [
+  {
+   "kind": "paper",
+   "title": "Characterizing Photorealism and Artifacts in Diffusion Model-Generated Images",
+   "by": "Kamali et al.",
+   "year": 2025,
+   "venue": "CHI 2025",
+   "url": "https://arxiv.org/abs/2502.11989",
+   "why": "A large study and a taxonomy of artifacts.",
+   "first": true
+  },
+  {
+   "kind": "paper",
+   "title": "Organic or Diffused: Can We Distinguish Human Art from AI-generated Images?",
+   "by": "Ha et al.",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2402.03214",
+   "why": "Who can spot AI art, and what errors experts make."
+  },
+  {
+   "kind": "article",
+   "title": "5 Telltale Signs That a Photo Is AI-generated",
+   "by": "Kellogg Insight",
+   "url": "https://insight.kellogg.northwestern.edu/article/ai-photos-identification",
+   "why": "A short, practical list of signs."
+  },
+  {
+   "source": "generative-ai-makes-creative-output-more-homogeneous",
+   "why": "Evidence that AI use makes outputs more alike."
+  }
+ ]
+}

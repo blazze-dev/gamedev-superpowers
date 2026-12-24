@@ -1,0 +1,446 @@
+[
+ {
+  "slug": "hue-value-chroma",
+  "num": "553",
+  "name": "Hue, value, chroma",
+  "title": "Hue, value and chroma explained",
+  "level": "intro",
+  "tagline": "Every color is three separate decisions",
+  "text": "\"Blue\" is not a color decision; it is a third of one. Each color has a ==hue== (which family: red, yellow, blue), a ==value== (how light) and a ==chroma== (how far from gray). Albert Munsell mapped colors this way in the early 1900s, and painters still think with it.\n\nThe most useful habit is changing one while holding the others. If a color is wrong, say which of the three is wrong. \"Too saturated\" and \"too light\" need different fixes, and beginners usually nudge hue when the problem is chroma.\n\nOne surprise: the three dimensions don't make a neat cylinder. Yellow reaches its strongest chroma when it is very light. Blue reaches it when it is quite dark. That is why there is no such thing as a vivid dark yellow. Go dark with yellow and you get olive or brown. Brown is dark orange, and there is no brown in the rainbow.",
+  "sections": [
+   [
+    "When to use it",
+    "Whenever somebody says a color is wrong. Name which of the three is off before anyone moves a slider. Fixed brand colors are not yours to adjust."
+   ],
+   [
+    "Practice",
+    "Look at five objects around you. For each, say hue family, value from 0 to 10, and chroma as gray, dull, medium or vivid. Check with a phone photo and a color picker.\n\nSay it out loud: \"Right hue, right value, but the chroma is too high for something that far away.\""
+   ],
+   [
+    "Common mistakes",
+    "Saying \"darker\" when you mean \"less gray\". Darkening a color by adding black only, which also kills chroma. Assuming equal slider values give equal strength in every hue."
+   ]
+  ],
+  "related": [
+   [
+    "perceptual-color-spaces",
+    "Why HSL lies to you"
+   ],
+   [
+    "color-harmony-and-saturation-budgets",
+    "Color harmony, temperature and saturation budgets"
+   ],
+   [
+    "color-grading",
+    "Color grading with LUTs"
+   ]
+  ]
+ },
+ {
+  "slug": "color-schemes",
+  "num": "554",
+  "name": "Color schemes on the wheel",
+  "title": "Color schemes: analogous, complementary, triadic",
+  "level": "intro",
+  "tagline": "Harmony rules are starting positions, not guarantees",
+  "text": "Pick a hue and you can grow a scheme from it. ==Analogous==: its neighbors; calm and unified. ==Complementary==: the opposite side; maximum tension. ==Split complementary==: the two hues beside the opposite; tension with less shouting. ==Triadic==: three evenly spaced; lively and harder to control. ==Monochromatic==: one hue in many values; the safest of all.\n\nDo these rules actually predict what people like? Partly. When researchers had people rate nearly a thousand color pairs, pairs with ==similar hues== were judged more harmonious and also liked more. Lightness contrast helped too. The special magic of exact opposites did not stand out.\n\nSo read the wheel as a planning tool for how much hue contrast you want. The scheme says which hues. It says nothing about value, chroma or amounts, and those three decide whether it looks good. A triad of three pure colors in equal thirds looks like a toy shop. The same triad with one dominant and two muted looks designed.",
+  "sections": [
+   [
+    "When to use it",
+    "At the start of a palette, to decide how much hue contrast a place or a faction gets. It says nothing about value and amounts, so it is never the whole answer."
+   ],
+   [
+    "Practice",
+    "Use the Color lab to dress one room in all six schemes. Save the two you like most and write what they have in common besides hue.\n\nSay it out loud: \"It's basically blue-green neighbors, with one small orange opposite.\""
+   ],
+   [
+    "Common mistakes",
+    "Following the wheel exactly at full saturation. Changing scheme repeatedly when the problem is proportion. Forgetting neutrals, which hold most good palettes together."
+   ]
+  ],
+  "related": [
+   [
+    "color-proportion",
+    "Proportion: 60, 30, 10"
+   ],
+   [
+    "palette-building",
+    "Building a palette"
+   ],
+   [
+    "color-harmony-and-saturation-budgets",
+    "Color harmony, temperature and saturation budgets"
+   ]
+  ]
+ },
+ {
+  "slug": "color-proportion",
+  "num": "555",
+  "name": "Proportion: 60, 30, 10",
+  "title": "The 60-30-10 color rule and why it works",
+  "level": "intro",
+  "tagline": "The same three colors can look cheap or expensive, depending on how much of each",
+  "text": "Interior designers use a rule of thumb: about 60% of the room in a dominant color, 30% in a secondary, 10% in an accent. The numbers are not sacred. The lesson is ==inequality==. When colors share space equally, the eye can't tell which one is in charge.\n\nA clear majority sets the mood. A supporting color keeps it from being boring. A small accent makes both look intentional. You have seen this in every well-dressed person: suit, shirt, tie.\n\nThis is also why extracting \"the palette\" from a great image as five equal swatches is misleading. The five squares lose the most important data, which is ==how much== of each there was. When you save palettes, save them as bars with real widths.",
+  "sections": [
+   [
+    "When to use it",
+    "For rooms, costumes, menus and factions, when the right colors still look random. Flags, patterns and charts follow other rules."
+   ],
+   [
+    "Practice",
+    "Estimate the percentages in three posters you like. Write them down. Reuse one set of percentages with your own colors.\n\nSay it out loud: \"It's a gray-green picture with a bit of cream, and one orange dot.\""
+   ],
+   [
+    "Common mistakes",
+    "Using every brand color in equal measure on every page. Letting the accent creep up to 30%, where it is no longer an accent. Using the accent for decoration and for actions at once."
+   ]
+  ],
+  "related": [
+   [
+    "color-harmony-and-saturation-budgets",
+    "Color harmony, temperature and saturation budgets"
+   ],
+   [
+    "color-schemes",
+    "Color schemes on the wheel"
+   ],
+   [
+    "interface-color",
+    "Color systems for interfaces"
+   ]
+  ]
+ },
+ {
+  "slug": "color-is-relative",
+  "num": "556",
+  "name": "Color is relative",
+  "title": "Color is relative: why eyedropped colors fail",
+  "level": "core",
+  "tagline": "A color has no fixed look; its neighbors decide",
+  "text": "Josef Albers made his students find one paper color that looked like two, and two that looked like one. It sounds like a party trick and it is the most useful thing to know about color. We see each color ==pushed away from its surroundings==: lighter against dark, duller against vivid, and tinted toward the opposite hue.\n\nSo a gray next to orange looks bluish. Painters use this constantly. A \"blue\" shadow on a snowy hill at sunset may be plain gray on the palette. Under strong warm light, a neutral patch reads as cool, and it feels far richer than actual blue would.\n\nIt also explains a common frustration. You pick a lovely color from a photo with the eyedropper, paste it into your picture, and it looks dead. The photo's ==context== was doing the work. Copy relationships, not hex codes.",
+  "sections": [
+   [
+    "When to use it",
+    "When a color taken from a photo looks dead in your scene, when shadows need to feel cool without blue paint, and when one icon looks different on two panels. Matching a printed brand color needs a measurement."
+   ],
+   [
+    "Practice",
+    "In any editor, make a gray square look blue, then pink, by changing only the background. Keep the two versions.\n\nSay it out loud: \"That gray reads as green because everything around it is pink.\""
+   ],
+   [
+    "Common mistakes",
+    "Judging swatches on a white page and expecting the same look in the layout. Using real blue for every shadow. Eyedropping one color from a reference and not its neighbors."
+   ]
+  ],
+  "related": [
+   [
+    "relative-value",
+    "Value is relative"
+   ],
+   [
+    "color-temperature",
+    "Warm and cool"
+   ],
+   [
+    "gamut-masking",
+    "Gamut masking"
+   ]
+  ]
+ },
+ {
+  "slug": "color-temperature",
+  "num": "557",
+  "name": "Warm and cool",
+  "title": "Warm and cool colors: how to use them",
+  "level": "core",
+  "tagline": "A compass for every color: is it warmer or cooler than its neighbor?",
+  "text": "Painters split the wheel in two: reds, oranges and yellows are ==warm==, blues and blue-greens are ==cool==. The association with fire and ice is cultural and useful. What matters in practice is the comparison. A red can be a cool red next to an orange-red. A gray can be warm next to a blue-gray.\n\nTemperature gives you contrast even when value and chroma are locked. Two grays of equal lightness, one warm and one cool, vibrate gently against each other. Watch any film still: skin is warm, the background leans cool, and the person separates with no outline at all.\n\nIt is often said that warm colors come forward and cool ones recede. Outdoors that is mostly because air tints distance blue. Indoors, a lit blue sign in a brown room comes forward just fine. Contrast beats temperature.",
+  "sections": [
+   [
+    "When to use it",
+    "When grays look dead, when a character needs to separate without an outline, and when you set key and fill lights. Do not let temperature alone carry a meaning."
+   ],
+   [
+    "Practice",
+    "Paint or recolor a picture using only grays, some slightly warm and some slightly cool. Chroma must stay almost zero.\n\nSay it out loud: \"The lights lean warm and the shadows lean cool, only slightly. That's why the gray doesn't feel dead.\""
+   ],
+   [
+    "Common mistakes",
+    "Memorizing \"warm = near\" as a law. Painting every shadow blue. Mixing up light bulbs and colors: a \"6500 K\" lamp has a higher physical temperature and looks cooler."
+   ]
+  ],
+  "related": [
+   [
+    "warm-light-cool-shadow",
+    "Warm light, cool shadows"
+   ],
+   [
+    "light-units",
+    "Physical light units, color temperature and exposure"
+   ],
+   [
+    "color-is-relative",
+    "Color is relative"
+   ]
+  ]
+ },
+ {
+  "slug": "mixing-color",
+  "num": "558",
+  "name": "Mixing paint, mixing light",
+  "title": "Mixing colors: paint, light and sRGB blending",
+  "level": "core",
+  "tagline": "Screens add, paint removes, and your averages may be wrong",
+  "text": "Red and green light make yellow. Red and green paint make brown. Screens work by ==additive mixing==: each lamp adds energy. Paint works roughly by ==subtractive mixing==: each pigment removes some of the light, so mixtures get darker and duller.\n\nThis is why painters rarely mix a bright green from the wrong blue and yellow, and why the school triad of red, yellow and blue can't reach many colors. Printers use cyan, magenta and yellow, which are better subtractive primaries, plus black.\n\nThere is a version of this trap in code. sRGB values are stored with a curve, so averaging them is not averaging light. Blend red and green with a plain `(a+b)/2` and the middle goes dark and muddy. Convert to ==linear light== for physical blending such as blur, glow and antialiasing, or to OKLab when you want a mixture that looks even.",
+  "sections": [
+   [
+    "When to use it",
+    "When blurs, gradients or alpha edges show a dark seam, and when you paint textures by hand. Keep an existing tool’s sRGB blending when results have to match it exactly."
+   ],
+   [
+    "Practice",
+    "If you own paints: mix the same orange from two different reds. On screen: draw a red-to-green gradient in sRGB, linear and OKLab, and describe the middle of each.\n\nSay it out loud: \"The blend has a dark seam because it was mixed in sRGB.\""
+   ],
+   [
+    "Common mistakes",
+    "Blurring or resizing in sRGB, which leaves dark fringes between saturated colors. Expecting a digital brush to mix like oil. Adding black to darken a paint color every time."
+   ]
+  ],
+  "related": [
+   [
+    "gamma-linear",
+    "Gamma and linear color"
+   ],
+   [
+    "beautiful-gradients",
+    "Gradients that glow"
+   ],
+   [
+    "perceptual-color-spaces",
+    "Why HSL lies to you"
+   ]
+  ]
+ },
+ {
+  "slug": "color-and-emotion",
+  "num": "559",
+  "name": "Color and emotion",
+  "title": "Color and emotion: what the research says",
+  "level": "core",
+  "tagline": "Shared associations are real, and context can overrule them",
+  "text": "Ask people in thirty countries which emotions go with which color words and they agree a lot. A 2020 study of 4,598 people found strong shared patterns, with local variation on top: closer countries and languages agreed more. ==Red== goes with love and with anger, ==yellow== with joy, ==black== with sadness.\n\nNote what red does: love and anger. Color sets the ==intensity== and the scene decides the meaning. Red on a heart and red on a warning light are the same hex code. So color charts that say \"blue = trust\" are weak tools. Blue also means sadness, cold, night, ocean and half of all tech logos.\n\nA stronger method is to work with all three dimensions. Low chroma and dark feels heavy. Light and low chroma feels airy. High chroma feels energetic. Then build an association ==inside your work==: if the villain's theme is green for an hour, green becomes threatening.",
+  "sections": [
+   [
+    "When to use it",
+    "When you choose colors for moods, factions and states, or hear that blue means trust. Do not claim that a hue means the same thing everywhere."
+   ],
+   [
+    "Practice",
+    "Make a sad picture with yellow as the main hue. Then a cheerful one in blue. Write down what you had to do.\n\nSay it out loud: \"It's sad because it's dark and drained, more than because it's blue.\""
+   ],
+   [
+    "Common mistakes",
+    "Choosing brand colors from a psychology infographic. Assuming one culture's meaning travels, such as white for weddings or for mourning. Using red for both \"enemy\" and \"health\"."
+   ]
+  ],
+  "related": [
+   [
+    "color-script",
+    "Color scripts and grading"
+   ],
+   [
+    "mood-and-story",
+    "Mood and story in one image"
+   ],
+   [
+    "more-than-one-cue",
+    "More than color, more than sound"
+   ]
+  ]
+ },
+ {
+  "slug": "palette-building",
+  "num": "560",
+  "name": "Building a palette",
+  "title": "How to build a color palette, step by step",
+  "level": "core",
+  "tagline": "From a mood to eight usable colors, in six steps",
+  "text": "Good palettes are built, seldom found. A process that works: ==1.== Write the mood in three words. ==2.== Choose the dominant hue and how light the whole thing will be. ==3.== Make a value ramp in that hue, five to seven steps from near-black to near-white. ==4.== Tint the neutrals toward it, so grays belong. ==5.== Add one contrasting accent. ==6.== Test on a real composition, never on swatches alone.\n\nStep 3 does most of the work. Many scenes need only a ramp and one accent. Shift the hue slightly along the ramp, cooler in the darks and warmer in the lights, and it stops looking like one color with a brightness slider.\n\nStealing is fine here. Take a photo or painting, extract the main colors with their amounts, then adjust. You inherit relationships that already work, and changing the hue or key makes them yours. Name your colors by role (`surface`, `ink`, `accent`) and not by look, so you can swap them later.",
+  "sections": [
+   [
+    "When to use it",
+    "At the start of a game, an area or a character, before textures are painted. For a tiny pixel-art palette, start from the ramps lesson."
+   ],
+   [
+    "Practice",
+    "Build one palette a day for a week in the Color lab. Apply each to the same scene so that only color changes.\n\nSay it out loud: \"One blue-green ramp, warm grays, and a coral accent.\""
+   ],
+   [
+    "Common mistakes",
+    "Starting with a random palette generator and forcing the picture to obey. Too many hues and too few values. No near-black or near-white, so text has nowhere to live."
+   ]
+  ],
+  "related": [
+   [
+    "palette-ramps",
+    "Palette ramps and hue shifting"
+   ],
+   [
+    "color-schemes",
+    "Color schemes on the wheel"
+   ],
+   [
+    "color-proportion",
+    "Proportion: 60, 30, 10"
+   ]
+  ]
+ },
+ {
+  "slug": "beautiful-gradients",
+  "num": "561",
+  "name": "Gradients that glow",
+  "title": "Gradients without a gray middle",
+  "level": "core",
+  "tagline": "The gray dead zone, and how to route around it",
+  "text": "Draw a gradient from blue to yellow the naive way and the middle turns gray. The straight line between them in RGB passes near the center of the color cube, where gray lives. This is the ==dead zone==.\n\nTwo ways around it. Interpolate in ==OKLab==, and the lightness stays even, though opposites still pass near neutral. Or interpolate in ==OKLCH==, where the path travels around the wheel and stays vivid: blue, teal, green, yellow. Or place a middle stop by hand, which is what painters of sunsets do: blue, then pink, then orange, never the direct route.\n\nLook at skies. The hue shifts along with the lightness, and that is why they glow. A gradient between two versions of one hue looks like plastic. Shift the hue by 20 to 40 degrees as it gets lighter and it starts to feel like light. Watch for ==banding== on dark, slow gradients: a touch of noise hides the steps.",
+  "sections": [
+   [
+    "When to use it",
+    "For skies, ramps, health bars, menus and particle color over life. Scales for data need steady lightness first."
+   ],
+   [
+    "Practice",
+    "Build a sunset sky with five stops. Sample a real photo to see how the hue travels, then close the photo and do it yourself.\n\nSay it out loud: \"It dips to gray in the middle. Route it through pink.\""
+   ],
+   [
+    "Common mistakes",
+    "Purple-to-blue on everything, the house style of generated websites. Gradients on every surface. A rainbow because the long way round was chosen by accident."
+   ]
+  ],
+  "related": [
+   [
+    "mixing-color",
+    "Mixing paint, mixing light"
+   ],
+   [
+    "ordered-dithering",
+    "Dithering: ordered, error diffusion and blue noise"
+   ],
+   [
+    "atmospheric-scattering",
+    "Sky and atmospheric scattering"
+   ]
+  ]
+ },
+ {
+  "slug": "perceptual-color-spaces",
+  "num": "562",
+  "name": "Why HSL lies to you",
+  "title": "OKLCH vs HSL: why HSL lightness lies",
+  "level": "core",
+  "tagline": "Equal numbers should look equal, and in HSL they don't",
+  "text": "Set HSL lightness to 50% for yellow and for blue. The yellow is blinding and the blue is nearly black. HSL is a quick rearrangement of RGB from the 1970s and knows nothing about eyes. If you generate palettes with it, you get uneven sets that need fixing by hand.\n\n==Perceptual color spaces== are fitted to human judgments, so equal steps look roughly equal. Björn Ottosson, who had worked in games, published ==OKLab== in 2020, and it spread fast. Its polar form is ==OKLCH==: lightness, chroma, hue. CSS supports it directly: `oklch(0.7 0.15 40)`.\n\nFor a programmer this is a superpower. Hold L fixed and rotate H, and you get chart colors of equal weight. Hold H and step L, and you get an even ramp. Contrast becomes predictable. One caution: some L, C, H combinations don't exist on a screen, so reduce chroma until the color fits instead of clipping channels, which shifts hue.",
+  "sections": [
+   [
+    "When to use it",
+    "For generated palettes, team colors, heat maps, ramps and themes in code. Mix light in linear RGB instead: these spaces are for choosing colors, not for physics."
+   ],
+   [
+    "Practice",
+    "Rewrite one palette in OKLCH. Give every accent the same L and similar C. Compare with the original in grayscale.\n\nSay it out loud: \"Those badges are all HSL 50%, so the yellow one is shouting. Match them in OKLCH.\""
+   ],
+   [
+    "Common mistakes",
+    "Building a theme with `lighten(10%)` in HSL. Assuming OKLCH picks beautiful colors; it only makes the numbers honest. Clipping out-of-range RGB."
+   ]
+  ],
+  "related": [
+   [
+    "gamma-linear",
+    "Gamma and linear color"
+   ],
+   [
+    "interface-color",
+    "Color systems for interfaces"
+   ],
+   [
+    "palette-building",
+    "Building a palette"
+   ]
+  ]
+ },
+ {
+  "slug": "gamut-masking",
+  "num": "563",
+  "name": "Gamut masking",
+  "title": "Gamut masking: limited palettes that agree",
+  "level": "deep",
+  "tagline": "Harmony by leaving colors out",
+  "text": "Look at a painting with a mood you can feel, and plot its colors on the wheel. They fill a small patch, and large parts of the wheel are empty. James Gurney turned this into a method called ==gamut masking==: lay a shape over the wheel, and only use the colors inside it.\n\nA narrow triangle leaning toward blue gives a moonlit world. Within it, the most orange thing you can mix may be a grayish brown, and yet it looks orange, because the eye adapts to the set. Gurney calls this the ==subjective neutral==: the center of the mask, which your eye takes as gray.\n\nIt explains why limited palettes feel harmonious. Everything shares a bias, as if one light fell on all of it. It also explains why one imported color, full green in a warm picture, breaks the spell. In software you can apply the idea by compressing all colors toward a chosen center and scaling down chroma.",
+  "sections": [
+   [
+    "When to use it",
+    "When assets from several people or packs do not belong together, and when each area needs its own light. Skip it for data colors, team colors and brand systems."
+   ],
+   [
+    "Practice",
+    "In the Color lab, build two masks for the same scene: hopeful and threatening. Export both palettes and keep them for a project.\n\nSay it out loud: \"There's no real blue anywhere here. The gray is standing in for it.\""
+   ],
+   [
+    "Common mistakes",
+    "Choosing a mask, then \"just adding\" a color outside it for variety. A mask that covers the whole wheel. Forgetting that value still has to do its job."
+   ]
+  ],
+  "related": [
+   [
+    "color-grading",
+    "Color grading with LUTs"
+   ],
+   [
+    "color-script",
+    "Color scripts and grading"
+   ],
+   [
+    "palette-building",
+    "Building a palette"
+   ]
+  ]
+ },
+ {
+  "slug": "color-script",
+  "num": "564",
+  "name": "Color scripts and grading",
+  "title": "Color scripts: plan mood across a game",
+  "level": "deep",
+  "tagline": "Color over time: planning a whole story as a strip of swatches",
+  "text": "Before a Pixar film is lit, artists paint a ==color script==: a row of tiny images, one per scene, showing only the main colors and light. You can read the emotional arc from across the room. It gets darker, then drained, then one warm frame, then full color.\n\nIt works because color, like everything else, is judged by comparison. A golden scene feels golden because the last five minutes were gray. If every scene is gorgeous, none is. Games use the same idea across levels, and a website can use it across sections.\n\n==Grading== is the finishing pass: adjusting the whole image so everything belongs together. The familiar \"teal and orange\" look pushes shadows cool and skin warm, which separates people from backgrounds. Lift, gamma and gain adjust darks, mids and lights separately. Grade gently, and grade last. It unifies good pictures, and it can't rescue a confused one.",
+  "sections": [
+   [
+    "When to use it",
+    "Before you light the levels, when all areas look alike, and when a story needs a visible arc. Tools and competitive maps should stay constant."
+   ],
+   [
+    "Practice",
+    "Choose a favorite film. Take one screenshot every five minutes, shrink them to thumbnails and line them up. Mark where the plot turns.\n\nSay it out loud: \"The whole second act is desaturated, so the red door lands like a shout.\""
+   ],
+   [
+    "Common mistakes",
+    "Applying a heavy filter to hide weak lighting. The same grade for every scene. Grading so that skin turns orange and whites turn cyan."
+   ]
+  ],
+  "related": [
+   [
+    "color-grading",
+    "Color grading with LUTs"
+   ],
+   [
+    "narrative-pacing-and-framing",
+    "Narrative pacing and framing"
+   ],
+   [
+    "value-key",
+    "High key, low key"
+   ]
+  ]
+ }
+]
