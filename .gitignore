@@ -16,3 +16,5 @@ media/film/out/
 web/src/generated/handbook.json
 web/public/handbook/data.js
 web/public/gamedev-superpowers.md
+
+.wrangler/

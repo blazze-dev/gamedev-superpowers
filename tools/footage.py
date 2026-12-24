@@ -3,7 +3,12 @@
     python tools/footage.py [--only SLUG]
 
 A step of `story` in data/launches/<slug>.json names its moment as `"clip": [<trailer id>, <second it starts>]`. Each one
-becomes web/public/footage/<slug>/<step>.mp4, with its first frame as <step>.webp. Needs ffmpeg.
+becomes media/cdn/footage/<slug>/<step>.mp4, with its first frame as <step>.webp. Needs ffmpeg.
+
+The live site reads the clips from https://media.gamedevsuperpowers.com, a Cloudflare Pages project. Publish the folder before the
+pages that use it. A publish replaces everything there, so always send the whole folder:
+
+    npx wrangler pages deploy media/cdn --project-name gamedevsuperpowers-media --branch main
 """
 import argparse
 import json
@@ -13,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "web" / "public" / "footage"
+OUT = ROOT / "media" / "cdn" / "footage"
 SECONDS = "4.5"
 
 
