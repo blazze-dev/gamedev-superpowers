@@ -1,11 +1,12 @@
 """The tests of this repository. Each checks something a visitor or an agent would notice.
 
 Usage:
-  python tools/test.py           Both, under a minute
+  python tools/test.py           All of them, under a minute
   python tools/test.py plugin    The lesson search finds the right lesson, and the session hook stays quiet outside games
+  python tools/test.py site      The search in the header finds the right page. Build web/ first
   python tools/test.py demos     Every demo runs, with and without its art loaded, at every setting
 
-"demos" needs Playwright, and Edge on Windows or Playwright's Chromium elsewhere.
+"site" and "demos" need Playwright, and Edge on Windows or Playwright's Chromium elsewhere.
 """
 import asyncio
 import json
@@ -13,6 +14,9 @@ import os
 import subprocess
 import sys
 import tempfile
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +39,20 @@ QUESTIONS = {
     "add water to the lake": {"water-shading", "ocean-waves"},
     "o pulo ta ruim na borda da plataforma": {"coyote-time", "jump-arcs-from-height-and-time"},
 }
+
+# What people type in the header of the site, and the group and result that have to come first.
+# A result starts with the text here. None is any result.
+SITE_SEARCHES = {
+    "water": ("Lessons", "Water shading"),
+    "how to add water": ("Lessons", "Water shading"),
+    "ray tracing in one weekend": ("Books and sources", "Ray Tracing in One Weekend"),
+    "robert nystrom": ("People", "Robert Nystrom"),
+    "gdc": ("Books and sources", None),
+    "latency": ("Lessons", None),
+    "how": ("Go to", "How games found players"),
+}
+# A search, and a lesson that has to be among the results without being the first.
+SITE_LESSONS = {"floaty jump": "Jump arcs from height and time", "ray tracing in one weekend": "Real-time ray tracing"}
 
 
 def plugin():
@@ -95,23 +113,59 @@ async def demos(chrome):
     return await side_by_side(range(TABS), work), f"{len(slugs)} demos"
 
 
-async def in_browser():
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *_):
+        pass
+
+
+async def site(chrome):
+    dist = ROOT / "web/dist"
+    if not (dist / "search.json").exists():
+        return ["web/dist is missing: run npm run build in web/ first"], "the search in the header"
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(dist)))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    page = await chrome.new_page()
+    await page.goto(f"http://127.0.0.1:{server.server_port}/library/")
+    await page.keyboard.press("Control+k")
+    await page.wait_for_selector("#search-results a")
+
+    async def search(text):
+        """The results of a search, as [group, name] pairs from the top."""
+        await page.evaluate("document.querySelector('#search-results').replaceChildren()")
+        await page.fill(".site-search input", text)
+        await page.wait_for_function("document.querySelector('#search-results a') || !document.querySelector('[data-none]').hidden", timeout=10000)
+        return await page.evaluate("[...document.querySelectorAll('#search-results a')].map((a) => [a.parentElement.ariaLabel, a.firstChild.textContent])")
+
+    failures = []
+    for text, (group, name) in SITE_SEARCHES.items():
+        first = (await search(text) or [["nothing", ""]])[0]
+        if first[0] != group or not first[1].startswith(name or ""):
+            failures.append(f"site search: “{text}” starts with {first[0]}: {first[1]}")
+    for text, lesson in SITE_LESSONS.items():
+        if ["Lessons", lesson] not in await search(text):
+            failures.append(f"site search: “{text}” does not show the lesson “{lesson}”")
+    await page.close()
+    server.shutdown()
+    return failures, f"{len(SITE_SEARCHES) + len(SITE_LESSONS)} searches in the header"
+
+
+async def in_browser(wanted):
     from playwright.async_api import async_playwright
     async with async_playwright() as playwright:
         chrome = await browser(playwright)
-        result = await demos(chrome)
+        results = [(name, await run(chrome)) for name, run in (("site", site), ("demos", demos)) if name in wanted]
         await chrome.close()
-    return result
+    return results
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    wanted = sys.argv[1:] or ["plugin", "demos"]
-    if set(wanted) - {"plugin", "demos"}:
+    wanted = sys.argv[1:] or ["plugin", "site", "demos"]
+    if set(wanted) - {"plugin", "site", "demos"}:
         sys.exit(__doc__)
     results = [("plugin", plugin())] if "plugin" in wanted else []
-    if "demos" in wanted:
-        results.append(("demos", asyncio.run(in_browser())))
+    if {"site", "demos"} & set(wanted):
+        results.extend(asyncio.run(in_browser(wanted)))
     for name, (failures, what) in results:
         print(f"{'FAIL' if failures else 'ok  '} {name}: {what}")
         for failure in failures:

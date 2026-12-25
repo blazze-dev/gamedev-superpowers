@@ -3,10 +3,11 @@ import { KIND_LABEL, releaseYear } from '../lib/consoles';
 import { cases, caseSlug, chapterTitle, consoles, courseOrder, launches } from '../lib/handbook';
 import { stripMarks } from '../lib/markdown';
 import { peopleProfiles } from '../lib/people';
+import { sourceLine, sourceRows } from '../lib/resources';
 import { buildPageUrl, casePageUrl, consolePageUrl, launchPageUrl, lessonPageUrl, personPageUrl, url } from '../lib/site';
 
 export interface SearchEntry {
-  kind: 'page' | 'lesson' | 'build' | 'case' | 'person' | 'console';
+  kind: 'page' | 'lesson' | 'build' | 'case' | 'person' | 'console' | 'source';
   name: string;
   note: string;
   url: string;
@@ -73,6 +74,13 @@ const entries: SearchEntry[] = [
     note: `${KIND_LABEL[item.kind]}, ${releaseYear(item)}`,
     url: consolePageUrl(item.slug),
     words: [item.maker, item.alsoCalled].filter(Boolean).join(' ').toLowerCase(),
+  })),
+  ...sourceRows.map((row): SearchEntry => ({
+    kind: 'source',
+    name: row.title,
+    note: sourceLine(row),
+    url: row.url,
+    words: (row.venue ?? '').toLowerCase(),
   })),
 ];
 

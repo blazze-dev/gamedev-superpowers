@@ -15,7 +15,7 @@ const TITLE_WEIGHT = 0.6;
 const TYPE_INTERVAL = 45;
 const READ_TIME = 3200;
 
-const words = (text: string) => (text.toLowerCase().match(/[a-z0-9]+/g) ?? []).filter((word) => !STOP_WORDS.has(word));
+export const words = (text: string) => (text.toLowerCase().match(/[a-z0-9]+/g) ?? []).filter((word) => !STOP_WORDS.has(word));
 const stem = (word: string) => (word.length > 4 ? word.replace(/(ing|ers|es|ed|s)$/, '') : word);
 const contains = (text: string, term: string) => words(text).some((word) => word.startsWith(term));
 
